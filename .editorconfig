@@ -1,0 +1,36 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{csproj,props,slnx,json,yml}]
+indent_size = 2
+
+[*.cs]
+indent_size = 4
+max_line_length = 120
+csharp_style_namespace_declarations = file_scoped:warning
+csharp_style_var_for_built_in_types = true:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+dotnet_diagnostic.IDE0005.severity = warning
+dotnet_sort_system_directives_first = true
+
+# Every public type is in the root namespace, so one using reaches the whole package. Folders only sort the files.
+dotnet_style_namespace_match_folder = false
+
+# The names come from the API: a field may be called "string", and a type may share its name with a namespace or a keyword
+# of another language.
+dotnet_diagnostic.CA1711.severity = none
+dotnet_diagnostic.CA1716.severity = none
+dotnet_diagnostic.CA1720.severity = none
+dotnet_diagnostic.CA1724.severity = none
+
+[tests/**.cs]
+# Test names read as sentences.
+dotnet_diagnostic.CA1707.severity = none
+# A test runs once, so its values can stay next to what they test.
+dotnet_diagnostic.CA1861.severity = none
