@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OctridevVercel/OctridevVercel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OctridevVercel.Tests/OctridevVercel.Tests.csproj" />
+  </Folder>
+</Solution>
