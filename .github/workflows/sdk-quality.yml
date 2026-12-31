@@ -38,7 +38,7 @@ jobs:
     outputs:
       handed_off: ${{ steps.handoff.outputs.handed_off }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           # The initial run and every check job use the immutable event SHA. A
           # dispatched repair run pins the exact commit that was just pushed.
@@ -54,7 +54,7 @@ jobs:
             exit 1
           fi
           test "$(git rev-parse HEAD)" = "$OCTRI_FIX_SHA"
-      - uses: actions/setup-dotnet@v5
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
         env:
@@ -120,7 +120,7 @@ jobs:
     needs: format
     if: ${{ always() && needs.format.outputs.handed_off != 'true' }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           # The initial run and every check job use the immutable event SHA. A
           # dispatched repair run pins the exact commit that was just pushed.
@@ -136,7 +136,7 @@ jobs:
             exit 1
           fi
           test "$(git rev-parse HEAD)" = "$OCTRI_FIX_SHA"
-      - uses: actions/setup-dotnet@v5
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
         env:
@@ -154,7 +154,7 @@ jobs:
     needs: format
     if: ${{ always() && needs.format.outputs.handed_off != 'true' }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           # The initial run and every check job use the immutable event SHA. A
           # dispatched repair run pins the exact commit that was just pushed.
@@ -170,7 +170,7 @@ jobs:
             exit 1
           fi
           test "$(git rev-parse HEAD)" = "$OCTRI_FIX_SHA"
-      - uses: actions/setup-dotnet@v5
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
         env:
@@ -188,7 +188,7 @@ jobs:
     needs: format
     if: ${{ always() && needs.format.outputs.handed_off != 'true' }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           # The initial run and every check job use the immutable event SHA. A
           # dispatched repair run pins the exact commit that was just pushed.
@@ -204,7 +204,7 @@ jobs:
             exit 1
           fi
           test "$(git rev-parse HEAD)" = "$OCTRI_FIX_SHA"
-      - uses: actions/setup-dotnet@v5
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
         env:
@@ -222,7 +222,7 @@ jobs:
     needs: format
     if: ${{ always() && needs.format.outputs.handed_off != 'true' }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           # The initial run and every check job use the immutable event SHA. A
           # dispatched repair run pins the exact commit that was just pushed.
@@ -238,7 +238,7 @@ jobs:
             exit 1
           fi
           test "$(git rev-parse HEAD)" = "$OCTRI_FIX_SHA"
-      - uses: actions/setup-dotnet@v5
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: "10.0.x"
         env:
