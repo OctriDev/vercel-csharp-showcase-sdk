@@ -11,15 +11,12 @@ public sealed record UserEventPayloadRead : SdkModel
     [JsonRequired]
     public string Action { get; init; } = "read";
 
-    /// <summary>The <c>environment</c> field.</summary>
     [JsonPropertyName("environment")]
     public required IReadOnlyList<string> Environment { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 }

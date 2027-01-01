@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseAliasDeploymentReadyStateJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseAliasDeploymentReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static UpdateMicrofrontendsResponseAliasDeploymentReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static UpdateMicrofrontendsResponseAliasDeploymentReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static UpdateMicrofrontendsResponseAliasDeploymentReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static UpdateMicrofrontendsResponseAliasDeploymentReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static UpdateMicrofrontendsResponseAliasDeploymentReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static UpdateMicrofrontendsResponseAliasDeploymentReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static UpdateMicrofrontendsResponseAliasDeploymentReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponseAliasDeploymentReadyState"/>.</summary>

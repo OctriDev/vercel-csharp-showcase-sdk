@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultApp</c> object.</summary>
 public sealed record UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultApp
     : SdkModel,
         IUserEventPayloadWithPrevProjectPrevProjectMicrofrontends

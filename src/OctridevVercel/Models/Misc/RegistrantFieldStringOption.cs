@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RegistrantFieldStringOption</c> object.</summary>
 public sealed record RegistrantFieldStringOption : SdkModel
 {
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public required string Label { get; init; }
 
-    /// <summary>The <c>fields</c> field.</summary>
     [JsonPropertyName("fields")]
     public IReadOnlyDictionary<string, JsonNode?>? Fields { get; init; }
 }

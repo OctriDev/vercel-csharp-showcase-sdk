@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiJobDefinitionResponseJobDefinition</c> object.</summary>
 public sealed record GetVercelCiJobDefinitionResponseJobDefinition : SdkModel
 {
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>invocationAttempt</c> field.</summary>
     [JsonPropertyName("invocationAttempt")]
     public required double InvocationAttempt { get; init; }
 
-    /// <summary>The <c>jobDefinitionId</c> field.</summary>
     [JsonPropertyName("jobDefinitionId")]
     public required string JobDefinitionId { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>command</c> field.</summary>
     [JsonPropertyName("command")]
     public required string Command { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 }

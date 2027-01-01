@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithMfaMfa</c> object.</summary>
 public sealed record UserEventPayloadWithMfaMfa : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>totpVerified</c> field.</summary>
     [JsonPropertyName("totpVerified")]
     public required bool TotpVerified { get; init; }
 }

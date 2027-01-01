@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRule</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRule : SdkModel
 {
     /// <summary>
@@ -16,15 +13,12 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonPropertyName("destination")]
     public ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRuleDestination? Destination { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRuleEnv? Env { get; init; }
 
-    /// <summary>The <c>rate</c> field.</summary>
     [JsonPropertyName("rate")]
     public required double Rate { get; init; }
 
-    /// <summary>The <c>requestPath</c> field.</summary>
     [JsonPropertyName("requestPath")]
     public string? RequestPath { get; init; }
 }

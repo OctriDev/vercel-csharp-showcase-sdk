@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithEnabledDefaultForceEnabledJsonConverter))]
 public readonly record struct UserEventPayloadWithEnabledDefaultForceEnabled(string Value)
 {
-    /// <summary>The value <c>default</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnabled Default { get; } = new("default");
 
-    /// <summary>The value <c>default-force</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnabled DefaultForce { get; } = new("default-force");
 
-    /// <summary>The value <c>off</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnabled Off { get; } = new("off");
 
-    /// <summary>The value <c>off-force</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnabled OffForce { get; } = new("off-force");
 
-    /// <summary>The value <c>on</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnabled On { get; } = new("on");
 
-    /// <summary>The value <c>on-force</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnabled OnForce { get; } = new("on-force");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithEnabledDefaultForceEnabled"/>.</summary>

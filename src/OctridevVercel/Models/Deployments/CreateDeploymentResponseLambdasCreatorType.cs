@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasCreatorTypeJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasCreatorType(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static CreateDeploymentResponseLambdasCreatorType App { get; } = new("app");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static CreateDeploymentResponseLambdasCreatorType Integration { get; } = new("integration");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static CreateDeploymentResponseLambdasCreatorType System { get; } = new("system");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static CreateDeploymentResponseLambdasCreatorType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasCreatorType"/>.</summary>

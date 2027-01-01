@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithBlockReasonWithoutSiftRoute : SdkModel
 {
-    /// <summary>The <c>blockReason</c> field.</summary>
     [JsonPropertyName("blockReason")]
     public string? BlockReason { get; init; }
 
-    /// <summary>The <c>cause</c> field.</summary>
     [JsonPropertyName("cause")]
     public required string Cause { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required string Source { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlySuffix : SdkModel
 {
-    /// <summary>The <c>suffix</c> field.</summary>
     [JsonPropertyName("suffix")]
     public required string Suffix { get; init; }
 }

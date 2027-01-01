@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The microfrontends for the alias including the routing configuration</summary>
 public sealed record GetAliasResponseMicrofrontends : SdkModel
 {
-    /// <summary>The <c>applications</c> field.</summary>
     [JsonPropertyName("applications")]
     public required GetAliasResponseMicrofrontendsApplications Applications { get; init; }
 
-    /// <summary>The <c>defaultApp</c> field.</summary>
     [JsonPropertyName("defaultApp")]
     public required GetAliasResponseMicrofrontendsDefaultApp DefaultApp { get; init; }
 }

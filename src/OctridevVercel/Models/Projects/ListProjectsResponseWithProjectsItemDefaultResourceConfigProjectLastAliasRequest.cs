@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequest</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequest : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -21,7 +18,6 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
         ToDeploymentId = null!;
     }
 
-    /// <summary>The <c>fromDeploymentId</c> field.</summary>
     [JsonPropertyName("fromDeploymentId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? FromDeploymentId { get; init; }
@@ -33,22 +29,18 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonPropertyName("fromRollingReleaseId")]
     public string? FromRollingReleaseId { get; init; }
 
-    /// <summary>The <c>jobStatus</c> field.</summary>
     [JsonPropertyName("jobStatus")]
     [JsonRequired]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatus JobStatus { get; init; }
 
-    /// <summary>The <c>requestedAt</c> field.</summary>
     [JsonPropertyName("requestedAt")]
     [JsonRequired]
     public required double RequestedAt { get; init; }
 
-    /// <summary>The <c>toDeploymentId</c> field.</summary>
     [JsonPropertyName("toDeploymentId")]
     [JsonRequired]
     public required string ToDeploymentId { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonRequired]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestType Type { get; init; }

@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithSchemaId : SdkModel
 {
-    /// <summary>The <c>operationId</c> field.</summary>
     [JsonPropertyName("operationId")]
     public required string OperationId { get; init; }
 
-    /// <summary>The <c>schemaId</c> field.</summary>
     [JsonPropertyName("schemaId")]
     public required string SchemaId { get; init; }
 }

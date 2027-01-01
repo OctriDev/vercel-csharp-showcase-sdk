@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithOnlyProjectProject</c> object.</summary>
 public sealed record UserEventPayloadWithOnlyProjectProject : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>invitedUserId</c> field.</summary>
     [JsonPropertyName("invitedUserId")]
     public string? InvitedUserId { get; init; }
 
-    /// <summary>The <c>invitedUserName</c> field.</summary>
     [JsonPropertyName("invitedUserName")]
     public required string InvitedUserName { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public required UserEventPayloadWithOnlyProjectProjectRole Role { get; init; }
 }

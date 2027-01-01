@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextRulePreviousRule</c> object.</summary>
 public sealed record UserEventPayloadWithNextRulePreviousRule : SdkModel
 {
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 }

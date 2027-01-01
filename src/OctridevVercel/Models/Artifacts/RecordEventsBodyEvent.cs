@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(RecordEventsBodyEventJsonConverter))]
 public readonly record struct RecordEventsBodyEvent(string Value)
 {
-    /// <summary>The value <c>HIT</c>.</summary>
     public static RecordEventsBodyEvent Hit { get; } = new("HIT");
 
-    /// <summary>The value <c>MISS</c>.</summary>
     public static RecordEventsBodyEvent Miss { get; } = new("MISS");
 
     /// <summary>Converts a string to a <see cref="RecordEventsBodyEvent"/>.</summary>

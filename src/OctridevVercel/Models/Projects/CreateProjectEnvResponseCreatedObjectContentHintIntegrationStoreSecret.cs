@@ -3,24 +3,19 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecret</c> object.</summary>
 public sealed record CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecret
     : SdkModel,
         ICreateProjectEnvResponseCreatedObjectContentHint
 {
-    /// <summary>The <c>integrationConfigurationId</c> field.</summary>
     [JsonPropertyName("integrationConfigurationId")]
     public required string IntegrationConfigurationId { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>integrationProductId</c> field.</summary>
     [JsonPropertyName("integrationProductId")]
     public required string IntegrationProductId { get; init; }
 
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationsViewJsonConverter))]
 public readonly record struct GetConfigurationsView(string Value)
 {
-    /// <summary>The value <c>account</c>.</summary>
     public static GetConfigurationsView Account { get; } = new("account");
 
-    /// <summary>The value <c>project</c>.</summary>
     public static GetConfigurationsView Project { get; } = new("project");
 
     /// <summary>Converts a string to a <see cref="GetConfigurationsView"/>.</summary>

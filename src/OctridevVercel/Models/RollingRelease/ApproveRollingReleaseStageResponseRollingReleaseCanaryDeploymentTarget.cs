@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentTargetJsonConverter))]
 public readonly record struct ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentTarget(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentTarget Production { get; } = new("production");
 
-    /// <summary>The value <c>staging</c>.</summary>
     public static ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentTarget Staging { get; } = new("staging");
 
     /// <summary>

@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPreviousCanceledAt : SdkModel
 {
-    /// <summary>The <c>entitlement</c> field.</summary>
     [JsonPropertyName("entitlement")]
     public required string Entitlement { get; init; }
 
-    /// <summary>The <c>previousCanceledAt</c> field.</summary>
     [JsonPropertyName("previousCanceledAt")]
     public string? PreviousCanceledAt { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     public required UserEventPayloadWithPreviousCanceledAtUser User { get; init; }
 }

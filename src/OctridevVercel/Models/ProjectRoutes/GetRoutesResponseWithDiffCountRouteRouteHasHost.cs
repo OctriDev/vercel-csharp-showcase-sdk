@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithDiffCountRouteRouteHasHost</c> object.</summary>
 public sealed record GetRoutesResponseWithDiffCountRouteRouteHasHost
     : SdkModel,
         IGetRoutesResponseWithDiffCountRouteRouteHas
@@ -13,7 +12,6 @@ public sealed record GetRoutesResponseWithDiffCountRouteRouteHasHost
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required GetRoutesResponseWithDiffCountRouteRouteHasHostValue Value { get; init; }
 }

@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SandboxNetworkPolicyModeJsonConverter))]
 public readonly record struct SandboxNetworkPolicyMode(string Value)
 {
-    /// <summary>The value <c>allow-all</c>.</summary>
     public static SandboxNetworkPolicyMode AllowAll { get; } = new("allow-all");
 
-    /// <summary>The value <c>custom</c>.</summary>
     public static SandboxNetworkPolicyMode Custom { get; } = new("custom");
 
-    /// <summary>The value <c>deny-all</c>.</summary>
     public static SandboxNetworkPolicyMode DenyAll { get; } = new("deny-all");
 
     /// <summary>Converts a string to a <see cref="SandboxNetworkPolicyMode"/>.</summary>

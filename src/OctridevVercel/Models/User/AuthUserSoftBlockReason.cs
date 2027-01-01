@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthUserSoftBlockReasonJsonConverter))]
 public readonly record struct AuthUserSoftBlockReason(string Value)
 {
-    /// <summary>The value <c>BLOCKED_FOR_PLATFORM_ABUSE</c>.</summary>
     public static AuthUserSoftBlockReason BlockedForPlatformAbuse { get; } = new("BLOCKED_FOR_PLATFORM_ABUSE");
 
-    /// <summary>The value <c>DOMAIN_OWNER_DELETION_REQUEST</c>.</summary>
     public static AuthUserSoftBlockReason DomainOwnerDeletionRequest { get; } = new("DOMAIN_OWNER_DELETION_REQUEST");
 
-    /// <summary>The value <c>ENTERPRISE_TRIAL_ENDED</c>.</summary>
     public static AuthUserSoftBlockReason EnterpriseTrialEnded { get; } = new("ENTERPRISE_TRIAL_ENDED");
 
-    /// <summary>The value <c>ENTERPRISE_UNPAID_INVOICE</c>.</summary>
     public static AuthUserSoftBlockReason EnterpriseUnpaidInvoice { get; } = new("ENTERPRISE_UNPAID_INVOICE");
 
-    /// <summary>The value <c>EXPOSURE_CAP_EXCEEDED</c>.</summary>
     public static AuthUserSoftBlockReason ExposureCapExceeded { get; } = new("EXPOSURE_CAP_EXCEEDED");
 
-    /// <summary>The value <c>FAIR_USE_LIMITS_EXCEEDED</c>.</summary>
     public static AuthUserSoftBlockReason FairUseLimitsExceeded { get; } = new("FAIR_USE_LIMITS_EXCEEDED");
 
-    /// <summary>The value <c>SUBSCRIPTION_CANCELED</c>.</summary>
     public static AuthUserSoftBlockReason SubscriptionCanceled { get; } = new("SUBSCRIPTION_CANCELED");
 
-    /// <summary>The value <c>SUBSCRIPTION_EXPIRED</c>.</summary>
     public static AuthUserSoftBlockReason SubscriptionExpired { get; } = new("SUBSCRIPTION_EXPIRED");
 
-    /// <summary>The value <c>UNPAID_INVOICE</c>.</summary>
     public static AuthUserSoftBlockReason UnpaidInvoice { get; } = new("UNPAID_INVOICE");
 
     /// <summary>Converts a string to a <see cref="AuthUserSoftBlockReason"/>.</summary>

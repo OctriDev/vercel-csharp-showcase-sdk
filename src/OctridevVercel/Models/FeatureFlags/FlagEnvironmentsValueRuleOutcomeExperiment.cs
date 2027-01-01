@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FlagEnvironmentsValueRuleOutcomeExperiment</c> object.</summary>
 public sealed record FlagEnvironmentsValueRuleOutcomeExperiment : SdkModel, IFlagEnvironmentsValueRuleOutcome
 {
     /// <summary>Always <c>experiment</c>.</summary>

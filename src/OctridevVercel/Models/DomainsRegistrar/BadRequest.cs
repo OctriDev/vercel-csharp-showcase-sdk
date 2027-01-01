@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BadRequest</c> object.</summary>
 public sealed record BadRequest
     : SdkModel,
         IGetDomainPriceBadRequestError,
@@ -22,7 +21,6 @@ public sealed record BadRequest
     [JsonRequired]
     public string Code { get; init; } = "bad_request";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasResourceConfigBuildMachinePurchaseTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType Basic { get; } = new("basic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType Turbo { get; } = new("turbo");
 
     /// <summary>

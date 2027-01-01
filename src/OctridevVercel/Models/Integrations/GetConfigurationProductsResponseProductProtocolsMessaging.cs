@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationProductsResponseProductProtocolsMessaging</c> object.</summary>
 public sealed record GetConfigurationProductsResponseProductProtocolsMessaging : SdkModel
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetConfigurationProductsResponseProductProtocolsMessagingStatus Status { get; init; }
 }

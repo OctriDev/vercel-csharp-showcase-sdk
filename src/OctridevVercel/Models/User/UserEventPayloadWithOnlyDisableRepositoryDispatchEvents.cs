@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyDisableRepositoryDispatchEvents : SdkModel
 {
-    /// <summary>The <c>disableRepositoryDispatchEvents</c> field.</summary>
     [JsonPropertyName("disableRepositoryDispatchEvents")]
     public required bool DisableRepositoryDispatchEvents { get; init; }
 }

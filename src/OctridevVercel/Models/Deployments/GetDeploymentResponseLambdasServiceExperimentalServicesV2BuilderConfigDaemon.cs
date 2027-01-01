@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Set when this build produces the named daemon.</summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigDaemon : SdkModel
 {
-    /// <summary>The <c>command</c> field.</summary>
     [JsonPropertyName("command")]
     public IReadOnlyList<string>? Command { get; init; }
 
-    /// <summary>The <c>entrypoint</c> field.</summary>
     [JsonPropertyName("entrypoint")]
     public required string Entrypoint { get; init; }
 
@@ -22,19 +20,15 @@ public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2Bu
     [JsonPropertyName("replicas")]
     public IReadOnlyDictionary<string, double>? Replicas { get; init; }
 
-    /// <summary>The <c>resources</c> field.</summary>
     [JsonPropertyName("resources")]
     public GetDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigDaemonResources? Resources { get; init; }
 
-    /// <summary>The <c>root</c> field.</summary>
     [JsonPropertyName("root")]
     public required string Root { get; init; }
 
-    /// <summary>The <c>terminationGracePeriodSeconds</c> field.</summary>
     [JsonPropertyName("terminationGracePeriodSeconds")]
     public double? TerminationGracePeriodSeconds { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

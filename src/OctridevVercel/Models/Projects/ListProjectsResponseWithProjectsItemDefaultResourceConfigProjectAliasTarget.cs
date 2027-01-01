@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectAliasTargetJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectAliasTarget(string Value)
 {
-    /// <summary>The value <c>PREVIEW</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectAliasTarget Preview { get; } = new("PREVIEW");
 
-    /// <summary>The value <c>PRODUCTION</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectAliasTarget Production { get; } = new("PRODUCTION");
 
-    /// <summary>The value <c>STAGING</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectAliasTarget Staging { get; } = new("STAGING");
 
     /// <summary>

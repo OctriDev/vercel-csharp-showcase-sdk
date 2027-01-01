@@ -10,7 +10,6 @@ public sealed record UserEventPayloadWithRemaining : SdkModel
     [JsonPropertyName("context")]
     public UserEventPayloadWithRemainingContext? Context { get; init; }
 
-    /// <summary>The <c>remaining</c> field.</summary>
     [JsonPropertyName("remaining")]
     public required double Remaining { get; init; }
 }

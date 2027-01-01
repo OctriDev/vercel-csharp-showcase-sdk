@@ -14,7 +14,6 @@ public sealed record CreateDeploymentResponseLambdasSeatBlock : SdkModel
     [JsonPropertyName("gitProvider")]
     public CreateDeploymentResponseLambdasSeatBlockGitProvider? GitProvider { get; init; }
 
-    /// <summary>The <c>gitUserId</c> field.</summary>
     [JsonPropertyName("gitUserId")]
     public CreateDeploymentResponseLambdasSeatBlockGitUserId? GitUserId { get; init; }
 

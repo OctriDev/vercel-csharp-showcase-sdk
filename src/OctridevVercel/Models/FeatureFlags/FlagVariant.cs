@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FlagVariant</c> object.</summary>
 public sealed record FlagVariant : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,20 +18,16 @@ public sealed record FlagVariant : SdkModel
         Id = null!;
     }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required FlagVariantValue? Value { get; init; }

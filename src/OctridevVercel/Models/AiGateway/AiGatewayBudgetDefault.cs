@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayBudgetDefault</c> object.</summary>
 public sealed record AiGatewayBudgetDefault : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>alertThresholds</c> field.</summary>
     [JsonPropertyName("alertThresholds")]
     public IReadOnlyList<double>? AlertThresholds { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>limitAmount</c> field.</summary>
     [JsonPropertyName("limitAmount")]
     public required double LimitAmount { get; init; }
 
-    /// <summary>The <c>refreshPeriod</c> field.</summary>
     [JsonPropertyName("refreshPeriod")]
     public required AiGatewayBudgetDefaultRefreshPeriod RefreshPeriod { get; init; }
 
-    /// <summary>The <c>scopeType</c> field.</summary>
     [JsonPropertyName("scopeType")]
     public required AiGatewayBudgetDefaultScopeType ScopeType { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

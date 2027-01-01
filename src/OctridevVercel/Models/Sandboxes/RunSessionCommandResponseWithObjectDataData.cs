@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RunSessionCommandResponseWithObjectDataData</c> object.</summary>
 public sealed record RunSessionCommandResponseWithObjectDataData : SdkModel
 {
     /// <summary>Always <c>sandbox_stream_closed</c>.</summary>

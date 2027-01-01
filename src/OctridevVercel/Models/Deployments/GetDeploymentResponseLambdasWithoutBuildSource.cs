@@ -15,34 +15,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasWithoutBuildSourceJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasWithoutBuildSource(string Value)
 {
-    /// <summary>The value <c>api-trigger-git-deploy</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource ApiTriggerGitDeploy { get; } = new("api-trigger-git-deploy");
 
-    /// <summary>The value <c>cli</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>clone/repo</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource CloneRepo { get; } = new("clone/repo");
 
-    /// <summary>The value <c>drop</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource Drop { get; } = new("drop");
 
-    /// <summary>The value <c>git</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource Git { get; } = new("git");
 
-    /// <summary>The value <c>git-deploy-hook</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource GitDeployHook { get; } = new("git-deploy-hook");
 
-    /// <summary>The value <c>import</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource Import { get; } = new("import");
 
-    /// <summary>The value <c>import/repo</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource ImportRepo { get; } = new("import/repo");
 
-    /// <summary>The value <c>redeploy</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource Redeploy { get; } = new("redeploy");
 
-    /// <summary>The value <c>v0-web</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildSource V0Web { get; } = new("v0-web");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasWithoutBuildSource"/>.</summary>

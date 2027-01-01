@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchDomainsResponseResultsItemWithAvailableFalse</c> object.</summary>
 public sealed record SearchDomainsResponseResultsItemWithAvailableFalse : SdkModel, ISearchDomainsResponseResultsItem
 {
     /// <summary>A valid domain name</summary>

@@ -8,7 +8,6 @@ public sealed record UploadProjectAvatarResponseTrustedSourcesProjectsValueCusto
     : SdkModel,
         IUploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowToWithSlugsPreset? Preset { get; init; }
 

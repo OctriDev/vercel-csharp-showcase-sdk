@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateKmsSigningKeyActivationJsonConverter))]
 public readonly record struct CreateKmsSigningKeyActivation(string Value)
 {
-    /// <summary>The value <c>automatic</c>.</summary>
     public static CreateKmsSigningKeyActivation Automatic { get; } = new("automatic");
 
-    /// <summary>The value <c>manual</c>.</summary>
     public static CreateKmsSigningKeyActivation Manual { get; } = new("manual");
 
     /// <summary>Converts a string to a <see cref="CreateKmsSigningKeyActivation"/>.</summary>

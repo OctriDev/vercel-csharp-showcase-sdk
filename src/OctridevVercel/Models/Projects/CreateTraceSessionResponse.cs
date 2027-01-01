@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateTraceSessionResponse</c> object.</summary>
 public sealed record CreateTraceSessionResponse : SdkModel
 {
-    /// <summary>The <c>token</c> field.</summary>
     [JsonPropertyName("token")]
     public required string Token { get; init; }
 }

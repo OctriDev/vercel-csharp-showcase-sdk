@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorCreateResultCreationModeJsonConverter))]
 public readonly record struct ConnectConnectorCreateResultCreationMode(string Value)
 {
-    /// <summary>The value <c>managed</c>.</summary>
     public static ConnectConnectorCreateResultCreationMode Managed { get; } = new("managed");
 
-    /// <summary>The value <c>manual</c>.</summary>
     public static ConnectConnectorCreateResultCreationMode Manual { get; } = new("manual");
 
     /// <summary>Converts a string to a <see cref="ConnectConnectorCreateResultCreationMode"/>.</summary>

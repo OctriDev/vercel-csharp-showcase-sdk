@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRules</c> object.</summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRules : SdkModel
 {
-    /// <summary>The <c>ai_bots</c> field.</summary>
     [JsonPropertyName("ai_bots")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesAiBots? AiBots { get; init; }
 
-    /// <summary>The <c>bot_protection</c> field.</summary>
     [JsonPropertyName("bot_protection")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesBotProtection? BotProtection { get; init; }
 
-    /// <summary>The <c>owasp</c> field.</summary>
     [JsonPropertyName("owasp")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesOwasp? Owasp { get; init; }
 
-    /// <summary>The <c>traffic_sources</c> field.</summary>
     [JsonPropertyName("traffic_sources")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesTrafficSources? TrafficSources { get; init; }
 
-    /// <summary>The <c>vercel_ruleset</c> field.</summary>
     [JsonPropertyName("vercel_ruleset")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesVercelRuleset? VercelRuleset { get; init; }
 }

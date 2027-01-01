@@ -12,121 +12,82 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthUserSoftBlockBlockedDueToOverageTypeJsonConverter))]
 public readonly record struct AuthUserSoftBlockBlockedDueToOverageType(string Value)
 {
-    /// <summary>The value <c>analyticsUsage</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType AnalyticsUsage { get; } = new("analyticsUsage");
 
-    /// <summary>The value <c>artifacts</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType Artifacts { get; } = new("artifacts");
 
-    /// <summary>The value <c>bandwidth</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType Bandwidth { get; } = new("bandwidth");
 
-    /// <summary>The value <c>blobDataTransfer</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType BlobDataTransfer { get; } = new("blobDataTransfer");
 
-    /// <summary>The value <c>blobTotalAdvancedRequests</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType BlobTotalAdvancedRequests { get; } = new("blobTotalAdvancedRequests");
 
-    /// <summary>The value <c>blobTotalAvgSizeInBytes</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType BlobTotalAvgSizeInBytes { get; } = new("blobTotalAvgSizeInBytes");
 
-    /// <summary>The value <c>blobTotalGetResponseObjectSizeInBytes</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType BlobTotalGetResponseObjectSizeInBytes { get; } = new("blobTotalGetResponseObjectSizeInBytes");
 
-    /// <summary>The value <c>blobTotalSimpleRequests</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType BlobTotalSimpleRequests { get; } = new("blobTotalSimpleRequests");
 
-    /// <summary>The value <c>connectDataTransfer</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType ConnectDataTransfer { get; } = new("connectDataTransfer");
 
-    /// <summary>The value <c>dataCacheRead</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType DataCacheRead { get; } = new("dataCacheRead");
 
-    /// <summary>The value <c>dataCacheWrite</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType DataCacheWrite { get; } = new("dataCacheWrite");
 
-    /// <summary>The value <c>edgeConfigRead</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType EdgeConfigRead { get; } = new("edgeConfigRead");
 
-    /// <summary>The value <c>edgeConfigWrite</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType EdgeConfigWrite { get; } = new("edgeConfigWrite");
 
-    /// <summary>The value <c>edgeFunctionExecutionUnits</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType EdgeFunctionExecutionUnits { get; } = new("edgeFunctionExecutionUnits");
 
-    /// <summary>The value <c>edgeMiddlewareInvocations</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType EdgeMiddlewareInvocations { get; } = new("edgeMiddlewareInvocations");
 
-    /// <summary>The value <c>edgeRequest</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType EdgeRequest { get; } = new("edgeRequest");
 
-    /// <summary>The value <c>edgeRequestAdditionalCpuDuration</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType EdgeRequestAdditionalCpuDuration { get; } = new("edgeRequestAdditionalCpuDuration");
 
-    /// <summary>The value <c>elasticConcurrencyBuildSlots</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType ElasticConcurrencyBuildSlots { get; } = new("elasticConcurrencyBuildSlots");
 
-    /// <summary>The value <c>fastDataTransfer</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType FastDataTransfer { get; } = new("fastDataTransfer");
 
-    /// <summary>The value <c>fastOriginTransfer</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType FastOriginTransfer { get; } = new("fastOriginTransfer");
 
-    /// <summary>The value <c>fluidCpuDuration</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType FluidCpuDuration { get; } = new("fluidCpuDuration");
 
-    /// <summary>The value <c>fluidDuration</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType FluidDuration { get; } = new("fluidDuration");
 
-    /// <summary>The value <c>functionDuration</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType FunctionDuration { get; } = new("functionDuration");
 
-    /// <summary>The value <c>functionInvocation</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType FunctionInvocation { get; } = new("functionInvocation");
 
-    /// <summary>The value <c>imageOptimizationCacheRead</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType ImageOptimizationCacheRead { get; } = new("imageOptimizationCacheRead");
 
-    /// <summary>The value <c>imageOptimizationCacheWrite</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType ImageOptimizationCacheWrite { get; } = new("imageOptimizationCacheWrite");
 
-    /// <summary>The value <c>imageOptimizationTransformation</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType ImageOptimizationTransformation { get; } = new("imageOptimizationTransformation");
 
-    /// <summary>The value <c>logDrainsVolume</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType LogDrainsVolume { get; } = new("logDrainsVolume");
 
-    /// <summary>The value <c>monitoringMetric</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType MonitoringMetric { get; } = new("monitoringMetric");
 
-    /// <summary>The value <c>observabilityEvent</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType ObservabilityEvent { get; } = new("observabilityEvent");
 
-    /// <summary>The value <c>onDemandConcurrencyMinutes</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType OnDemandConcurrencyMinutes { get; } = new("onDemandConcurrencyMinutes");
 
-    /// <summary>The value <c>runtimeCacheRead</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType RuntimeCacheRead { get; } = new("runtimeCacheRead");
 
-    /// <summary>The value <c>runtimeCacheWrite</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType RuntimeCacheWrite { get; } = new("runtimeCacheWrite");
 
-    /// <summary>The value <c>serverlessFunctionExecution</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType ServerlessFunctionExecution { get; } = new("serverlessFunctionExecution");
 
-    /// <summary>The value <c>sourceImages</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType SourceImages { get; } = new("sourceImages");
 
-    /// <summary>The value <c>wafOwaspExcessBytes</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType WafOwaspExcessBytes { get; } = new("wafOwaspExcessBytes");
 
-    /// <summary>The value <c>wafOwaspRequests</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType WafOwaspRequests { get; } = new("wafOwaspRequests");
 
-    /// <summary>The value <c>wafRateLimitRequest</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType WafRateLimitRequest { get; } = new("wafRateLimitRequest");
 
-    /// <summary>The value <c>webAnalyticsEvent</c>.</summary>
     public static AuthUserSoftBlockBlockedDueToOverageType WebAnalyticsEvent { get; } = new("webAnalyticsEvent");
 
     /// <summary>Converts a string to a <see cref="AuthUserSoftBlockBlockedDueToOverageType"/>.</summary>

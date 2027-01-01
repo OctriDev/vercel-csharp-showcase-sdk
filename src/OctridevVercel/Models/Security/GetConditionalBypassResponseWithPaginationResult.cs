@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConditionalBypassResponseWithPaginationResult</c> object.</summary>
 public sealed record GetConditionalBypassResponseWithPaginationResult : SdkModel
 {
-    /// <summary>The <c>conditionGroup</c> field.</summary>
     [JsonPropertyName("conditionGroup")]
     public required IReadOnlyList<GetConditionalBypassResponseWithPaginationResultConditionGroup> ConditionGroup { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 }

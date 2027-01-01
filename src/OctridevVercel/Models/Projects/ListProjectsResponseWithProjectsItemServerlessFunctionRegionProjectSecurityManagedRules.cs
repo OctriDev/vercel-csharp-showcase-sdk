@@ -3,28 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityManagedRules</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityManagedRules : SdkModel
 {
-    /// <summary>The <c>ai_bots</c> field.</summary>
     [JsonPropertyName("ai_bots")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityManagedRulesAiBots AiBots { get; init; }
 
-    /// <summary>The <c>bot_filter</c> field.</summary>
     [JsonPropertyName("bot_filter")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityManagedRulesBotFilter BotFilter { get; init; }
 
-    /// <summary>The <c>owasp</c> field.</summary>
     [JsonPropertyName("owasp")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityManagedRulesOwasp Owasp { get; init; }
 
-    /// <summary>The <c>traffic_sources</c> field.</summary>
     [JsonPropertyName("traffic_sources")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityManagedRulesTrafficSources TrafficSources { get; init; }
 
-    /// <summary>The <c>vercel_ruleset</c> field.</summary>
     [JsonPropertyName("vercel_ruleset")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityManagedRulesVercelRuleset VercelRuleset { get; init; }
 }

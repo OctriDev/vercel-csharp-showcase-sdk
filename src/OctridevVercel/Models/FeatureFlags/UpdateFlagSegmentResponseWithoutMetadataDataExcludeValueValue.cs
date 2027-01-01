@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentResponseWithoutMetadataDataExcludeValueValue</c> object.</summary>
 public sealed record UpdateFlagSegmentResponseWithoutMetadataDataExcludeValueValue : SdkModel
 {
-    /// <summary>The <c>note</c> field.</summary>
     [JsonPropertyName("note")]
     public string? Note { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

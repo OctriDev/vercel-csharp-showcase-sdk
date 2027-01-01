@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentBuildMachineJsonConverter))]
 public readonly record struct CreateDeploymentBuildMachine(string Value)
 {
-    /// <summary>The value <c>turbo</c>.</summary>
     public static CreateDeploymentBuildMachine Turbo { get; } = new("turbo");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentBuildMachine"/>.</summary>

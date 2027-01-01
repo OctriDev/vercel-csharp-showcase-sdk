@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasImagesLocalPattern</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasImagesLocalPattern : SdkModel
 {
     /// <summary>

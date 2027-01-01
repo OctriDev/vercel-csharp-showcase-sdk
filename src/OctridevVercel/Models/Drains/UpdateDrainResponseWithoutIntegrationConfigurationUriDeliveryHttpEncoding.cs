@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncodingJsonConverter))]
 public readonly record struct UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding(string Value)
 {
-    /// <summary>The value <c>json</c>.</summary>
     public static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding Json { get; } = new("json");
 
-    /// <summary>The value <c>ndjson</c>.</summary>
     public static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding Ndjson { get; } = new("ndjson");
 
     /// <summary>

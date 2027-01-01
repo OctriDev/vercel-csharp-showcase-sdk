@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetKmsIssuerResponsePoliciesItemConnexGrant</c> object.</summary>
 public sealed record GetKmsIssuerResponsePoliciesItemConnexGrant : SdkModel, IGetKmsIssuerResponsePoliciesItem
 {
-    /// <summary>The <c>clientId</c> field.</summary>
     [JsonPropertyName("clientId")]
     public required string ClientId { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required string CreatedAt { get; init; }
 
@@ -19,11 +16,9 @@ public sealed record GetKmsIssuerResponsePoliciesItemConnexGrant : SdkModel, IGe
     [JsonRequired]
     public string Kind { get; init; } = "connex-grant";
 
-    /// <summary>The <c>tokenClaims</c> field.</summary>
     [JsonPropertyName("tokenClaims")]
     public IReadOnlyDictionary<string, JsonNode?>? TokenClaims { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required string UpdatedAt { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceFactorsGeolocationMostSpecificSubdivision</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceFactorsGeolocationMostSpecificSubdivision : SdkModel
 {
-    /// <summary>The <c>names</c> field.</summary>
     [JsonPropertyName("names")]
     public required UserEventPayloadWithChoiceFactorsGeolocationMostSpecificSubdivisionNames Names { get; init; }
 }

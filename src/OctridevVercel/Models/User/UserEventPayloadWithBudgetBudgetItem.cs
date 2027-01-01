@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithBudgetBudgetItem : SdkModel
 {
-    /// <summary>The <c>budget</c> field.</summary>
     [JsonPropertyName("budget")]
     public required UserEventPayloadWithBudgetBudgetItemBudget Budget { get; init; }
 
@@ -14,7 +13,6 @@ public sealed record UserEventPayloadWithBudgetBudgetItem : SdkModel
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 }

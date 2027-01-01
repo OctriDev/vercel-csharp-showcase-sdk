@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseSecurityRulesetsValueActionJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseSecurityRulesetsValueAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static DeleteProjectAvatarResponseSecurityRulesetsValueAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static DeleteProjectAvatarResponseSecurityRulesetsValueAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static DeleteProjectAvatarResponseSecurityRulesetsValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static DeleteProjectAvatarResponseSecurityRulesetsValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static DeleteProjectAvatarResponseSecurityRulesetsValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static DeleteProjectAvatarResponseSecurityRulesetsValueAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static DeleteProjectAvatarResponseSecurityRulesetsValueAction Redirect { get; } = new("redirect");
 
     /// <summary>Converts a string to a <see cref="DeleteProjectAvatarResponseSecurityRulesetsValueAction"/>.</summary>

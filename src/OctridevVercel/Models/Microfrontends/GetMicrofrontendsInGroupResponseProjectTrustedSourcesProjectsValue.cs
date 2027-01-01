@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectTrustedSourcesProjectsValue</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectTrustedSourcesProjectsValue : SdkModel
 {
     /// <summary>
@@ -13,7 +12,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectTrustedSourcesProjec
     [JsonPropertyName("customAllow")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectTrustedSourcesProjectsValueCustomAllow>? CustomAllow { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 }

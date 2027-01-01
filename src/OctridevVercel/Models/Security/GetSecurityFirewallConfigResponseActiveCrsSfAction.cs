@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseActiveCrsSfActionJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseActiveCrsSfAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveCrsSfAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveCrsSfAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="GetSecurityFirewallConfigResponseActiveCrsSfAction"/>.</summary>

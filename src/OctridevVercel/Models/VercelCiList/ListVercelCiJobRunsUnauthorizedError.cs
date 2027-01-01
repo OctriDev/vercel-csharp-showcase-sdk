@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiJobRunsUnauthorizedError</c> object.</summary>
 public sealed record ListVercelCiJobRunsUnauthorizedError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required ListVercelCiJobRunsUnauthorizedErrorError Error { get; init; }
 }

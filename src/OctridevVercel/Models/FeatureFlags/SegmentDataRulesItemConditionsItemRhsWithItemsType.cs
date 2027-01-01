@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SegmentDataRulesItemConditionsItemRhsWithItemsTypeJsonConverter))]
 public readonly record struct SegmentDataRulesItemConditionsItemRhsWithItemsType(string Value)
 {
-    /// <summary>The value <c>list</c>.</summary>
     public static SegmentDataRulesItemConditionsItemRhsWithItemsType List { get; } = new("list");
 
-    /// <summary>The value <c>list/inline</c>.</summary>
     public static SegmentDataRulesItemConditionsItemRhsWithItemsType ListInline { get; } = new("list/inline");
 
     /// <summary>Converts a string to a <see cref="SegmentDataRulesItemConditionsItemRhsWithItemsType"/>.</summary>

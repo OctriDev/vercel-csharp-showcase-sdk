@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseDefaultResourceConfigBuildMachineSelectionJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseDefaultResourceConfigBuildMachineSelection(string Value)
 {
-    /// <summary>The value <c>elastic</c>.</summary>
     public static DeleteProjectAvatarResponseDefaultResourceConfigBuildMachineSelection Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>fixed</c>.</summary>
     public static DeleteProjectAvatarResponseDefaultResourceConfigBuildMachineSelection Fixed { get; } = new("fixed");
 
     /// <summary>

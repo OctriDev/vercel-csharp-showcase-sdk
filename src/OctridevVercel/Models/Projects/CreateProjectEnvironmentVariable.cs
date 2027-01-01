@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectEnvironmentVariable</c> object.</summary>
 public sealed record CreateProjectEnvironmentVariable : SdkModel
 {
     /// <summary>Name of the ENV variable</summary>

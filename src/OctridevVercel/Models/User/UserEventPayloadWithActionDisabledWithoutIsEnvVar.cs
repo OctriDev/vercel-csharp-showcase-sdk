@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithActionDisabledWithoutIsEnvVar : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UserEventPayloadWithActionDisabledWithoutIsEnvVarAction Action { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

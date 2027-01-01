@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext : SdkModel
 {
-    /// <summary>The <c>customEnvironmentId</c> field.</summary>
     [JsonPropertyName("customEnvironmentId")]
     public required string CustomEnvironmentId { get; init; }
 
-    /// <summary>The <c>customEnvironmentSlug</c> field.</summary>
     [JsonPropertyName("customEnvironmentSlug")]
     public required string CustomEnvironmentSlug { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

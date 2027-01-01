@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvVisibilityJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvVisibility(string Value)
 {
-    /// <summary>The value <c>config</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvVisibility Config { get; } = new("config");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvVisibility Secret { get; } = new("secret");
 
     /// <summary>

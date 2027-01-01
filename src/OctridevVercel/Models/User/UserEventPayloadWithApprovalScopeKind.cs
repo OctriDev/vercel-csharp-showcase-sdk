@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithApprovalScopeKindJsonConverter))]
 public readonly record struct UserEventPayloadWithApprovalScopeKind(string Value)
 {
-    /// <summary>The value <c>connectSrc</c>.</summary>
     public static UserEventPayloadWithApprovalScopeKind ConnectSrc { get; } = new("connectSrc");
 
-    /// <summary>The value <c>script</c>.</summary>
     public static UserEventPayloadWithApprovalScopeKind Script { get; } = new("script");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithApprovalScopeKind"/>.</summary>

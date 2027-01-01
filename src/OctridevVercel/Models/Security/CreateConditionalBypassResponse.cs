@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConditionalBypassResponse</c> object.</summary>
 public sealed record CreateConditionalBypassResponse : SdkModel
 {
-    /// <summary>The <c>result</c> field.</summary>
     [JsonPropertyName("result")]
     public required CreateConditionalBypassResponseResult Result { get; init; }
 }

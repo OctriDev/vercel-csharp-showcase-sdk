@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Password protection settings returned without the secret password hash.</summary>
 public sealed record CreateProjectResponsePasswordProtection : SdkModel
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required CreateProjectResponsePasswordProtectionDeploymentType DeploymentType { get; init; }
 }

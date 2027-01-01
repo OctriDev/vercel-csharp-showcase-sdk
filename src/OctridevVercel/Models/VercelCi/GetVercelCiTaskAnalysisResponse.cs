@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiTaskAnalysisResponse</c> object.</summary>
 public sealed record GetVercelCiTaskAnalysisResponse : SdkModel
 {
-    /// <summary>The <c>analysisId</c> field.</summary>
     [JsonPropertyName("analysisId")]
     public required string AnalysisId { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required string Status { get; init; }
 
-    /// <summary>The <c>failureReason</c> field.</summary>
     [JsonPropertyName("failureReason")]
     public string? FailureReason { get; init; }
 }

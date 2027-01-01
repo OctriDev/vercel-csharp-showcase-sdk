@@ -11,7 +11,6 @@ public sealed record UpdateIntegrationDeploymentActionRequestOutcomesItemWithCla
     : SdkModel,
         IUpdateIntegrationDeploymentActionRequestOutcomesItem
 {
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 

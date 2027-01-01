@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationTreeResponseJobTaskRunDeploymentBinding</c> object.</summary>
 public sealed record GetVercelCiInvocationTreeResponseJobTaskRunDeploymentBinding : SdkModel
 {
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public required string DeploymentId { get; init; }
 
-    /// <summary>The <c>deploymentCreatedAt</c> field.</summary>
     [JsonPropertyName("deploymentCreatedAt")]
     public required double DeploymentCreatedAt { get; init; }
 
-    /// <summary>The <c>eventAt</c> field.</summary>
     [JsonPropertyName("eventAt")]
     public required double EventAt { get; init; }
 
-    /// <summary>The <c>readyState</c> field.</summary>
     [JsonPropertyName("readyState")]
     public string? ReadyState { get; init; }
 }

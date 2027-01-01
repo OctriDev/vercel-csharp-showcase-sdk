@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationResourceResponse</c> object.</summary>
 public sealed record GetIntegrationResourceResponse : SdkModel
 {
     /// <summary>The ID of the billing plan the resource is subscribed to, if applicable</summary>

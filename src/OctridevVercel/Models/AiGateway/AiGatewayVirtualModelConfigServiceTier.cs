@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayVirtualModelConfigServiceTierJsonConverter))]
 public readonly record struct AiGatewayVirtualModelConfigServiceTier(string Value)
 {
-    /// <summary>The value <c>fast</c>.</summary>
     public static AiGatewayVirtualModelConfigServiceTier Fast { get; } = new("fast");
 
-    /// <summary>The value <c>flex</c>.</summary>
     public static AiGatewayVirtualModelConfigServiceTier Flex { get; } = new("flex");
 
-    /// <summary>The value <c>priority</c>.</summary>
     public static AiGatewayVirtualModelConfigServiceTier Priority { get; } = new("priority");
 
     /// <summary>Converts a string to a <see cref="AiGatewayVirtualModelConfigServiceTier"/>.</summary>

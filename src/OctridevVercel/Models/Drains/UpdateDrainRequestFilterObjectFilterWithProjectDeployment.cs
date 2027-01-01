@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainRequestFilterObjectFilterWithProjectDeployment</c> object.</summary>
 public sealed record UpdateDrainRequestFilterObjectFilterWithProjectDeployment : SdkModel
 {
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public IReadOnlyList<UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironment>? Environments { get; init; }
 }

@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentRequestGitSourceGithub</c> object.</summary>
 public sealed record CreateDeploymentRequestGitSourceGithub : SdkModel, ICreateDeploymentRequestGitSource
 {
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     public required CreateDeploymentRequestGitSourceGithubRepoId RepoId { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public string? Sha { get; init; }
 

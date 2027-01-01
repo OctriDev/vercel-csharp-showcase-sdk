@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification : SdkModel
 {
-    /// <summary>The <c>headerName</c> field.</summary>
     [JsonPropertyName("headerName")]
     public required string HeaderName { get; init; }
 
-    /// <summary>The <c>justification</c> field.</summary>
     [JsonPropertyName("justification")]
     public required string Justification { get; init; }
 
-    /// <summary>The <c>previousStatus</c> field.</summary>
     [JsonPropertyName("previousStatus")]
     public required string PreviousStatus { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 }

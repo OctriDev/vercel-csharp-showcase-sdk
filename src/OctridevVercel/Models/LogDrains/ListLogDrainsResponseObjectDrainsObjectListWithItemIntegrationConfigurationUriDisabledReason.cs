@@ -15,19 +15,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriDisabledReasonJsonConverter))]
 public readonly record struct ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriDisabledReason(string Value)
 {
-    /// <summary>The value <c>account-plan-downgrade</c>.</summary>
     public static ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriDisabledReason AccountPlanDowngrade { get; } = new("account-plan-downgrade");
 
-    /// <summary>The value <c>disabled-by-admin</c>.</summary>
     public static ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriDisabledReason DisabledByAdmin { get; } = new("disabled-by-admin");
 
-    /// <summary>The value <c>disabled-by-owner</c>.</summary>
     public static ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriDisabledReason DisabledByOwner { get; } = new("disabled-by-owner");
 
-    /// <summary>The value <c>feature-not-available</c>.</summary>
     public static ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriDisabledReason FeatureNotAvailable { get; } = new("feature-not-available");
 
-    /// <summary>The value <c>limits-exceeded</c>.</summary>
     public static ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriDisabledReason LimitsExceeded { get; } = new("limits-exceeded");
 
     /// <summary>

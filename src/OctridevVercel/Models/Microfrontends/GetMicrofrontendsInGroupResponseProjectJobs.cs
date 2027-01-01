@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectJobs</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectJobs : SdkModel
 {
-    /// <summary>The <c>flag-definitions-present</c> field.</summary>
     [JsonPropertyName("flag-definitions-present")]
     public GetMicrofrontendsInGroupResponseProjectJobsFlagDefinitionsPresent? FlagDefinitionsPresent { get; init; }
 
-    /// <summary>The <c>lint</c> field.</summary>
     [JsonPropertyName("lint")]
     public GetMicrofrontendsInGroupResponseProjectJobsLint? Lint { get; init; }
 
-    /// <summary>The <c>mfe-config-present</c> field.</summary>
     [JsonPropertyName("mfe-config-present")]
     public GetMicrofrontendsInGroupResponseProjectJobsMfeConfigPresent? MfeConfigPresent { get; init; }
 
-    /// <summary>The <c>typecheck</c> field.</summary>
     [JsonPropertyName("typecheck")]
     public GetMicrofrontendsInGroupResponseProjectJobsTypecheck? Typecheck { get; init; }
 }

@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting</c> object.
-/// </summary>
 public sealed record DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
     : SdkModel,
         IDeleteProjectAvatarResponseMicrofrontends
@@ -45,7 +42,6 @@ public sealed record DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWith
     [JsonPropertyName("groupIds")]
     public required IReadOnlyList<string> GroupIds { get; init; }
 
-    /// <summary>The <c>isDefaultApp</c> field.</summary>
     [JsonPropertyName("isDefaultApp")]
     public bool? IsDefaultApp { get; init; }
 

@@ -3,20 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentBuild</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentBuild : SdkModel
 {
-    /// <summary>The <c>dest</c> field.</summary>
     [JsonPropertyName("dest")]
     public string? Dest { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public string? Src { get; init; }
 
-    /// <summary>The <c>use</c> field.</summary>
     [JsonPropertyName("use")]
     public required string Use { get; init; }
 }

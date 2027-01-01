@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKindJsonConverter))]
 public readonly record struct GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind(string Value)
 {
-    /// <summary>The value <c>vercel-native-check</c>.</summary>
     public static GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind VercelNativeCheck { get; } = new("vercel-native-check");
 
     /// <summary>

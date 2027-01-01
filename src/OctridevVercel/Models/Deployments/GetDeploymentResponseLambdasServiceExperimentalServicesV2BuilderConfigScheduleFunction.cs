@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Set when this build produces a function for schedule entrypoints.</summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigScheduleFunction : SdkModel
 {
-    /// <summary>The <c>entrypoints</c> field.</summary>
     [JsonPropertyName("entrypoints")]
     public required IReadOnlyList<GetDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigScheduleFunctionEntrypoint> Entrypoints { get; init; }
 

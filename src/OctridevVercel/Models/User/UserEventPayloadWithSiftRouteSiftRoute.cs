@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithSiftRouteSiftRoute</c> object.</summary>
 public sealed record UserEventPayloadWithSiftRouteSiftRoute : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

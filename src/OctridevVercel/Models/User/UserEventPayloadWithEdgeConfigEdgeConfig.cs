@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithEdgeConfigEdgeConfig</c> object.</summary>
 public sealed record UserEventPayloadWithEdgeConfigEdgeConfig : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

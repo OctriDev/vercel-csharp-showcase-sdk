@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissingHost</c> object.
-/// </summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissingHost
     : SdkModel,
         IGetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissing
@@ -15,7 +12,6 @@ public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2He
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissingHostValue Value { get; init; }
 }

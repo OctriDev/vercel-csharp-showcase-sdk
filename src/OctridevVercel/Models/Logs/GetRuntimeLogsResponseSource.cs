@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRuntimeLogsResponseSourceJsonConverter))]
 public readonly record struct GetRuntimeLogsResponseSource(string Value)
 {
-    /// <summary>The value <c>delimiter</c>.</summary>
     public static GetRuntimeLogsResponseSource Delimiter { get; } = new("delimiter");
 
-    /// <summary>The value <c>edge-function</c>.</summary>
     public static GetRuntimeLogsResponseSource EdgeFunction { get; } = new("edge-function");
 
-    /// <summary>The value <c>edge-middleware</c>.</summary>
     public static GetRuntimeLogsResponseSource EdgeMiddleware { get; } = new("edge-middleware");
 
-    /// <summary>The value <c>request</c>.</summary>
     public static GetRuntimeLogsResponseSource Request { get; } = new("request");
 
-    /// <summary>The value <c>serverless</c>.</summary>
     public static GetRuntimeLogsResponseSource Serverless { get; } = new("serverless");
 
     /// <summary>Converts a string to a <see cref="GetRuntimeLogsResponseSource"/>.</summary>

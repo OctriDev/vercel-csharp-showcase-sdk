@@ -9,6 +9,5 @@ public sealed record InviteUserToTeamRequest
     /// <summary>The Team slug to perform the request on behalf of.</summary>
     public string? Slug { get; init; }
 
-    /// <summary>The <c>body</c> field.</summary>
     public IReadOnlyList<InviteUserToTeamBody>? Body { get; init; }
 }

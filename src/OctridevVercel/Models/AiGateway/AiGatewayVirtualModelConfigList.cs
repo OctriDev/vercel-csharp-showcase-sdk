@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayVirtualModelConfigList</c> object.</summary>
 public sealed record AiGatewayVirtualModelConfigList : SdkModel, IGetAiGatewayVirtualModelConfigResponse
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

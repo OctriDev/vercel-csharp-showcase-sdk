@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode
     : SdkModel,
         IGetOrderResponseDomainsItemTransferError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemTransferErrorUnsupportedLanguage
     [JsonRequired]
     public string Code { get; init; } = "unsupported-language-code";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeDetails Details { get; init; }
 }

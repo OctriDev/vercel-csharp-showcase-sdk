@@ -18,7 +18,6 @@ public sealed record BuyCreditsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>item</c> field.</summary>
     [JsonPropertyName("item")]
     public required BuyCreditsItem Item { get; init; }
 }

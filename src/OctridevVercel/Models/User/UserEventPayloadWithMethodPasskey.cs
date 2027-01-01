@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMethodPasskey : SdkModel
 {
-    /// <summary>The <c>method</c> field.</summary>
     [JsonPropertyName("method")]
     public UserEventPayloadWithMethodPasskeyMethod? Method { get; init; }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     public required UserEventPayloadWithMethodPasskeyNext Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     public required UserEventPayloadWithMethodPasskeyPrevious Previous { get; init; }
 }

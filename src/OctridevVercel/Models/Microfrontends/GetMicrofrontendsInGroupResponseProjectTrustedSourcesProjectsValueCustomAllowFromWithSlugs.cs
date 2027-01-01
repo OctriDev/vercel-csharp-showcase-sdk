@@ -8,7 +8,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectTrustedSourcesProjec
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectTrustedSourcesProjectsValueCustomAllowFrom
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public GetMicrofrontendsInGroupResponseProjectTrustedSourcesProjectsValueCustomAllowFromWithSlugsPreset? Preset { get; init; }
 

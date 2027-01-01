@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationTreeResponseJobTaskRunCompleted</c> object.</summary>
 public sealed record GetVercelCiInvocationTreeResponseJobTaskRunCompleted : SdkModel
 {
-    /// <summary>The <c>completedAt</c> field.</summary>
     [JsonPropertyName("completedAt")]
     public required double CompletedAt { get; init; }
 
-    /// <summary>The <c>conclusion</c> field.</summary>
     [JsonPropertyName("conclusion")]
     public required IGetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion Conclusion { get; init; }
 }

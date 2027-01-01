@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChangedFieldsChangedFieldJsonConverter))]
 public readonly record struct UserEventPayloadWithChangedFieldsChangedField(string Value)
 {
-    /// <summary>The value <c>address</c>.</summary>
     public static UserEventPayloadWithChangedFieldsChangedField Address { get; } = new("address");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static UserEventPayloadWithChangedFieldsChangedField Email { get; } = new("email");
 
-    /// <summary>The value <c>language</c>.</summary>
     public static UserEventPayloadWithChangedFieldsChangedField Language { get; } = new("language");
 
-    /// <summary>The value <c>name</c>.</summary>
     public static UserEventPayloadWithChangedFieldsChangedField Name { get; } = new("name");
 
-    /// <summary>The value <c>purchaseOrder</c>.</summary>
     public static UserEventPayloadWithChangedFieldsChangedField PurchaseOrder { get; } = new("purchaseOrder");
 
-    /// <summary>The value <c>tax</c>.</summary>
     public static UserEventPayloadWithChangedFieldsChangedField Tax { get; } = new("tax");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithChangedFieldsChangedField"/>.</summary>

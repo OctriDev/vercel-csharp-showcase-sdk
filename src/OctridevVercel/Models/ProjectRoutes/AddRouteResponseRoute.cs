@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRouteResponseRoute</c> object.</summary>
 public sealed record AddRouteResponseRoute : SdkModel
 {
     /// <summary>Optional description of what the routing rule does.</summary>
@@ -37,7 +36,6 @@ public sealed record AddRouteResponseRoute : SdkModel
     [JsonPropertyName("route")]
     public required AddRouteResponseRouteRoute Route { get; init; }
 
-    /// <summary>The <c>routeType</c> field.</summary>
     [JsonPropertyName("routeType")]
     public AddRouteResponseRouteRouteType? RouteType { get; init; }
 

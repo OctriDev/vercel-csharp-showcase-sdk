@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetTarget</c> object.
-/// </summary>
 public sealed record GetDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetTarget : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required GetDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetTargetKey Key { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyCreditsResponseWithCheckoutSessionId</c> object.</summary>
 public sealed record BuyCreditsResponseWithCheckoutSessionId : SdkModel, IBuyCreditsResponse
 {
-    /// <summary>The <c>checkoutSessionId</c> field.</summary>
     [JsonPropertyName("checkoutSessionId")]
     public required string CheckoutSessionId { get; init; }
 
-    /// <summary>The <c>checkoutSessionUrl</c> field.</summary>
     [JsonPropertyName("checkoutSessionUrl")]
     public required string CheckoutSessionUrl { get; init; }
 }

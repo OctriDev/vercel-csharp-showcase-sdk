@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithCaseNumberActorTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithCaseNumberActorType(string Value)
 {
-    /// <summary>The value <c>admin</c>.</summary>
     public static UserEventPayloadWithCaseNumberActorType Admin { get; } = new("admin");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UserEventPayloadWithCaseNumberActorType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithCaseNumberActorType"/>.</summary>

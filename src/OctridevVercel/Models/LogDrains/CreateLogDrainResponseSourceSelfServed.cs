@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateLogDrainResponseSourceSelfServed</c> object.</summary>
 public sealed record CreateLogDrainResponseSourceSelfServed : SdkModel, ICreateLogDrainResponseSource
 {
     /// <summary>Informational marker for a system-owned default drain.</summary>

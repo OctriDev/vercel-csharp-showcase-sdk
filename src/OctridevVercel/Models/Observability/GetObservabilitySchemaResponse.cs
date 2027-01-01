@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetObservabilitySchemaResponse</c> object.</summary>
 public sealed record GetObservabilitySchemaResponse : SdkModel
 {
-    /// <summary>The <c>metrics</c> field.</summary>
     [JsonPropertyName("metrics")]
     public required IReadOnlyList<GetObservabilitySchemaResponseMetric> Metrics { get; init; }
 }

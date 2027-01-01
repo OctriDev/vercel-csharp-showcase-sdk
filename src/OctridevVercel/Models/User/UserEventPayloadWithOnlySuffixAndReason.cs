@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlySuffixAndReason : SdkModel
 {
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 
-    /// <summary>The <c>suffix</c> field.</summary>
     [JsonPropertyName("suffix")]
     public required string Suffix { get; init; }
 }

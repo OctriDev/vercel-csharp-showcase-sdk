@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseTrustedIpsWithAddresses</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseTrustedIpsWithAddresses
     : SdkModel,
         IUpdateMicrofrontendsResponseTrustedIps
 {
-    /// <summary>The <c>addresses</c> field.</summary>
     [JsonPropertyName("addresses")]
     public required IReadOnlyList<UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddress> Addresses { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType DeploymentType { get; init; }
 
-    /// <summary>The <c>protectionMode</c> field.</summary>
     [JsonPropertyName("protectionMode")]
     public required UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode ProtectionMode { get; init; }
 }

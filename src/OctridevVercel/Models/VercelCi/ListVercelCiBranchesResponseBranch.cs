@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiBranchesResponseBranch</c> object.</summary>
 public sealed record ListVercelCiBranchesResponseBranch : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>count</c> field.</summary>
     [JsonPropertyName("count")]
     public required double Count { get; init; }
 }

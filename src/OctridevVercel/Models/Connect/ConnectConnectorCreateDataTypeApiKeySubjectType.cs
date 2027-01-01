@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorCreateDataTypeApiKeySubjectTypeJsonConverter))]
 public readonly record struct ConnectConnectorCreateDataTypeApiKeySubjectType(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static ConnectConnectorCreateDataTypeApiKeySubjectType App { get; } = new("app");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static ConnectConnectorCreateDataTypeApiKeySubjectType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="ConnectConnectorCreateDataTypeApiKeySubjectType"/>.</summary>

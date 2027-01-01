@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="MarketplaceClient.CreateEventAsync"/>.</summary>
 public sealed record CreateEventRequest
 {
-    /// <summary>The <c>event</c> field.</summary>
     [JsonPropertyName("event")]
     public required ICreateEventRequestEvent Event { get; init; }
 }

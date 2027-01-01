@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPassive : SdkModel
 {
-    /// <summary>The <c>buildsEnabled</c> field.</summary>
     [JsonPropertyName("buildsEnabled")]
     public bool? BuildsEnabled { get; init; }
 
-    /// <summary>The <c>configuration</c> field.</summary>
     [JsonPropertyName("configuration")]
     public required UserEventPayloadWithPassiveConfiguration Configuration { get; init; }
 
-    /// <summary>The <c>passive</c> field.</summary>
     [JsonPropertyName("passive")]
     public bool? Passive { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithPassiveProject Project { get; init; }
 
-    /// <summary>The <c>team</c> field.</summary>
     [JsonPropertyName("team")]
     public required UserEventPayloadWithPassiveTeam Team { get; init; }
 }

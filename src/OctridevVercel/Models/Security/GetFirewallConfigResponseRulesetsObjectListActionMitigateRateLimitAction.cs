@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetFirewallConfigResponseRulesetsObjectListActionMitigateRateLimitActionJsonConverter))]
 public readonly record struct GetFirewallConfigResponseRulesetsObjectListActionMitigateRateLimitAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateRateLimitAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateRateLimitAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateRateLimitAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateRateLimitAction RateLimit { get; } = new("rate_limit");
 
     /// <summary>

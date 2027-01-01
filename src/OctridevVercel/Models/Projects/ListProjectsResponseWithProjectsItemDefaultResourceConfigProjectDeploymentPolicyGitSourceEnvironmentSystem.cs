@@ -3,16 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDeploymentPolicyGitSourceEnvironmentSystem</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDeploymentPolicyGitSourceEnvironmentSystem
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDeploymentPolicyGitSourceEnvironment
 {
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required ListProjectsResponseWithProjectsDefaultResourceConfigProjectDeploymentPolicyGitSourceEnvironmentSystemTarget Target { get; init; }
 

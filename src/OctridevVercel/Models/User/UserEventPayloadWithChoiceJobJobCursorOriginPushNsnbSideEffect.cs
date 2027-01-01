@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffect : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction Action { get; init; }
 
-    /// <summary>The <c>gitUserLogin</c> field.</summary>
     [JsonPropertyName("gitUserLogin")]
     public required string GitUserLogin { get; init; }
 }

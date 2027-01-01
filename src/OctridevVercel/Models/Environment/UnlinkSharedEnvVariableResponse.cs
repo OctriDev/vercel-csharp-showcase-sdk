@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UnlinkSharedEnvVariableResponse</c> object.</summary>
 public sealed record UnlinkSharedEnvVariableResponse : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 }

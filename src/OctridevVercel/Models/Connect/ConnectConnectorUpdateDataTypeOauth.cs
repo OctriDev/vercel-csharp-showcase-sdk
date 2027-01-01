@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorUpdateDataTypeOauth</c> object.</summary>
 public sealed record ConnectConnectorUpdateDataTypeOauth : SdkModel
 {
     /// <summary>Authorization server base URL used for discovery.</summary>

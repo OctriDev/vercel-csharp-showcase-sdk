@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseTracingSamplingRuleEnvJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseTracingSamplingRuleEnv(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static DeleteProjectAvatarResponseTracingSamplingRuleEnv Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static DeleteProjectAvatarResponseTracingSamplingRuleEnv Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="DeleteProjectAvatarResponseTracingSamplingRuleEnv"/>.</summary>

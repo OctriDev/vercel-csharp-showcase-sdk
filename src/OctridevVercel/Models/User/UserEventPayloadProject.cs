@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadProject : SdkModel
 {
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required UserEventPayloadProjectEndpoint Endpoint { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     public UserEventPayloadProjectScope? Scope { get; init; }
 }

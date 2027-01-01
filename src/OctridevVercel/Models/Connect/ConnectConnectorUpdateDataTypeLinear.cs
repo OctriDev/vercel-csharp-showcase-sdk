@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorUpdateDataTypeLinear</c> object.</summary>
 public sealed record ConnectConnectorUpdateDataTypeLinear : SdkModel
 {
     /// <summary>Linear application ID.</summary>

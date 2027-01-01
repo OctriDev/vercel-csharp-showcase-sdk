@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithTier : SdkModel
 {
-    /// <summary>The <c>tier</c> field.</summary>
     [JsonPropertyName("tier")]
     public required UserEventPayloadWithTierTier Tier { get; init; }
 }

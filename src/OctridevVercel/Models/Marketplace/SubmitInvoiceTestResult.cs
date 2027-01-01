@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SubmitInvoiceTestResultJsonConverter))]
 public readonly record struct SubmitInvoiceTestResult(string Value)
 {
-    /// <summary>The value <c>paid</c>.</summary>
     public static SubmitInvoiceTestResult Paid { get; } = new("paid");
 
-    /// <summary>The value <c>notpaid</c>.</summary>
     public static SubmitInvoiceTestResult Notpaid { get; } = new("notpaid");
 
-    /// <summary>The value <c>overdue</c>.</summary>
     public static SubmitInvoiceTestResult Overdue { get; } = new("overdue");
 
     /// <summary>Converts a string to a <see cref="SubmitInvoiceTestResult"/>.</summary>

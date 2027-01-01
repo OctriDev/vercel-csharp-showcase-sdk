@@ -21,22 +21,18 @@ public sealed record UserEventPayloadWithNullableJustificationAndHeaderName : Sd
         ProjectId = null!;
     }
 
-    /// <summary>The <c>headerName</c> field.</summary>
     [JsonPropertyName("headerName")]
     [JsonRequired]
     public required string HeaderName { get; init; }
 
-    /// <summary>The <c>justification</c> field.</summary>
     [JsonPropertyName("justification")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Justification { get; init; }
 
-    /// <summary>The <c>previousStatus</c> field.</summary>
     [JsonPropertyName("previousStatus")]
     [JsonRequired]
     public required string PreviousStatus { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }

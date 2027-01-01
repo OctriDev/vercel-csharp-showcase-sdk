@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseTracingSamplingRuleDestinationJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseTracingSamplingRuleDestination(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static UploadProjectAvatarResponseTracingSamplingRuleDestination External { get; } = new("external");
 
-    /// <summary>The value <c>internal</c>.</summary>
     public static UploadProjectAvatarResponseTracingSamplingRuleDestination Internal { get; } = new("internal");
 
     /// <summary>

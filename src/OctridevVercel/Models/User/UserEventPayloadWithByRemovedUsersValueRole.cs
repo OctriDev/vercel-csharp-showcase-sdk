@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithByRemovedUsersValueRoleJsonConverter))]
 public readonly record struct UserEventPayloadWithByRemovedUsersValueRole(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static UserEventPayloadWithByRemovedUsersValueRole ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithByRemovedUsersValueRole"/>.</summary>

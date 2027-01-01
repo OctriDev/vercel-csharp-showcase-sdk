@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNewInvoiceIdSettlementMethodJsonConverter))]
 public readonly record struct UserEventPayloadWithNewInvoiceIdSettlementMethod(string Value)
 {
-    /// <summary>The value <c>credited-paid</c>.</summary>
     public static UserEventPayloadWithNewInvoiceIdSettlementMethod CreditedPaid { get; } = new("credited-paid");
 
-    /// <summary>The value <c>credited-payment-pending</c>.</summary>
     public static UserEventPayloadWithNewInvoiceIdSettlementMethod CreditedPaymentPending { get; } = new("credited-payment-pending");
 
-    /// <summary>The value <c>refunded-paid</c>.</summary>
     public static UserEventPayloadWithNewInvoiceIdSettlementMethod RefundedPaid { get; } = new("refunded-paid");
 
-    /// <summary>The value <c>refunded-payment-pending</c>.</summary>
     public static UserEventPayloadWithNewInvoiceIdSettlementMethod RefundedPaymentPending { get; } = new("refunded-payment-pending");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNewInvoiceIdSettlementMethod"/>.</summary>

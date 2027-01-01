@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListSessionsResponseObject</c> object.</summary>
 public sealed record ListSessionsResponseObject : SdkModel
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListSessionsResponseObjectPagination Pagination { get; init; }
 
-    /// <summary>The <c>sessions</c> field.</summary>
     [JsonPropertyName("sessions")]
     public required IReadOnlyList<Session> Sessions { get; init; }
 }

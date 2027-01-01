@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>billing</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class BillingClient
 {
@@ -61,7 +60,7 @@ public class BillingClient
                 },
                 Accept = "application/jsonl",
             },
-            EventStream.Lines(SdkJsonContext.For<ListBillingChargesEvent>()),
+            EventStream.LinesOrError(SdkJsonContext.For<ListBillingChargesEvent>()),
             options,
             cancellationToken);
     }
@@ -95,7 +94,7 @@ public class BillingClient
                 Query = new QueryParameters { { "teamId", request?.TeamId }, { "slug", request?.Slug } },
                 Accept = "application/jsonl",
             },
-            EventStream.Lines(SdkJsonContext.For<ListContractCommitmentsEvent>()),
+            EventStream.LinesOrError(SdkJsonContext.For<ListContractCommitmentsEvent>()),
             options,
             cancellationToken);
     }

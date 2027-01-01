@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>storage</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class StorageClient
 {
@@ -24,7 +23,6 @@ public class StorageClient
     /// Retrieves a storage store by its identifier. Use <c>skip-metadata</c> to control whether project metadata is
     /// included and <c>include-guides</c> to control whether guides are included in the response.
     /// </summary>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -87,7 +85,6 @@ public class StorageClient
     /// Deletes a Blob store by its identifier. Use the returned identifier to confirm which store was deleted. The
     /// store must be accessible to the authenticated user.
     /// </summary>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The <see cref="DeleteStorageStoresBlobByIdResponse"/>.</returns>

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.PutFirewallConfigAsync"/>.</summary>
 public sealed record PutFirewallConfigRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectId { get; init; }
 
@@ -18,11 +17,9 @@ public sealed record PutFirewallConfigRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>firewallEnabled</c> field.</summary>
     [JsonPropertyName("firewallEnabled")]
     public required bool FirewallEnabled { get; init; }
 
-    /// <summary>The <c>managedRules</c> field.</summary>
     [JsonPropertyName("managedRules")]
     public IReadOnlyDictionary<string, JsonNode?>? ManagedRules { get; init; }
 
@@ -30,23 +27,18 @@ public sealed record PutFirewallConfigRequest
     [JsonPropertyName("crs")]
     public PutFirewallConfigCrs? Crs { get; init; }
 
-    /// <summary>The <c>rules</c> field.</summary>
     [JsonPropertyName("rules")]
     public IReadOnlyList<PutFirewallConfigRule>? Rules { get; init; }
 
-    /// <summary>The <c>rulesets</c> field.</summary>
     [JsonPropertyName("rulesets")]
     public PutFirewallConfigRulesets? Rulesets { get; init; }
 
-    /// <summary>The <c>ips</c> field.</summary>
     [JsonPropertyName("ips")]
     public IReadOnlyList<PutFirewallConfigIp>? Ips { get; init; }
 
-    /// <summary>The <c>botIdEnabled</c> field.</summary>
     [JsonPropertyName("botIdEnabled")]
     public bool? BotIdEnabled { get; init; }
 
-    /// <summary>The <c>logHeaders</c> field.</summary>
     [JsonPropertyName("logHeaders")]
     public PutFirewallConfigLogHeaders? LogHeaders { get; init; }
 }

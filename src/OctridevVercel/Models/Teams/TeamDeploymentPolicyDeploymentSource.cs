@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary><c>enabled: true</c> with empty <c>sources</c> is deny-all.</summary>
 public sealed record TeamDeploymentPolicyDeploymentSource : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public required IReadOnlyList<ITeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> Environments { get; init; }
 
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public required IReadOnlyList<TeamDeploymentPolicyDeploymentSourceSource> Sources { get; init; }
 }

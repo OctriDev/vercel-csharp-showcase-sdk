@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FlagEnvironmentsValueRuleOutcomeRolloutSlot</c> object.</summary>
 public sealed record FlagEnvironmentsValueRuleOutcomeRolloutSlot : SdkModel
 {
-    /// <summary>The <c>durationMs</c> field.</summary>
     [JsonPropertyName("durationMs")]
     public required double DurationMs { get; init; }
 
-    /// <summary>The <c>promille</c> field.</summary>
     [JsonPropertyName("promille")]
     public required double Promille { get; init; }
 }

@@ -34,11 +34,9 @@ public sealed record UpdateRecordRequest : IClearable
     [JsonPropertyName("mxPriority")]
     public long? MxPriority { get; init; }
 
-    /// <summary>The <c>srv</c> field.</summary>
     [JsonPropertyName("srv")]
     public UpdateRecordSrv? Srv { get; init; }
 
-    /// <summary>The <c>https</c> field.</summary>
     [JsonPropertyName("https")]
     public UpdateRecordHttps? Https { get; init; }
 

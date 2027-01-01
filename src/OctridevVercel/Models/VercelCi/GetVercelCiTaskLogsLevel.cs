@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetVercelCiTaskLogsLevelJsonConverter))]
 public readonly record struct GetVercelCiTaskLogsLevel(string Value)
 {
-    /// <summary>The value <c>trace</c>.</summary>
     public static GetVercelCiTaskLogsLevel Trace { get; } = new("trace");
 
-    /// <summary>The value <c>debug</c>.</summary>
     public static GetVercelCiTaskLogsLevel Debug { get; } = new("debug");
 
-    /// <summary>The value <c>command</c>.</summary>
     public static GetVercelCiTaskLogsLevel Command { get; } = new("command");
 
-    /// <summary>The value <c>info</c>.</summary>
     public static GetVercelCiTaskLogsLevel Info { get; } = new("info");
 
-    /// <summary>The value <c>warn</c>.</summary>
     public static GetVercelCiTaskLogsLevel Warn { get; } = new("warn");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static GetVercelCiTaskLogsLevel Error { get; } = new("error");
 
-    /// <summary>The value <c>systemError</c>.</summary>
     public static GetVercelCiTaskLogsLevel SystemError { get; } = new("systemError");
 
-    /// <summary>The value <c>fatal</c>.</summary>
     public static GetVercelCiTaskLogsLevel Fatal { get; } = new("fatal");
 
     /// <summary>Converts a string to a <see cref="GetVercelCiTaskLogsLevel"/>.</summary>

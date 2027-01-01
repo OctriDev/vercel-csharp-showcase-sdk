@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListAuthTokensResponseWithObjectPagination</c> object.</summary>
 public sealed record ListAuthTokensResponseWithObjectPagination : SdkModel, IListAuthTokensResponse
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListAuthTokensResponseWithObjectPaginationPagination Pagination { get; init; }
 
-    /// <summary>The <c>tokens</c> field.</summary>
     [JsonPropertyName("tokens")]
     public required IReadOnlyList<AuthToken> Tokens { get; init; }
 }

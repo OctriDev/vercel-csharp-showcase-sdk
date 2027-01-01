@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemTargetsValueCreator</c> object.</summary>
 public sealed record ListProjectsResponseItemTargetsValueCreator : SdkModel
 {
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 
-    /// <summary>The <c>githubLogin</c> field.</summary>
     [JsonPropertyName("githubLogin")]
     public string? GithubLogin { get; init; }
 
-    /// <summary>The <c>gitlabLogin</c> field.</summary>
     [JsonPropertyName("gitlabLogin")]
     public string? GitlabLogin { get; init; }
 
-    /// <summary>The <c>uid</c> field.</summary>
     [JsonPropertyName("uid")]
     public required string Uid { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public required string Username { get; init; }
 }

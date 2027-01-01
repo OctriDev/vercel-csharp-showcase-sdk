@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMfa : SdkModel
 {
-    /// <summary>The <c>mfa</c> field.</summary>
     [JsonPropertyName("mfa")]
     public required UserEventPayloadWithMfaMfa Mfa { get; init; }
 }

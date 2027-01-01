@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AddRoutePositionPlacementJsonConverter))]
 public readonly record struct AddRoutePositionPlacement(string Value)
 {
-    /// <summary>The value <c>start</c>.</summary>
     public static AddRoutePositionPlacement Start { get; } = new("start");
 
-    /// <summary>The value <c>end</c>.</summary>
     public static AddRoutePositionPlacement End { get; } = new("end");
 
-    /// <summary>The value <c>after</c>.</summary>
     public static AddRoutePositionPlacement After { get; } = new("after");
 
-    /// <summary>The value <c>before</c>.</summary>
     public static AddRoutePositionPlacement Before { get; } = new("before");
 
     /// <summary>Converts a string to a <see cref="AddRoutePositionPlacement"/>.</summary>

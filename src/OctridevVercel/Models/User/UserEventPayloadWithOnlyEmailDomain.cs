@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyEmailDomain : SdkModel
 {
-    /// <summary>The <c>emailDomain</c> field.</summary>
     [JsonPropertyName("emailDomain")]
     public string? EmailDomain { get; init; }
 }

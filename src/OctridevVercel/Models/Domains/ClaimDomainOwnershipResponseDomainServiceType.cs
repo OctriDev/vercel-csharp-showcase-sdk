@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ClaimDomainOwnershipResponseDomainServiceTypeJsonConverter))]
 public readonly record struct ClaimDomainOwnershipResponseDomainServiceType(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static ClaimDomainOwnershipResponseDomainServiceType External { get; } = new("external");
 
-    /// <summary>The value <c>na</c>.</summary>
     public static ClaimDomainOwnershipResponseDomainServiceType Na { get; } = new("na");
 
-    /// <summary>The value <c>zeit.world</c>.</summary>
     public static ClaimDomainOwnershipResponseDomainServiceType ZeitWorld { get; } = new("zeit.world");
 
     /// <summary>Converts a string to a <see cref="ClaimDomainOwnershipResponseDomainServiceType"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListSessionCommandsResponse</c> object.</summary>
 public sealed record ListSessionCommandsResponse : SdkModel
 {
-    /// <summary>The <c>commands</c> field.</summary>
     [JsonPropertyName("commands")]
     public required IReadOnlyList<SessionCommand> Commands { get; init; }
 }

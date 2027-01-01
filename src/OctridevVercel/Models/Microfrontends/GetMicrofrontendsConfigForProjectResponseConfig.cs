@@ -10,7 +10,6 @@ public sealed record GetMicrofrontendsConfigForProjectResponseConfig : SdkModel
     [JsonPropertyName("$schema")]
     public string? Schema { get; init; }
 
-    /// <summary>The <c>applications</c> field.</summary>
     [JsonPropertyName("applications")]
     public required IReadOnlyDictionary<string, IGetMicrofrontendsConfigForProjectResponseConfigApplicationsValue> Applications { get; init; }
 

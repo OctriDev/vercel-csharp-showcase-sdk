@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteRedirectsResponseWithOptionalAlias</c> object.</summary>
 public sealed record DeleteRedirectsResponseWithOptionalAlias : SdkModel, IDeleteRedirectsResponse
 {
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public string? Alias { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required DeleteRedirectsResponseWithOptionalAliasVersion Version { get; init; }
 }

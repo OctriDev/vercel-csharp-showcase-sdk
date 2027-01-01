@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseInternalRoutesItemWithHasMitigate</c> object.</summary>
 public sealed record GetProjectsResponseInternalRoutesItemWithHasMitigate : SdkModel
 {
     /// <summary>Always <c>block_legal_cwc</c>.</summary>

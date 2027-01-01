@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetEdgeConfigBackupResponseWithOptionalUserUser</c> object.</summary>
 public sealed record GetEdgeConfigBackupResponseWithOptionalUserUser : SdkModel
 {
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     public string? Avatar { get; init; }
 
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public required string Username { get; init; }
 }

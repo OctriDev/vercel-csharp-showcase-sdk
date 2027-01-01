@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDeploymentCheckRunResponseWithoutCheckIdConclusionJsonConverter))]
 public readonly record struct UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion Failed { get; } = new("failed");
 
-    /// <summary>The value <c>neutral</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion Neutral { get; } = new("neutral");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion Succeeded { get; } = new("succeeded");
 
-    /// <summary>The value <c>timeout</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion Timeout { get; } = new("timeout");
 
     /// <summary>

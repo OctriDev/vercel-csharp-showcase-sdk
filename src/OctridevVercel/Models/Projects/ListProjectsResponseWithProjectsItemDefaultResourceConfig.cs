@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfig</c> object.</summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfig : SdkModel
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required IListProjectsResponseWithProjectsItemDefaultResourceConfigPagination Pagination { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public required IReadOnlyList<ListProjectsResponseWithProjectsItemDefaultResourceConfigProject> Projects { get; init; }
 }

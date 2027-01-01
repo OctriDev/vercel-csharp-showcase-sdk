@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayVirtualModelConfigSpeedJsonConverter))]
 public readonly record struct AiGatewayVirtualModelConfigSpeed(string Value)
 {
-    /// <summary>The value <c>fast</c>.</summary>
     public static AiGatewayVirtualModelConfigSpeed Fast { get; } = new("fast");
 
     /// <summary>Converts a string to a <see cref="AiGatewayVirtualModelConfigSpeed"/>.</summary>

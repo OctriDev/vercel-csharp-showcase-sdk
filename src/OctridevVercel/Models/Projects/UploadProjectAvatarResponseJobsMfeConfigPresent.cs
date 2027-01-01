@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseJobsMfeConfigPresent</c> object.</summary>
 public sealed record UploadProjectAvatarResponseJobsMfeConfigPresent : SdkModel
 {
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public required IReadOnlyList<string> Targets { get; init; }
 }

@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorSystem</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorSystem
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreator

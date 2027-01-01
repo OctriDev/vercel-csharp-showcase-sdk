@@ -16,7 +16,6 @@ public sealed record DomainCannotBeTransferedOutUntil : SdkModel
     [JsonRequired]
     public string Code { get; init; } = "domain_cannot_be_transfered_out_until";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

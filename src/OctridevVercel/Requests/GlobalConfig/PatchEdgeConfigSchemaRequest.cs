@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="GlobalConfigClient.PatchEdgeConfigSchemaAsync"/>.</summary>
 public sealed record PatchEdgeConfigSchemaRequest
 {
-    /// <summary>The <c>dryRun</c> field.</summary>
     [JsonIgnore]
     public string? DryRun { get; init; }
 
@@ -18,7 +17,6 @@ public sealed record PatchEdgeConfigSchemaRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>definition</c> field.</summary>
     [JsonPropertyName("definition")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Definition { get; init; }

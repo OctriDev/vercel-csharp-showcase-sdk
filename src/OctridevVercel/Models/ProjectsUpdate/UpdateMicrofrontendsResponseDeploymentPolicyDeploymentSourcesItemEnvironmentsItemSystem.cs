@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem</c> object.
-/// </summary>
 public sealed record UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
     : SdkModel,
         IUpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
 {
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget Target { get; init; }
 

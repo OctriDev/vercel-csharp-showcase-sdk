@@ -13,7 +13,6 @@ public sealed record SubmitPrepaymentBalancesRequest
     [JsonPropertyName("timestamp")]
     public required DateTimeOffset Timestamp { get; init; }
 
-    /// <summary>The <c>balances</c> field.</summary>
     [JsonPropertyName("balances")]
     public required IReadOnlyList<SubmitPrepaymentBalancesBalance> Balances { get; init; }
 }

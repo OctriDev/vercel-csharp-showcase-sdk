@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemPurchaseErrorClaimsNoticeRequired</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemPurchaseErrorClaimsNoticeRequired
     : SdkModel,
         IGetOrderResponseDomainsItemPurchaseError

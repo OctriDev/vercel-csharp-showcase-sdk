@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(RecordEventsBodySourceJsonConverter))]
 public readonly record struct RecordEventsBodySource(string Value)
 {
-    /// <summary>The value <c>LOCAL</c>.</summary>
     public static RecordEventsBodySource Local { get; } = new("LOCAL");
 
-    /// <summary>The value <c>REMOTE</c>.</summary>
     public static RecordEventsBodySource Remote { get; } = new("REMOTE");
 
     /// <summary>Converts a string to a <see cref="RecordEventsBodySource"/>.</summary>

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesResponseWithDiffCountRouteRouteTransformWithTargetTypeJsonConverter))]
 public readonly record struct GetRoutesResponseWithDiffCountRouteRouteTransformWithTargetType(string Value)
 {
-    /// <summary>The value <c>request.headers</c>.</summary>
     public static GetRoutesResponseWithDiffCountRouteRouteTransformWithTargetType RequestHeaders { get; } = new("request.headers");
 
-    /// <summary>The value <c>request.query</c>.</summary>
     public static GetRoutesResponseWithDiffCountRouteRouteTransformWithTargetType RequestQuery { get; } = new("request.query");
 
-    /// <summary>The value <c>response.headers</c>.</summary>
     public static GetRoutesResponseWithDiffCountRouteRouteTransformWithTargetType ResponseHeaders { get; } = new("response.headers");
 
     /// <summary>

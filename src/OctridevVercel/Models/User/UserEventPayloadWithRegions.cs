@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithRegions : SdkModel
 {
-    /// <summary>The <c>regions</c> field.</summary>
     [JsonPropertyName("regions")]
     public required IReadOnlyList<string> Regions { get; init; }
 }

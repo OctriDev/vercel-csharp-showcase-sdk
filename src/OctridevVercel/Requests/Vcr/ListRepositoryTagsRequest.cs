@@ -12,10 +12,8 @@ public sealed record ListRepositoryTagsRequest
     /// </summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public long? Limit { get; init; }
 
-    /// <summary>The <c>cursor</c> field.</summary>
     public string? Cursor { get; init; }
 
     /// <summary>Field to sort the non-pinned tags by.</summary>

@@ -18,7 +18,6 @@ public sealed record UserEventPayloadVcr : SdkModel
     [JsonPropertyName("atTTL")]
     public required double AtTtl { get; init; }
 
-    /// <summary>The <c>authMethod</c> field.</summary>
     [JsonPropertyName("authMethod")]
     public required UserEventPayloadVcrAuthMethod AuthMethod { get; init; }
 
@@ -26,7 +25,6 @@ public sealed record UserEventPayloadVcr : SdkModel
     [JsonPropertyName("geolocation")]
     public UserEventPayloadVcrGeolocation? Geolocation { get; init; }
 
-    /// <summary>The <c>grantType</c> field.</summary>
     [JsonPropertyName("grantType")]
     public required UserEventPayloadVcrGrantType GrantType { get; init; }
 
@@ -80,7 +78,6 @@ public sealed record UserEventPayloadVcr : SdkModel
     [JsonPropertyName("rtTTL")]
     public double? RtTtl { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     public required string Scope { get; init; }
 

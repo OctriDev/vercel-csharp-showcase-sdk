@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOutput</c> object.
-/// </summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOutput : SdkModel
 {
     /// <summary>The ID of the pending subscription change</summary>

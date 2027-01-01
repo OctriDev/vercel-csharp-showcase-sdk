@@ -14,7 +14,6 @@ public sealed record CancelDeploymentResponseSeatBlock : SdkModel
     [JsonPropertyName("gitProvider")]
     public CancelDeploymentResponseSeatBlockGitProvider? GitProvider { get; init; }
 
-    /// <summary>The <c>gitUserId</c> field.</summary>
     [JsonPropertyName("gitUserId")]
     public CancelDeploymentResponseSeatBlockGitUserId? GitUserId { get; init; }
 

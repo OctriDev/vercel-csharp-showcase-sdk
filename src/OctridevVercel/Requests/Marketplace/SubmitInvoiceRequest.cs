@@ -22,11 +22,9 @@ public sealed record SubmitInvoiceRequest
     [JsonPropertyName("period")]
     public required SubmitInvoicePeriod Period { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyList<SubmitInvoiceItem> Items { get; init; }
 
-    /// <summary>The <c>discounts</c> field.</summary>
     [JsonPropertyName("discounts")]
     public IReadOnlyList<SubmitInvoiceDiscount>? Discounts { get; init; }
 

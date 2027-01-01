@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithIsEnvVarActionJsonConverter))]
 public readonly record struct UserEventPayloadWithIsEnvVarAction(string Value)
 {
-    /// <summary>The value <c>disabled</c>.</summary>
     public static UserEventPayloadWithIsEnvVarAction Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static UserEventPayloadWithIsEnvVarAction Enabled { get; } = new("enabled");
 
-    /// <summary>The value <c>regenerated</c>.</summary>
     public static UserEventPayloadWithIsEnvVarAction Regenerated { get; } = new("regenerated");
 
-    /// <summary>The value <c>updated</c>.</summary>
     public static UserEventPayloadWithIsEnvVarAction Updated { get; } = new("updated");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithIsEnvVarAction"/>.</summary>

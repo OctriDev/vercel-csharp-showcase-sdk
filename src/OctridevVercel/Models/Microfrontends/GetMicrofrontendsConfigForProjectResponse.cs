@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsConfigForProjectResponse</c> object.</summary>
 public sealed record GetMicrofrontendsConfigForProjectResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

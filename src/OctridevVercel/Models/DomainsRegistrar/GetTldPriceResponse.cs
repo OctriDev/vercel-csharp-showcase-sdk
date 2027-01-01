@@ -3,22 +3,18 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetTldPriceResponse</c> object.</summary>
 public sealed record GetTldPriceResponse : SdkModel
 {
     /// <summary>The number of years the returned price is for.</summary>
     [JsonPropertyName("years")]
     public required double Years { get; init; }
 
-    /// <summary>The <c>purchasePrice</c> field.</summary>
     [JsonPropertyName("purchasePrice")]
     public required GetTldPriceResponsePurchasePrice PurchasePrice { get; init; }
 
-    /// <summary>The <c>renewalPrice</c> field.</summary>
     [JsonPropertyName("renewalPrice")]
     public required GetTldPriceResponseRenewalPrice RenewalPrice { get; init; }
 
-    /// <summary>The <c>transferPrice</c> field.</summary>
     [JsonPropertyName("transferPrice")]
     public required GetTldPriceResponseTransferPrice TransferPrice { get; init; }
 }

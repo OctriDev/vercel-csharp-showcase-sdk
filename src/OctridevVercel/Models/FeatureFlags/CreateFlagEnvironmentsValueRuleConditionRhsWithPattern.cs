@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagEnvironmentsValueRuleConditionRhsWithPattern</c> object.</summary>
 public sealed record CreateFlagEnvironmentsValueRuleConditionRhsWithPattern : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,17 +19,14 @@ public sealed record CreateFlagEnvironmentsValueRuleConditionRhsWithPattern : Sd
         Flags = null!;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }
 
-    /// <summary>The <c>pattern</c> field.</summary>
     [JsonPropertyName("pattern")]
     [JsonRequired]
     public required string Pattern { get; init; }
 
-    /// <summary>The <c>flags</c> field.</summary>
     [JsonPropertyName("flags")]
     [JsonRequired]
     public required string Flags { get; init; }

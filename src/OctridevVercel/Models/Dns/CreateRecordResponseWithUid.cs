@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateRecordResponseWithUid</c> object.</summary>
 public sealed record CreateRecordResponseWithUid : SdkModel, ICreateRecordResponse
 {
     /// <summary>The id of the newly created DNS record</summary>

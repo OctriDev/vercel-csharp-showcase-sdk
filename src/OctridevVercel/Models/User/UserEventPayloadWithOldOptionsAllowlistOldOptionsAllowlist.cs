@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlist</c> object.</summary>
 public sealed record UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlist : SdkModel
 {
-    /// <summary>The <c>paths</c> field.</summary>
     [JsonPropertyName("paths")]
     public required IReadOnlyList<UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlistPath> Paths { get; init; }
 }

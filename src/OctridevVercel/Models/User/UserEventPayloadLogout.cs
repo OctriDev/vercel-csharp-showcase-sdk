@@ -10,75 +10,57 @@ public sealed record UserEventPayloadLogout : SdkModel
     [JsonPropertyName("actorTokenId")]
     public required string ActorTokenId { get; init; }
 
-    /// <summary>The <c>createdByParentTeamId</c> field.</summary>
     [JsonPropertyName("createdByParentTeamId")]
     public string? CreatedByParentTeamId { get; init; }
 
-    /// <summary>The <c>expired</c> field.</summary>
     [JsonPropertyName("expired")]
     public bool? Expired { get; init; }
 
-    /// <summary>The <c>geolocation</c> field.</summary>
     [JsonPropertyName("geolocation")]
     public UserEventPayloadLogoutGeolocation? Geolocation { get; init; }
 
-    /// <summary>The <c>ip</c> field.</summary>
     [JsonPropertyName("ip")]
     public string? Ip { get; init; }
 
-    /// <summary>The <c>leaked</c> field.</summary>
     [JsonPropertyName("leaked")]
     public bool? Leaked { get; init; }
 
-    /// <summary>The <c>logoutSource</c> field.</summary>
     [JsonPropertyName("logoutSource")]
     public UserEventPayloadLogoutLogoutSource? LogoutSource { get; init; }
 
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public UserEventPayloadLogoutOrigin? Origin { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public UserEventPayloadLogoutReason? Reason { get; init; }
 
-    /// <summary>The <c>reqId</c> field.</summary>
     [JsonPropertyName("reqId")]
     public string? ReqId { get; init; }
 
-    /// <summary>The <c>reqUrl</c> field.</summary>
     [JsonPropertyName("reqUrl")]
     public string? ReqUrl { get; init; }
 
-    /// <summary>The <c>revoked</c> field.</summary>
     [JsonPropertyName("revoked")]
     public bool? Revoked { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     public UserEventPayloadLogoutScope? Scope { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public UserEventPayloadLogoutSource? Source { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>tokenId</c> field.</summary>
     [JsonPropertyName("tokenId")]
     public required string TokenId { get; init; }
 
-    /// <summary>The <c>tokenName</c> field.</summary>
     [JsonPropertyName("tokenName")]
     public required string TokenName { get; init; }
 
-    /// <summary>The <c>tokenType</c> field.</summary>
     [JsonPropertyName("tokenType")]
     public required string TokenType { get; init; }
 
-    /// <summary>The <c>userAgent</c> field.</summary>
     [JsonPropertyName("userAgent")]
     public string? UserAgent { get; init; }
 }

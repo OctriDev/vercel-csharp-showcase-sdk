@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDrainStatusJsonConverter))]
 public readonly record struct UpdateDrainStatus(string Value)
 {
-    /// <summary>The value <c>enabled</c>.</summary>
     public static UpdateDrainStatus Enabled { get; } = new("enabled");
 
-    /// <summary>The value <c>disabled</c>.</summary>
     public static UpdateDrainStatus Disabled { get; } = new("disabled");
 
     /// <summary>Converts a string to a <see cref="UpdateDrainStatus"/>.</summary>

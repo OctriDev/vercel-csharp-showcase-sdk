@@ -15,34 +15,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSourceJsonConverter))]
 public readonly record struct GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource(string Value)
 {
-    /// <summary>The value <c>backoffice</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource Backoffice { get; } = new("backoffice");
 
-    /// <summary>The value <c>cli</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>deploy-button</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource DeployButton { get; } = new("deploy-button");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource External { get; } = new("external");
 
-    /// <summary>The value <c>import-recommended-integrations</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource ImportRecommendedIntegrations { get; } = new("import-recommended-integrations");
 
-    /// <summary>The value <c>marketplace</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource Marketplace { get; } = new("marketplace");
 
-    /// <summary>The value <c>oauth</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource Oauth { get; } = new("oauth");
 
-    /// <summary>The value <c>organization</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource Organization { get; } = new("organization");
 
-    /// <summary>The value <c>resource-claims</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource ResourceClaims { get; } = new("resource-claims");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtSource V0 { get; } = new("v0");
 
     /// <summary>

@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>EditRouteRouteRouteMissing</c> object.</summary>
 public sealed record EditRouteRouteRouteMissing : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public EditRouteRouteRouteMissingType? Type { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 }

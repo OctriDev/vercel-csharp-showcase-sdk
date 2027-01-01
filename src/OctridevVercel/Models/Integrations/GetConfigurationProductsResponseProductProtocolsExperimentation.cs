@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationProductsResponseProductProtocolsExperimentation</c> object.</summary>
 public sealed record GetConfigurationProductsResponseProductProtocolsExperimentation : SdkModel
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetConfigurationProductsResponseProductProtocolsExperimentationStatus Status { get; init; }
 
-    /// <summary>The <c>edgeConfigSyncingSupport</c> field.</summary>
     [JsonPropertyName("edgeConfigSyncingSupport")]
     public bool? EdgeConfigSyncingSupport { get; init; }
 }

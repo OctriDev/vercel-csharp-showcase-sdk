@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseTrustedSourcesProjectsValue</c> object.</summary>
 public sealed record UploadProjectAvatarResponseTrustedSourcesProjectsValue : SdkModel
 {
     /// <summary>
@@ -13,7 +12,6 @@ public sealed record UploadProjectAvatarResponseTrustedSourcesProjectsValue : Sd
     [JsonPropertyName("customAllow")]
     public IReadOnlyList<UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllow>? CustomAllow { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 }

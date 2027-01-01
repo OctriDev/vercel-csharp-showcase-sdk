@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>Update a managed ruleset</summary>
 public sealed record UpdateFirewallConfigBodyWithIdAiBotsAndObjectValue : SdkModel, IUpdateFirewallConfigBody
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required string Action { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueValue Value { get; init; }
 }

@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPattern : SdkModel
 {
-    /// <summary>The <c>justification</c> field.</summary>
     [JsonPropertyName("justification")]
     public required string Justification { get; init; }
 
-    /// <summary>The <c>pattern</c> field.</summary>
     [JsonPropertyName("pattern")]
     public required string Pattern { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

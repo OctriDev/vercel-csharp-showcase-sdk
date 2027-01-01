@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteToken</c> object.</summary>
 public sealed record RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteToken
     : SdkModel,
         IRemoveProjectEnvResponseWithSystemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

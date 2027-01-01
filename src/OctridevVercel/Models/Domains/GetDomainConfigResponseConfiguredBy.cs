@@ -17,16 +17,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDomainConfigResponseConfiguredByJsonConverter))]
 public readonly record struct GetDomainConfigResponseConfiguredBy(string Value)
 {
-    /// <summary>The value <c>A</c>.</summary>
     public static GetDomainConfigResponseConfiguredBy A { get; } = new("A");
 
-    /// <summary>The value <c>CNAME</c>.</summary>
     public static GetDomainConfigResponseConfiguredBy Cname { get; } = new("CNAME");
 
-    /// <summary>The value <c>dns-01</c>.</summary>
     public static GetDomainConfigResponseConfiguredBy Dns01 { get; } = new("dns-01");
 
-    /// <summary>The value <c>http</c>.</summary>
     public static GetDomainConfigResponseConfiguredBy Http { get; } = new("http");
 
     /// <summary>Converts a string to a <see cref="GetDomainConfigResponseConfiguredBy"/>.</summary>

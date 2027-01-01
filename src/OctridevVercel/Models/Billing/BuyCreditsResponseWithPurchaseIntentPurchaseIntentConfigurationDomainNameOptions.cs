@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptions</c> object.
-/// </summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptions : SdkModel
 {
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyList<BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItem> Items { get; init; }
 

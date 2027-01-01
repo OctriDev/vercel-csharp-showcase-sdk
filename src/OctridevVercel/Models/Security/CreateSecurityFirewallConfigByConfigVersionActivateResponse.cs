@@ -3,66 +3,50 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponse</c> object.</summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponse : SdkModel
 {
-    /// <summary>The <c>botIdEnabled</c> field.</summary>
     [JsonPropertyName("botIdEnabled")]
     public bool? BotIdEnabled { get; init; }
 
-    /// <summary>The <c>changes</c> field.</summary>
     [JsonPropertyName("changes")]
     public required IReadOnlyList<IReadOnlyDictionary<string, JsonNode?>> Changes { get; init; }
 
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public IReadOnlyList<CreateSecurityFirewallConfigByConfigVersionActivateResponseCondition>? Conditions { get; init; }
 
-    /// <summary>The <c>crs</c> field.</summary>
     [JsonPropertyName("crs")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseCrs? Crs { get; init; }
 
-    /// <summary>The <c>firewallEnabled</c> field.</summary>
     [JsonPropertyName("firewallEnabled")]
     public required bool FirewallEnabled { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>ips</c> field.</summary>
     [JsonPropertyName("ips")]
     public required IReadOnlyList<CreateSecurityFirewallConfigByConfigVersionActivateResponseIp> Ips { get; init; }
 
-    /// <summary>The <c>logHeaders</c> field.</summary>
     [JsonPropertyName("logHeaders")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders? LogHeaders { get; init; }
 
-    /// <summary>The <c>managedRules</c> field.</summary>
     [JsonPropertyName("managedRules")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRules? ManagedRules { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectKey</c> field.</summary>
     [JsonPropertyName("projectKey")]
     public required string ProjectKey { get; init; }
 
-    /// <summary>The <c>rules</c> field.</summary>
     [JsonPropertyName("rules")]
     public required IReadOnlyList<ICreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItem> Rules { get; init; }
 
-    /// <summary>The <c>rulesets</c> field.</summary>
     [JsonPropertyName("rulesets")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets? Rulesets { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required string UpdatedAt { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required double Version { get; init; }
 }

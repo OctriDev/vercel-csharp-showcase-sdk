@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadVcrAppClientAuthenticationUsed</c> object.</summary>
 public sealed record UserEventPayloadVcrAppClientAuthenticationUsed : SdkModel
 {
-    /// <summary>The <c>method</c> field.</summary>
     [JsonPropertyName("method")]
     public required UserEventPayloadVcrAppClientAuthenticationUsedMethod Method { get; init; }
 
-    /// <summary>The <c>secretId</c> field.</summary>
     [JsonPropertyName("secretId")]
     public string? SecretId { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RevokeInstallationCredentialResponse</c> object.</summary>
 public sealed record RevokeInstallationCredentialResponse : SdkModel
 {
-    /// <summary>The <c>already_revoked</c> field.</summary>
     [JsonPropertyName("already_revoked")]
     public required bool AlreadyRevoked { get; init; }
 
-    /// <summary>The <c>revoked</c> field.</summary>
     [JsonPropertyName("revoked")]
     public required bool Revoked { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConnectorTokenRequestSubjectTypeApp</c> object.</summary>
 public sealed record GetConnectorTokenRequestSubjectTypeApp : SdkModel, IGetConnectorTokenRequestSubject
 {
     /// <summary>Always <c>app</c>.</summary>

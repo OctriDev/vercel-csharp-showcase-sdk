@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyWithIdSdValue</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyWithIdSdValue : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateFirewallConfigBodyWithIdSdValueAction Action { get; init; }
 }

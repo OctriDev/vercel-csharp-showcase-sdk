@@ -3,17 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>
-/// CreateIntegrationStoreDirectResponseStoreProductMetadataValueArrayWithUiControlMultiSelectUiOptionHiddenObject
-/// </c>
-/// object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataValueArrayWithUiControlMultiSelectUiOptionHiddenObject
     : SdkModel
 {
-    /// <summary>The <c>expr</c> field.</summary>
     [JsonPropertyName("expr")]
     public required string Expr { get; init; }
 }

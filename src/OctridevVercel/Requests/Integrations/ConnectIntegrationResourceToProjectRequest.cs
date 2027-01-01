@@ -14,15 +14,12 @@ public sealed record ConnectIntegrationResourceToProjectRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>envVarEnvironments</c> field.</summary>
     [JsonPropertyName("envVarEnvironments")]
     public IReadOnlyList<ConnectIntegrationResourceToProjectEnvVarEnvironment>? EnvVarEnvironments { get; init; }
 
-    /// <summary>The <c>makeEnvVarsSensitive</c> field.</summary>
     [JsonPropertyName("makeEnvVarsSensitive")]
     public bool? MakeEnvVarsSensitive { get; init; }
 }

@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment</c> object.
-/// </summary>
 public sealed record ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
     : SdkModel,
         IListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation
@@ -15,11 +12,9 @@ public sealed record ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOpera
     [JsonRequired]
     public string Kind { get; init; } = "deployment";
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required string Target { get; init; }
 }

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PutFirewallConfigCrsRceActionJsonConverter))]
 public readonly record struct PutFirewallConfigCrsRceAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static PutFirewallConfigCrsRceAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static PutFirewallConfigCrsRceAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="PutFirewallConfigCrsRceAction"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseDismissedToast</c> object.</summary>
 public sealed record CreateProjectResponseDismissedToast : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,22 +18,18 @@ public sealed record CreateProjectResponseDismissedToast : SdkModel
         Key = null!;
     }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     [JsonRequired]
     public required CreateProjectResponseDismissedToastAction Action { get; init; }
 
-    /// <summary>The <c>dismissedAt</c> field.</summary>
     [JsonPropertyName("dismissedAt")]
     [JsonRequired]
     public required double DismissedAt { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     [JsonRequired]
     public required string Key { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required CreateProjectResponseDismissedToastsItemValue? Value { get; init; }

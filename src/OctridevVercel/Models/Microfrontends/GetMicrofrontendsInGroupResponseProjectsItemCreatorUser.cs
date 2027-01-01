@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectsItemCreatorUser</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectsItemCreatorUser
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectsItemCreator
@@ -27,12 +26,10 @@ public sealed record GetMicrofrontendsInGroupResponseProjectsItemCreatorUser
     [JsonRequired]
     public string Type { get; init; } = "user";
 
-    /// <summary>The <c>via</c> field.</summary>
     [JsonPropertyName("via")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IGetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia? Via { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     [JsonRequired]
     public required GetMicrofrontendsInGroupResponseProjectsItemCreatorUserUser User { get; init; }

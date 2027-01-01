@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfigurationJsonConverter))]
 public readonly record struct UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration(string Value)
 {
-    /// <summary>The value <c>SKIP_NAMESPACE_QUEUE</c>.</summary>
     public static UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration SkipNamespaceQueue { get; } = new("SKIP_NAMESPACE_QUEUE");
 
-    /// <summary>The value <c>WAIT_FOR_NAMESPACE_QUEUE</c>.</summary>
     public static UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration WaitForNamespaceQueue { get; } = new("WAIT_FOR_NAMESPACE_QUEUE");
 
     /// <summary>

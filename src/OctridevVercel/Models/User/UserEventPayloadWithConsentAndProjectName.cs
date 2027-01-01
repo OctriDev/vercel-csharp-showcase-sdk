@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithConsentAndProjectName : SdkModel
 {
-    /// <summary>The <c>consent</c> field.</summary>
     [JsonPropertyName("consent")]
     public required UserEventPayloadWithConsentAndProjectNameConsent Consent { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

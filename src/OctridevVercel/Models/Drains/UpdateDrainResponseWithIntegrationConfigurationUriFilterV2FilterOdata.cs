@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata</c> object.</summary>
 public sealed record UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata
     : SdkModel,
         IUpdateDrainResponseWithIntegrationConfigurationUriFilterV2Filter
 {
-    /// <summary>The <c>text</c> field.</summary>
     [JsonPropertyName("text")]
     public required string Text { get; init; }
 

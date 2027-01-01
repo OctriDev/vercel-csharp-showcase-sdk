@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithCommitmentCommitment</c> object.</summary>
 public sealed record UserEventPayloadWithCommitmentCommitment : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,12 +18,10 @@ public sealed record UserEventPayloadWithCommitmentCommitment : SdkModel
         DeferredInvoiceTargetBalance = null!;
     }
 
-    /// <summary>The <c>deferredInvoiceTargetBalance</c> field.</summary>
     [JsonPropertyName("deferredInvoiceTargetBalance")]
     [JsonRequired]
     public required string DeferredInvoiceTargetBalance { get; init; }
 
-    /// <summary>The <c>maximumMonthlySpend</c> field.</summary>
     [JsonPropertyName("maximumMonthlySpend")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? MaximumMonthlySpend { get; init; }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithApiKeyAndChange : SdkModel
 {
-    /// <summary>The <c>apiKey</c> field.</summary>
     [JsonPropertyName("apiKey")]
     public required UserEventPayloadWithApiKeyAndChangeApiKey ApiKey { get; init; }
 
@@ -19,7 +18,6 @@ public sealed record UserEventPayloadWithApiKeyAndChange : SdkModel
     [JsonPropertyName("budget")]
     public UserEventPayloadWithApiKeyAndChangeBudget? Budget { get; init; }
 
-    /// <summary>The <c>change</c> field.</summary>
     [JsonPropertyName("change")]
     public required UserEventPayloadWithApiKeyAndChangeChange Change { get; init; }
 }

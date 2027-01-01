@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigFunctionsValueAffinity</c>
-/// object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigFunctionsValueAffinity
     : SdkModel
 {

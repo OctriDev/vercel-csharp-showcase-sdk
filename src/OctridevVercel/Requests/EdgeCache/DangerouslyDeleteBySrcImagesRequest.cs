@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="EdgeCacheClient.DangerouslyDeleteBySrcImagesAsync"/>.</summary>
 public sealed record DangerouslyDeleteBySrcImagesRequest
 {
-    /// <summary>The <c>projectIdOrName</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectIdOrName { get; init; }
 
@@ -18,11 +17,9 @@ public sealed record DangerouslyDeleteBySrcImagesRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>revalidationDeadlineSeconds</c> field.</summary>
     [JsonPropertyName("revalidationDeadlineSeconds")]
     public long? RevalidationDeadlineSeconds { get; init; }
 
-    /// <summary>The <c>srcImages</c> field.</summary>
     [JsonPropertyName("srcImages")]
     public required IReadOnlyList<string> SrcImages { get; init; }
 

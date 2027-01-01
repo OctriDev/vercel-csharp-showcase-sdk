@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadVcrAppClientAuthenticationUsedMethodJsonConverter))]
 public readonly record struct UserEventPayloadVcrAppClientAuthenticationUsedMethod(string Value)
 {
-    /// <summary>The value <c>client_secret_basic</c>.</summary>
     public static UserEventPayloadVcrAppClientAuthenticationUsedMethod ClientSecretBasic { get; } = new("client_secret_basic");
 
-    /// <summary>The value <c>client_secret_jwt</c>.</summary>
     public static UserEventPayloadVcrAppClientAuthenticationUsedMethod ClientSecretJwt { get; } = new("client_secret_jwt");
 
-    /// <summary>The value <c>client_secret_post</c>.</summary>
     public static UserEventPayloadVcrAppClientAuthenticationUsedMethod ClientSecretPost { get; } = new("client_secret_post");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static UserEventPayloadVcrAppClientAuthenticationUsedMethod None { get; } = new("none");
 
-    /// <summary>The value <c>oidc_token</c>.</summary>
     public static UserEventPayloadVcrAppClientAuthenticationUsedMethod OidcToken { get; } = new("oidc_token");
 
-    /// <summary>The value <c>private_key_jwt</c>.</summary>
     public static UserEventPayloadVcrAppClientAuthenticationUsedMethod PrivateKeyJwt { get; } = new("private_key_jwt");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadVcrAppClientAuthenticationUsedMethod"/>.</summary>

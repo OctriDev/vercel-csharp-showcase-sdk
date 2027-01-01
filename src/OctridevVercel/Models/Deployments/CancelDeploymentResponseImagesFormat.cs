@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseImagesFormatJsonConverter))]
 public readonly record struct CancelDeploymentResponseImagesFormat(string Value)
 {
-    /// <summary>The value <c>image/avif</c>.</summary>
     public static CancelDeploymentResponseImagesFormat ImageAvif { get; } = new("image/avif");
 
-    /// <summary>The value <c>image/webp</c>.</summary>
     public static CancelDeploymentResponseImagesFormat ImageWebp { get; } = new("image/webp");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseImagesFormat"/>.</summary>

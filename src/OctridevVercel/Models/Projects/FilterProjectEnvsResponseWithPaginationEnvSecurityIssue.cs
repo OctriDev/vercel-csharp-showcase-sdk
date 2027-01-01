@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FilterProjectEnvsResponseWithPaginationEnvSecurityIssueJsonConverter))]
 public readonly record struct FilterProjectEnvsResponseWithPaginationEnvSecurityIssue(string Value)
 {
-    /// <summary>The value <c>flags-secret-needs-split</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvSecurityIssue FlagsSecretNeedsSplit { get; } = new("flags-secret-needs-split");
 
-    /// <summary>The value <c>readable-secret</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvSecurityIssue ReadableSecret { get; } = new("readable-secret");
 
     /// <summary>Converts a string to a <see cref="FilterProjectEnvsResponseWithPaginationEnvSecurityIssue"/>.</summary>

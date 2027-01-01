@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>Allows custom git sources (local folder mounted to the container) in test mode</summary>
 public sealed record CancelDeploymentResponseGitSourceCustom : SdkModel, ICancelDeploymentResponseGitSource
 {
-    /// <summary>The <c>gitUrl</c> field.</summary>
     [JsonPropertyName("gitUrl")]
     public required string GitUrl { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 

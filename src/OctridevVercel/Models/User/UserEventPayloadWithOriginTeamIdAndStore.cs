@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOriginTeamIdAndStore : SdkModel
 {
-    /// <summary>The <c>store</c> field.</summary>
     [JsonPropertyName("store")]
     public required UserEventPayloadWithOriginTeamIdAndStoreStore Store { get; init; }
 
-    /// <summary>The <c>originTeamId</c> field.</summary>
     [JsonPropertyName("originTeamId")]
     public required string OriginTeamId { get; init; }
 
-    /// <summary>The <c>originTeamName</c> field.</summary>
     [JsonPropertyName("originTeamName")]
     public required string OriginTeamName { get; init; }
 }

@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GenerateRouteResponseRouteConditionOperatorJsonConverter))]
 public readonly record struct GenerateRouteResponseRouteConditionOperator(string Value)
 {
-    /// <summary>The value <c>contains</c>.</summary>
     public static GenerateRouteResponseRouteConditionOperator Contains { get; } = new("contains");
 
-    /// <summary>The value <c>eq</c>.</summary>
     public static GenerateRouteResponseRouteConditionOperator Eq { get; } = new("eq");
 
-    /// <summary>The value <c>exists</c>.</summary>
     public static GenerateRouteResponseRouteConditionOperator Exists { get; } = new("exists");
 
-    /// <summary>The value <c>re</c>.</summary>
     public static GenerateRouteResponseRouteConditionOperator Re { get; } = new("re");
 
     /// <summary>Converts a string to a <see cref="GenerateRouteResponseRouteConditionOperator"/>.</summary>

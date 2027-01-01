@@ -16,7 +16,6 @@ public sealed record DuplicateDomains : SdkModel, IBuyDomainsBadRequestError
     [JsonRequired]
     public string Code { get; init; } = "duplicate_domains";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

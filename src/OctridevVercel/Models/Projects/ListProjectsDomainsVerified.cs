@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsDomainsVerifiedJsonConverter))]
 public readonly record struct ListProjectsDomainsVerified(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static ListProjectsDomainsVerified True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static ListProjectsDomainsVerified False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="ListProjectsDomainsVerified"/>.</summary>

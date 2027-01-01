@@ -19,12 +19,10 @@ public sealed record UserEventPayloadWithAvatar : SdkModel
         OrganizationId = null!;
     }
 
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Avatar { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonPropertyName("organizationId")]
     [JsonRequired]
     public required string OrganizationId { get; init; }

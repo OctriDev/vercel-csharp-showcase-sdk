@@ -15,34 +15,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSourceJsonConverter))]
 public readonly record struct CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource(string Value)
 {
-    /// <summary>The value <c>api-trigger-git-deploy</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource ApiTriggerGitDeploy { get; } = new("api-trigger-git-deploy");
 
-    /// <summary>The value <c>cli</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>clone/repo</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource CloneRepo { get; } = new("clone/repo");
 
-    /// <summary>The value <c>drop</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource Drop { get; } = new("drop");
 
-    /// <summary>The value <c>git</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource Git { get; } = new("git");
 
-    /// <summary>The value <c>git-deploy-hook</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource GitDeployHook { get; } = new("git-deploy-hook");
 
-    /// <summary>The value <c>import</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource Import { get; } = new("import");
 
-    /// <summary>The value <c>import/repo</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource ImportRepo { get; } = new("import/repo");
 
-    /// <summary>The value <c>redeploy</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource Redeploy { get; } = new("redeploy");
 
-    /// <summary>The value <c>v0-web</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseCanaryDeploymentSource V0Web { get; } = new("v0-web");
 
     /// <summary>

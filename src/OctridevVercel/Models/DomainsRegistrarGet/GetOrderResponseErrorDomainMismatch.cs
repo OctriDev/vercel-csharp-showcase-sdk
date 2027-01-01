@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorDomainMismatch</c> object.</summary>
 public sealed record GetOrderResponseErrorDomainMismatch : SdkModel, IGetOrderResponseError
 {
     /// <summary>Always <c>domain-mismatch</c>.</summary>

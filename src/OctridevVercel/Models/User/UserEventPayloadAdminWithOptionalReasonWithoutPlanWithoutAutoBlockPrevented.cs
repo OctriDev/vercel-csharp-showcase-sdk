@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented : SdkModel
 {
-    /// <summary>The <c>actorId</c> field.</summary>
     [JsonPropertyName("actorId")]
     public required string ActorId { get; init; }
 
@@ -15,7 +14,6 @@ public sealed record UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAu
     [JsonRequired]
     public string ActorType { get; init; } = "admin";
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 }

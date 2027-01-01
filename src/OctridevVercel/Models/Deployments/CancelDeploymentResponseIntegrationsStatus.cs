@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseIntegrationsStatusJsonConverter))]
 public readonly record struct CancelDeploymentResponseIntegrationsStatus(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static CancelDeploymentResponseIntegrationsStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static CancelDeploymentResponseIntegrationsStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static CancelDeploymentResponseIntegrationsStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static CancelDeploymentResponseIntegrationsStatus Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>timeout</c>.</summary>
     public static CancelDeploymentResponseIntegrationsStatus Timeout { get; } = new("timeout");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseIntegrationsStatus"/>.</summary>

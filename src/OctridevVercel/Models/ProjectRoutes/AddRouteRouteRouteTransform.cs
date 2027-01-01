@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRouteRouteRouteTransform</c> object.</summary>
 public sealed record AddRouteRouteRouteTransform : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public AddRouteRouteRouteTransformType? Type { get; init; }
 
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public AddRouteRouteRouteTransformOp? Op { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public IReadOnlyDictionary<string, JsonNode?>? Target { get; init; }
 
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public JsonNode? Args { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 }

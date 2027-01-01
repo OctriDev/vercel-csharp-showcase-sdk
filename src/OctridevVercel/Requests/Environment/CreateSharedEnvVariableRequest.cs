@@ -14,7 +14,6 @@ public sealed record CreateSharedEnvVariableRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>evs</c> field.</summary>
     [JsonPropertyName("evs")]
     public required IReadOnlyList<CreateSharedEnvVariableEv> Evs { get; init; }
 

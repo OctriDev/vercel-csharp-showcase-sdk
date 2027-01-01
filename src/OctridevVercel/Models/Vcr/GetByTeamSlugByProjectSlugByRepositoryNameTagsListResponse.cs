@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse</c> object.</summary>
 public sealed record GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>tags</c> field.</summary>
     [JsonPropertyName("tags")]
     public required IReadOnlyList<string> Tags { get; init; }
 }

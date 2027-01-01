@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryTypeJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType(string Value)
 {
-    /// <summary>The value <c>performance</c>.</summary>
     public static UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType Performance { get; } = new("performance");
 
-    /// <summary>The value <c>performance_xl</c>.</summary>
     public static UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType PerformanceXl { get; } = new("performance_xl");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>standard_legacy</c>.</summary>
     public static UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType StandardLegacy { get; } = new("standard_legacy");
 
     /// <summary>

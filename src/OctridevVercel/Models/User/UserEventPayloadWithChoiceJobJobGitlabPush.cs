@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobGitlabPush</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUserEventPayloadWithChoiceJobJob
 {
-    /// <summary>The <c>authorized</c> field.</summary>
     [JsonPropertyName("authorized")]
     public bool? Authorized { get; init; }
 
-    /// <summary>The <c>authorizedBy</c> field.</summary>
     [JsonPropertyName("authorizedBy")]
     public string? AuthorizedBy { get; init; }
 
-    /// <summary>The <c>commit</c> field.</summary>
     [JsonPropertyName("commit")]
     public UserEventPayloadWithChoiceJobJobGitlabPushCommit? Commit { get; init; }
 
@@ -32,27 +28,21 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUse
     [JsonPropertyName("connectedProjectCount")]
     public double? ConnectedProjectCount { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvId</c> field.</summary>
     [JsonPropertyName("customEnvId")]
     public string? CustomEnvId { get; init; }
 
-    /// <summary>The <c>deployHook</c> field.</summary>
     [JsonPropertyName("deployHook")]
     public UserEventPayloadWithChoiceJobJobGitlabPushDeployHook? DeployHook { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public string? DeploymentId { get; init; }
 
-    /// <summary>The <c>eventful</c> field.</summary>
     [JsonPropertyName("eventful")]
     public bool? Eventful { get; init; }
 
-    /// <summary>The <c>forceNew</c> field.</summary>
     [JsonPropertyName("forceNew")]
     public bool? ForceNew { get; init; }
 
@@ -91,7 +81,6 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUse
     [JsonPropertyName("jobProjectIds")]
     public IReadOnlyList<string>? JobProjectIds { get; init; }
 
-    /// <summary>The <c>linkedProjectId</c> field.</summary>
     [JsonPropertyName("linkedProjectId")]
     public string? LinkedProjectId { get; init; }
 
@@ -102,7 +91,6 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUse
     [JsonPropertyName("nsnbSideEffect")]
     public UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect? NsnbSideEffect { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public double? PrId { get; init; }
 
@@ -113,11 +101,9 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUse
     [JsonPropertyName("prIdOrZero")]
     public double? PrIdOrZero { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithChoiceJobJobGitlabPushProject Project { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
@@ -126,19 +112,15 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUse
     [JsonRequired]
     public string Provider { get; init; } = "gitlab";
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>repoPushedAt</c> field.</summary>
     [JsonPropertyName("repoPushedAt")]
     public double? RepoPushedAt { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 
-    /// <summary>The <c>silent</c> field.</summary>
     [JsonPropertyName("silent")]
     public bool? Silent { get; init; }
 
@@ -149,7 +131,6 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUse
     [JsonPropertyName("skippedJobPairs")]
     public IReadOnlyList<IReadOnlyList<string>>? SkippedJobPairs { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public string? Target { get; init; }
 
@@ -158,11 +139,9 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabPush : SdkModel, IUse
     [JsonRequired]
     public string Type { get; init; } = "gitlab-push";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public string? Url { get; init; }
 
-    /// <summary>The <c>withCache</c> field.</summary>
     [JsonPropertyName("withCache")]
     public bool? WithCache { get; init; }
 }

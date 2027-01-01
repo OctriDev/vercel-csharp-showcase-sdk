@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationsResponsePagination</c> object.</summary>
 public sealed record ListVercelCiInvocationsResponsePagination : SdkModel
 {
-    /// <summary>The <c>nextCursor</c> field.</summary>
     [JsonPropertyName("nextCursor")]
     public string? NextCursor { get; init; }
 }

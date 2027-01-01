@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJob</c> object.</summary>
 public sealed record ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJob
     : SdkModel,
         IListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelection
 {
-    /// <summary>The <c>job</c> field.</summary>
     [JsonPropertyName("job")]
     public required string Job { get; init; }
 

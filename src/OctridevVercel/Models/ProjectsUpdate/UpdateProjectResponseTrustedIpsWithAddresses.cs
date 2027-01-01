@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectResponseTrustedIpsWithAddresses</c> object.</summary>
 public sealed record UpdateProjectResponseTrustedIpsWithAddresses : SdkModel, IUpdateProjectResponseTrustedIps
 {
-    /// <summary>The <c>addresses</c> field.</summary>
     [JsonPropertyName("addresses")]
     public required IReadOnlyList<UpdateProjectResponseTrustedIpsWithAddressesAddress> Addresses { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required UpdateProjectResponseTrustedIpsWithAddressesDeploymentType DeploymentType { get; init; }
 
-    /// <summary>The <c>protectionMode</c> field.</summary>
     [JsonPropertyName("protectionMode")]
     public required UpdateProjectResponseTrustedIpsWithAddressesProtectionMode ProtectionMode { get; init; }
 }

@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(EditProjectEnvResponseVisibilityJsonConverter))]
 public readonly record struct EditProjectEnvResponseVisibility(string Value)
 {
-    /// <summary>The value <c>config</c>.</summary>
     public static EditProjectEnvResponseVisibility Config { get; } = new("config");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static EditProjectEnvResponseVisibility Secret { get; } = new("secret");
 
     /// <summary>Converts a string to a <see cref="EditProjectEnvResponseVisibility"/>.</summary>

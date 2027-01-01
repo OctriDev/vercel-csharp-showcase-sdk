@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectCheckResponseSourceGitProviderProviderJsonConverter))]
 public readonly record struct UpdateProjectCheckResponseSourceGitProviderProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UpdateProjectCheckResponseSourceGitProviderProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UpdateProjectCheckResponseSourceGitProviderProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UpdateProjectCheckResponseSourceGitProviderProvider Gitlab { get; } = new("gitlab");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectCheckResponseSourceGitProviderProvider"/>.</summary>

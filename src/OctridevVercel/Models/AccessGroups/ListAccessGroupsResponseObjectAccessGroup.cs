@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListAccessGroupsResponseObjectAccessGroup</c> object.</summary>
 public sealed record ListAccessGroupsResponseObjectAccessGroup : SdkModel
 {
     /// <summary>ID of the access group.</summary>
@@ -14,15 +13,12 @@ public sealed record ListAccessGroupsResponseObjectAccessGroup : SdkModel
     [JsonPropertyName("createdAt")]
     public required string CreatedAt { get; init; }
 
-    /// <summary>The <c>entitlements</c> field.</summary>
     [JsonPropertyName("entitlements")]
     public IReadOnlyList<string>? Entitlements { get; init; }
 
-    /// <summary>The <c>isDsyncManaged</c> field.</summary>
     [JsonPropertyName("isDsyncManaged")]
     public required bool IsDsyncManaged { get; init; }
 
-    /// <summary>The <c>members</c> field.</summary>
     [JsonPropertyName("members")]
     public IReadOnlyList<string>? Members { get; init; }
 
@@ -34,7 +30,6 @@ public sealed record ListAccessGroupsResponseObjectAccessGroup : SdkModel
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyList<string>? Projects { get; init; }
 
@@ -46,7 +41,6 @@ public sealed record ListAccessGroupsResponseObjectAccessGroup : SdkModel
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<string>? TeamPermissions { get; init; }
 

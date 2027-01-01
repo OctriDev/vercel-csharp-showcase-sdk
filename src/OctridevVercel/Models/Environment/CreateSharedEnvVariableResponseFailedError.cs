@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSharedEnvVariableResponseFailedError</c> object.</summary>
 public sealed record CreateSharedEnvVariableResponseFailedError : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public string? Action { get; init; }
 
-    /// <summary>The <c>code</c> field.</summary>
     [JsonPropertyName("code")]
     public required string Code { get; init; }
 
-    /// <summary>The <c>envVarId</c> field.</summary>
     [JsonPropertyName("envVarId")]
     public string? EnvVarId { get; init; }
 
-    /// <summary>The <c>envVarKey</c> field.</summary>
     [JsonPropertyName("envVarKey")]
     public string? EnvVarKey { get; init; }
 
-    /// <summary>The <c>gitBranch</c> field.</summary>
     [JsonPropertyName("gitBranch")]
     public string? GitBranch { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>link</c> field.</summary>
     [JsonPropertyName("link")]
     public string? Link { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public string? Project { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public CreateSharedEnvVariableResponseFailedErrorTarget? Target { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public CreateSharedEnvVariableResponseFailedErrorValue? Value { get; init; }
 }

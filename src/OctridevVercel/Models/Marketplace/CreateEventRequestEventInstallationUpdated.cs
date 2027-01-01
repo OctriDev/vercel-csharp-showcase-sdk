@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateEventRequestEventInstallationUpdated</c> object.</summary>
 public sealed record CreateEventRequestEventInstallationUpdated : SdkModel, ICreateEventRequestEvent
 {
     /// <summary>Always <c>installation.updated</c>.</summary>

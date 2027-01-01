@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithLimitRouteRouteHasWithKey</c> object.</summary>
 public sealed record GetRoutesResponseWithLimitRouteRouteHasWithKey : SdkModel, IGetRoutesResponseWithLimitRouteRouteHas
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required GetRoutesResponseWithLimitRouteRouteHasWithKeyType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public GetRoutesResponseWithLimitRouteRouteHasWithKeyValue? Value { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectCreateConnectorRequestTriggerDestinationCustomEnvironment</c> object.</summary>
 public sealed record ConnectCreateConnectorRequestTriggerDestinationCustomEnvironment
     : SdkModel,
         IConnectCreateConnectorRequestTriggerDestination

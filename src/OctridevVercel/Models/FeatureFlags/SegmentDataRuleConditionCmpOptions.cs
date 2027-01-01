@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentDataRuleConditionCmpOptions</c> object.</summary>
 public sealed record SegmentDataRuleConditionCmpOptions : SdkModel
 {
-    /// <summary>The <c>ignoreCase</c> field.</summary>
     [JsonPropertyName("ignoreCase")]
     public bool? IgnoreCase { get; init; }
 }

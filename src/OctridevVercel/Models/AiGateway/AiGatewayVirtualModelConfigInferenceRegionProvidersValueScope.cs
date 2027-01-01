@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayVirtualModelConfigInferenceRegionProvidersValueScopeJsonConverter))]
 public readonly record struct AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope(string Value)
 {
-    /// <summary>The value <c>global</c>.</summary>
     public static AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope Global { get; } = new("global");
 
-    /// <summary>The value <c>specific</c>.</summary>
     public static AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope Specific { get; } = new("specific");
 
-    /// <summary>The value <c>zone</c>.</summary>
     public static AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope Zone { get; } = new("zone");
 
     /// <summary>

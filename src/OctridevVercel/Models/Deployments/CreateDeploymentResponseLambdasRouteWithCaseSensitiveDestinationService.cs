@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasRouteWithCaseSensitiveDestinationService</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasRouteWithCaseSensitiveDestinationService : SdkModel
 {
     /// <summary>Routing-only path used to select a route inside the target service.</summary>
     [JsonPropertyName("path")]
     public string? Path { get; init; }
 
-    /// <summary>The <c>service</c> field.</summary>
     [JsonPropertyName("service")]
     public required string Service { get; init; }
 

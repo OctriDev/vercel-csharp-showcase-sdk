@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithRenew : SdkModel
 {
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>renew</c> field.</summary>
     [JsonPropertyName("renew")]
     public bool? Renew { get; init; }
 }

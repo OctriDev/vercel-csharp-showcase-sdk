@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateResourceCustomClaimsClaimRuleWhen</c> object.</summary>
 public sealed record UpdateResourceCustomClaimsClaimRuleWhen : SdkModel
 {
     /// <summary>Applies only when the token is minted for one of these roles.</summary>

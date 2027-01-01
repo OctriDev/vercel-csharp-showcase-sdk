@@ -9,7 +9,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UpdateProjectOptionsAllowlist : SdkModel
 {
-    /// <summary>The <c>paths</c> field.</summary>
     [JsonPropertyName("paths")]
     public required IReadOnlyList<UpdateProjectOptionsAllowlistPath> Paths { get; init; }
 }

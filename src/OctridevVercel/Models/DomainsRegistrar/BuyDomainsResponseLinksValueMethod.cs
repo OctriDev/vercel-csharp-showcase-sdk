@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyDomainsResponseLinksValueMethodJsonConverter))]
 public readonly record struct BuyDomainsResponseLinksValueMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static BuyDomainsResponseLinksValueMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static BuyDomainsResponseLinksValueMethod Post { get; } = new("POST");
 
-    /// <summary>The value <c>PUT</c>.</summary>
     public static BuyDomainsResponseLinksValueMethod Put { get; } = new("PUT");
 
-    /// <summary>The value <c>DELETE</c>.</summary>
     public static BuyDomainsResponseLinksValueMethod Delete { get; } = new("DELETE");
 
-    /// <summary>The value <c>PATCH</c>.</summary>
     public static BuyDomainsResponseLinksValueMethod Patch { get; } = new("PATCH");
 
     /// <summary>Converts a string to a <see cref="BuyDomainsResponseLinksValueMethod"/>.</summary>

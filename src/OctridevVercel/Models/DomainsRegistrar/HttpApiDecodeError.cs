@@ -20,11 +20,9 @@ public sealed record HttpApiDecodeError
         IUpdateDomainNameserversBadRequestError,
         IGetDomainContactVerificationBadRequestError
 {
-    /// <summary>The <c>issues</c> field.</summary>
     [JsonPropertyName("issues")]
     public required IReadOnlyList<Issue> Issues { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

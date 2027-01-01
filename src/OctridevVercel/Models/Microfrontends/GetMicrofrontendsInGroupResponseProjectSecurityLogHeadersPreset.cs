@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectSecurityLogHeadersPresetJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectSecurityLogHeadersPreset(string Value)
 {
-    /// <summary>The value <c>*</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityLogHeadersPreset Empty { get; } = new("*");
 
     /// <summary>

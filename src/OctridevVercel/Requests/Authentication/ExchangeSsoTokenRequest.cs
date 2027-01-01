@@ -6,6 +6,5 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="AuthenticationClient.ExchangeSsoTokenAsync"/>.</summary>
 public sealed record ExchangeSsoTokenRequest
 {
-    /// <summary>The <c>body</c> field.</summary>
     public required IExchangeSsoTokenBody Body { get; init; }
 }

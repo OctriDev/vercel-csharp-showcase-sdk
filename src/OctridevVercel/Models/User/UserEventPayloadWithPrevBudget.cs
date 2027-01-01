@@ -14,7 +14,6 @@ public sealed record UserEventPayloadWithPrevBudget : SdkModel
     [JsonPropertyName("prevBudget")]
     public UserEventPayloadWithPrevBudgetPrevBudget? PrevBudget { get; init; }
 
-    /// <summary>The <c>prevWebhookUrl</c> field.</summary>
     [JsonPropertyName("prevWebhookUrl")]
     public string? PrevWebhookUrl { get; init; }
 
@@ -26,7 +25,6 @@ public sealed record UserEventPayloadWithPrevBudget : SdkModel
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>webhookUrl</c> field.</summary>
     [JsonPropertyName("webhookUrl")]
     public string? WebhookUrl { get; init; }
 }

@@ -15,7 +15,6 @@ public sealed record UserEventPayloadWithUserName : SdkModel
     [JsonPropertyName("budget")]
     public UserEventPayloadWithUserNameBudget? Budget { get; init; }
 
-    /// <summary>The <c>change</c> field.</summary>
     [JsonPropertyName("change")]
     public required UserEventPayloadWithUserNameChange Change { get; init; }
 
@@ -23,11 +22,9 @@ public sealed record UserEventPayloadWithUserName : SdkModel
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>scopeType</c> field.</summary>
     [JsonPropertyName("scopeType")]
     public required UserEventPayloadWithUserNameScopeType ScopeType { get; init; }
 
@@ -35,7 +32,6 @@ public sealed record UserEventPayloadWithUserName : SdkModel
     [JsonPropertyName("userId")]
     public string? UserId { get; init; }
 
-    /// <summary>The <c>userName</c> field.</summary>
     [JsonPropertyName("userName")]
     public string? UserName { get; init; }
 }

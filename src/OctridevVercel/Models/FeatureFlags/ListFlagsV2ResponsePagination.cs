@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagsV2ResponsePagination</c> object.</summary>
 public sealed record ListFlagsV2ResponsePagination : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,7 +17,6 @@ public sealed record ListFlagsV2ResponsePagination : SdkModel
         Next = next;
     }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Next { get; init; }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRollingReleaseBillingStatusResponseUnlimited</c> object.</summary>
 public sealed record GetRollingReleaseBillingStatusResponseUnlimited : SdkModel, IGetRollingReleaseBillingStatusResponse
 {
     /// <summary>Always <c>unlimited</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record GetRollingReleaseBillingStatusResponseUnlimited : SdkModel,
     [JsonRequired]
     public string AvailableSlots { get; init; } = "unlimited";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 

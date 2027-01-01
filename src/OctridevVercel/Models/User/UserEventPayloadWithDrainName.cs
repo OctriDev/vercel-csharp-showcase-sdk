@@ -19,17 +19,14 @@ public sealed record UserEventPayloadWithDrainName : SdkModel
         DrainUrl = drainUrl;
     }
 
-    /// <summary>The <c>drainName</c> field.</summary>
     [JsonPropertyName("drainName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DrainName { get; init; }
 
-    /// <summary>The <c>drainUrl</c> field.</summary>
     [JsonPropertyName("drainUrl")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DrainUrl { get; init; }
 
-    /// <summary>The <c>integrationName</c> field.</summary>
     [JsonPropertyName("integrationName")]
     public string? IntegrationName { get; init; }
 }

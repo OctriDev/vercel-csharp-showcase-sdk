@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListDrivesSortByJsonConverter))]
 public readonly record struct ListDrivesSortBy(string Value)
 {
-    /// <summary>The value <c>createdAt</c>.</summary>
     public static ListDrivesSortBy CreatedAt { get; } = new("createdAt");
 
-    /// <summary>The value <c>updatedAt</c>.</summary>
     public static ListDrivesSortBy UpdatedAt { get; } = new("updatedAt");
 
-    /// <summary>The value <c>name</c>.</summary>
     public static ListDrivesSortBy Name { get; } = new("name");
 
     /// <summary>Converts a string to a <see cref="ListDrivesSortBy"/>.</summary>

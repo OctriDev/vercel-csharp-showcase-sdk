@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseExpirationWithLockedAt</c> object.</summary>
 public sealed record CreateProjectResponseExpirationWithLockedAt : SdkModel, ICreateProjectResponseExpiration
 {
     /// <summary>Unix ms timestamp when the project was locked.</summary>

@@ -6,19 +6,14 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.GetConditionalBypassAsync"/>.</summary>
 public sealed record GetConditionalBypassRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     public string? Slug { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     public string? Domain { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public double? Limit { get; init; }
 
-    /// <summary>The <c>offset</c> field.</summary>
     public string? Offset { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

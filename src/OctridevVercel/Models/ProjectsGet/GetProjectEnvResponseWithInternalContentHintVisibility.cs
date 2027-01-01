@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectEnvResponseWithInternalContentHintVisibilityJsonConverter))]
 public readonly record struct GetProjectEnvResponseWithInternalContentHintVisibility(string Value)
 {
-    /// <summary>The value <c>config</c>.</summary>
     public static GetProjectEnvResponseWithInternalContentHintVisibility Config { get; } = new("config");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static GetProjectEnvResponseWithInternalContentHintVisibility Secret { get; } = new("secret");
 
     /// <summary>Converts a string to a <see cref="GetProjectEnvResponseWithInternalContentHintVisibility"/>.</summary>

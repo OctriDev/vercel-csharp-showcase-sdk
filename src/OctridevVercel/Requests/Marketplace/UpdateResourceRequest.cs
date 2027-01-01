@@ -6,35 +6,27 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="MarketplaceClient.UpdateResourceAsync"/>.</summary>
 public sealed record UpdateResourceRequest
 {
-    /// <summary>The <c>ownership</c> field.</summary>
     [JsonPropertyName("ownership")]
     public UpdateResourceOwnership? Ownership { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public UpdateResourceStatus? Status { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     [JsonPropertyName("metadata")]
     public IReadOnlyDictionary<string, JsonNode?>? Metadata { get; init; }
 
-    /// <summary>The <c>billingPlan</c> field.</summary>
     [JsonPropertyName("billingPlan")]
     public UpdateResourceBillingPlan? BillingPlan { get; init; }
 
-    /// <summary>The <c>notification</c> field.</summary>
     [JsonPropertyName("notification")]
     public UpdateResourceRequestNotification? Notification { get; init; }
 
-    /// <summary>The <c>extras</c> field.</summary>
     [JsonPropertyName("extras")]
     public IReadOnlyDictionary<string, JsonNode?>? Extras { get; init; }
 
-    /// <summary>The <c>secrets</c> field.</summary>
     [JsonPropertyName("secrets")]
     public UpdateResourceSecrets? Secrets { get; init; }
 

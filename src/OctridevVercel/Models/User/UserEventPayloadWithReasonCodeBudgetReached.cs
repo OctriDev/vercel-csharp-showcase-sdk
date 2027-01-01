@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithReasonCodeBudgetReached : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
@@ -14,7 +13,6 @@ public sealed record UserEventPayloadWithReasonCodeBudgetReached : SdkModel
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>reasonCode</c> field.</summary>
     [JsonPropertyName("reasonCode")]
     public UserEventPayloadWithReasonCodeBudgetReachedReasonCode? ReasonCode { get; init; }
 }

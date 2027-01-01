@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationTreeResponseInvocationJobDefinitionsCreated</c> object.</summary>
 public sealed record GetVercelCiInvocationTreeResponseInvocationJobDefinitionsCreated : SdkModel
 {
-    /// <summary>The <c>names</c> field.</summary>
     [JsonPropertyName("names")]
     public required IReadOnlyList<string> Names { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public string? Source { get; init; }
 
-    /// <summary>The <c>scheduledAt</c> field.</summary>
     [JsonPropertyName("scheduledAt")]
     public double? ScheduledAt { get; init; }
 }

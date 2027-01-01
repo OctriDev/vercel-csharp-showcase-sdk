@@ -10,27 +10,21 @@ public sealed record UserEventPayloadWithActorTokenIdAndDeletedCount : SdkModel
     [JsonPropertyName("actorTokenId")]
     public required string ActorTokenId { get; init; }
 
-    /// <summary>The <c>deletedCount</c> field.</summary>
     [JsonPropertyName("deletedCount")]
     public required double DeletedCount { get; init; }
 
-    /// <summary>The <c>geolocation</c> field.</summary>
     [JsonPropertyName("geolocation")]
     public UserEventPayloadWithActorTokenIdAndDeletedCountGeolocation? Geolocation { get; init; }
 
-    /// <summary>The <c>ip</c> field.</summary>
     [JsonPropertyName("ip")]
     public string? Ip { get; init; }
 
-    /// <summary>The <c>reqId</c> field.</summary>
     [JsonPropertyName("reqId")]
     public string? ReqId { get; init; }
 
-    /// <summary>The <c>reqUrl</c> field.</summary>
     [JsonPropertyName("reqUrl")]
     public string? ReqUrl { get; init; }
 
-    /// <summary>The <c>userAgent</c> field.</summary>
     [JsonPropertyName("userAgent")]
     public string? UserAgent { get; init; }
 }

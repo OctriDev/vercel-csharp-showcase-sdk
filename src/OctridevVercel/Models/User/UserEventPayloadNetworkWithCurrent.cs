@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadNetworkWithCurrent : SdkModel
 {
-    /// <summary>The <c>current</c> field.</summary>
     [JsonPropertyName("current")]
     public required UserEventPayloadNetworkWithCurrentCurrent Current { get; init; }
 
-    /// <summary>The <c>networkName</c> field.</summary>
     [JsonPropertyName("networkName")]
     public string? NetworkName { get; init; }
 
-    /// <summary>The <c>prev</c> field.</summary>
     [JsonPropertyName("prev")]
     public required UserEventPayloadNetworkWithCurrentPrev Prev { get; init; }
 

@@ -3,38 +3,28 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace</c> object.
-/// </summary>
 public sealed record GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace
     : SdkModel,
         IGetConfigurationResponseWithNotificationTransferRequest
 {
-    /// <summary>The <c>approvedAt</c> field.</summary>
     [JsonPropertyName("approvedAt")]
     public double? ApprovedAt { get; init; }
 
-    /// <summary>The <c>approvedBy</c> field.</summary>
     [JsonPropertyName("approvedBy")]
     public string? ApprovedBy { get; init; }
 
-    /// <summary>The <c>authorizationId</c> field.</summary>
     [JsonPropertyName("authorizationId")]
     public string? AuthorizationId { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>discardedAt</c> field.</summary>
     [JsonPropertyName("discardedAt")]
     public double? DiscardedAt { get; init; }
 
-    /// <summary>The <c>discardedBy</c> field.</summary>
     [JsonPropertyName("discardedBy")]
     public string? DiscardedBy { get; init; }
 
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required double ExpiresAt { get; init; }
 
@@ -43,15 +33,12 @@ public sealed record GetConfigurationResponseWithNotificationTransferRequestTran
     [JsonRequired]
     public string Kind { get; init; } = "transfer-from-marketplace";
 
-    /// <summary>The <c>requester</c> field.</summary>
     [JsonPropertyName("requester")]
     public required GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester Requester { get; init; }
 
-    /// <summary>The <c>requestId</c> field.</summary>
     [JsonPropertyName("requestId")]
     public required string RequestId { get; init; }
 
-    /// <summary>The <c>transferId</c> field.</summary>
     [JsonPropertyName("transferId")]
     public required string TransferId { get; init; }
 }

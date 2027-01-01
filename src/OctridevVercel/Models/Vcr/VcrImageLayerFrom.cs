@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>VcrImageLayerFrom</c> object.</summary>
 public sealed record VcrImageLayerFrom : SdkModel, IVcrImageLayer
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -22,12 +21,10 @@ public sealed record VcrImageLayerFrom : SdkModel, IVcrImageLayer
         CollapsedDigests = null!;
     }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? CreatedBy { get; init; }
 
-    /// <summary>The <c>digest</c> field.</summary>
     [JsonPropertyName("digest")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Digest { get; init; }
@@ -37,22 +34,18 @@ public sealed record VcrImageLayerFrom : SdkModel, IVcrImageLayer
     [JsonRequired]
     public required VcrImageLayerFromOperation Operation { get; init; }
 
-    /// <summary>The <c>sizeBytes</c> field.</summary>
     [JsonPropertyName("sizeBytes")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? SizeBytes { get; init; }
 
-    /// <summary>The <c>baseImage</c> field.</summary>
     [JsonPropertyName("baseImage")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? BaseImage { get; init; }
 
-    /// <summary>The <c>collapsedDigests</c> field.</summary>
     [JsonPropertyName("collapsedDigests")]
     [JsonRequired]
     public required IReadOnlyList<string> CollapsedDigests { get; init; }
 
-    /// <summary>The <c>collapsedLayerCount</c> field.</summary>
     [JsonPropertyName("collapsedLayerCount")]
     [JsonRequired]
     public required double CollapsedLayerCount { get; init; }

@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAutoExposeSystemEnvs : SdkModel
 {
-    /// <summary>The <c>autoExposeSystemEnvs</c> field.</summary>
     [JsonPropertyName("autoExposeSystemEnvs")]
     public required bool AutoExposeSystemEnvs { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

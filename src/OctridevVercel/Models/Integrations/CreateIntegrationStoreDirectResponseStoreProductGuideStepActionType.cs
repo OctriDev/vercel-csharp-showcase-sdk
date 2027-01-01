@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreProductGuideStepActionTypeJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreProductGuideStepActionType(string Value)
 {
-    /// <summary>The value <c>add_drain</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductGuideStepActionType AddDrain { get; } = new("add_drain");
 
-    /// <summary>The value <c>configure_project_connections</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductGuideStepActionType ConfigureProjectConnections { get; } = new("configure_project_connections");
 
-    /// <summary>The value <c>connect_to_project</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductGuideStepActionType ConnectToProject { get; } = new("connect_to_project");
 
     /// <summary>

@@ -29,11 +29,9 @@ public sealed record UserEvent : SdkModel
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>payload</c> field.</summary>
     [JsonPropertyName("payload")]
     public UserEventPayload? Payload { get; init; }
 
-    /// <summary>The <c>principal</c> field.</summary>
     [JsonPropertyName("principal")]
     public IUserEventPrincipal? Principal { get; init; }
 
@@ -45,7 +43,6 @@ public sealed record UserEvent : SdkModel
     [JsonPropertyName("principalId")]
     public required string PrincipalId { get; init; }
 
-    /// <summary>The <c>requestId</c> field.</summary>
     [JsonPropertyName("requestId")]
     public string? RequestId { get; init; }
 

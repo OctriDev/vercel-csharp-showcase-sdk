@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectCheckRequestSourceWithIntegrationId</c> object.</summary>
 public sealed record CreateProjectCheckRequestSourceWithIntegrationId : SdkModel, ICreateProjectCheckRequestSource
 {
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public string? Kind { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public string? IntegrationId { get; init; }
 
-    /// <summary>The <c>integrationConfigurationId</c> field.</summary>
     [JsonPropertyName("integrationConfigurationId")]
     public string? IntegrationConfigurationId { get; init; }
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     public string? ResourceId { get; init; }
 
-    /// <summary>The <c>externalResourceId</c> field.</summary>
     [JsonPropertyName("externalResourceId")]
     public string? ExternalResourceId { get; init; }
 }

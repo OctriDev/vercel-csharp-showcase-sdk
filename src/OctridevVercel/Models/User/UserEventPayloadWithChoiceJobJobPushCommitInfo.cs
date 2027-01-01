@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobPushCommitInfo</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobPushCommitInfo : SdkModel
 {
-    /// <summary>The <c>earliestSha</c> field.</summary>
     [JsonPropertyName("earliestSha")]
     public string? EarliestSha { get; init; }
 
-    /// <summary>The <c>total</c> field.</summary>
     [JsonPropertyName("total")]
     public required double Total { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetAliasResponseMicrofrontendsDefaultApp</c> object.</summary>
 public sealed record GetAliasResponseMicrofrontendsDefaultApp : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 }

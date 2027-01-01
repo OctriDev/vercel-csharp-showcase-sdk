@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(RevokeKmsSigningKeyResponseOriginJsonConverter))]
 public readonly record struct RevokeKmsSigningKeyResponseOrigin(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static RevokeKmsSigningKeyResponseOrigin External { get; } = new("external");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static RevokeKmsSigningKeyResponseOrigin Vercel { get; } = new("vercel");
 
     /// <summary>Converts a string to a <see cref="RevokeKmsSigningKeyResponseOrigin"/>.</summary>

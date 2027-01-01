@@ -15,7 +15,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteDestinationServiceTypeJsonConverter))]
 public readonly record struct GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteDestinationServiceType(string Value)
 {
-    /// <summary>The value <c>service</c>.</summary>
     public static GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteDestinationServiceType Service { get; } = new("service");
 
     /// <summary>

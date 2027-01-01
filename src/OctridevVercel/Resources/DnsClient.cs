@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>dns</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class DnsClient
 {
@@ -28,7 +27,6 @@ public class DnsClient
     /// Retrieves a list of DNS records created for a domain name. By default it returns 20 records if no limit is
     /// provided. The rest can be retrieved using the pagination options.
     /// </remarks>
-    /// <param name="domain">The <c>domain</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -129,8 +127,6 @@ public class DnsClient
     /// remove. The response confirms removal of the specified record.
     /// </summary>
     /// <remarks>Removes an existing DNS record from a domain name.</remarks>
-    /// <param name="domain">The <c>domain</c> in the path.</param>
-    /// <param name="recordId">The <c>recordId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

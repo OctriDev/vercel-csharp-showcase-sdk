@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record SubmitBillingDataPeriod : SdkModel
 {
-    /// <summary>The <c>start</c> field.</summary>
     [JsonPropertyName("start")]
     public required DateTimeOffset Start { get; init; }
 
-    /// <summary>The <c>end</c> field.</summary>
     [JsonPropertyName("end")]
     public required DateTimeOffset End { get; init; }
 }

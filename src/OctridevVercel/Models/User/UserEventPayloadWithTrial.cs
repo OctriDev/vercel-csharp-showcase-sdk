@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithTrial : SdkModel
 {
-    /// <summary>The <c>plan</c> field.</summary>
     [JsonPropertyName("plan")]
     public required UserEventPayloadWithTrialPlan Plan { get; init; }
 
-    /// <summary>The <c>trial</c> field.</summary>
     [JsonPropertyName("trial")]
     public UserEventPayloadWithTrialTrial? Trial { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="WebhooksClient.GetAsync"/>.</summary>
 public sealed record GetWebhooksRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public string? ProjectId { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

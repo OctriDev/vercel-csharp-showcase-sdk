@@ -12,55 +12,38 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorTypeJsonConverter))]
 public readonly record struct ConnectConnectorType(string Value)
 {
-    /// <summary>The value <c>api-key</c>.</summary>
     public static ConnectConnectorType ApiKey { get; } = new("api-key");
 
-    /// <summary>The value <c>aws-alpha</c>.</summary>
     public static ConnectConnectorType AwsAlpha { get; } = new("aws-alpha");
 
-    /// <summary>The value <c>custom</c>.</summary>
     public static ConnectConnectorType Custom { get; } = new("custom");
 
-    /// <summary>The value <c>discord</c>.</summary>
     public static ConnectConnectorType Discord { get; } = new("discord");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static ConnectConnectorType Github { get; } = new("github");
 
-    /// <summary>The value <c>linear</c>.</summary>
     public static ConnectConnectorType Linear { get; } = new("linear");
 
-    /// <summary>The value <c>linq</c>.</summary>
     public static ConnectConnectorType Linq { get; } = new("linq");
 
-    /// <summary>The value <c>microsoft-entra</c>.</summary>
     public static ConnectConnectorType MicrosoftEntra { get; } = new("microsoft-entra");
 
-    /// <summary>The value <c>microsoft-teams</c>.</summary>
     public static ConnectConnectorType MicrosoftTeams { get; } = new("microsoft-teams");
 
-    /// <summary>The value <c>oauth</c>.</summary>
     public static ConnectConnectorType Oauth { get; } = new("oauth");
 
-    /// <summary>The value <c>photon</c>.</summary>
     public static ConnectConnectorType Photon { get; } = new("photon");
 
-    /// <summary>The value <c>salesforce</c>.</summary>
     public static ConnectConnectorType Salesforce { get; } = new("salesforce");
 
-    /// <summary>The value <c>sendblue</c>.</summary>
     public static ConnectConnectorType Sendblue { get; } = new("sendblue");
 
-    /// <summary>The value <c>slack</c>.</summary>
     public static ConnectConnectorType Slack { get; } = new("slack");
 
-    /// <summary>The value <c>snowflake</c>.</summary>
     public static ConnectConnectorType Snowflake { get; } = new("snowflake");
 
-    /// <summary>The value <c>snowflake-wif</c>.</summary>
     public static ConnectConnectorType SnowflakeWif { get; } = new("snowflake-wif");
 
-    /// <summary>The value <c>stripe-api-key</c>.</summary>
     public static ConnectConnectorType StripeApiKey { get; } = new("stripe-api-key");
 
     /// <summary>Converts a string to a <see cref="ConnectConnectorType"/>.</summary>

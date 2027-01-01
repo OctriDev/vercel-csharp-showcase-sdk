@@ -14,7 +14,6 @@ public sealed record UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl : SdkM
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 }

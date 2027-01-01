@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayRouterList</c> object.</summary>
 public sealed record AiGatewayRouterList : SdkModel
 {
     /// <summary>Active and archived router configurations owned by the authenticated team.</summary>

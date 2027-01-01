@@ -3,42 +3,32 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagVersionsResponseVersion</c> object.</summary>
 public sealed record ListFlagVersionsResponseVersion : SdkModel
 {
-    /// <summary>The <c>changedEnvironments</c> field.</summary>
     [JsonPropertyName("changedEnvironments")]
     public required IReadOnlyList<string> ChangedEnvironments { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public string? CreatedBy { get; init; }
 
-    /// <summary>The <c>flagId</c> field.</summary>
     [JsonPropertyName("flagId")]
     public required string FlagId { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; init; }
 
-    /// <summary>The <c>revision</c> field.</summary>
     [JsonPropertyName("revision")]
     public required double Revision { get; init; }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required ListFlagVersionsResponseVersionData Data { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     [JsonPropertyName("metadata")]
     public ListFlagVersionsResponseVersionMetadata? Metadata { get; init; }
 }

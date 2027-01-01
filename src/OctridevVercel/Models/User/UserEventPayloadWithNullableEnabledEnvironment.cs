@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNullableEnabledEnvironmentJsonConverter))]
 public readonly record struct UserEventPayloadWithNullableEnabledEnvironment(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithNullableEnabledEnvironment Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UserEventPayloadWithNullableEnabledEnvironment Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNullableEnabledEnvironment"/>.</summary>

@@ -15,65 +15,46 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel(string Value)
 {
-    /// <summary>The value <c>#VERCEL_BUILD_MACHINE=TURBO</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildMachineTurbo { get; } = new("#VERCEL_BUILD_MACHINE=TURBO");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_1</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio1 { get; } = new("#VERCEL_BUILD_PRIO_1");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_10</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio10 { get; } = new("#VERCEL_BUILD_PRIO_10");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_2</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio2 { get; } = new("#VERCEL_BUILD_PRIO_2");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_3</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio3 { get; } = new("#VERCEL_BUILD_PRIO_3");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_4</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio4 { get; } = new("#VERCEL_BUILD_PRIO_4");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_5</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio5 { get; } = new("#VERCEL_BUILD_PRIO_5");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_6</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio6 { get; } = new("#VERCEL_BUILD_PRIO_6");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_7</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio7 { get; } = new("#VERCEL_BUILD_PRIO_7");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_8</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio8 { get; } = new("#VERCEL_BUILD_PRIO_8");
 
-    /// <summary>The value <c>#VERCEL_BUILD_PRIO_9</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelBuildPrio9 { get; } = new("#VERCEL_BUILD_PRIO_9");
 
-    /// <summary>The value <c>#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_CANCEL</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelSddjAfterGetRepoForceCancel { get; } = new(
         "#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_CANCEL");
 
-    /// <summary>The value <c>#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_ERROR</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelSddjAfterGetRepoForceError { get; } = new(
         "#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_ERROR");
 
-    /// <summary>The value <c>#VERCEL_SDDJ_AFTER_VERIFY_FORCE_CANCEL</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelSddjAfterVerifyForceCancel { get; } = new(
         "#VERCEL_SDDJ_AFTER_VERIFY_FORCE_CANCEL");
 
-    /// <summary>The value <c>#VERCEL_SDDJ_AFTER_VERIFY_FORCE_ERROR</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelSddjAfterVerifyForceError { get; } = new("#VERCEL_SDDJ_AFTER_VERIFY_FORCE_ERROR");
 
-    /// <summary>The value <c>#VERCEL_SDDJ_BEFORE_BUILD_JOB_QUEUED_ERROR</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelSddjBeforeBuildJobQueuedError { get; } = new(
         "#VERCEL_SDDJ_BEFORE_BUILD_JOB_QUEUED_ERROR");
 
-    /// <summary>The value <c>#VERCEL_SDDJ_FORCE_GIT_FORK_ERROR</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelSddjForceGitForkError { get; } = new("#VERCEL_SDDJ_FORCE_GIT_FORK_ERROR");
 
-    /// <summary>The value <c>#VERCEL_SKIP</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelSkip { get; } = new("#VERCEL_SKIP");
 
-    /// <summary>The value <c>#VERCEL_V0_MESSAGE</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercel VercelV0Message { get; } = new("#VERCEL_V0_MESSAGE");
 
     /// <summary>

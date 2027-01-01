@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationsResponseInvocationSkipped</c> object.</summary>
 public sealed record ListVercelCiInvocationsResponseInvocationSkipped : SdkModel
 {
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public required string Reason { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RunSessionCommandResponseModel</c> object.</summary>
 public sealed record RunSessionCommandResponseModel : SdkModel
 {
     /// <summary>This object represents a command run in a Vercel Sandbox session (v2 API).</summary>

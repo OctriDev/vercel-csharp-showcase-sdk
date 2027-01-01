@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseTargetsValueBranchMatcherTypeJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseTargetsValueBranchMatcherType(string Value)
 {
-    /// <summary>The value <c>endsWith</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueBranchMatcherType EndsWith { get; } = new("endsWith");
 
-    /// <summary>The value <c>equals</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueBranchMatcherType EqualsOption { get; } = new("equals");
 
-    /// <summary>The value <c>startsWith</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueBranchMatcherType StartsWith { get; } = new("startsWith");
 
     /// <summary>

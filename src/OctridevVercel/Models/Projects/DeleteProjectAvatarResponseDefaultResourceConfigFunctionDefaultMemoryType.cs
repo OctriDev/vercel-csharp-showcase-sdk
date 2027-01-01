@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryTypeJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType(string Value)
 {
-    /// <summary>The value <c>performance</c>.</summary>
     public static DeleteProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType Performance { get; } = new("performance");
 
-    /// <summary>The value <c>performance_xl</c>.</summary>
     public static DeleteProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType PerformanceXl { get; } = new("performance_xl");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static DeleteProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>standard_legacy</c>.</summary>
     public static DeleteProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType StandardLegacy { get; } = new("standard_legacy");
 
     /// <summary>

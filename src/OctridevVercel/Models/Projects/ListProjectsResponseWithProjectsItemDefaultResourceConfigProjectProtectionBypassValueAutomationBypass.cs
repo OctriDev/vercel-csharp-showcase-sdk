@@ -3,20 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectProtectionBypassValueAutomationBypass</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectProtectionBypassValueAutomationBypass
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectProtectionBypassValue
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public required string CreatedBy { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentDataRulesItemOutcomeAll</c> object.</summary>
 public sealed record SegmentDataRulesItemOutcomeAll : SdkModel, ISegmentDataRulesItemOutcome
 {
     /// <summary>Always <c>all</c>.</summary>

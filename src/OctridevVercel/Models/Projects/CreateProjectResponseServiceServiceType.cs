@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseServiceServiceTypeJsonConverter))]
 public readonly record struct CreateProjectResponseServiceServiceType(string Value)
 {
-    /// <summary>The value <c>cron</c>.</summary>
     public static CreateProjectResponseServiceServiceType Cron { get; } = new("cron");
 
-    /// <summary>The value <c>job</c>.</summary>
     public static CreateProjectResponseServiceServiceType Job { get; } = new("job");
 
-    /// <summary>The value <c>web</c>.</summary>
     public static CreateProjectResponseServiceServiceType Web { get; } = new("web");
 
-    /// <summary>The value <c>worker</c>.</summary>
     public static CreateProjectResponseServiceServiceType Worker { get; } = new("worker");
 
     /// <summary>Converts a string to a <see cref="CreateProjectResponseServiceServiceType"/>.</summary>

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProductMetadataSchema</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataSchema : SdkModel
 {
-    /// <summary>The <c>properties</c> field.</summary>
     [JsonPropertyName("properties")]
     public required IReadOnlyDictionary<string, ICreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue> Properties { get; init; }
 
-    /// <summary>The <c>required</c> field.</summary>
     [JsonPropertyName("required")]
     public IReadOnlyList<string>? Required { get; init; }
 
@@ -19,7 +16,6 @@ public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataSch
     [JsonRequired]
     public string Type { get; init; } = "object";
 
-    /// <summary>The <c>ui:order</c> field.</summary>
     [JsonPropertyName("ui:order")]
     public IReadOnlyList<string>? UiOrder { get; init; }
 }

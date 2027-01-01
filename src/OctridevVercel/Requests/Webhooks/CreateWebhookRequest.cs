@@ -14,15 +14,12 @@ public sealed record CreateWebhookRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 
-    /// <summary>The <c>events</c> field.</summary>
     [JsonPropertyName("events")]
     public required IReadOnlyList<CreateWebhookEvent> Events { get; init; }
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public IReadOnlyList<string>? ProjectIds { get; init; }
 

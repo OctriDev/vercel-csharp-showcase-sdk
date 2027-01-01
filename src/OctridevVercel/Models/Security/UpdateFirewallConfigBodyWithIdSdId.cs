@@ -12,37 +12,26 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFirewallConfigBodyWithIdSdIdJsonConverter))]
 public readonly record struct UpdateFirewallConfigBodyWithIdSdId(string Value)
 {
-    /// <summary>The value <c>sd</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Sd { get; } = new("sd");
 
-    /// <summary>The value <c>ma</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Ma { get; } = new("ma");
 
-    /// <summary>The value <c>lfi</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Lfi { get; } = new("lfi");
 
-    /// <summary>The value <c>rfi</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Rfi { get; } = new("rfi");
 
-    /// <summary>The value <c>rce</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Rce { get; } = new("rce");
 
-    /// <summary>The value <c>php</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Php { get; } = new("php");
 
-    /// <summary>The value <c>gen</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Gen { get; } = new("gen");
 
-    /// <summary>The value <c>xss</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Xss { get; } = new("xss");
 
-    /// <summary>The value <c>sqli</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Sqli { get; } = new("sqli");
 
-    /// <summary>The value <c>sf</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Sf { get; } = new("sf");
 
-    /// <summary>The value <c>java</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdId Java { get; } = new("java");
 
     /// <summary>Converts a string to a <see cref="UpdateFirewallConfigBodyWithIdSdId"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAt</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAt
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectsItemExpiration

@@ -12,226 +12,152 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseServiceFrameworkJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseServiceFramework(string Value)
 {
-    /// <summary>The value <c>actix-web</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework ActixWeb { get; } = new("actix-web");
 
-    /// <summary>The value <c>angular</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Angular { get; } = new("angular");
 
-    /// <summary>The value <c>ash</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Ash { get; } = new("ash");
 
-    /// <summary>The value <c>astro</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Astro { get; } = new("astro");
 
-    /// <summary>The value <c>axum</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Axum { get; } = new("axum");
 
-    /// <summary>The value <c>blitzjs</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Blitzjs { get; } = new("blitzjs");
 
-    /// <summary>The value <c>brunch</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Brunch { get; } = new("brunch");
 
-    /// <summary>The value <c>bun</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Bun { get; } = new("bun");
 
-    /// <summary>The value <c>container</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Container { get; } = new("container");
 
-    /// <summary>The value <c>create-react-app</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework CreateReactApp { get; } = new("create-react-app");
 
-    /// <summary>The value <c>django</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Django { get; } = new("django");
 
-    /// <summary>The value <c>docusaurus</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Docusaurus { get; } = new("docusaurus");
 
-    /// <summary>The value <c>docusaurus-2</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Docusaurus2 { get; } = new("docusaurus-2");
 
-    /// <summary>The value <c>dojo</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Dojo { get; } = new("dojo");
 
-    /// <summary>The value <c>eleventy</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Eleventy { get; } = new("eleventy");
 
-    /// <summary>The value <c>elysia</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Elysia { get; } = new("elysia");
 
-    /// <summary>The value <c>ember</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Ember { get; } = new("ember");
 
-    /// <summary>The value <c>eve</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Eve { get; } = new("eve");
 
-    /// <summary>The value <c>express</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Express { get; } = new("express");
 
-    /// <summary>The value <c>factory-eve</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework FactoryEve { get; } = new("factory-eve");
 
-    /// <summary>The value <c>fastapi</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Fastapi { get; } = new("fastapi");
 
-    /// <summary>The value <c>fasthtml</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Fasthtml { get; } = new("fasthtml");
 
-    /// <summary>The value <c>fastify</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Fastify { get; } = new("fastify");
 
-    /// <summary>The value <c>flask</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Flask { get; } = new("flask");
 
-    /// <summary>The value <c>gatsby</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Gatsby { get; } = new("gatsby");
 
-    /// <summary>The value <c>go</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Go { get; } = new("go");
 
-    /// <summary>The value <c>gridsome</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Gridsome { get; } = new("gridsome");
 
-    /// <summary>The value <c>h3</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework H3 { get; } = new("h3");
 
-    /// <summary>The value <c>hexo</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Hexo { get; } = new("hexo");
 
-    /// <summary>The value <c>hono</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Hono { get; } = new("hono");
 
-    /// <summary>The value <c>hugo</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Hugo { get; } = new("hugo");
 
-    /// <summary>The value <c>hydrogen</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Hydrogen { get; } = new("hydrogen");
 
-    /// <summary>The value <c>ionic-angular</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework IonicAngular { get; } = new("ionic-angular");
 
-    /// <summary>The value <c>ionic-react</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework IonicReact { get; } = new("ionic-react");
 
-    /// <summary>The value <c>jekyll</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Jekyll { get; } = new("jekyll");
 
-    /// <summary>The value <c>koa</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Koa { get; } = new("koa");
 
-    /// <summary>The value <c>mastra</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Mastra { get; } = new("mastra");
 
-    /// <summary>The value <c>middleman</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Middleman { get; } = new("middleman");
 
-    /// <summary>The value <c>nestjs</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Nestjs { get; } = new("nestjs");
 
-    /// <summary>The value <c>nextjs</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Nextjs { get; } = new("nextjs");
 
-    /// <summary>The value <c>nitro</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Nitro { get; } = new("nitro");
 
-    /// <summary>The value <c>node</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Node { get; } = new("node");
 
-    /// <summary>The value <c>nuxtjs</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Nuxtjs { get; } = new("nuxtjs");
 
-    /// <summary>The value <c>parcel</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Parcel { get; } = new("parcel");
 
-    /// <summary>The value <c>polymer</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Polymer { get; } = new("polymer");
 
-    /// <summary>The value <c>preact</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Preact { get; } = new("preact");
 
-    /// <summary>The value <c>python</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Python { get; } = new("python");
 
-    /// <summary>The value <c>react-router</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework ReactRouter { get; } = new("react-router");
 
-    /// <summary>The value <c>redwoodjs</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Redwoodjs { get; } = new("redwoodjs");
 
-    /// <summary>The value <c>remix</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Remix { get; } = new("remix");
 
-    /// <summary>The value <c>ruby</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Ruby { get; } = new("ruby");
 
-    /// <summary>The value <c>rust</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Rust { get; } = new("rust");
 
-    /// <summary>The value <c>saber</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Saber { get; } = new("saber");
 
-    /// <summary>The value <c>sanity</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Sanity { get; } = new("sanity");
 
-    /// <summary>The value <c>sanity-v2</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework SanityV2 { get; } = new("sanity-v2");
 
-    /// <summary>The value <c>sapper</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Sapper { get; } = new("sapper");
 
-    /// <summary>The value <c>scully</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Scully { get; } = new("scully");
 
-    /// <summary>The value <c>services</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Services { get; } = new("services");
 
-    /// <summary>The value <c>solidstart</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Solidstart { get; } = new("solidstart");
 
-    /// <summary>The value <c>solidstart-1</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Solidstart1 { get; } = new("solidstart-1");
 
-    /// <summary>The value <c>stencil</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Stencil { get; } = new("stencil");
 
-    /// <summary>The value <c>storybook</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Storybook { get; } = new("storybook");
 
-    /// <summary>The value <c>svelte</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Svelte { get; } = new("svelte");
 
-    /// <summary>The value <c>sveltekit</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Sveltekit { get; } = new("sveltekit");
 
-    /// <summary>The value <c>sveltekit-1</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Sveltekit1 { get; } = new("sveltekit-1");
 
-    /// <summary>The value <c>tanstack-start</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework TanstackStart { get; } = new("tanstack-start");
 
-    /// <summary>The value <c>tanstack-start-lovable</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework TanstackStartLovable { get; } = new("tanstack-start-lovable");
 
-    /// <summary>The value <c>umijs</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Umijs { get; } = new("umijs");
 
-    /// <summary>The value <c>vite</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Vite { get; } = new("vite");
 
-    /// <summary>The value <c>vitepress</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Vitepress { get; } = new("vitepress");
 
-    /// <summary>The value <c>vue</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Vue { get; } = new("vue");
 
-    /// <summary>The value <c>vuepress</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Vuepress { get; } = new("vuepress");
 
-    /// <summary>The value <c>xmcp</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Xmcp { get; } = new("xmcp");
 
-    /// <summary>The value <c>zola</c>.</summary>
     public static UpdateMicrofrontendsResponseServiceFramework Zola { get; } = new("zola");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponseServiceFramework"/>.</summary>

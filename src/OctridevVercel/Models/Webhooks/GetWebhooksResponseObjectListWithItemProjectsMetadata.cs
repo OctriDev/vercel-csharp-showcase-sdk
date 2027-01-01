@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetWebhooksResponseObjectListWithItemProjectsMetadata</c> object.</summary>
 public sealed record GetWebhooksResponseObjectListWithItemProjectsMetadata : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -23,7 +22,6 @@ public sealed record GetWebhooksResponseObjectListWithItemProjectsMetadata : Sdk
         Url = null!;
     }
 
-    /// <summary>The <c>alertRuleIds</c> field.</summary>
     [JsonPropertyName("alertRuleIds")]
     public IReadOnlyList<string>? AlertRuleIds { get; init; }
 
@@ -51,7 +49,6 @@ public sealed record GetWebhooksResponseObjectListWithItemProjectsMetadata : Sdk
     [JsonPropertyName("projectIds")]
     public IReadOnlyList<string>? ProjectIds { get; init; }
 
-    /// <summary>The <c>projectsMetadata</c> field.</summary>
     [JsonPropertyName("projectsMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<GetWebhooksResponseObjectListWithItemProjectsMetadataProjectsMetadata>? ProjectsMetadata { get; init; }

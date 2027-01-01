@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasHeaderValue</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasHeaderValue : SdkModel
 {
-    /// <summary>The <c>eq</c> field.</summary>
     [JsonPropertyName("eq")]
     public required string Eq { get; init; }
 }

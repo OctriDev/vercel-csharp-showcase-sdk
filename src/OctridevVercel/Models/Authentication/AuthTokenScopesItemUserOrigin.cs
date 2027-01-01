@@ -12,55 +12,38 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthTokenScopesItemUserOriginJsonConverter))]
 public readonly record struct AuthTokenScopesItemUserOrigin(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static AuthTokenScopesItemUserOrigin App { get; } = new("app");
 
-    /// <summary>The value <c>apple</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Apple { get; } = new("apple");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Email { get; } = new("email");
 
-    /// <summary>The value <c>emu</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Emu { get; } = new("emu");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Github { get; } = new("github");
 
-    /// <summary>The value <c>github-webhook</c>.</summary>
     public static AuthTokenScopesItemUserOrigin GithubWebhook { get; } = new("github-webhook");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>google</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Google { get; } = new("google");
 
-    /// <summary>The value <c>invite</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Invite { get; } = new("invite");
 
-    /// <summary>The value <c>manual</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Manual { get; } = new("manual");
 
-    /// <summary>The value <c>otp</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Otp { get; } = new("otp");
 
-    /// <summary>The value <c>passkey</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Passkey { get; } = new("passkey");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Saml { get; } = new("saml");
 
-    /// <summary>The value <c>sms</c>.</summary>
     public static AuthTokenScopesItemUserOrigin Sms { get; } = new("sms");
 
-    /// <summary>The value <c>token-exchange-oidc</c>.</summary>
     public static AuthTokenScopesItemUserOrigin TokenExchangeOidc { get; } = new("token-exchange-oidc");
 
     /// <summary>Converts a string to a <see cref="AuthTokenScopesItemUserOrigin"/>.</summary>

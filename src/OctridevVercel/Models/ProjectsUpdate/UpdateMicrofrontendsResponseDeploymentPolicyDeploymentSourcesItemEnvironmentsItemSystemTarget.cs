@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTargetJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget Production { get; } = new("production");
 
     /// <summary>

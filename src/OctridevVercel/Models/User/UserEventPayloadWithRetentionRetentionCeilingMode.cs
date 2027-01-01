@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithRetentionRetentionCeilingModeJsonConverter))]
 public readonly record struct UserEventPayloadWithRetentionRetentionCeilingMode(string Value)
 {
-    /// <summary>The value <c>days</c>.</summary>
     public static UserEventPayloadWithRetentionRetentionCeilingMode Days { get; } = new("days");
 
-    /// <summary>The value <c>until-requested</c>.</summary>
     public static UserEventPayloadWithRetentionRetentionCeilingMode UntilRequested { get; } = new("until-requested");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithRetentionRetentionCeilingMode"/>.</summary>

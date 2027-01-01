@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithDestinationAccountId : SdkModel
 {
-    /// <summary>The <c>destinationAccountId</c> field.</summary>
     [JsonPropertyName("destinationAccountId")]
     public required string DestinationAccountId { get; init; }
 
-    /// <summary>The <c>destinationAccountName</c> field.</summary>
     [JsonPropertyName("destinationAccountName")]
     public required string DestinationAccountName { get; init; }
 
-    /// <summary>The <c>originAccountName</c> field.</summary>
     [JsonPropertyName("originAccountName")]
     public required string OriginAccountName { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>transferId</c> field.</summary>
     [JsonPropertyName("transferId")]
     public string? TransferId { get; init; }
 }

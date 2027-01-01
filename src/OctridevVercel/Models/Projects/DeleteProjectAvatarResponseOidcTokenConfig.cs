@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseOidcTokenConfig</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseOidcTokenConfig : SdkModel
 {
     /// <summary>Whether or not to generate OpenID Connect JSON Web Tokens.</summary>

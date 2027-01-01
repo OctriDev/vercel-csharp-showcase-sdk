@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetFirewallConfigResponseRulesetsObjectListActionMitigateActionJsonConverter))]
 public readonly record struct GetFirewallConfigResponseRulesetsObjectListActionMitigateAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetFirewallConfigResponseRulesetsObjectListActionMitigateAction Redirect { get; } = new("redirect");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemRenewalErrorCannotTransferInUnti
     [JsonRequired]
     public string Code { get; init; } = "cannot-transfer-in-until";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilDetails Details { get; init; }
 }

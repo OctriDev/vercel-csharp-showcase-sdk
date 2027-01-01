@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityManagedRulesTrafficSourcesActionJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityManagedRulesTrafficSourcesAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityManagedRulesTrafficSourcesAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityManagedRulesTrafficSourcesAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityManagedRulesTrafficSourcesAction Log { get; } = new("log");
 
     /// <summary>

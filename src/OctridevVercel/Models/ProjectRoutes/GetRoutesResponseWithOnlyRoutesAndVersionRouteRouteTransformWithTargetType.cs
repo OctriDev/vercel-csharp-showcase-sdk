@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteTransformWithTargetTypeJsonConverter))]
 public readonly record struct GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteTransformWithTargetType(string Value)
 {
-    /// <summary>The value <c>request.headers</c>.</summary>
     public static GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteTransformWithTargetType RequestHeaders { get; } = new("request.headers");
 
-    /// <summary>The value <c>request.query</c>.</summary>
     public static GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteTransformWithTargetType RequestQuery { get; } = new("request.query");
 
-    /// <summary>The value <c>response.headers</c>.</summary>
     public static GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteTransformWithTargetType ResponseHeaders { get; } = new("response.headers");
 
     /// <summary>

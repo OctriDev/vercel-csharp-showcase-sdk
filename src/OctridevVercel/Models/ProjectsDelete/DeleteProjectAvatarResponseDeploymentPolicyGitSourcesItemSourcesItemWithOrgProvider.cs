@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProviderJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider Github { get; } = new("github");
 
     /// <summary>

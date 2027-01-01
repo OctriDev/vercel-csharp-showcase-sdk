@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectCreateConnectorRequestTriggerDestinationBranch</c> object.</summary>
 public sealed record ConnectCreateConnectorRequestTriggerDestinationBranch
     : SdkModel,
         IConnectCreateConnectorRequestTriggerDestination

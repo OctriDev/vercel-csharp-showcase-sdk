@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEnableAffectedProjectsDeployments : SdkModel
 {
-    /// <summary>The <c>enableAffectedProjectsDeployments</c> field.</summary>
     [JsonPropertyName("enableAffectedProjectsDeployments")]
     public required bool EnableAffectedProjectsDeployments { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

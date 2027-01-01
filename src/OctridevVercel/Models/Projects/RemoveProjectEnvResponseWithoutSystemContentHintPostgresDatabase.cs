@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RemoveProjectEnvResponseWithoutSystemContentHintPostgresDatabase</c> object.</summary>
 public sealed record RemoveProjectEnvResponseWithoutSystemContentHintPostgresDatabase
     : SdkModel,
         IRemoveProjectEnvResponseWithoutSystemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

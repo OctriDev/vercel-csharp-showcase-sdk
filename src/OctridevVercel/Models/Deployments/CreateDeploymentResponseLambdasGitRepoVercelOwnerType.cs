@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasGitRepoVercelOwnerTypeJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasGitRepoVercelOwnerType(string Value)
 {
-    /// <summary>The value <c>team</c>.</summary>
     public static CreateDeploymentResponseLambdasGitRepoVercelOwnerType Team { get; } = new("team");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static CreateDeploymentResponseLambdasGitRepoVercelOwnerType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasGitRepoVercelOwnerType"/>.</summary>

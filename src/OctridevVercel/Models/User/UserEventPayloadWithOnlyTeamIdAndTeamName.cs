@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyTeamIdAndTeamName : SdkModel
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>teamName</c> field.</summary>
     [JsonPropertyName("teamName")]
     public required string TeamName { get; init; }
 }

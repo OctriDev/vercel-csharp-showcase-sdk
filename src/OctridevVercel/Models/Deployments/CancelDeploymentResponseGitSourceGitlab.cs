@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseGitSourceGitlab</c> object.</summary>
 public sealed record CancelDeploymentResponseGitSourceGitlab : SdkModel, ICancelDeploymentResponseGitSource
 {
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public double? PrId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required CancelDeploymentResponseGitSourceGitlabProjectId ProjectId { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public string? Ref { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public string? Sha { get; init; }
 

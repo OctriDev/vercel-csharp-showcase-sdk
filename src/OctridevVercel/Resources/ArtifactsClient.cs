@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>artifacts</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class ArtifactsClient
 {

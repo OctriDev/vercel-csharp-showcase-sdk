@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseOptionsAllowlistPath</c> object.</summary>
 public sealed record CreateProjectResponseOptionsAllowlistPath : SdkModel
 {
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

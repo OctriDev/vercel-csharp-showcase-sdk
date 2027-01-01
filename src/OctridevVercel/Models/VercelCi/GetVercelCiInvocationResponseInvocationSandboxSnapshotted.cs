@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationResponseInvocationSandboxSnapshotted</c> object.</summary>
 public sealed record GetVercelCiInvocationResponseInvocationSandboxSnapshotted : SdkModel
 {
-    /// <summary>The <c>sandboxSnapshotId</c> field.</summary>
     [JsonPropertyName("sandboxSnapshotId")]
     public required string SandboxSnapshotId { get; init; }
 
-    /// <summary>The <c>workingDirectory</c> field.</summary>
     [JsonPropertyName("workingDirectory")]
     public required string WorkingDirectory { get; init; }
 
-    /// <summary>The <c>snapshottedAt</c> field.</summary>
     [JsonPropertyName("snapshottedAt")]
     public double? SnapshottedAt { get; init; }
 }

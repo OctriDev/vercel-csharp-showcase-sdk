@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorUpdateDataTypeSlackShortcutTypeJsonConverter))]
 public readonly record struct ConnectConnectorUpdateDataTypeSlackShortcutType(string Value)
 {
-    /// <summary>The value <c>global</c>.</summary>
     public static ConnectConnectorUpdateDataTypeSlackShortcutType Global { get; } = new("global");
 
-    /// <summary>The value <c>message</c>.</summary>
     public static ConnectConnectorUpdateDataTypeSlackShortcutType Message { get; } = new("message");
 
     /// <summary>Converts a string to a <see cref="ConnectConnectorUpdateDataTypeSlackShortcutType"/>.</summary>

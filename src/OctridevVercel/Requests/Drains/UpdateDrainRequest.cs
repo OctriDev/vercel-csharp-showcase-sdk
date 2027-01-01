@@ -14,43 +14,33 @@ public sealed record UpdateDrainRequest : IClearable
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public UpdateDrainProjects? Projects { get; init; }
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public IReadOnlyList<string>? ProjectIds { get; init; }
 
-    /// <summary>The <c>filter</c> field.</summary>
     [JsonPropertyName("filter")]
     public UpdateDrainRequestFilter? Filter { get; init; }
 
-    /// <summary>The <c>schemas</c> field.</summary>
     [JsonPropertyName("schemas")]
     public IReadOnlyDictionary<string, UpdateDrainSchemasValue>? Schemas { get; init; }
 
-    /// <summary>The <c>delivery</c> field.</summary>
     [JsonPropertyName("delivery")]
     public IUpdateDrainRequestDelivery? Delivery { get; init; }
 
-    /// <summary>The <c>sampling</c> field.</summary>
     [JsonPropertyName("sampling")]
     public IReadOnlyList<UpdateDrainSampling>? Sampling { get; init; }
 
-    /// <summary>The <c>transforms</c> field.</summary>
     [JsonPropertyName("transforms")]
     public IReadOnlyList<UpdateDrainTransform>? Transforms { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public UpdateDrainStatus? Status { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public IUpdateDrainRequestSource? Source { get; init; }
 

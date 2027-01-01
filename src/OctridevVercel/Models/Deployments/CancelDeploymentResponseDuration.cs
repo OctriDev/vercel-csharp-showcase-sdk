@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseDuration</c> object.</summary>
 public sealed record CancelDeploymentResponseDuration : SdkModel
 {
     /// <summary>Unix timestamp in milliseconds when the build container exited.</summary>

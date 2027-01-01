@@ -6,39 +6,30 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithConnectSrcCount : SdkModel
 {
-    /// <summary>The <c>connectSrcCount</c> field.</summary>
     [JsonPropertyName("connectSrcCount")]
     public required double ConnectSrcCount { get; init; }
 
-    /// <summary>The <c>connectSrcNormalizationRulesCleared</c> field.</summary>
     [JsonPropertyName("connectSrcNormalizationRulesCleared")]
     public bool? ConnectSrcNormalizationRulesCleared { get; init; }
 
-    /// <summary>The <c>connectSrcOriginCount</c> field.</summary>
     [JsonPropertyName("connectSrcOriginCount")]
     public required double ConnectSrcOriginCount { get; init; }
 
-    /// <summary>The <c>connectSrcUserNormalizationRuleCount</c> field.</summary>
     [JsonPropertyName("connectSrcUserNormalizationRuleCount")]
     public double? ConnectSrcUserNormalizationRuleCount { get; init; }
 
-    /// <summary>The <c>deletedCount</c> field.</summary>
     [JsonPropertyName("deletedCount")]
     public required double DeletedCount { get; init; }
 
-    /// <summary>The <c>headerCount</c> field.</summary>
     [JsonPropertyName("headerCount")]
     public required double HeaderCount { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>scriptCount</c> field.</summary>
     [JsonPropertyName("scriptCount")]
     public required double ScriptCount { get; init; }
 }

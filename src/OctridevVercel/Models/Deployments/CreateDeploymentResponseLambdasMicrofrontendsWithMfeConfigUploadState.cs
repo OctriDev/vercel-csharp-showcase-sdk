@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState
     : SdkModel,
         ICreateDeploymentResponseLambdasMicrofrontends

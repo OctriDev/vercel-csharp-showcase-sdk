@@ -6,6 +6,5 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.GetDomainTransferInAsync"/>.</summary>
 public sealed record GetDomainTransferInRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     public string? TeamId { get; init; }
 }

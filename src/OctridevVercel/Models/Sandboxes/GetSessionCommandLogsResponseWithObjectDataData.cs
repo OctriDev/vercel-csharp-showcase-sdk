@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSessionCommandLogsResponseWithObjectDataData</c> object.</summary>
 public sealed record GetSessionCommandLogsResponseWithObjectDataData : SdkModel
 {
     /// <summary>Always <c>sandbox_stream_closed</c>.</summary>

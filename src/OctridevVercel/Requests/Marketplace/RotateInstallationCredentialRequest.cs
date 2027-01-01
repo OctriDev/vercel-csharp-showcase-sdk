@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="MarketplaceClient.RotateInstallationCredentialAsync"/>.</summary>
 public sealed record RotateInstallationCredentialRequest
 {
-    /// <summary>The <c>client_secret</c> field.</summary>
     [JsonPropertyName("client_secret")]
     public required string ClientSecret { get; init; }
 
-    /// <summary>The <c>client_id</c> field.</summary>
     [JsonPropertyName("client_id")]
     public string? ClientId { get; init; }
 

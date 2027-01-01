@@ -14,31 +14,24 @@ public sealed record CreateProjectCheckRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>isRerequestable</c> field.</summary>
     [JsonPropertyName("isRerequestable")]
     public bool? IsRerequestable { get; init; }
 
-    /// <summary>The <c>requires</c> field.</summary>
     [JsonPropertyName("requires")]
     public required CreateProjectCheckRequires Requires { get; init; }
 
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public IReadOnlyList<string>? Targets { get; init; }
 
-    /// <summary>The <c>blocks</c> field.</summary>
     [JsonPropertyName("blocks")]
     public CreateProjectCheckBlocks? Blocks { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public ICreateProjectCheckRequestSource? Source { get; init; }
 
-    /// <summary>The <c>timeout</c> field.</summary>
     [JsonPropertyName("timeout")]
     public double? Timeout { get; init; }
 }

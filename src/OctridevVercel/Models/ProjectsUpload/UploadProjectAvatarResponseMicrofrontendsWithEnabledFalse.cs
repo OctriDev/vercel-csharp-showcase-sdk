@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseMicrofrontendsWithEnabledFalse</c> object.</summary>
 public sealed record UploadProjectAvatarResponseMicrofrontendsWithEnabledFalse
     : SdkModel,
         IUploadProjectAvatarResponseMicrofrontends
@@ -13,15 +12,12 @@ public sealed record UploadProjectAvatarResponseMicrofrontendsWithEnabledFalse
     [JsonRequired]
     public bool Enabled { get; init; } = false;
 
-    /// <summary>The <c>freeProjectForLegacyLimits</c> field.</summary>
     [JsonPropertyName("freeProjectForLegacyLimits")]
     public bool? FreeProjectForLegacyLimits { get; init; }
 
-    /// <summary>The <c>groupIds</c> field.</summary>
     [JsonPropertyName("groupIds")]
     public required IReadOnlyList<JsonNode?> GroupIds { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

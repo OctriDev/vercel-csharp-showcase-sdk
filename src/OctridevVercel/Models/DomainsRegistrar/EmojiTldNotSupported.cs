@@ -16,7 +16,6 @@ public sealed record EmojiTldNotSupported : SdkModel, IBuySingleDomainBadRequest
     [JsonRequired]
     public string Code { get; init; } = "emoji_tld_not_supported";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

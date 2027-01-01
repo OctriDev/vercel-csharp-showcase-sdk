@@ -40,7 +40,6 @@ public sealed record CreateFlagRequest
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>state</c> field.</summary>
     [JsonPropertyName("state")]
     public CreateFlagState? State { get; init; }
 

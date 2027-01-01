@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ImportResourceNotificationLevelJsonConverter))]
 public readonly record struct ImportResourceNotificationLevel(string Value)
 {
-    /// <summary>The value <c>info</c>.</summary>
     public static ImportResourceNotificationLevel Info { get; } = new("info");
 
-    /// <summary>The value <c>warn</c>.</summary>
     public static ImportResourceNotificationLevel Warn { get; } = new("warn");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static ImportResourceNotificationLevel Error { get; } = new("error");
 
     /// <summary>Converts a string to a <see cref="ImportResourceNotificationLevel"/>.</summary>

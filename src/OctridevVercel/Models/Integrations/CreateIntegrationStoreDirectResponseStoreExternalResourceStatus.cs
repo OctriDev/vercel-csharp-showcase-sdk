@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreExternalResourceStatusJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreExternalResourceStatus(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreExternalResourceStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreExternalResourceStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreExternalResourceStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreExternalResourceStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>resumed</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreExternalResourceStatus Resumed { get; } = new("resumed");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreExternalResourceStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreExternalResourceStatus Uninstalled { get; } = new("uninstalled");
 
     /// <summary>

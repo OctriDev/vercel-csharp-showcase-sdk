@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseRoutesItemWithContinue</c> object.</summary>
 public sealed record CancelDeploymentResponseRoutesItemWithContinue : SdkModel, ICancelDeploymentResponseRoutesItem
 {
-    /// <summary>The <c>continue</c> field.</summary>
     [JsonPropertyName("continue")]
     public required bool Continue { get; init; }
 
@@ -15,7 +13,6 @@ public sealed record CancelDeploymentResponseRoutesItemWithContinue : SdkModel, 
     [JsonRequired]
     public long Middleware { get; init; } = 0;
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public required string Src { get; init; }
 }

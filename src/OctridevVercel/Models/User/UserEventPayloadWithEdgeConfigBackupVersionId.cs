@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEdgeConfigBackupVersionId : SdkModel
 {
-    /// <summary>The <c>edgeConfigDigest</c> field.</summary>
     [JsonPropertyName("edgeConfigDigest")]
     public required string EdgeConfigDigest { get; init; }
 
-    /// <summary>The <c>edgeConfigId</c> field.</summary>
     [JsonPropertyName("edgeConfigId")]
     public required string EdgeConfigId { get; init; }
 
-    /// <summary>The <c>edgeConfigSlug</c> field.</summary>
     [JsonPropertyName("edgeConfigSlug")]
     public required string EdgeConfigSlug { get; init; }
 
-    /// <summary>The <c>edgeConfigBackupVersionId</c> field.</summary>
     [JsonPropertyName("edgeConfigBackupVersionId")]
     public required string EdgeConfigBackupVersionId { get; init; }
 }

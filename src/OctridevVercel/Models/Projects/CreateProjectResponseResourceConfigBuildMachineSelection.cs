@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseResourceConfigBuildMachineSelectionJsonConverter))]
 public readonly record struct CreateProjectResponseResourceConfigBuildMachineSelection(string Value)
 {
-    /// <summary>The value <c>elastic</c>.</summary>
     public static CreateProjectResponseResourceConfigBuildMachineSelection Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>fixed</c>.</summary>
     public static CreateProjectResponseResourceConfigBuildMachineSelection Fixed { get; } = new("fixed");
 
     /// <summary>

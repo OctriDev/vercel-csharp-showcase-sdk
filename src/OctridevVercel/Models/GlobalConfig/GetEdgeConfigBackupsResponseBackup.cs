@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetEdgeConfigBackupsResponseBackup</c> object.</summary>
 public sealed record GetEdgeConfigBackupsResponseBackup : SdkModel
 {
-    /// <summary>The <c>metadata</c> field.</summary>
     [JsonPropertyName("metadata")]
     public GetEdgeConfigBackupsResponseBackupMetadata? Metadata { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>lastModified</c> field.</summary>
     [JsonPropertyName("lastModified")]
     public required double LastModified { get; init; }
 }

@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRoleJsonConverter))]
 public readonly record struct UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole(string Value)
 {
-    /// <summary>The value <c>ADMIN</c>.</summary>
     public static UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole Admin { get; } = new("ADMIN");
 
-    /// <summary>The value <c>PROJECT_DEVELOPER</c>.</summary>
     public static UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole ProjectDeveloper { get; } = new("PROJECT_DEVELOPER");
 
-    /// <summary>The value <c>PROJECT_GUEST</c>.</summary>
     public static UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole ProjectGuest { get; } = new("PROJECT_GUEST");
 
-    /// <summary>The value <c>PROJECT_VIEWER</c>.</summary>
     public static UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole ProjectViewer { get; } = new("PROJECT_VIEWER");
 
     /// <summary>

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.TransferInDomainAsync"/>.</summary>
 public sealed record TransferInDomainRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonIgnore]
     public string? TeamId { get; init; }
 
@@ -30,11 +29,9 @@ public sealed record TransferInDomainRequest
     [JsonPropertyName("years")]
     public required double Years { get; init; }
 
-    /// <summary>The <c>expectedPrice</c> field.</summary>
     [JsonPropertyName("expectedPrice")]
     public required double ExpectedPrice { get; init; }
 
-    /// <summary>The <c>contactInformation</c> field.</summary>
     [JsonPropertyName("contactInformation")]
     public required TransferInDomainContactInformation ContactInformation { get; init; }
 

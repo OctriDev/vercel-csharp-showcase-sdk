@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseCustomEnvironmentTypeJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseCustomEnvironmentType(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static UploadProjectAvatarResponseCustomEnvironmentType Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UploadProjectAvatarResponseCustomEnvironmentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UploadProjectAvatarResponseCustomEnvironmentType Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseCustomEnvironmentType"/>.</summary>

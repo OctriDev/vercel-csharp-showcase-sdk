@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteTeamInviteCodeResponse</c> object.</summary>
 public sealed record DeleteTeamInviteCodeResponse : SdkModel
 {
     /// <summary>ID of the team.</summary>

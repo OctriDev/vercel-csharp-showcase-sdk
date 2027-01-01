@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteTransform</c> object.
-/// </summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteTransform : SdkModel
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public required string Args { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 

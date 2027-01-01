@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="EdgeCacheClient.InvalidateBySrcImagesAsync"/>.</summary>
 public sealed record InvalidateBySrcImagesRequest
 {
-    /// <summary>The <c>projectIdOrName</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectIdOrName { get; init; }
 
@@ -18,7 +17,6 @@ public sealed record InvalidateBySrcImagesRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>srcImages</c> field.</summary>
     [JsonPropertyName("srcImages")]
     public required IReadOnlyList<string> SrcImages { get; init; }
 

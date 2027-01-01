@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateKmsIssuerResponse</c> object.</summary>
 public sealed record UpdateKmsIssuerResponse : SdkModel
 {
-    /// <summary>The <c>algorithm</c> field.</summary>
     [JsonPropertyName("algorithm")]
     public required UpdateKmsIssuerResponseAlgorithm Algorithm { get; init; }
 
-    /// <summary>The <c>claimsSchema</c> field.</summary>
     [JsonPropertyName("claimsSchema")]
     public IReadOnlyDictionary<string, JsonNode?>? ClaimsSchema { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required string CreatedAt { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>managedBy</c> field.</summary>
     [JsonPropertyName("managedBy")]
     public string? ManagedBy { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public required UpdateKmsIssuerResponseOrigin Origin { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>policies</c> field.</summary>
     [JsonPropertyName("policies")]
     public required IReadOnlyList<IUpdateKmsIssuerResponsePoliciesItem> Policies { get; init; }
 
-    /// <summary>The <c>signingKeys</c> field.</summary>
     [JsonPropertyName("signingKeys")]
     public required IReadOnlyList<UpdateKmsIssuerResponseSigningKey> SigningKeys { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required string UpdatedAt { get; init; }
 }

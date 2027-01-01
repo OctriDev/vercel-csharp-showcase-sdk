@@ -21,25 +21,20 @@ public sealed record UserEventPayloadWithChoiceOldPasswordProtection : SdkModel
         PasswordProtection = passwordProtection;
     }
 
-    /// <summary>The <c>oldPasswordProtection</c> field.</summary>
     [JsonPropertyName("oldPasswordProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection? OldPasswordProtection { get; init; }
 
-    /// <summary>The <c>passwordChanged</c> field.</summary>
     [JsonPropertyName("passwordChanged")]
     public bool? PasswordChanged { get; init; }
 
-    /// <summary>The <c>passwordProtection</c> field.</summary>
     [JsonPropertyName("passwordProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtection? PasswordProtection { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 }

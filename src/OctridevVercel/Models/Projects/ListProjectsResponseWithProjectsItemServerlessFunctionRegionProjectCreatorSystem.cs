@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreatorSystem</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreatorSystem
     : SdkModel,
         IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreator

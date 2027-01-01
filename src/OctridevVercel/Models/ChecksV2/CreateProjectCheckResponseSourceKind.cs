@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectCheckResponseSourceKindJsonConverter))]
 public readonly record struct CreateProjectCheckResponseSourceKind(string Value)
 {
-    /// <summary>The value <c>git-provider</c>.</summary>
     public static CreateProjectCheckResponseSourceKind GitProvider { get; } = new("git-provider");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static CreateProjectCheckResponseSourceKind Integration { get; } = new("integration");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static CreateProjectCheckResponseSourceKind Vercel { get; } = new("vercel");
 
-    /// <summary>The value <c>webhook</c>.</summary>
     public static CreateProjectCheckResponseSourceKind Webhook { get; } = new("webhook");
 
     /// <summary>Converts a string to a <see cref="CreateProjectCheckResponseSourceKind"/>.</summary>

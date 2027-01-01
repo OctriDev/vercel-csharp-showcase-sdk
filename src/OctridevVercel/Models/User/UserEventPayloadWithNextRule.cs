@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNextRule : SdkModel
 {
-    /// <summary>The <c>nextRule</c> field.</summary>
     [JsonPropertyName("nextRule")]
     public UserEventPayloadWithNextRuleNextRule? NextRule { get; init; }
 
-    /// <summary>The <c>previousRule</c> field.</summary>
     [JsonPropertyName("previousRule")]
     public UserEventPayloadWithNextRulePreviousRule? PreviousRule { get; init; }
 
-    /// <summary>The <c>team</c> field.</summary>
     [JsonPropertyName("team")]
     public required UserEventPayloadWithNextRuleTeam Team { get; init; }
 }

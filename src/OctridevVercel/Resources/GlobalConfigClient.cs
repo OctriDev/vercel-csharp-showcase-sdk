@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>globalConfig</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class GlobalConfigClient
 {
@@ -82,7 +81,6 @@ public class GlobalConfigClient
     /// a team when needed.
     /// </summary>
     /// <remarks>Returns a Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -111,7 +109,6 @@ public class GlobalConfigClient
     /// <c>slug</c> to make the request on behalf of a team when needed.
     /// </summary>
     /// <remarks>Updates a Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -143,7 +140,6 @@ public class GlobalConfigClient
     /// team when needed; deletion removes the specified Global Config.
     /// </summary>
     /// <remarks>Delete a Global Config by id.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -170,7 +166,6 @@ public class GlobalConfigClient
     /// <c>slug</c> to make the request on behalf of a team.
     /// </summary>
     /// <remarks>Returns all items of a Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -202,7 +197,6 @@ public class GlobalConfigClient
     /// operations to apply; the <c>edgeConfigId</c> must begin with the <c>ecfg_</c> prefix.
     /// </summary>
     /// <remarks>Update multiple Global Config Items in batch.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -237,7 +231,6 @@ public class GlobalConfigClient
     /// <c>teamId</c> or <c>slug</c> to make the request on behalf of a team when needed.
     /// </summary>
     /// <remarks>Returns the schema of a Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -268,7 +261,6 @@ public class GlobalConfigClient
     /// request a schema update without applying it, if supported by the API.
     /// </summary>
     /// <remarks>Update a Global Config's schema.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -306,7 +298,6 @@ public class GlobalConfigClient
     /// <c>teamId</c> or <c>slug</c> to make the request on behalf of a team when needed.
     /// </summary>
     /// <remarks>Deletes the schema of existing Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -335,8 +326,6 @@ public class GlobalConfigClient
     /// <c>edgeConfigItemKey</c> to identify the item; <c>edgeConfigId</c> must begin with <c>ecfg_</c>.
     /// </summary>
     /// <remarks>Returns a specific Global Config Item.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
-    /// <param name="edgeConfigItemKey">The <c>edgeConfigItemKey</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -372,7 +361,6 @@ public class GlobalConfigClient
     /// metadata and a masked token representation.
     /// </summary>
     /// <remarks>Returns all tokens of a Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -403,7 +391,6 @@ public class GlobalConfigClient
     /// body to choose which tokens to delete. Each supplied list must contain at least one item.
     /// </summary>
     /// <remarks>Deletes one or more tokens of an existing Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -437,8 +424,6 @@ public class GlobalConfigClient
     /// include the full token for backwards compatibility.
     /// </summary>
     /// <remarks>Return meta data about a Global Config token.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
-    /// <param name="tokenValue">The <c>token</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -472,7 +457,6 @@ public class GlobalConfigClient
     /// length of 52 characters. The 201 response includes the new token and its ID.
     /// </summary>
     /// <remarks>Adds a token to an existing Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -508,8 +492,6 @@ public class GlobalConfigClient
     /// <c>slug</c> to make the request in a team context.
     /// </summary>
     /// <remarks>Retrieves a specific version of a Global Config from backup storage.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
-    /// <param name="edgeConfigBackupVersionId">The <c>edgeConfigBackupVersionId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -544,8 +526,6 @@ public class GlobalConfigClient
     /// the resulting digest, previous digest, restored backup version, and status.
     /// </summary>
     /// <remarks>Restores a Global Config backup.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
-    /// <param name="edgeConfigBackupVersionId">The <c>edgeConfigBackupVersionId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -581,7 +561,6 @@ public class GlobalConfigClient
     /// and pagination information.
     /// </summary>
     /// <remarks>Returns backups of a Global Config.</remarks>
-    /// <param name="edgeConfigId">The <c>edgeConfigId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

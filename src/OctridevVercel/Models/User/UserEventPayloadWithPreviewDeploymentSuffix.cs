@@ -20,17 +20,14 @@ public sealed record UserEventPayloadWithPreviewDeploymentSuffix : SdkModel
         ProjectName = null!;
     }
 
-    /// <summary>The <c>previewDeploymentSuffix</c> field.</summary>
     [JsonPropertyName("previewDeploymentSuffix")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? PreviewDeploymentSuffix { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     [JsonRequired]
     public required string ProjectName { get; init; }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetEdgeConfigBackupResponseWithOptionalUserBackup</c> object.</summary>
 public sealed record GetEdgeConfigBackupResponseWithOptionalUserBackup : SdkModel
 {
-    /// <summary>The <c>digest</c> field.</summary>
     [JsonPropertyName("digest")]
     public required string Digest { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyDictionary<string, GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue> Items { get; init; }
 
@@ -21,7 +18,6 @@ public sealed record GetEdgeConfigBackupResponseWithOptionalUserBackup : SdkMode
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

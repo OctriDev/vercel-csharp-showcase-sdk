@@ -15,7 +15,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteDestinationServiceTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteDestinationServiceType(string Value)
 {
-    /// <summary>The value <c>service</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteDestinationServiceType Service { get; } = new("service");
 
     /// <summary>

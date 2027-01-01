@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseItemResourceConfigElasticBuildMachineLabelJsonConverter))]
 public readonly record struct ListProjectsResponseItemResourceConfigElasticBuildMachineLabel(string Value)
 {
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static ListProjectsResponseItemResourceConfigElasticBuildMachineLabel Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static ListProjectsResponseItemResourceConfigElasticBuildMachineLabel Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static ListProjectsResponseItemResourceConfigElasticBuildMachineLabel Turbo { get; } = new("turbo");
 
     /// <summary>

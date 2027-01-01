@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseDismissedToastsItemValueObject</c> object.</summary>
 public sealed record CreateProjectResponseDismissedToastsItemValueObject : SdkModel
 {
-    /// <summary>The <c>currentValue</c> field.</summary>
     [JsonPropertyName("currentValue")]
     public required CreateProjectResponseDismissedToastsItemValueObjectCurrentValue CurrentValue { get; init; }
 
-    /// <summary>The <c>previousValue</c> field.</summary>
     [JsonPropertyName("previousValue")]
     public required CreateProjectResponseDismissedToastsItemValueObjectPreviousValue PreviousValue { get; init; }
 }

@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPreviewDeploymentsEnabled : SdkModel
 {
-    /// <summary>The <c>previewDeploymentsEnabled</c> field.</summary>
     [JsonPropertyName("previewDeploymentsEnabled")]
     public required bool PreviewDeploymentsEnabled { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

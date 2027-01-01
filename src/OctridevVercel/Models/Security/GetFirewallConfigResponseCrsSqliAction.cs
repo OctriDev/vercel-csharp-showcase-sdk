@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetFirewallConfigResponseCrsSqliActionJsonConverter))]
 public readonly record struct GetFirewallConfigResponseCrsSqliAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetFirewallConfigResponseCrsSqliAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetFirewallConfigResponseCrsSqliAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="GetFirewallConfigResponseCrsSqliAction"/>.</summary>

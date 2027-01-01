@@ -18,11 +18,9 @@ public sealed record UserEventPayloadWithResourceIdAndProjectName : SdkModel
     [JsonPropertyName("stripeAccount")]
     public string? StripeAccount { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     public required string ResourceId { get; init; }
 }

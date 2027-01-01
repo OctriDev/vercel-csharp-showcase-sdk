@@ -3,24 +3,19 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucket</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucket
     : SdkModel,
         IGetDeploymentResponseLambdasWithoutBuildGitSource
 {
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public double? PrId { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public string? Ref { get; init; }
 
-    /// <summary>The <c>repoUuid</c> field.</summary>
     [JsonPropertyName("repoUuid")]
     public required string RepoUuid { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public string? Sha { get; init; }
 
@@ -29,7 +24,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucket
     [JsonRequired]
     public string Type { get; init; } = "bitbucket";
 
-    /// <summary>The <c>workspaceUuid</c> field.</summary>
     [JsonPropertyName("workspaceUuid")]
     public string? WorkspaceUuid { get; init; }
 }

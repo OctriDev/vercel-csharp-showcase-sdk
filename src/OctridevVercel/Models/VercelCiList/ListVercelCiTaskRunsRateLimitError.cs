@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiTaskRunsRateLimitError</c> object.</summary>
 public sealed record ListVercelCiTaskRunsRateLimitError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required ListVercelCiTaskRunsRateLimitErrorError Error { get; init; }
 }

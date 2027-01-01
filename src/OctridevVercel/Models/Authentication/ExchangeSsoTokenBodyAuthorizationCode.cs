@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ExchangeSsoTokenBodyAuthorizationCode</c> object.</summary>
 public sealed record ExchangeSsoTokenBodyAuthorizationCode : SdkModel, IExchangeSsoTokenBody
 {
     /// <summary>The sensitive code received from Vercel</summary>

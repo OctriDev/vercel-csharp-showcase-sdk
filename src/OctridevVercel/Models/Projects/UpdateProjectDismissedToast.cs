@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectDismissedToast</c> object.</summary>
 public sealed record UpdateProjectDismissedToast : SdkModel
 {
     /// <summary>unique identifier for the dismissed toast</summary>
@@ -20,7 +19,6 @@ public sealed record UpdateProjectDismissedToast : SdkModel
     [JsonPropertyName("action")]
     public required UpdateProjectDismissedToastAction Action { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UpdateProjectRequestDismissedToastsItemValue Value { get; init; }
 }

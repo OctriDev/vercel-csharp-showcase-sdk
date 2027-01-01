@@ -12,346 +12,234 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetWebhookResponseEventJsonConverter))]
 public readonly record struct GetWebhookResponseEvent(string Value)
 {
-    /// <summary>The value <c>ai-gateway.auto-reload.limit-reached</c>.</summary>
     public static GetWebhookResponseEvent AiGatewayAutoReloadLimitReached { get; } = new("ai-gateway.auto-reload.limit-reached");
 
-    /// <summary>The value <c>ai-gateway.balance-depleted</c>.</summary>
     public static GetWebhookResponseEvent AiGatewayBalanceDepleted { get; } = new("ai-gateway.balance-depleted");
 
-    /// <summary>The value <c>alerts.triggered</c>.</summary>
     public static GetWebhookResponseEvent AlertsTriggered { get; } = new("alerts.triggered");
 
-    /// <summary>The value <c>botid.anomaly</c>.</summary>
     public static GetWebhookResponseEvent BotidAnomaly { get; } = new("botid.anomaly");
 
-    /// <summary>The value <c>budget.reached</c>.</summary>
     public static GetWebhookResponseEvent BudgetReached { get; } = new("budget.reached");
 
-    /// <summary>The value <c>comment.created</c>.</summary>
     public static GetWebhookResponseEvent CommentCreated { get; } = new("comment.created");
 
-    /// <summary>The value <c>comment.deleted</c>.</summary>
     public static GetWebhookResponseEvent CommentDeleted { get; } = new("comment.deleted");
 
-    /// <summary>The value <c>comment.mentioned</c>.</summary>
     public static GetWebhookResponseEvent CommentMentioned { get; } = new("comment.mentioned");
 
-    /// <summary>The value <c>comment.reaction-added</c>.</summary>
     public static GetWebhookResponseEvent CommentReactionAdded { get; } = new("comment.reaction-added");
 
-    /// <summary>The value <c>comment.reaction-removed</c>.</summary>
     public static GetWebhookResponseEvent CommentReactionRemoved { get; } = new("comment.reaction-removed");
 
-    /// <summary>The value <c>comment.resolved</c>.</summary>
     public static GetWebhookResponseEvent CommentResolved { get; } = new("comment.resolved");
 
-    /// <summary>The value <c>comment.unresolved</c>.</summary>
     public static GetWebhookResponseEvent CommentUnresolved { get; } = new("comment.unresolved");
 
-    /// <summary>The value <c>comment.updated</c>.</summary>
     public static GetWebhookResponseEvent CommentUpdated { get; } = new("comment.updated");
 
-    /// <summary>The value <c>deployment</c>.</summary>
     public static GetWebhookResponseEvent Deployment { get; } = new("deployment");
 
-    /// <summary>The value <c>deployment-canceled</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCanceled { get; } = new("deployment-canceled");
 
-    /// <summary>The value <c>deployment-check-rerequested</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCheckRerequested { get; } = new("deployment-check-rerequested");
 
-    /// <summary>The value <c>deployment-checks-completed</c>.</summary>
     public static GetWebhookResponseEvent DeploymentChecksCompleted { get; } = new("deployment-checks-completed");
 
-    /// <summary>The value <c>deployment-error</c>.</summary>
     public static GetWebhookResponseEvent DeploymentError { get; } = new("deployment-error");
 
-    /// <summary>The value <c>deployment-prepared</c>.</summary>
     public static GetWebhookResponseEvent DeploymentPrepared { get; } = new("deployment-prepared");
 
-    /// <summary>The value <c>deployment-ready</c>.</summary>
     public static GetWebhookResponseEvent DeploymentReady { get; } = new("deployment-ready");
 
-    /// <summary>The value <c>deployment.blocked</c>.</summary>
     public static GetWebhookResponseEvent DeploymentBlocked { get; } = new("deployment.blocked");
 
-    /// <summary>The value <c>deployment.build-requested</c>.</summary>
     public static GetWebhookResponseEvent DeploymentBuildRequested { get; } = new("deployment.build-requested");
 
-    /// <summary>The value <c>deployment.canceled</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCanceledOption { get; } = new("deployment.canceled");
 
-    /// <summary>The value <c>deployment.check-rerequested</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCheckRerequestedOption { get; } = new("deployment.check-rerequested");
 
-    /// <summary>The value <c>deployment.checkrun.cancel</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCheckrunCancel { get; } = new("deployment.checkrun.cancel");
 
-    /// <summary>The value <c>deployment.checkrun.start</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCheckrunStart { get; } = new("deployment.checkrun.start");
 
-    /// <summary>The value <c>deployment.checks.failed</c>.</summary>
     public static GetWebhookResponseEvent DeploymentChecksFailed { get; } = new("deployment.checks.failed");
 
-    /// <summary>The value <c>deployment.checks.succeeded</c>.</summary>
     public static GetWebhookResponseEvent DeploymentChecksSucceeded { get; } = new("deployment.checks.succeeded");
 
-    /// <summary>The value <c>deployment.cleanup</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCleanup { get; } = new("deployment.cleanup");
 
-    /// <summary>The value <c>deployment.created</c>.</summary>
     public static GetWebhookResponseEvent DeploymentCreated { get; } = new("deployment.created");
 
-    /// <summary>The value <c>deployment.error</c>.</summary>
     public static GetWebhookResponseEvent DeploymentErrorOption { get; } = new("deployment.error");
 
-    /// <summary>The value <c>deployment.integration.action.cancel</c>.</summary>
     public static GetWebhookResponseEvent DeploymentIntegrationActionCancel { get; } = new("deployment.integration.action.cancel");
 
-    /// <summary>The value <c>deployment.integration.action.cleanup</c>.</summary>
     public static GetWebhookResponseEvent DeploymentIntegrationActionCleanup { get; } = new("deployment.integration.action.cleanup");
 
-    /// <summary>The value <c>deployment.integration.action.start</c>.</summary>
     public static GetWebhookResponseEvent DeploymentIntegrationActionStart { get; } = new("deployment.integration.action.start");
 
-    /// <summary>The value <c>deployment.promoted</c>.</summary>
     public static GetWebhookResponseEvent DeploymentPromoted { get; } = new("deployment.promoted");
 
-    /// <summary>The value <c>deployment.ready</c>.</summary>
     public static GetWebhookResponseEvent DeploymentReadyOption { get; } = new("deployment.ready");
 
-    /// <summary>The value <c>deployment.rollback</c>.</summary>
     public static GetWebhookResponseEvent DeploymentRollback { get; } = new("deployment.rollback");
 
-    /// <summary>The value <c>deployment.succeeded</c>.</summary>
     public static GetWebhookResponseEvent DeploymentSucceeded { get; } = new("deployment.succeeded");
 
-    /// <summary>The value <c>domain-created</c>.</summary>
     public static GetWebhookResponseEvent DomainCreated { get; } = new("domain-created");
 
-    /// <summary>The value <c>domain.auto-renew.changed</c>.</summary>
     public static GetWebhookResponseEvent DomainAutoRenewChanged { get; } = new("domain.auto-renew.changed");
 
-    /// <summary>The value <c>domain.certificate.add</c>.</summary>
     public static GetWebhookResponseEvent DomainCertificateAdd { get; } = new("domain.certificate.add");
 
-    /// <summary>The value <c>domain.certificate.add.failed</c>.</summary>
     public static GetWebhookResponseEvent DomainCertificateAddFailed { get; } = new("domain.certificate.add.failed");
 
-    /// <summary>The value <c>domain.certificate.deleted</c>.</summary>
     public static GetWebhookResponseEvent DomainCertificateDeleted { get; } = new("domain.certificate.deleted");
 
-    /// <summary>The value <c>domain.certificate.renew</c>.</summary>
     public static GetWebhookResponseEvent DomainCertificateRenew { get; } = new("domain.certificate.renew");
 
-    /// <summary>The value <c>domain.certificate.renew.failed</c>.</summary>
     public static GetWebhookResponseEvent DomainCertificateRenewFailed { get; } = new("domain.certificate.renew.failed");
 
-    /// <summary>The value <c>domain.created</c>.</summary>
     public static GetWebhookResponseEvent DomainCreatedOption { get; } = new("domain.created");
 
-    /// <summary>The value <c>domain.dns.records.changed</c>.</summary>
     public static GetWebhookResponseEvent DomainDnsRecordsChanged { get; } = new("domain.dns.records.changed");
 
-    /// <summary>The value <c>domain.renewal</c>.</summary>
     public static GetWebhookResponseEvent DomainRenewal { get; } = new("domain.renewal");
 
-    /// <summary>The value <c>domain.renewal.failed</c>.</summary>
     public static GetWebhookResponseEvent DomainRenewalFailed { get; } = new("domain.renewal.failed");
 
-    /// <summary>The value <c>domain.transfer-in.completed</c>.</summary>
     public static GetWebhookResponseEvent DomainTransferInCompleted { get; } = new("domain.transfer-in.completed");
 
-    /// <summary>The value <c>domain.transfer-in.failed</c>.</summary>
     public static GetWebhookResponseEvent DomainTransferInFailed { get; } = new("domain.transfer-in.failed");
 
-    /// <summary>The value <c>domain.transfer-in.started</c>.</summary>
     public static GetWebhookResponseEvent DomainTransferInStarted { get; } = new("domain.transfer-in.started");
 
-    /// <summary>The value <c>edge-config.created</c>.</summary>
     public static GetWebhookResponseEvent EdgeConfigCreated { get; } = new("edge-config.created");
 
-    /// <summary>The value <c>edge-config.deleted</c>.</summary>
     public static GetWebhookResponseEvent EdgeConfigDeleted { get; } = new("edge-config.deleted");
 
-    /// <summary>The value <c>edge-config.items.updated</c>.</summary>
     public static GetWebhookResponseEvent EdgeConfigItemsUpdated { get; } = new("edge-config.items.updated");
 
-    /// <summary>The value <c>firewall.attack</c>.</summary>
     public static GetWebhookResponseEvent FirewallAttack { get; } = new("firewall.attack");
 
-    /// <summary>The value <c>firewall.custom-rule-anomaly</c>.</summary>
     public static GetWebhookResponseEvent FirewallCustomRuleAnomaly { get; } = new("firewall.custom-rule-anomaly");
 
-    /// <summary>The value <c>firewall.system-rule-anomaly</c>.</summary>
     public static GetWebhookResponseEvent FirewallSystemRuleAnomaly { get; } = new("firewall.system-rule-anomaly");
 
-    /// <summary>The value <c>flag.created</c>.</summary>
     public static GetWebhookResponseEvent FlagCreated { get; } = new("flag.created");
 
-    /// <summary>The value <c>flag.deleted</c>.</summary>
     public static GetWebhookResponseEvent FlagDeleted { get; } = new("flag.deleted");
 
-    /// <summary>The value <c>flag.segment.created</c>.</summary>
     public static GetWebhookResponseEvent FlagSegmentCreated { get; } = new("flag.segment.created");
 
-    /// <summary>The value <c>flag.segment.deleted</c>.</summary>
     public static GetWebhookResponseEvent FlagSegmentDeleted { get; } = new("flag.segment.deleted");
 
-    /// <summary>The value <c>flag.segment.updated</c>.</summary>
     public static GetWebhookResponseEvent FlagSegmentUpdated { get; } = new("flag.segment.updated");
 
-    /// <summary>The value <c>flag.updated</c>.</summary>
     public static GetWebhookResponseEvent FlagUpdated { get; } = new("flag.updated");
 
-    /// <summary>The value <c>function.archival-required</c>.</summary>
     public static GetWebhookResponseEvent FunctionArchivalRequired { get; } = new("function.archival-required");
 
-    /// <summary>The value <c>function.removal-required</c>.</summary>
     public static GetWebhookResponseEvent FunctionRemovalRequired { get; } = new("function.removal-required");
 
-    /// <summary>The value <c>integration-configuration-permission-updated</c>.</summary>
     public static GetWebhookResponseEvent IntegrationConfigurationPermissionUpdated { get; } = new(
         "integration-configuration-permission-updated");
 
-    /// <summary>The value <c>integration-configuration-removed</c>.</summary>
     public static GetWebhookResponseEvent IntegrationConfigurationRemoved { get; } = new("integration-configuration-removed");
 
-    /// <summary>The value <c>integration-configuration-scope-change-confirmed</c>.</summary>
     public static GetWebhookResponseEvent IntegrationConfigurationScopeChangeConfirmed { get; } = new(
         "integration-configuration-scope-change-confirmed");
 
-    /// <summary>The value <c>integration-configuration.permission-upgraded</c>.</summary>
     public static GetWebhookResponseEvent IntegrationConfigurationPermissionUpgraded { get; } = new(
         "integration-configuration.permission-upgraded");
 
-    /// <summary>The value <c>integration-configuration.removed</c>.</summary>
     public static GetWebhookResponseEvent IntegrationConfigurationRemovedOption { get; } = new("integration-configuration.removed");
 
-    /// <summary>The value <c>integration-configuration.scope-change-confirmed</c>.</summary>
     public static GetWebhookResponseEvent IntegrationConfigurationScopeChangeConfirmedOption { get; } = new(
         "integration-configuration.scope-change-confirmed");
 
-    /// <summary>The value <c>integration-configuration.transferred</c>.</summary>
     public static GetWebhookResponseEvent IntegrationConfigurationTransferred { get; } = new("integration-configuration.transferred");
 
-    /// <summary>The value <c>integration-resource.project-connected</c>.</summary>
     public static GetWebhookResponseEvent IntegrationResourceProjectConnected { get; } = new(
         "integration-resource.project-connected");
 
-    /// <summary>The value <c>integration-resource.project-disconnected</c>.</summary>
     public static GetWebhookResponseEvent IntegrationResourceProjectDisconnected { get; } = new(
         "integration-resource.project-disconnected");
 
-    /// <summary>The value <c>marketplace.invoice.created</c>.</summary>
     public static GetWebhookResponseEvent MarketplaceInvoiceCreated { get; } = new("marketplace.invoice.created");
 
-    /// <summary>The value <c>marketplace.invoice.notpaid</c>.</summary>
     public static GetWebhookResponseEvent MarketplaceInvoiceNotpaid { get; } = new("marketplace.invoice.notpaid");
 
-    /// <summary>The value <c>marketplace.invoice.overdue</c>.</summary>
     public static GetWebhookResponseEvent MarketplaceInvoiceOverdue { get; } = new("marketplace.invoice.overdue");
 
-    /// <summary>The value <c>marketplace.invoice.paid</c>.</summary>
     public static GetWebhookResponseEvent MarketplaceInvoicePaid { get; } = new("marketplace.invoice.paid");
 
-    /// <summary>The value <c>marketplace.invoice.refunded</c>.</summary>
     public static GetWebhookResponseEvent MarketplaceInvoiceRefunded { get; } = new("marketplace.invoice.refunded");
 
-    /// <summary>The value <c>marketplace.member.changed</c>.</summary>
     public static GetWebhookResponseEvent MarketplaceMemberChanged { get; } = new("marketplace.member.changed");
 
-    /// <summary>The value <c>message.created</c>.</summary>
     public static GetWebhookResponseEvent MessageCreated { get; } = new("message.created");
 
-    /// <summary>The value <c>message.deleted</c>.</summary>
     public static GetWebhookResponseEvent MessageDeleted { get; } = new("message.deleted");
 
-    /// <summary>The value <c>message.mentioned</c>.</summary>
     public static GetWebhookResponseEvent MessageMentioned { get; } = new("message.mentioned");
 
-    /// <summary>The value <c>message.reaction-added</c>.</summary>
     public static GetWebhookResponseEvent MessageReactionAdded { get; } = new("message.reaction-added");
 
-    /// <summary>The value <c>message.reaction-removed</c>.</summary>
     public static GetWebhookResponseEvent MessageReactionRemoved { get; } = new("message.reaction-removed");
 
-    /// <summary>The value <c>message.updated</c>.</summary>
     public static GetWebhookResponseEvent MessageUpdated { get; } = new("message.updated");
 
-    /// <summary>The value <c>observability.anomaly</c>.</summary>
     public static GetWebhookResponseEvent ObservabilityAnomaly { get; } = new("observability.anomaly");
 
-    /// <summary>The value <c>observability.anomaly-error</c>.</summary>
     public static GetWebhookResponseEvent ObservabilityAnomalyError { get; } = new("observability.anomaly-error");
 
-    /// <summary>The value <c>observability.error-anomaly</c>.</summary>
     public static GetWebhookResponseEvent ObservabilityErrorAnomaly { get; } = new("observability.error-anomaly");
 
-    /// <summary>The value <c>observability.usage-anomaly</c>.</summary>
     public static GetWebhookResponseEvent ObservabilityUsageAnomaly { get; } = new("observability.usage-anomaly");
 
-    /// <summary>The value <c>project-created</c>.</summary>
     public static GetWebhookResponseEvent ProjectCreated { get; } = new("project-created");
 
-    /// <summary>The value <c>project-removed</c>.</summary>
     public static GetWebhookResponseEvent ProjectRemoved { get; } = new("project-removed");
 
-    /// <summary>The value <c>project.created</c>.</summary>
     public static GetWebhookResponseEvent ProjectCreatedOption { get; } = new("project.created");
 
-    /// <summary>The value <c>project.domain.created</c>.</summary>
     public static GetWebhookResponseEvent ProjectDomainCreated { get; } = new("project.domain.created");
 
-    /// <summary>The value <c>project.domain.deleted</c>.</summary>
     public static GetWebhookResponseEvent ProjectDomainDeleted { get; } = new("project.domain.deleted");
 
-    /// <summary>The value <c>project.domain.moved</c>.</summary>
     public static GetWebhookResponseEvent ProjectDomainMoved { get; } = new("project.domain.moved");
 
-    /// <summary>The value <c>project.domain.unverified</c>.</summary>
     public static GetWebhookResponseEvent ProjectDomainUnverified { get; } = new("project.domain.unverified");
 
-    /// <summary>The value <c>project.domain.updated</c>.</summary>
     public static GetWebhookResponseEvent ProjectDomainUpdated { get; } = new("project.domain.updated");
 
-    /// <summary>The value <c>project.domain.verified</c>.</summary>
     public static GetWebhookResponseEvent ProjectDomainVerified { get; } = new("project.domain.verified");
 
-    /// <summary>The value <c>project.env-variable.created</c>.</summary>
     public static GetWebhookResponseEvent ProjectEnvVariableCreated { get; } = new("project.env-variable.created");
 
-    /// <summary>The value <c>project.env-variable.deleted</c>.</summary>
     public static GetWebhookResponseEvent ProjectEnvVariableDeleted { get; } = new("project.env-variable.deleted");
 
-    /// <summary>The value <c>project.env-variable.updated</c>.</summary>
     public static GetWebhookResponseEvent ProjectEnvVariableUpdated { get; } = new("project.env-variable.updated");
 
-    /// <summary>The value <c>project.removed</c>.</summary>
     public static GetWebhookResponseEvent ProjectRemovedOption { get; } = new("project.removed");
 
-    /// <summary>The value <c>project.renamed</c>.</summary>
     public static GetWebhookResponseEvent ProjectRenamed { get; } = new("project.renamed");
 
-    /// <summary>The value <c>project.rolling-release.aborted</c>.</summary>
     public static GetWebhookResponseEvent ProjectRollingReleaseAborted { get; } = new("project.rolling-release.aborted");
 
-    /// <summary>The value <c>project.rolling-release.approved</c>.</summary>
     public static GetWebhookResponseEvent ProjectRollingReleaseApproved { get; } = new("project.rolling-release.approved");
 
-    /// <summary>The value <c>project.rolling-release.completed</c>.</summary>
     public static GetWebhookResponseEvent ProjectRollingReleaseCompleted { get; } = new("project.rolling-release.completed");
 
-    /// <summary>The value <c>project.rolling-release.started</c>.</summary>
     public static GetWebhookResponseEvent ProjectRollingReleaseStarted { get; } = new("project.rolling-release.started");
 
-    /// <summary>The value <c>test-webhook</c>.</summary>
     public static GetWebhookResponseEvent TestWebhook { get; } = new("test-webhook");
 
-    /// <summary>The value <c>thread.resolved</c>.</summary>
     public static GetWebhookResponseEvent ThreadResolved { get; } = new("thread.resolved");
 
-    /// <summary>The value <c>thread.unresolved</c>.</summary>
     public static GetWebhookResponseEvent ThreadUnresolved { get; } = new("thread.unresolved");
 
     /// <summary>Converts a string to a <see cref="GetWebhookResponseEvent"/>.</summary>

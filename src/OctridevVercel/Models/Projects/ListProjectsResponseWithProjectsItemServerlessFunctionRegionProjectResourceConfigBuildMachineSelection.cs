@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineSelectionJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineSelection(string Value)
 {
-    /// <summary>The value <c>elastic</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineSelection Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>fixed</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineSelection Fixed { get; } = new("fixed");
 
     /// <summary>

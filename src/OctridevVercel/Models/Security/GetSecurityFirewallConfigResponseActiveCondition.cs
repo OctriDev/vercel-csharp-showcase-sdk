@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallConfigResponseActiveCondition</c> object.</summary>
 public sealed record GetSecurityFirewallConfigResponseActiveCondition : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>conditionGroup</c> field.</summary>
     [JsonPropertyName("conditionGroup")]
     public required IReadOnlyList<GetSecurityFirewallConfigResponseActiveConditionConditionGroup> ConditionGroup { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

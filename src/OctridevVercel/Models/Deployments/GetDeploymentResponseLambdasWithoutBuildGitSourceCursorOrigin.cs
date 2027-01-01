@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOrigin</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOrigin
     : SdkModel,
         IGetDeploymentResponseLambdasWithoutBuildGitSource
@@ -12,15 +11,12 @@ public sealed record GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOrig
     [JsonPropertyName("owner")]
     public string? Owner { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public double? PrId { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public string? Ref { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public string? Repo { get; init; }
 
@@ -28,7 +24,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOrig
     [JsonPropertyName("repoId")]
     public required string RepoId { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public string? Sha { get; init; }
 

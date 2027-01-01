@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithZeitAccountAndGithubLogin : SdkModel
 {
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 
-    /// <summary>The <c>githubLogin</c> field.</summary>
     [JsonPropertyName("githubLogin")]
     public required string GithubLogin { get; init; }
 
-    /// <summary>The <c>zeitAccount</c> field.</summary>
     [JsonPropertyName("zeitAccount")]
     public required string ZeitAccount { get; init; }
 
-    /// <summary>The <c>zeitAccountType</c> field.</summary>
     [JsonPropertyName("zeitAccountType")]
     public required string ZeitAccountType { get; init; }
 }

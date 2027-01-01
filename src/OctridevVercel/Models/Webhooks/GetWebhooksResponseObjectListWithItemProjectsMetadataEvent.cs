@@ -12,346 +12,234 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetWebhooksResponseObjectListWithItemProjectsMetadataEventJsonConverter))]
 public readonly record struct GetWebhooksResponseObjectListWithItemProjectsMetadataEvent(string Value)
 {
-    /// <summary>The value <c>ai-gateway.auto-reload.limit-reached</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent AiGatewayAutoReloadLimitReached { get; } = new("ai-gateway.auto-reload.limit-reached");
 
-    /// <summary>The value <c>ai-gateway.balance-depleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent AiGatewayBalanceDepleted { get; } = new("ai-gateway.balance-depleted");
 
-    /// <summary>The value <c>alerts.triggered</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent AlertsTriggered { get; } = new("alerts.triggered");
 
-    /// <summary>The value <c>botid.anomaly</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent BotidAnomaly { get; } = new("botid.anomaly");
 
-    /// <summary>The value <c>budget.reached</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent BudgetReached { get; } = new("budget.reached");
 
-    /// <summary>The value <c>comment.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentCreated { get; } = new("comment.created");
 
-    /// <summary>The value <c>comment.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentDeleted { get; } = new("comment.deleted");
 
-    /// <summary>The value <c>comment.mentioned</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentMentioned { get; } = new("comment.mentioned");
 
-    /// <summary>The value <c>comment.reaction-added</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentReactionAdded { get; } = new("comment.reaction-added");
 
-    /// <summary>The value <c>comment.reaction-removed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentReactionRemoved { get; } = new("comment.reaction-removed");
 
-    /// <summary>The value <c>comment.resolved</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentResolved { get; } = new("comment.resolved");
 
-    /// <summary>The value <c>comment.unresolved</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentUnresolved { get; } = new("comment.unresolved");
 
-    /// <summary>The value <c>comment.updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent CommentUpdated { get; } = new("comment.updated");
 
-    /// <summary>The value <c>deployment</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent Deployment { get; } = new("deployment");
 
-    /// <summary>The value <c>deployment-canceled</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCanceled { get; } = new("deployment-canceled");
 
-    /// <summary>The value <c>deployment-check-rerequested</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCheckRerequested { get; } = new("deployment-check-rerequested");
 
-    /// <summary>The value <c>deployment-checks-completed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentChecksCompleted { get; } = new("deployment-checks-completed");
 
-    /// <summary>The value <c>deployment-error</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentError { get; } = new("deployment-error");
 
-    /// <summary>The value <c>deployment-prepared</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentPrepared { get; } = new("deployment-prepared");
 
-    /// <summary>The value <c>deployment-ready</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentReady { get; } = new("deployment-ready");
 
-    /// <summary>The value <c>deployment.blocked</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentBlocked { get; } = new("deployment.blocked");
 
-    /// <summary>The value <c>deployment.build-requested</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentBuildRequested { get; } = new("deployment.build-requested");
 
-    /// <summary>The value <c>deployment.canceled</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCanceledOption { get; } = new("deployment.canceled");
 
-    /// <summary>The value <c>deployment.check-rerequested</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCheckRerequestedOption { get; } = new("deployment.check-rerequested");
 
-    /// <summary>The value <c>deployment.checkrun.cancel</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCheckrunCancel { get; } = new("deployment.checkrun.cancel");
 
-    /// <summary>The value <c>deployment.checkrun.start</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCheckrunStart { get; } = new("deployment.checkrun.start");
 
-    /// <summary>The value <c>deployment.checks.failed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentChecksFailed { get; } = new("deployment.checks.failed");
 
-    /// <summary>The value <c>deployment.checks.succeeded</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentChecksSucceeded { get; } = new("deployment.checks.succeeded");
 
-    /// <summary>The value <c>deployment.cleanup</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCleanup { get; } = new("deployment.cleanup");
 
-    /// <summary>The value <c>deployment.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentCreated { get; } = new("deployment.created");
 
-    /// <summary>The value <c>deployment.error</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentErrorOption { get; } = new("deployment.error");
 
-    /// <summary>The value <c>deployment.integration.action.cancel</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentIntegrationActionCancel { get; } = new("deployment.integration.action.cancel");
 
-    /// <summary>The value <c>deployment.integration.action.cleanup</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentIntegrationActionCleanup { get; } = new("deployment.integration.action.cleanup");
 
-    /// <summary>The value <c>deployment.integration.action.start</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentIntegrationActionStart { get; } = new("deployment.integration.action.start");
 
-    /// <summary>The value <c>deployment.promoted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentPromoted { get; } = new("deployment.promoted");
 
-    /// <summary>The value <c>deployment.ready</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentReadyOption { get; } = new("deployment.ready");
 
-    /// <summary>The value <c>deployment.rollback</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentRollback { get; } = new("deployment.rollback");
 
-    /// <summary>The value <c>deployment.succeeded</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DeploymentSucceeded { get; } = new("deployment.succeeded");
 
-    /// <summary>The value <c>domain-created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainCreated { get; } = new("domain-created");
 
-    /// <summary>The value <c>domain.auto-renew.changed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainAutoRenewChanged { get; } = new("domain.auto-renew.changed");
 
-    /// <summary>The value <c>domain.certificate.add</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainCertificateAdd { get; } = new("domain.certificate.add");
 
-    /// <summary>The value <c>domain.certificate.add.failed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainCertificateAddFailed { get; } = new("domain.certificate.add.failed");
 
-    /// <summary>The value <c>domain.certificate.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainCertificateDeleted { get; } = new("domain.certificate.deleted");
 
-    /// <summary>The value <c>domain.certificate.renew</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainCertificateRenew { get; } = new("domain.certificate.renew");
 
-    /// <summary>The value <c>domain.certificate.renew.failed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainCertificateRenewFailed { get; } = new("domain.certificate.renew.failed");
 
-    /// <summary>The value <c>domain.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainCreatedOption { get; } = new("domain.created");
 
-    /// <summary>The value <c>domain.dns.records.changed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainDnsRecordsChanged { get; } = new("domain.dns.records.changed");
 
-    /// <summary>The value <c>domain.renewal</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainRenewal { get; } = new("domain.renewal");
 
-    /// <summary>The value <c>domain.renewal.failed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainRenewalFailed { get; } = new("domain.renewal.failed");
 
-    /// <summary>The value <c>domain.transfer-in.completed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainTransferInCompleted { get; } = new("domain.transfer-in.completed");
 
-    /// <summary>The value <c>domain.transfer-in.failed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainTransferInFailed { get; } = new("domain.transfer-in.failed");
 
-    /// <summary>The value <c>domain.transfer-in.started</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent DomainTransferInStarted { get; } = new("domain.transfer-in.started");
 
-    /// <summary>The value <c>edge-config.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent EdgeConfigCreated { get; } = new("edge-config.created");
 
-    /// <summary>The value <c>edge-config.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent EdgeConfigDeleted { get; } = new("edge-config.deleted");
 
-    /// <summary>The value <c>edge-config.items.updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent EdgeConfigItemsUpdated { get; } = new("edge-config.items.updated");
 
-    /// <summary>The value <c>firewall.attack</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FirewallAttack { get; } = new("firewall.attack");
 
-    /// <summary>The value <c>firewall.custom-rule-anomaly</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FirewallCustomRuleAnomaly { get; } = new("firewall.custom-rule-anomaly");
 
-    /// <summary>The value <c>firewall.system-rule-anomaly</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FirewallSystemRuleAnomaly { get; } = new("firewall.system-rule-anomaly");
 
-    /// <summary>The value <c>flag.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FlagCreated { get; } = new("flag.created");
 
-    /// <summary>The value <c>flag.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FlagDeleted { get; } = new("flag.deleted");
 
-    /// <summary>The value <c>flag.segment.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FlagSegmentCreated { get; } = new("flag.segment.created");
 
-    /// <summary>The value <c>flag.segment.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FlagSegmentDeleted { get; } = new("flag.segment.deleted");
 
-    /// <summary>The value <c>flag.segment.updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FlagSegmentUpdated { get; } = new("flag.segment.updated");
 
-    /// <summary>The value <c>flag.updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FlagUpdated { get; } = new("flag.updated");
 
-    /// <summary>The value <c>function.archival-required</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FunctionArchivalRequired { get; } = new("function.archival-required");
 
-    /// <summary>The value <c>function.removal-required</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent FunctionRemovalRequired { get; } = new("function.removal-required");
 
-    /// <summary>The value <c>integration-configuration-permission-updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationConfigurationPermissionUpdated { get; } = new(
         "integration-configuration-permission-updated");
 
-    /// <summary>The value <c>integration-configuration-removed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationConfigurationRemoved { get; } = new("integration-configuration-removed");
 
-    /// <summary>The value <c>integration-configuration-scope-change-confirmed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationConfigurationScopeChangeConfirmed { get; } = new(
         "integration-configuration-scope-change-confirmed");
 
-    /// <summary>The value <c>integration-configuration.permission-upgraded</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationConfigurationPermissionUpgraded { get; } = new(
         "integration-configuration.permission-upgraded");
 
-    /// <summary>The value <c>integration-configuration.removed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationConfigurationRemovedOption { get; } = new("integration-configuration.removed");
 
-    /// <summary>The value <c>integration-configuration.scope-change-confirmed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationConfigurationScopeChangeConfirmedOption { get; } = new(
         "integration-configuration.scope-change-confirmed");
 
-    /// <summary>The value <c>integration-configuration.transferred</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationConfigurationTransferred { get; } = new("integration-configuration.transferred");
 
-    /// <summary>The value <c>integration-resource.project-connected</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationResourceProjectConnected { get; } = new(
         "integration-resource.project-connected");
 
-    /// <summary>The value <c>integration-resource.project-disconnected</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent IntegrationResourceProjectDisconnected { get; } = new(
         "integration-resource.project-disconnected");
 
-    /// <summary>The value <c>marketplace.invoice.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MarketplaceInvoiceCreated { get; } = new("marketplace.invoice.created");
 
-    /// <summary>The value <c>marketplace.invoice.notpaid</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MarketplaceInvoiceNotpaid { get; } = new("marketplace.invoice.notpaid");
 
-    /// <summary>The value <c>marketplace.invoice.overdue</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MarketplaceInvoiceOverdue { get; } = new("marketplace.invoice.overdue");
 
-    /// <summary>The value <c>marketplace.invoice.paid</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MarketplaceInvoicePaid { get; } = new("marketplace.invoice.paid");
 
-    /// <summary>The value <c>marketplace.invoice.refunded</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MarketplaceInvoiceRefunded { get; } = new("marketplace.invoice.refunded");
 
-    /// <summary>The value <c>marketplace.member.changed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MarketplaceMemberChanged { get; } = new("marketplace.member.changed");
 
-    /// <summary>The value <c>message.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MessageCreated { get; } = new("message.created");
 
-    /// <summary>The value <c>message.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MessageDeleted { get; } = new("message.deleted");
 
-    /// <summary>The value <c>message.mentioned</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MessageMentioned { get; } = new("message.mentioned");
 
-    /// <summary>The value <c>message.reaction-added</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MessageReactionAdded { get; } = new("message.reaction-added");
 
-    /// <summary>The value <c>message.reaction-removed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MessageReactionRemoved { get; } = new("message.reaction-removed");
 
-    /// <summary>The value <c>message.updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent MessageUpdated { get; } = new("message.updated");
 
-    /// <summary>The value <c>observability.anomaly</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ObservabilityAnomaly { get; } = new("observability.anomaly");
 
-    /// <summary>The value <c>observability.anomaly-error</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ObservabilityAnomalyError { get; } = new("observability.anomaly-error");
 
-    /// <summary>The value <c>observability.error-anomaly</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ObservabilityErrorAnomaly { get; } = new("observability.error-anomaly");
 
-    /// <summary>The value <c>observability.usage-anomaly</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ObservabilityUsageAnomaly { get; } = new("observability.usage-anomaly");
 
-    /// <summary>The value <c>project-created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectCreated { get; } = new("project-created");
 
-    /// <summary>The value <c>project-removed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectRemoved { get; } = new("project-removed");
 
-    /// <summary>The value <c>project.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectCreatedOption { get; } = new("project.created");
 
-    /// <summary>The value <c>project.domain.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectDomainCreated { get; } = new("project.domain.created");
 
-    /// <summary>The value <c>project.domain.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectDomainDeleted { get; } = new("project.domain.deleted");
 
-    /// <summary>The value <c>project.domain.moved</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectDomainMoved { get; } = new("project.domain.moved");
 
-    /// <summary>The value <c>project.domain.unverified</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectDomainUnverified { get; } = new("project.domain.unverified");
 
-    /// <summary>The value <c>project.domain.updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectDomainUpdated { get; } = new("project.domain.updated");
 
-    /// <summary>The value <c>project.domain.verified</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectDomainVerified { get; } = new("project.domain.verified");
 
-    /// <summary>The value <c>project.env-variable.created</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectEnvVariableCreated { get; } = new("project.env-variable.created");
 
-    /// <summary>The value <c>project.env-variable.deleted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectEnvVariableDeleted { get; } = new("project.env-variable.deleted");
 
-    /// <summary>The value <c>project.env-variable.updated</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectEnvVariableUpdated { get; } = new("project.env-variable.updated");
 
-    /// <summary>The value <c>project.removed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectRemovedOption { get; } = new("project.removed");
 
-    /// <summary>The value <c>project.renamed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectRenamed { get; } = new("project.renamed");
 
-    /// <summary>The value <c>project.rolling-release.aborted</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectRollingReleaseAborted { get; } = new("project.rolling-release.aborted");
 
-    /// <summary>The value <c>project.rolling-release.approved</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectRollingReleaseApproved { get; } = new("project.rolling-release.approved");
 
-    /// <summary>The value <c>project.rolling-release.completed</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectRollingReleaseCompleted { get; } = new("project.rolling-release.completed");
 
-    /// <summary>The value <c>project.rolling-release.started</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ProjectRollingReleaseStarted { get; } = new("project.rolling-release.started");
 
-    /// <summary>The value <c>test-webhook</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent TestWebhook { get; } = new("test-webhook");
 
-    /// <summary>The value <c>thread.resolved</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ThreadResolved { get; } = new("thread.resolved");
 
-    /// <summary>The value <c>thread.unresolved</c>.</summary>
     public static GetWebhooksResponseObjectListWithItemProjectsMetadataEvent ThreadUnresolved { get; } = new("thread.unresolved");
 
     /// <summary>

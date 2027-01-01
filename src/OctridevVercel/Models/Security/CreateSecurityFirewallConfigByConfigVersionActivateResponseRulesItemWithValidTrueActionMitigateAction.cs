@@ -15,25 +15,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateActionJsonConverter))]
 public readonly record struct CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateAction Redirect { get; } = new("redirect");
 
     /// <summary>

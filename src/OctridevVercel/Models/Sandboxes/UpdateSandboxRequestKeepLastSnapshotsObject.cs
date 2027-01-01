@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSandboxRequestKeepLastSnapshotsObject</c> object.</summary>
 public sealed record UpdateSandboxRequestKeepLastSnapshotsObject : SdkModel
 {
     /// <summary>Number of most recent snapshots to keep.</summary>

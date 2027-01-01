@@ -14,7 +14,6 @@ public sealed record CreateSandboxesV4Request
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>networkPolicy</c> field.</summary>
     [JsonPropertyName("networkPolicy")]
     public ICreateSandboxesV4RequestNetworkPolicy? NetworkPolicy { get; init; }
 

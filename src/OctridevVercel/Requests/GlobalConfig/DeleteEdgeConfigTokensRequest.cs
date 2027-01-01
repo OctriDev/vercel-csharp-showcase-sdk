@@ -14,11 +14,9 @@ public sealed record DeleteEdgeConfigTokensRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>tokens</c> field.</summary>
     [JsonPropertyName("tokens")]
     public IReadOnlyList<string>? Tokens { get; init; }
 
-    /// <summary>The <c>ids</c> field.</summary>
     [JsonPropertyName("ids")]
     public IReadOnlyList<string>? Ids { get; init; }
 

@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithElasticConcurrencyEnabled : SdkModel
 {
-    /// <summary>The <c>buildQueueConfiguration</c> field.</summary>
     [JsonPropertyName("buildQueueConfiguration")]
     public UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration? BuildQueueConfiguration { get; init; }
 
-    /// <summary>The <c>elasticConcurrencyEnabled</c> field.</summary>
     [JsonPropertyName("elasticConcurrencyEnabled")]
     public required bool ElasticConcurrencyEnabled { get; init; }
 
-    /// <summary>The <c>oldBuildQueueConfiguration</c> field.</summary>
     [JsonPropertyName("oldBuildQueueConfiguration")]
     public UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration? OldBuildQueueConfiguration { get; init; }
 
-    /// <summary>The <c>oldElasticConcurrencyEnabled</c> field.</summary>
     [JsonPropertyName("oldElasticConcurrencyEnabled")]
     public required bool OldElasticConcurrencyEnabled { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

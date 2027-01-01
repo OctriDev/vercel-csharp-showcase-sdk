@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainRequestDeliveryNoneObjectAclJsonConverter))]
 public readonly record struct CreateDrainRequestDeliveryNoneObjectAcl(string Value)
 {
-    /// <summary>The value <c>private</c>.</summary>
     public static CreateDrainRequestDeliveryNoneObjectAcl Private { get; } = new("private");
 
-    /// <summary>The value <c>bucket-owner-read</c>.</summary>
     public static CreateDrainRequestDeliveryNoneObjectAcl BucketOwnerRead { get; } = new("bucket-owner-read");
 
-    /// <summary>The value <c>bucket-owner-full-control</c>.</summary>
     public static CreateDrainRequestDeliveryNoneObjectAcl BucketOwnerFullControl { get; } = new("bucket-owner-full-control");
 
     /// <summary>Converts a string to a <see cref="CreateDrainRequestDeliveryNoneObjectAcl"/>.</summary>

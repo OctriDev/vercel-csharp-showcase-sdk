@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseSandbox</c> object.</summary>
 public sealed record GetProjectsResponseSandbox : SdkModel
 {
-    /// <summary>The <c>failoverRegions</c> field.</summary>
     [JsonPropertyName("failoverRegions")]
     public IReadOnlyList<GetProjectsResponseSandboxFailoverRegion>? FailoverRegions { get; init; }
 
-    /// <summary>The <c>region</c> field.</summary>
     [JsonPropertyName("region")]
     public GetProjectsResponseSandboxRegion? Region { get; init; }
 }

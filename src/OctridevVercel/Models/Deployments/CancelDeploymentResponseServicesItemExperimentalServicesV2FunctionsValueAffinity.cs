@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity : SdkModel
 {
     /// <summary>Always <c>strict</c>.</summary>

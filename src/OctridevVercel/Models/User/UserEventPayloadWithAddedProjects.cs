@@ -6,31 +6,24 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAddedProjects : SdkModel
 {
-    /// <summary>The <c>addedProjects</c> field.</summary>
     [JsonPropertyName("addedProjects")]
     public required IReadOnlyList<UserEventPayloadWithAddedProjectsAddedProject> AddedProjects { get; init; }
 
-    /// <summary>The <c>addedProviders</c> field.</summary>
     [JsonPropertyName("addedProviders")]
     public required IReadOnlyList<string> AddedProviders { get; init; }
 
-    /// <summary>The <c>enableVercelCiSameRepository</c> field.</summary>
     [JsonPropertyName("enableVercelCiSameRepository")]
     public bool? EnableVercelCiSameRepository { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>removedProjects</c> field.</summary>
     [JsonPropertyName("removedProjects")]
     public required IReadOnlyList<UserEventPayloadWithAddedProjectsRemovedProject> RemovedProjects { get; init; }
 
-    /// <summary>The <c>removedProviders</c> field.</summary>
     [JsonPropertyName("removedProviders")]
     public required IReadOnlyList<string> RemovedProviders { get; init; }
 }

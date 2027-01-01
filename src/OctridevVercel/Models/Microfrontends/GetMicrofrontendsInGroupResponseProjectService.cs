@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectService</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectService : SdkModel
 {
     /// <summary>Framework slug, when the service has one (omitted otherwise).</summary>

@@ -3,15 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasicProject</c>
-/// object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasicProject
     : SdkModel
 {
-    /// <summary>The <c>ids</c> field.</summary>
     [JsonPropertyName("ids")]
     public IReadOnlyList<string>? Ids { get; init; }
 }

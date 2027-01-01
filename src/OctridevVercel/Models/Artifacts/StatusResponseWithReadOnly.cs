@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>StatusResponseWithReadOnly</c> object.</summary>
 public sealed record StatusResponseWithReadOnly : SdkModel, IStatusResponse
 {
     /// <summary>Present and <c>true</c> when the token can read artifacts but cannot upload them.</summary>
     [JsonPropertyName("readOnly")]
     public bool? ReadOnly { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required StatusResponseWithReadOnlyStatus Status { get; init; }
 }

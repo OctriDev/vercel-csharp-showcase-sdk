@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationsResponseInvocationBootstrappingStarted</c> object.</summary>
 public sealed record ListVercelCiInvocationsResponseInvocationBootstrappingStarted : SdkModel
 {
-    /// <summary>The <c>startedAt</c> field.</summary>
     [JsonPropertyName("startedAt")]
     public required double StartedAt { get; init; }
 }

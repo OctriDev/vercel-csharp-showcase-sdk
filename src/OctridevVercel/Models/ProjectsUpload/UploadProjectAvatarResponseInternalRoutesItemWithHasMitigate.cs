@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate</c> object.</summary>
 public sealed record UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate : SdkModel
 {
     /// <summary>Always <c>block_legal_cwc</c>.</summary>

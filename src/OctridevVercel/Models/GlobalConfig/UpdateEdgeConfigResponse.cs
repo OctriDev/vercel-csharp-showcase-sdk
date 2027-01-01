@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>A Global Config</summary>
 public sealed record UpdateEdgeConfigResponse : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
@@ -14,23 +13,18 @@ public sealed record UpdateEdgeConfigResponse : SdkModel
     [JsonPropertyName("createdBy")]
     public string? CreatedBy { get; init; }
 
-    /// <summary>The <c>digest</c> field.</summary>
     [JsonPropertyName("digest")]
     public required string Digest { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>itemCount</c> field.</summary>
     [JsonPropertyName("itemCount")]
     public required double ItemCount { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>sizeInBytes</c> field.</summary>
     [JsonPropertyName("sizeInBytes")]
     public required double SizeInBytes { get; init; }
 
@@ -41,7 +35,6 @@ public sealed record UpdateEdgeConfigResponse : SdkModel
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

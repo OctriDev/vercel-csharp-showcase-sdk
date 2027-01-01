@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentMetadata</c> object.</summary>
 public sealed record SegmentMetadata : SdkModel
 {
-    /// <summary>The <c>creator</c> field.</summary>
     [JsonPropertyName("creator")]
     public SegmentMetadataCreator? Creator { get; init; }
 }

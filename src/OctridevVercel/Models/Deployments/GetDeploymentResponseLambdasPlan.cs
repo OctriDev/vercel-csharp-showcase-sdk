@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasPlanJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasPlan(string Value)
 {
-    /// <summary>The value <c>enterprise</c>.</summary>
     public static GetDeploymentResponseLambdasPlan Enterprise { get; } = new("enterprise");
 
-    /// <summary>The value <c>hobby</c>.</summary>
     public static GetDeploymentResponseLambdasPlan Hobby { get; } = new("hobby");
 
-    /// <summary>The value <c>pro</c>.</summary>
     public static GetDeploymentResponseLambdasPlan Pro { get; } = new("pro");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasPlan"/>.</summary>

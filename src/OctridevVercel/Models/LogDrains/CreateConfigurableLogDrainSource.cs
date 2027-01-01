@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateConfigurableLogDrainSourceJsonConverter))]
 public readonly record struct CreateConfigurableLogDrainSource(string Value)
 {
-    /// <summary>The value <c>static</c>.</summary>
     public static CreateConfigurableLogDrainSource Static { get; } = new("static");
 
-    /// <summary>The value <c>lambda</c>.</summary>
     public static CreateConfigurableLogDrainSource Lambda { get; } = new("lambda");
 
-    /// <summary>The value <c>build</c>.</summary>
     public static CreateConfigurableLogDrainSource Build { get; } = new("build");
 
-    /// <summary>The value <c>edge</c>.</summary>
     public static CreateConfigurableLogDrainSource Edge { get; } = new("edge");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static CreateConfigurableLogDrainSource External { get; } = new("external");
 
-    /// <summary>The value <c>firewall</c>.</summary>
     public static CreateConfigurableLogDrainSource Firewall { get; } = new("firewall");
 
     /// <summary>Converts a string to a <see cref="CreateConfigurableLogDrainSource"/>.</summary>

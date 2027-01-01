@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>Key-value pairs of mount path and drive.</summary>
 public sealed record NamedSandboxMountsValue : SdkModel
 {
-    /// <summary>The <c>drive</c> field.</summary>
     [JsonPropertyName("drive")]
     public required string Drive { get; init; }
 
-    /// <summary>The <c>mode</c> field.</summary>
     [JsonPropertyName("mode")]
     public NamedSandboxMountsValueMode? Mode { get; init; }
 
-    /// <summary>The <c>snapshot</c> field.</summary>
     [JsonPropertyName("snapshot")]
     public string? Snapshot { get; init; }
 }

@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Claim matchers an OIDC token must satisfy to use the policy.</summary>
 public sealed record UserEventPayloadWithAfterBeforeClaim : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>values</c> field.</summary>
     [JsonPropertyName("values")]
     public required IReadOnlyList<UserEventPayloadWithAfterBeforeClaimValue> Values { get; init; }
 }

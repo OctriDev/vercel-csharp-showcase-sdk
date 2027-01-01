@@ -9,7 +9,6 @@ public sealed record GetVercelCiTaskRunLogsRequest
     /// <summary>When 1, stream log lines as newline-delimited JSON until the task run finishes.</summary>
     public GetVercelCiTaskRunLogsFollow? Follow { get; init; }
 
-    /// <summary>The <c>since</c> field.</summary>
     public double? Since { get; init; }
 
     /// <summary>Only return log lines with one of these levels.</summary>

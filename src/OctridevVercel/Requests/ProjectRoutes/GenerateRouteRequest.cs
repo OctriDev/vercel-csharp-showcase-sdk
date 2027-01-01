@@ -14,11 +14,9 @@ public sealed record GenerateRouteRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>prompt</c> field.</summary>
     [JsonPropertyName("prompt")]
     public required string Prompt { get; init; }
 
-    /// <summary>The <c>currentRoute</c> field.</summary>
     [JsonPropertyName("currentRoute")]
     public GenerateRouteCurrentRoute? CurrentRoute { get; init; }
 

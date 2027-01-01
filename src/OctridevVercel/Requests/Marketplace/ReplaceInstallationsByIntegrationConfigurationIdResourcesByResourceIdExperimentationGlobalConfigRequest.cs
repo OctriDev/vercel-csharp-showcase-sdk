@@ -9,7 +9,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequest
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required IReadOnlyDictionary<string, JsonNode?> Data { get; init; }
 }

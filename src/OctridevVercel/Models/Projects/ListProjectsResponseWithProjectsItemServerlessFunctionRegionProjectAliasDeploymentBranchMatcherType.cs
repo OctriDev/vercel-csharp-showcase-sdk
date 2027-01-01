@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasDeploymentBranchMatcherTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasDeploymentBranchMatcherType(string Value)
 {
-    /// <summary>The value <c>endsWith</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasDeploymentBranchMatcherType EndsWith { get; } = new("endsWith");
 
-    /// <summary>The value <c>equals</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasDeploymentBranchMatcherType EqualsOption { get; } = new("equals");
 
-    /// <summary>The value <c>startsWith</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasDeploymentBranchMatcherType StartsWith { get; } = new("startsWith");
 
     /// <summary>

@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEchMode : SdkModel
 {
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>echMode</c> field.</summary>
     [JsonPropertyName("echMode")]
     public required UserEventPayloadWithEchModeEchMode EchMode { get; init; }
 
-    /// <summary>The <c>previousEchMode</c> field.</summary>
     [JsonPropertyName("previousEchMode")]
     public required UserEventPayloadWithEchModePreviousEchMode PreviousEchMode { get; init; }
 }

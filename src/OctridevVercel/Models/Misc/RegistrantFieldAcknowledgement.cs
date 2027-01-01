@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RegistrantFieldAcknowledgement</c> object.</summary>
 public sealed record RegistrantFieldAcknowledgement : SdkModel, IRegistrantField
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public required string Description { get; init; }
 
-    /// <summary>The <c>required</c> field.</summary>
     [JsonPropertyName("required")]
     public required bool Required { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 
-    /// <summary>The <c>validation</c> field.</summary>
     [JsonPropertyName("validation")]
     public string? Validation { get; init; }
 
-    /// <summary>The <c>required_when</c> field.</summary>
     [JsonPropertyName("required_when")]
     public RegistrantFieldAcknowledgementRequiredWhen? RequiredWhen { get; init; }
 
@@ -31,7 +25,6 @@ public sealed record RegistrantFieldAcknowledgement : SdkModel, IRegistrantField
     [JsonRequired]
     public string Type { get; init; } = "acknowledgement";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 }

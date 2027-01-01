@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasChecksConclusionJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasChecksConclusion(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static CreateDeploymentResponseLambdasChecksConclusion Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static CreateDeploymentResponseLambdasChecksConclusion Failed { get; } = new("failed");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static CreateDeploymentResponseLambdasChecksConclusion Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static CreateDeploymentResponseLambdasChecksConclusion Succeeded { get; } = new("succeeded");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasChecksConclusion"/>.</summary>

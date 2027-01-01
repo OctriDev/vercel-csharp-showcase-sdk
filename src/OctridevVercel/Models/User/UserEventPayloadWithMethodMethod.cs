@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithMethodMethodJsonConverter))]
 public readonly record struct UserEventPayloadWithMethodMethod(string Value)
 {
-    /// <summary>The value <c>email-otp</c>.</summary>
     public static UserEventPayloadWithMethodMethod EmailOtp { get; } = new("email-otp");
 
-    /// <summary>The value <c>recovery-code</c>.</summary>
     public static UserEventPayloadWithMethodMethod RecoveryCode { get; } = new("recovery-code");
 
-    /// <summary>The value <c>totp</c>.</summary>
     public static UserEventPayloadWithMethodMethod Totp { get; } = new("totp");
 
-    /// <summary>The value <c>webauthn</c>.</summary>
     public static UserEventPayloadWithMethodMethod Webauthn { get; } = new("webauthn");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithMethodMethod"/>.</summary>

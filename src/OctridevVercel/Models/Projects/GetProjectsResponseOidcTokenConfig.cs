@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseOidcTokenConfig</c> object.</summary>
 public sealed record GetProjectsResponseOidcTokenConfig : SdkModel
 {
     /// <summary>Whether or not to generate OpenID Connect JSON Web Tokens.</summary>

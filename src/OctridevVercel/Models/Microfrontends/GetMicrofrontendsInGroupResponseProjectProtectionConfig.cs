@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectProtectionConfig</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectProtectionConfig : SdkModel
 {
-    /// <summary>The <c>sandboxUrls</c> field.</summary>
     [JsonPropertyName("sandboxUrls")]
     public GetMicrofrontendsInGroupResponseProjectProtectionConfigSandboxUrls? SandboxUrls { get; init; }
 }

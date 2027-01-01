@@ -6,10 +6,8 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="VercelCiClient.GetJobRunLogsAsync"/>.</summary>
 public sealed record GetVercelCiJobRunLogsRequest
 {
-    /// <summary>The <c>follow</c> field.</summary>
     public GetVercelCiJobRunLogsFollow? Follow { get; init; }
 
-    /// <summary>The <c>since</c> field.</summary>
     public double? Since { get; init; }
 
     /// <summary>Only return log lines with one of these levels.</summary>

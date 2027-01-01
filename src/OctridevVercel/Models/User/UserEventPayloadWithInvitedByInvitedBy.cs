@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithInvitedByInvitedBy</c> object.</summary>
 public sealed record UserEventPayloadWithInvitedByInvitedBy : SdkModel
 {
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>userId</c> field.</summary>
     [JsonPropertyName("userId")]
     public string? UserId { get; init; }
 }

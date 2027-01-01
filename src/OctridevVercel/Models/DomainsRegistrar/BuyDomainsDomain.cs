@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyDomainsDomain</c> object.</summary>
 public sealed record BuyDomainsDomain : SdkModel
 {
     /// <summary>A valid domain name</summary>
@@ -23,7 +22,6 @@ public sealed record BuyDomainsDomain : SdkModel
     [JsonPropertyName("years")]
     public required double Years { get; init; }
 
-    /// <summary>The <c>expectedPrice</c> field.</summary>
     [JsonPropertyName("expectedPrice")]
     public required double ExpectedPrice { get; init; }
 

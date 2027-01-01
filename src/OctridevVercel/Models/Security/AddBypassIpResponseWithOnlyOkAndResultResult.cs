@@ -3,62 +3,47 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddBypassIpResponseWithOnlyOkAndResultResult</c> object.</summary>
 public sealed record AddBypassIpResponseWithOnlyOkAndResultResult : SdkModel
 {
-    /// <summary>The <c>Action</c> field.</summary>
     [JsonPropertyName("Action")]
     public AddBypassIpResponseWithOnlyOkAndResultResultAction? Action { get; init; }
 
-    /// <summary>The <c>ActorId</c> field.</summary>
     [JsonPropertyName("ActorId")]
     public string? ActorId { get; init; }
 
-    /// <summary>The <c>CreatedAt</c> field.</summary>
     [JsonPropertyName("CreatedAt")]
     public required string CreatedAt { get; init; }
 
-    /// <summary>The <c>DeletedAt</c> field.</summary>
     [JsonPropertyName("DeletedAt")]
     public string? DeletedAt { get; init; }
 
-    /// <summary>The <c>Domain</c> field.</summary>
     [JsonPropertyName("Domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>ExpiresAt</c> field.</summary>
     [JsonPropertyName("ExpiresAt")]
     public double? ExpiresAt { get; init; }
 
-    /// <summary>The <c>Id</c> field.</summary>
     [JsonPropertyName("Id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>Ip</c> field.</summary>
     [JsonPropertyName("Ip")]
     public required string Ip { get; init; }
 
-    /// <summary>The <c>IsProjectRule</c> field.</summary>
     [JsonPropertyName("IsProjectRule")]
     public bool? IsProjectRule { get; init; }
 
-    /// <summary>The <c>Note</c> field.</summary>
     [JsonPropertyName("Note")]
     public string? Note { get; init; }
 
-    /// <summary>The <c>OwnerId</c> field.</summary>
     [JsonPropertyName("OwnerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>ProjectId</c> field.</summary>
     [JsonPropertyName("ProjectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>UpdatedAt</c> field.</summary>
     [JsonPropertyName("UpdatedAt")]
     public required string UpdatedAt { get; init; }
 
-    /// <summary>The <c>UpdatedAtHour</c> field.</summary>
     [JsonPropertyName("UpdatedAtHour")]
     public required string UpdatedAtHour { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="EdgeCacheClient.InvalidateByTagsAsync"/>.</summary>
 public sealed record InvalidateByTagsRequest
 {
-    /// <summary>The <c>projectIdOrName</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectIdOrName { get; init; }
 
@@ -18,11 +17,9 @@ public sealed record InvalidateByTagsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>tags</c> field.</summary>
     [JsonPropertyName("tags")]
     public required InvalidateByTagsTags Tags { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public InvalidateByTagsTarget? Target { get; init; }
 }

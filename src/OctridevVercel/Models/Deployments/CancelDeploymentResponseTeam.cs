@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The team that owns the deployment if any</summary>
 public sealed record CancelDeploymentResponseTeam : SdkModel
 {
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     public string? Avatar { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

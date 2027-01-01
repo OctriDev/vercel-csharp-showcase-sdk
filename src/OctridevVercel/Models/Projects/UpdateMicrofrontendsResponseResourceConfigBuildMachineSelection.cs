@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseResourceConfigBuildMachineSelectionJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection(string Value)
 {
-    /// <summary>The value <c>elastic</c>.</summary>
     public static UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>fixed</c>.</summary>
     public static UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection Fixed { get; } = new("fixed");
 
     /// <summary>

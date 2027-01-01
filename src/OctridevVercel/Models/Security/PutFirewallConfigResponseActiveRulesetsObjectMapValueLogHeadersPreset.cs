@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPresetJsonConverter))]
 public readonly record struct PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPreset(string Value)
 {
-    /// <summary>The value <c>*</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPreset Empty { get; } = new("*");
 
     /// <summary>

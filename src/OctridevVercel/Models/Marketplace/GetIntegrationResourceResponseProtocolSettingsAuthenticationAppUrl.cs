@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationResourceResponseProtocolSettingsAuthenticationAppUrl</c> object.</summary>
 public sealed record GetIntegrationResourceResponseProtocolSettingsAuthenticationAppUrl : SdkModel
 {
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required GetIntegrationResourceResponseProtocolSettingsAuthenticationAppUrlTarget Target { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

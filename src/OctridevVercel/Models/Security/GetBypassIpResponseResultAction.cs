@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetBypassIpResponseResultActionJsonConverter))]
 public readonly record struct GetBypassIpResponseResultAction(string Value)
 {
-    /// <summary>The value <c>block</c>.</summary>
     public static GetBypassIpResponseResultAction Block { get; } = new("block");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetBypassIpResponseResultAction Bypass { get; } = new("bypass");
 
     /// <summary>Converts a string to a <see cref="GetBypassIpResponseResultAction"/>.</summary>

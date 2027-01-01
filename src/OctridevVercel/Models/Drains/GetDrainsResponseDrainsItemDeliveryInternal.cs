@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponseDrainsItemDeliveryInternal</c> object.</summary>
 public sealed record GetDrainsResponseDrainsItemDeliveryInternal : SdkModel, IGetDrainsResponseDrainsItemDelivery
 {
     /// <summary>Always <c>vercel-otel-traces-db</c>.</summary>

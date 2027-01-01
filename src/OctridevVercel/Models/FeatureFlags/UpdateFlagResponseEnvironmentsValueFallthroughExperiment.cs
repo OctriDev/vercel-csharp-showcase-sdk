@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagResponseEnvironmentsValueFallthroughExperiment</c> object.</summary>
 public sealed record UpdateFlagResponseEnvironmentsValueFallthroughExperiment
     : SdkModel,
         IUpdateFlagResponseEnvironmentsValueFallthrough

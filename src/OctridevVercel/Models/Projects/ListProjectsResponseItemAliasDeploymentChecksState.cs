@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseItemAliasDeploymentChecksStateJsonConverter))]
 public readonly record struct ListProjectsResponseItemAliasDeploymentChecksState(string Value)
 {
-    /// <summary>The value <c>completed</c>.</summary>
     public static ListProjectsResponseItemAliasDeploymentChecksState Completed { get; } = new("completed");
 
-    /// <summary>The value <c>registered</c>.</summary>
     public static ListProjectsResponseItemAliasDeploymentChecksState Registered { get; } = new("registered");
 
-    /// <summary>The value <c>running</c>.</summary>
     public static ListProjectsResponseItemAliasDeploymentChecksState Running { get; } = new("running");
 
     /// <summary>Converts a string to a <see cref="ListProjectsResponseItemAliasDeploymentChecksState"/>.</summary>

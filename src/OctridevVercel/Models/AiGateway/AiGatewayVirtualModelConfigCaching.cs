@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayVirtualModelConfigCachingJsonConverter))]
 public readonly record struct AiGatewayVirtualModelConfigCaching(string Value)
 {
-    /// <summary>The value <c>auto</c>.</summary>
     public static AiGatewayVirtualModelConfigCaching Auto { get; } = new("auto");
 
     /// <summary>Converts a string to a <see cref="AiGatewayVirtualModelConfigCaching"/>.</summary>

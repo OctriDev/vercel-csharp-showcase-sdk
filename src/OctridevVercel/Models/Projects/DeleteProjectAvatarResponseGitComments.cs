@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseGitComments</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseGitComments : SdkModel
 {
     /// <summary>Whether the Vercel bot should comment on commits</summary>

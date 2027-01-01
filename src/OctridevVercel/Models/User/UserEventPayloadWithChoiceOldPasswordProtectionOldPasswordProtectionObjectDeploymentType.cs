@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>

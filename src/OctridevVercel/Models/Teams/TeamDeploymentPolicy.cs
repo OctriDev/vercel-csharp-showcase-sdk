@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record TeamDeploymentPolicy : SdkModel
 {
-    /// <summary>The <c>deploymentSources</c> field.</summary>
     [JsonPropertyName("deploymentSources")]
     public IReadOnlyList<TeamDeploymentPolicyDeploymentSource>? DeploymentSources { get; init; }
 
-    /// <summary>The <c>gitSources</c> field.</summary>
     [JsonPropertyName("gitSources")]
     public IReadOnlyList<TeamDeploymentPolicyGitSource>? GitSources { get; init; }
 }

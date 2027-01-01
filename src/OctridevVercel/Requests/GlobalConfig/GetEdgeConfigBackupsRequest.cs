@@ -6,13 +6,10 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="GlobalConfigClient.GetEdgeConfigBackupsAsync"/>.</summary>
 public sealed record GetEdgeConfigBackupsRequest
 {
-    /// <summary>The <c>next</c> field.</summary>
     public string? Next { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public double? Limit { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     public string? Metadata { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

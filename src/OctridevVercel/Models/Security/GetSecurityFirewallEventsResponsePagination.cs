@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallEventsResponsePagination</c> object.</summary>
 public sealed record GetSecurityFirewallEventsResponsePagination : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,7 +17,6 @@ public sealed record GetSecurityFirewallEventsResponsePagination : SdkModel
         Next = next;
     }
 
-    /// <summary>The <c>hasMore</c> field.</summary>
     [JsonPropertyName("hasMore")]
     [JsonRequired]
     public required bool HasMore { get; init; }

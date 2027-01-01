@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction : SdkModel
 {
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigate? Mitigate { get; init; }
 }

@@ -14,7 +14,6 @@ public sealed record CreateFlagSegmentRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string SlugParameter { get; init; }
 
@@ -22,11 +21,9 @@ public sealed record CreateFlagSegmentRequest
     [JsonPropertyName("createdBy")]
     public string? CreatedBy { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public required string Label { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
@@ -34,7 +31,6 @@ public sealed record CreateFlagSegmentRequest
     [JsonPropertyName("data")]
     public required CreateFlagSegmentData Data { get; init; }
 
-    /// <summary>The <c>hint</c> field.</summary>
     [JsonPropertyName("hint")]
     public required string Hint { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments : SdkModel
 {
-    /// <summary>The <c>onCommit</c> field.</summary>
     [JsonPropertyName("onCommit")]
     public required bool OnCommit { get; init; }
 
-    /// <summary>The <c>onPullRequest</c> field.</summary>
     [JsonPropertyName("onPullRequest")]
     public required bool OnPullRequest { get; init; }
 }

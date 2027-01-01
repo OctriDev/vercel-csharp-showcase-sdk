@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationResponseWithNotification</c> object.</summary>
 public sealed record GetConfigurationResponseWithNotification : SdkModel, IGetConfigurationResponse
 {
     /// <summary>
@@ -13,7 +12,6 @@ public sealed record GetConfigurationResponseWithNotification : SdkModel, IGetCo
     [JsonPropertyName("acceptedPoliciesInheritedFromInstallationId")]
     public string? AcceptedPoliciesInheritedFromInstallationId { get; init; }
 
-    /// <summary>The <c>canConfigureOpenTelemetry</c> field.</summary>
     [JsonPropertyName("canConfigureOpenTelemetry")]
     public bool? CanConfigureOpenTelemetry { get; init; }
 
@@ -50,7 +48,6 @@ public sealed record GetConfigurationResponseWithNotification : SdkModel, IGetCo
     [JsonPropertyName("disabledAt")]
     public double? DisabledAt { get; init; }
 
-    /// <summary>The <c>disabledReason</c> field.</summary>
     [JsonPropertyName("disabledReason")]
     public GetConfigurationResponseWithNotificationDisabledReason? DisabledReason { get; init; }
 
@@ -74,7 +71,6 @@ public sealed record GetConfigurationResponseWithNotification : SdkModel, IGetCo
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>notification</c> field.</summary>
     [JsonPropertyName("notification")]
     public required GetConfigurationResponseWithNotificationNotification Notification { get; init; }
 
@@ -118,7 +114,6 @@ public sealed record GetConfigurationResponseWithNotification : SdkModel, IGetCo
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>transferRequest</c> field.</summary>
     [JsonPropertyName("transferRequest")]
     public required IGetConfigurationResponseWithNotificationTransferRequest TransferRequest { get; init; }
 

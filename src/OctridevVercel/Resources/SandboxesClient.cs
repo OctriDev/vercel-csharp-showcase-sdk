@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>sandboxes</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class SandboxesClient
 {
@@ -719,7 +718,7 @@ public class SandboxesClient
                 Body = RequestBody.Json(request, SdkJsonContext.For<RunSessionCommandStreamRequest>()),
                 Accept = "application/x-ndjson",
             },
-            EventStream.Lines(SdkJsonContext.For<IRunSessionCommandResponse>()),
+            EventStream.LinesOrError(SdkJsonContext.For<IRunSessionCommandResponse>()),
             options,
             cancellationToken);
     }
@@ -899,7 +898,7 @@ public class SandboxesClient
                 Query = new QueryParameters { { "teamId", request?.TeamId }, { "slug", request?.Slug } },
                 Accept = "application/x-ndjson",
             },
-            EventStream.Lines(SdkJsonContext.For<IGetSessionCommandLogsResponse>()),
+            EventStream.LinesOrError(SdkJsonContext.For<IGetSessionCommandLogsResponse>()),
             options,
             cancellationToken);
     }

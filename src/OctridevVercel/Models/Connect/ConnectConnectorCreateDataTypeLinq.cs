@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorCreateDataTypeLinq</c> object.</summary>
 public sealed record ConnectConnectorCreateDataTypeLinq : SdkModel
 {
     /// <summary>Linq partner API token for the shared line.</summary>
     [JsonPropertyName("apiToken")]
     public required string ApiToken { get; init; }
 
-    /// <summary>The <c>phoneNumbers</c> field.</summary>
     [JsonPropertyName("phoneNumbers")]
     public IReadOnlyList<string>? PhoneNumbers { get; init; }
 }

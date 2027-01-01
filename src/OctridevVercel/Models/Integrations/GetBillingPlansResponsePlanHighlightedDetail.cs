@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetBillingPlansResponsePlanHighlightedDetail</c> object.</summary>
 public sealed record GetBillingPlansResponsePlanHighlightedDetail : SdkModel
 {
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public required string Label { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 }

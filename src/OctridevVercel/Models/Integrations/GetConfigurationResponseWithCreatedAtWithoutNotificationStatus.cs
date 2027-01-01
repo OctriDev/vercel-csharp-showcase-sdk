@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithCreatedAtWithoutNotificationStatusJsonConverter))]
 public readonly record struct GetConfigurationResponseWithCreatedAtWithoutNotificationStatus(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>resumed</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationStatus Resumed { get; } = new("resumed");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationStatus Uninstalled { get; } = new("uninstalled");
 
     /// <summary>

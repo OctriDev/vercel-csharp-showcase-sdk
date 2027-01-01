@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>logDrains</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class LogDrainsClient
 {
@@ -28,7 +27,6 @@ public class LogDrainsClient
     /// Retrieves a Configurable Log Drain. This endpoint must be called with a team AccessToken (integration OAuth2
     /// clients are not allowed). Only log drains owned by the authenticated team can be accessed.
     /// </remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -60,7 +58,6 @@ public class LogDrainsClient
     /// Deletes a Configurable Log Drain. This endpoint must be called with a team AccessToken (integration OAuth2
     /// clients are not allowed). Only log drains owned by the authenticated team can be deleted.
     /// </remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

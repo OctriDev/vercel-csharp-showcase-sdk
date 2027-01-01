@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseCreatorIntegration</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseCreatorIntegration : SdkModel, IDeleteProjectAvatarResponseCreator
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required DeleteProjectAvatarResponseCreatorIntegrationIntegration Integration { get; init; }
 

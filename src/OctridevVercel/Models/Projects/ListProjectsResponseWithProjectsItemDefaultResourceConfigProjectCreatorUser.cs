@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUser</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUser
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreator
@@ -29,12 +26,10 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonRequired]
     public string Type { get; init; } = "user";
 
-    /// <summary>The <c>via</c> field.</summary>
     [JsonPropertyName("via")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUserVia? Via { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     [JsonRequired]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUserUser User { get; init; }

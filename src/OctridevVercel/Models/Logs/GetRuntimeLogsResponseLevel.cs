@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRuntimeLogsResponseLevelJsonConverter))]
 public readonly record struct GetRuntimeLogsResponseLevel(string Value)
 {
-    /// <summary>The value <c>debug</c>.</summary>
     public static GetRuntimeLogsResponseLevel Debug { get; } = new("debug");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static GetRuntimeLogsResponseLevel Error { get; } = new("error");
 
-    /// <summary>The value <c>fatal</c>.</summary>
     public static GetRuntimeLogsResponseLevel Fatal { get; } = new("fatal");
 
-    /// <summary>The value <c>info</c>.</summary>
     public static GetRuntimeLogsResponseLevel Info { get; } = new("info");
 
-    /// <summary>The value <c>trace</c>.</summary>
     public static GetRuntimeLogsResponseLevel Trace { get; } = new("trace");
 
-    /// <summary>The value <c>warning</c>.</summary>
     public static GetRuntimeLogsResponseLevel Warning { get; } = new("warning");
 
     /// <summary>Converts a string to a <see cref="GetRuntimeLogsResponseLevel"/>.</summary>

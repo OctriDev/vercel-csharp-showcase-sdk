@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProtocolSettings</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProtocolSettings : SdkModel
 {
-    /// <summary>The <c>authentication</c> field.</summary>
     [JsonPropertyName("authentication")]
     public CreateIntegrationStoreDirectResponseStoreProtocolSettingsAuthentication? Authentication { get; init; }
 
-    /// <summary>The <c>experimentation</c> field.</summary>
     [JsonPropertyName("experimentation")]
     public CreateIntegrationStoreDirectResponseStoreProtocolSettingsExperimentation? Experimentation { get; init; }
 }

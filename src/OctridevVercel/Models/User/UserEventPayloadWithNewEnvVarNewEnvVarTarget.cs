@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNewEnvVarNewEnvVarTargetJsonConverter))]
 public readonly record struct UserEventPayloadWithNewEnvVarNewEnvVarTarget(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static UserEventPayloadWithNewEnvVarNewEnvVarTarget Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithNewEnvVarNewEnvVarTarget Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UserEventPayloadWithNewEnvVarNewEnvVarTarget Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNewEnvVarNewEnvVarTarget"/>.</summary>

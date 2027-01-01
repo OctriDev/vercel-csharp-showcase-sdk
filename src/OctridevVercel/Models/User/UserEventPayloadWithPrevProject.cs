@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPrevProject : SdkModel
 {
-    /// <summary>The <c>group</c> field.</summary>
     [JsonPropertyName("group")]
     public required UserEventPayloadWithPrevProjectGroup Group { get; init; }
 
-    /// <summary>The <c>prev</c> field.</summary>
     [JsonPropertyName("prev")]
     public required UserEventPayloadWithPrevProjectPrev Prev { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithPrevProjectProject Project { get; init; }
 }

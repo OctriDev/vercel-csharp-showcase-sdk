@@ -3,42 +3,32 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasGitRepoGithub</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasGitRepoGithub : SdkModel, ICreateDeploymentResponseLambdasGitRepo
 {
-    /// <summary>The <c>defaultBranch</c> field.</summary>
     [JsonPropertyName("defaultBranch")]
     public required string DefaultBranch { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     public required string Org { get; init; }
 
-    /// <summary>The <c>ownerType</c> field.</summary>
     [JsonPropertyName("ownerType")]
     public required CreateDeploymentResponseLambdasGitRepoGithubOwnerType OwnerType { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public required string Path { get; init; }
 
-    /// <summary>The <c>private</c> field.</summary>
     [JsonPropertyName("private")]
     public required bool Private { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public required string Repo { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     public required double RepoId { get; init; }
 
-    /// <summary>The <c>repoOwnerId</c> field.</summary>
     [JsonPropertyName("repoOwnerId")]
     public required double RepoOwnerId { get; init; }
 

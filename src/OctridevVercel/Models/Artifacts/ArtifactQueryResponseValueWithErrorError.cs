@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ArtifactQueryResponseValueWithErrorError</c> object.</summary>
 public sealed record ArtifactQueryResponseValueWithErrorError : SdkModel
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

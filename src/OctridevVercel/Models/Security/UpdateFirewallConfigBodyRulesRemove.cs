@@ -23,12 +23,10 @@ public sealed record UpdateFirewallConfigBodyRulesRemove : SdkModel, IUpdateFire
     [JsonPropertyName("action")]
     public string Action { get; } = "rules.remove";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Value { get; init; }

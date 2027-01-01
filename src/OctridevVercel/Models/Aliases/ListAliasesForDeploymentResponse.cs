@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListAliasesForDeploymentResponse</c> object.</summary>
 public sealed record ListAliasesForDeploymentResponse : SdkModel
 {
     /// <summary>A list of the aliases assigned to the deployment</summary>

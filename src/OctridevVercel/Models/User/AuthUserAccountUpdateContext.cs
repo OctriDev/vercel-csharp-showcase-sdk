@@ -13,15 +13,12 @@ public sealed record AuthUserAccountUpdateContext : SdkModel
     [JsonPropertyName("canOptOut")]
     public required bool CanOptOut { get; init; }
 
-    /// <summary>The <c>managedTeams</c> field.</summary>
     [JsonPropertyName("managedTeams")]
     public required IReadOnlyList<AuthUserAccountUpdateContextManagedTeam> ManagedTeams { get; init; }
 
-    /// <summary>The <c>organization</c> field.</summary>
     [JsonPropertyName("organization")]
     public AuthUserAccountUpdateContextOrganization? Organization { get; init; }
 
-    /// <summary>The <c>verifiedEmuDomains</c> field.</summary>
     [JsonPropertyName("verifiedEmuDomains")]
     public required IReadOnlyList<string> VerifiedEmuDomains { get; init; }
 }

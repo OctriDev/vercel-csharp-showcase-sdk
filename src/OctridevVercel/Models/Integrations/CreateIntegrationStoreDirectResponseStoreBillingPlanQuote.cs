@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreBillingPlanQuote</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreBillingPlanQuote : SdkModel
 {
-    /// <summary>The <c>amount</c> field.</summary>
     [JsonPropertyName("amount")]
     public required string Amount { get; init; }
 
-    /// <summary>The <c>line</c> field.</summary>
     [JsonPropertyName("line")]
     public required string Line { get; init; }
 }

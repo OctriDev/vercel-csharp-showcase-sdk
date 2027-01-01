@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>deployments</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class DeploymentsClient
 {
@@ -72,10 +71,6 @@ public class DeploymentsClient
     /// in the body. The update is accepted asynchronously with a 202 response.
     /// </summary>
     /// <remarks>Updates the deployment integration action for the specified integration installation</remarks>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
-    /// <param name="action">The <c>action</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

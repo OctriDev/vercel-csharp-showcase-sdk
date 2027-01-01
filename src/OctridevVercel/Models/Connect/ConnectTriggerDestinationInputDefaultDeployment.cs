@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectTriggerDestinationInputDefaultDeployment</c> object.</summary>
 public sealed record ConnectTriggerDestinationInputDefaultDeployment : SdkModel, IConnectTriggerDestinationInput
 {
     /// <summary>Project that receives matching trigger requests.</summary>

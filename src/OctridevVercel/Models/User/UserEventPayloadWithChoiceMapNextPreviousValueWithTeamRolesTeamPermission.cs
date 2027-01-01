@@ -14,61 +14,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission(string Value)
 {
-    /// <summary>The value <c>AiGatewayBudgetManager</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission AiGatewayBudgetManager { get; } = new("AiGatewayBudgetManager");
 
-    /// <summary>The value <c>AiGatewayCredits</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission AiGatewayCredits { get; } = new("AiGatewayCredits");
 
-    /// <summary>The value <c>AiGatewaySettings</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission AiGatewaySettings { get; } = new("AiGatewaySettings");
 
-    /// <summary>The value <c>AiGatewayTranscriptsManager</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission AiGatewayTranscriptsManager { get; } = new("AiGatewayTranscriptsManager");
 
-    /// <summary>The value <c>AiGatewayTranscriptsViewer</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission AiGatewayTranscriptsViewer { get; } = new("AiGatewayTranscriptsViewer");
 
-    /// <summary>The value <c>AiGatewayUser</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission AiGatewayUser { get; } = new("AiGatewayUser");
 
-    /// <summary>The value <c>ConnectorManager</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission ConnectorManager { get; } = new("ConnectorManager");
 
-    /// <summary>The value <c>CreateProject</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission CreateProject { get; } = new("CreateProject");
 
-    /// <summary>The value <c>EnvVariableManager</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission EnvVariableManager { get; } = new("EnvVariableManager");
 
-    /// <summary>The value <c>EnvironmentManager</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission EnvironmentManager { get; } = new("EnvironmentManager");
 
-    /// <summary>The value <c>FullProductionDeployment</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission FullProductionDeployment { get; } = new("FullProductionDeployment");
 
-    /// <summary>The value <c>IntegrationManager</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission IntegrationManager { get; } = new("IntegrationManager");
 
-    /// <summary>The value <c>OrgAdmin</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission OrgAdmin { get; } = new("OrgAdmin");
 
-    /// <summary>The value <c>OrgViewer</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission OrgViewer { get; } = new("OrgViewer");
 
-    /// <summary>The value <c>UsageViewer</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission UsageViewer { get; } = new("UsageViewer");
 
-    /// <summary>The value <c>V0Builder</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission V0Builder { get; } = new("V0Builder");
 
-    /// <summary>The value <c>V0Chatter</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission V0Chatter { get; } = new("V0Chatter");
 
-    /// <summary>The value <c>V0Viewer</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission V0Viewer { get; } = new("V0Viewer");
 
-    /// <summary>The value <c>WorkflowDecryptor</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermission WorkflowDecryptor { get; } = new("WorkflowDecryptor");
 
     /// <summary>

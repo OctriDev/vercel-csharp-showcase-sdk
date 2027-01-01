@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Default roles for the team.</summary>
 public sealed record TeamDefaultRoles : SdkModel
 {
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<TeamDefaultRolesTeamPermission>? TeamPermissions { get; init; }
 
-    /// <summary>The <c>teamRoles</c> field.</summary>
     [JsonPropertyName("teamRoles")]
     public IReadOnlyList<TeamDefaultRolesTeamRole>? TeamRoles { get; init; }
 }

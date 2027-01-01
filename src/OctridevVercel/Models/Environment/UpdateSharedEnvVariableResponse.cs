@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSharedEnvVariableResponse</c> object.</summary>
 public sealed record UpdateSharedEnvVariableResponse : SdkModel
 {
-    /// <summary>The <c>failed</c> field.</summary>
     [JsonPropertyName("failed")]
     public required IReadOnlyList<UpdateSharedEnvVariableResponseFailed> Failed { get; init; }
 
-    /// <summary>The <c>updated</c> field.</summary>
     [JsonPropertyName("updated")]
     public required IReadOnlyList<UpdateSharedEnvVariableResponseUpdated> Updated { get; init; }
 }

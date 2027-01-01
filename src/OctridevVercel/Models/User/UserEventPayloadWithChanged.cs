@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithChanged : SdkModel
 {
-    /// <summary>The <c>added</c> field.</summary>
     [JsonPropertyName("added")]
     public required IReadOnlyList<string> Added { get; init; }
 
-    /// <summary>The <c>changed</c> field.</summary>
     [JsonPropertyName("changed")]
     public required IReadOnlyList<string> Changed { get; init; }
 
-    /// <summary>The <c>credential</c> field.</summary>
     [JsonPropertyName("credential")]
     public required UserEventPayloadWithChangedCredential Credential { get; init; }
 
-    /// <summary>The <c>removed</c> field.</summary>
     [JsonPropertyName("removed")]
     public required IReadOnlyList<string> Removed { get; init; }
 }

@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectProtectionConfig</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectProtectionConfig : SdkModel
 {
-    /// <summary>The <c>sandboxUrls</c> field.</summary>
     [JsonPropertyName("sandboxUrls")]
     public ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectProtectionConfigSandboxUrls? SandboxUrls { get; init; }
 }

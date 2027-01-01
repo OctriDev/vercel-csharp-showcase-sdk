@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>logs</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class LogsClient
 {
@@ -25,8 +24,6 @@ public class LogsClient
     /// to identify the deployment, and optionally set <c>teamId</c> or <c>slug</c> to specify the team context.
     /// </summary>
     /// <remarks>Returns a stream of logs for a given deployment.</remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

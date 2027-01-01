@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TeamMembershipJoinedFrom</c> object.</summary>
 public sealed record TeamMembershipJoinedFrom : SdkModel
 {
-    /// <summary>The <c>commitId</c> field.</summary>
     [JsonPropertyName("commitId")]
     public string? CommitId { get; init; }
 
-    /// <summary>The <c>dsyncConnectedAt</c> field.</summary>
     [JsonPropertyName("dsyncConnectedAt")]
     public double? DsyncConnectedAt { get; init; }
 
-    /// <summary>The <c>dsyncUserId</c> field.</summary>
     [JsonPropertyName("dsyncUserId")]
     public string? DsyncUserId { get; init; }
 
-    /// <summary>The <c>gitUserId</c> field.</summary>
     [JsonPropertyName("gitUserId")]
     public TeamMembershipJoinedFromGitUserId? GitUserId { get; init; }
 
-    /// <summary>The <c>gitUserLogin</c> field.</summary>
     [JsonPropertyName("gitUserLogin")]
     public string? GitUserLogin { get; init; }
 
-    /// <summary>The <c>idpUserId</c> field.</summary>
     [JsonPropertyName("idpUserId")]
     public string? IdpUserId { get; init; }
 
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public required TeamMembershipJoinedFromOrigin Origin { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     public string? RepoId { get; init; }
 
-    /// <summary>The <c>repoPath</c> field.</summary>
     [JsonPropertyName("repoPath")]
     public string? RepoPath { get; init; }
 
-    /// <summary>The <c>ssoConnectedAt</c> field.</summary>
     [JsonPropertyName("ssoConnectedAt")]
     public double? SsoConnectedAt { get; init; }
 
-    /// <summary>The <c>ssoUserId</c> field.</summary>
     [JsonPropertyName("ssoUserId")]
     public string? SsoUserId { get; init; }
 }

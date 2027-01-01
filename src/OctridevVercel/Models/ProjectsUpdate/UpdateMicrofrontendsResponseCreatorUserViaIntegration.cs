@@ -12,7 +12,6 @@ public sealed record UpdateMicrofrontendsResponseCreatorUserViaIntegration
     : SdkModel,
         IUpdateMicrofrontendsResponseCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required UpdateMicrofrontendsResponseCreatorUserViaIntegrationIntegration Integration { get; init; }
 

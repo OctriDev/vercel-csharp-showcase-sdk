@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectList</c> object.</summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectList : SdkModel
 {
-    /// <summary>The <c>initialDelaySeconds</c> field.</summary>
     [JsonPropertyName("initialDelaySeconds")]
     public double? InitialDelaySeconds { get; init; }
 
-    /// <summary>The <c>retryAfterSeconds</c> field.</summary>
     [JsonPropertyName("retryAfterSeconds")]
     public double? RetryAfterSeconds { get; init; }
 
-    /// <summary>The <c>topic</c> field.</summary>
     [JsonPropertyName("topic")]
     public required string Topic { get; init; }
 }

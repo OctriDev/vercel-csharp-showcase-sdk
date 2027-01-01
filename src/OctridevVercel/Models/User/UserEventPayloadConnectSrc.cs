@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadConnectSrc : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>resourceUrl</c> field.</summary>
     [JsonPropertyName("resourceUrl")]
     public required string ResourceUrl { get; init; }
 

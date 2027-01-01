@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseInternalRoutesItemWithHasHasHost</c> object.</summary>
 public sealed record CreateProjectResponseInternalRoutesItemWithHasHasHost
     : SdkModel,
         ICreateProjectResponseInternalRoutesItemWithHasHas
@@ -13,7 +12,6 @@ public sealed record CreateProjectResponseInternalRoutesItemWithHasHasHost
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required CreateProjectResponseInternalRoutesItemWithHasHasHostValue Value { get; init; }
 }

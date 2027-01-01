@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRedirectsSortOrderJsonConverter))]
 public readonly record struct GetRedirectsSortOrder(string Value)
 {
-    /// <summary>The value <c>asc</c>.</summary>
     public static GetRedirectsSortOrder Asc { get; } = new("asc");
 
-    /// <summary>The value <c>desc</c>.</summary>
     public static GetRedirectsSortOrder Desc { get; } = new("desc");
 
     /// <summary>Converts a string to a <see cref="GetRedirectsSortOrder"/>.</summary>

@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasRouteWithCaseSensitiveMitigateActionJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasRouteWithCaseSensitiveMitigateAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static CreateDeploymentResponseLambdasRouteWithCaseSensitiveMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static CreateDeploymentResponseLambdasRouteWithCaseSensitiveMitigateAction Deny { get; } = new("deny");
 
     /// <summary>

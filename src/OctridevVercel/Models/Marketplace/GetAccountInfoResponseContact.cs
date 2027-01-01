@@ -8,11 +8,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetAccountInfoResponseContact : SdkModel
 {
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 }

@@ -15,7 +15,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveDestinationServiceTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveDestinationServiceType(string Value)
 {
-    /// <summary>The value <c>service</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveDestinationServiceType Service { get; } = new("service");
 
     /// <summary>

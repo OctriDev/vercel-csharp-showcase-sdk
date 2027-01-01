@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>Metrics about the page</summary>
 public sealed record UpdateCheckOutputMetrics : SdkModel
 {
-    /// <summary>The <c>FCP</c> field.</summary>
     [JsonPropertyName("FCP")]
     public required UpdateCheckOutputMetricsFcp Fcp { get; init; }
 
-    /// <summary>The <c>LCP</c> field.</summary>
     [JsonPropertyName("LCP")]
     public required UpdateCheckOutputMetricsLcp Lcp { get; init; }
 
-    /// <summary>The <c>CLS</c> field.</summary>
     [JsonPropertyName("CLS")]
     public required UpdateCheckOutputMetricsCls Cls { get; init; }
 
-    /// <summary>The <c>TBT</c> field.</summary>
     [JsonPropertyName("TBT")]
     public required UpdateCheckOutputMetricsTbt Tbt { get; init; }
 
-    /// <summary>The <c>virtualExperienceScore</c> field.</summary>
     [JsonPropertyName("virtualExperienceScore")]
     public UpdateCheckOutputMetricsVirtualExperienceScore? VirtualExperienceScore { get; init; }
 }

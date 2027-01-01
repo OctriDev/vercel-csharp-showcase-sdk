@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateVercelCiRepositorySettingsUnauthorizedError</c> object.</summary>
 public sealed record UpdateVercelCiRepositorySettingsUnauthorizedError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required UpdateVercelCiRepositorySettingsUnauthorizedErrorError Error { get; init; }
 }

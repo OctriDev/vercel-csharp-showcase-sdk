@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNewEnvVar : SdkModel
 {
-    /// <summary>The <c>newEnvVar</c> field.</summary>
     [JsonPropertyName("newEnvVar")]
     public UserEventPayloadWithNewEnvVarNewEnvVar? NewEnvVar { get; init; }
 
-    /// <summary>The <c>oldEnvVar</c> field.</summary>
     [JsonPropertyName("oldEnvVar")]
     public UserEventPayloadWithNewEnvVarOldEnvVar? OldEnvVar { get; init; }
 
-    /// <summary>The <c>updateDiff</c> field.</summary>
     [JsonPropertyName("updateDiff")]
     public UserEventPayloadWithNewEnvVarUpdateDiff? UpdateDiff { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithLimitRouteRouteLocale</c> object.</summary>
 public sealed record GetRoutesResponseWithLimitRouteRouteLocale : SdkModel
 {
-    /// <summary>The <c>cookie</c> field.</summary>
     [JsonPropertyName("cookie")]
     public string? Cookie { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public IReadOnlyDictionary<string, string>? Redirect { get; init; }
 }

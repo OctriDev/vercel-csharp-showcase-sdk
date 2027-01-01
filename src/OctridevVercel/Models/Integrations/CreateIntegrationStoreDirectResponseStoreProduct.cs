@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProduct</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProduct : SdkModel
 {
     /// <summary>
@@ -13,35 +12,27 @@ public sealed record CreateIntegrationStoreDirectResponseStoreProduct : SdkModel
     [JsonPropertyName("agentSkills")]
     public IReadOnlyList<string>? AgentSkills { get; init; }
 
-    /// <summary>The <c>capabilities</c> field.</summary>
     [JsonPropertyName("capabilities")]
     public CreateIntegrationStoreDirectResponseStoreProductCapabilities? Capabilities { get; init; }
 
-    /// <summary>The <c>disableResourceRenaming</c> field.</summary>
     [JsonPropertyName("disableResourceRenaming")]
     public bool? DisableResourceRenaming { get; init; }
 
-    /// <summary>The <c>iconUrl</c> field.</summary>
     [JsonPropertyName("iconUrl")]
     public string? IconUrl { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>metadataSchema</c> field.</summary>
     [JsonPropertyName("metadataSchema")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchema? MetadataSchema { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>projectConnectionScopes</c> field.</summary>
     [JsonPropertyName("projectConnectionScopes")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope>? ProjectConnectionScopes { get; init; }
 
-    /// <summary>The <c>resourceLinks</c> field.</summary>
     [JsonPropertyName("resourceLinks")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProductResourceLink>? ResourceLinks { get; init; }
 
@@ -52,47 +43,36 @@ public sealed record CreateIntegrationStoreDirectResponseStoreProduct : SdkModel
     [JsonPropertyName("resourceTitle")]
     public string? ResourceTitle { get; init; }
 
-    /// <summary>The <c>shortDescription</c> field.</summary>
     [JsonPropertyName("shortDescription")]
     public string? ShortDescription { get; init; }
 
-    /// <summary>The <c>showSSOLinkOnProjectConnection</c> field.</summary>
     [JsonPropertyName("showSSOLinkOnProjectConnection")]
     public bool? ShowSsoLinkOnProjectConnection { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>tags</c> field.</summary>
     [JsonPropertyName("tags")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProductTag>? Tags { get; init; }
 
-    /// <summary>The <c>repl</c> field.</summary>
     [JsonPropertyName("repl")]
     public CreateIntegrationStoreDirectResponseStoreProductRepl? Repl { get; init; }
 
-    /// <summary>The <c>guides</c> field.</summary>
     [JsonPropertyName("guides")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProductGuide>? Guides { get; init; }
 
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required CreateIntegrationStoreDirectResponseStoreProductIntegration Integration { get; init; }
 
-    /// <summary>The <c>integrationConfigurationId</c> field.</summary>
     [JsonPropertyName("integrationConfigurationId")]
     public required string IntegrationConfigurationId { get; init; }
 
-    /// <summary>The <c>logDrainStatus</c> field.</summary>
     [JsonPropertyName("logDrainStatus")]
     public CreateIntegrationStoreDirectResponseStoreProductLogDrainStatus? LogDrainStatus { get; init; }
 
-    /// <summary>The <c>primaryProtocol</c> field.</summary>
     [JsonPropertyName("primaryProtocol")]
     public CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol? PrimaryProtocol { get; init; }
 
-    /// <summary>The <c>supportedProtocols</c> field.</summary>
     [JsonPropertyName("supportedProtocols")]
     public required IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProductSupportedProtocol> SupportedProtocols { get; init; }
 }

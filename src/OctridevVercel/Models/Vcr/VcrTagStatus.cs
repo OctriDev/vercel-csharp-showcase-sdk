@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(VcrTagStatusJsonConverter))]
 public readonly record struct VcrTagStatus(string Value)
 {
-    /// <summary>The value <c>errored</c>.</summary>
     public static VcrTagStatus Errored { get; } = new("errored");
 
-    /// <summary>The value <c>preparing</c>.</summary>
     public static VcrTagStatus Preparing { get; } = new("preparing");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static VcrTagStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>unoptimized</c>.</summary>
     public static VcrTagStatus Unoptimized { get; } = new("unoptimized");
 
     /// <summary>Converts a string to a <see cref="VcrTagStatus"/>.</summary>

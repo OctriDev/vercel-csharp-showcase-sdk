@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListSharedEnvVariableResponseData</c> object.</summary>
 public sealed record ListSharedEnvVariableResponseData : SdkModel
 {
     /// <summary>whether or not this env varible applies to custom environments</summary>
@@ -54,7 +53,6 @@ public sealed record ListSharedEnvVariableResponseData : SdkModel
     [JsonPropertyName("lastEditedByDisplayName")]
     public string? LastEditedByDisplayName { get; init; }
 
-    /// <summary>The <c>lastEditedByPrincipal</c> field.</summary>
     [JsonPropertyName("lastEditedByPrincipal")]
     public IListSharedEnvVariableResponseDataItemLastEditedByPrincipal? LastEditedByPrincipal { get; init; }
 
@@ -66,7 +64,6 @@ public sealed record ListSharedEnvVariableResponseData : SdkModel
     [JsonPropertyName("projectId")]
     public IReadOnlyList<string>? ProjectId { get; init; }
 
-    /// <summary>The <c>securityIssues</c> field.</summary>
     [JsonPropertyName("securityIssues")]
     public required IReadOnlyList<ListSharedEnvVariableResponseDataSecurityIssue> SecurityIssues { get; init; }
 

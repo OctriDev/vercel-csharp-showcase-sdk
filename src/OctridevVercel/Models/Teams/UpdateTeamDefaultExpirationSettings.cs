@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateTeamDefaultExpirationSettings</c> object.</summary>
 public sealed record UpdateTeamDefaultExpirationSettings : SdkModel
 {
     /// <summary>The time period to keep non-production deployments for</summary>

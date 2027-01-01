@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsElasticConcurrencyEnabledJsonConverter))]
 public readonly record struct ListProjectsElasticConcurrencyEnabled(string Value)
 {
-    /// <summary>The value <c>1</c>.</summary>
     public static ListProjectsElasticConcurrencyEnabled Value1 { get; } = new("1");
 
-    /// <summary>The value <c>0</c>.</summary>
     public static ListProjectsElasticConcurrencyEnabled Value0 { get; } = new("0");
 
     /// <summary>Converts a string to a <see cref="ListProjectsElasticConcurrencyEnabled"/>.</summary>

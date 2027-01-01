@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationsResponse</c> object.</summary>
 public sealed record ListVercelCiInvocationsResponse : SdkModel
 {
-    /// <summary>The <c>invocations</c> field.</summary>
     [JsonPropertyName("invocations")]
     public required IReadOnlyList<ListVercelCiInvocationsResponseInvocation> Invocations { get; init; }
 
-    /// <summary>The <c>repositories</c> field.</summary>
     [JsonPropertyName("repositories")]
     public required IReadOnlyDictionary<string, JsonNode?> Repositories { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListVercelCiInvocationsResponsePagination Pagination { get; init; }
 }

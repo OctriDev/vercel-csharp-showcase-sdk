@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseCreatorSystem</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseCreatorSystem : SdkModel, IUpdateMicrofrontendsResponseCreator
 {
     /// <summary>Always <c>system</c>.</summary>

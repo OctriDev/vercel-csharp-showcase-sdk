@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemSecurityFirewallRouteResponseHas</c> object.</summary>
 public sealed record ListProjectsResponseItemSecurityFirewallRouteResponseHas : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
@@ -15,7 +13,6 @@ public sealed record ListProjectsResponseItemSecurityFirewallRouteResponseHas : 
     [JsonRequired]
     public string Type { get; init; } = "response_status";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemValue? Value { get; init; }
 }

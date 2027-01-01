@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateOrTransferDomainResponseDomainServiceTypeJsonConverter))]
 public readonly record struct CreateOrTransferDomainResponseDomainServiceType(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static CreateOrTransferDomainResponseDomainServiceType External { get; } = new("external");
 
-    /// <summary>The value <c>na</c>.</summary>
     public static CreateOrTransferDomainResponseDomainServiceType Na { get; } = new("na");
 
-    /// <summary>The value <c>zeit.world</c>.</summary>
     public static CreateOrTransferDomainResponseDomainServiceType ZeitWorld { get; } = new("zeit.world");
 
     /// <summary>Converts a string to a <see cref="CreateOrTransferDomainResponseDomainServiceType"/>.</summary>

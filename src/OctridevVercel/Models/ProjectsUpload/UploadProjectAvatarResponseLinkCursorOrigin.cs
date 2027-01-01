@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseLinkCursorOrigin</c> object.</summary>
 public sealed record UploadProjectAvatarResponseLinkCursorOrigin : SdkModel, IUploadProjectAvatarResponseLink
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>deployHooks</c> field.</summary>
     [JsonPropertyName("deployHooks")]
     public required IReadOnlyList<UploadProjectAvatarResponseLinkCursorOriginDeployHook> DeployHooks { get; init; }
 
-    /// <summary>The <c>gitCredentialId</c> field.</summary>
     [JsonPropertyName("gitCredentialId")]
     public required string GitCredentialId { get; init; }
 
@@ -26,11 +22,9 @@ public sealed record UploadProjectAvatarResponseLinkCursorOrigin : SdkModel, IUp
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>productionBranch</c> field.</summary>
     [JsonPropertyName("productionBranch")]
     public required string ProductionBranch { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public required string Repo { get; init; }
 
@@ -38,7 +32,6 @@ public sealed record UploadProjectAvatarResponseLinkCursorOrigin : SdkModel, IUp
     [JsonPropertyName("repoId")]
     public required string RepoId { get; init; }
 
-    /// <summary>The <c>sourceless</c> field.</summary>
     [JsonPropertyName("sourceless")]
     public bool? Sourceless { get; init; }
 
@@ -47,7 +40,6 @@ public sealed record UploadProjectAvatarResponseLinkCursorOrigin : SdkModel, IUp
     [JsonRequired]
     public string Type { get; init; } = "cursor-origin";
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 }

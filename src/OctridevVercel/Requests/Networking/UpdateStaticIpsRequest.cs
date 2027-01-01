@@ -18,7 +18,6 @@ public sealed record UpdateStaticIpsRequest
     [JsonPropertyName("builds")]
     public bool? Builds { get; init; }
 
-    /// <summary>The <c>regions</c> field.</summary>
     [JsonPropertyName("regions")]
     public IReadOnlyList<string>? Regions { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentEventsResponseAliasAssigned</c> object.</summary>
 public sealed record GetDeploymentEventsResponseAliasAssigned : SdkModel, IGetDeploymentEventsResponse
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -23,12 +22,10 @@ public sealed record GetDeploymentEventsResponseAliasAssigned : SdkModel, IGetDe
         Alias = null!;
     }
 
-    /// <summary>The <c>date</c> field.</summary>
     [JsonPropertyName("date")]
     [JsonRequired]
     public required double Date { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     [JsonRequired]
     public required string DeploymentId { get; init; }
@@ -38,17 +35,14 @@ public sealed record GetDeploymentEventsResponseAliasAssigned : SdkModel, IGetDe
     [JsonRequired]
     public string Type { get; init; } = "alias-assigned";
 
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     [JsonRequired]
     public required IReadOnlyList<string> Alias { get; init; }
 
-    /// <summary>The <c>aliasError</c> field.</summary>
     [JsonPropertyName("aliasError")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GetDeploymentEventsResponseAliasAssignedAliasError? AliasError { get; init; }
 
-    /// <summary>The <c>aliasWarning</c> field.</summary>
     [JsonPropertyName("aliasWarning")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GetDeploymentEventsResponseAliasAssignedAliasWarning? AliasWarning { get; init; }

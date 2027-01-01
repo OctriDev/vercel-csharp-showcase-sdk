@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithSamplingSamplingEnvJsonConverter))]
 public readonly record struct UserEventPayloadWithSamplingSamplingEnv(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithSamplingSamplingEnv Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UserEventPayloadWithSamplingSamplingEnv Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithSamplingSamplingEnv"/>.</summary>

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyAlias : SdkModel
 {
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public string? Alias { get; init; }
 }

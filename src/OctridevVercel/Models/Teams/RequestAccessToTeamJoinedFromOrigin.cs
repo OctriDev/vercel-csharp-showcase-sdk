@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(RequestAccessToTeamJoinedFromOriginJsonConverter))]
 public readonly record struct RequestAccessToTeamJoinedFromOrigin(string Value)
 {
-    /// <summary>The value <c>import</c>.</summary>
     public static RequestAccessToTeamJoinedFromOrigin Import { get; } = new("import");
 
-    /// <summary>The value <c>teams</c>.</summary>
     public static RequestAccessToTeamJoinedFromOrigin Teams { get; } = new("teams");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static RequestAccessToTeamJoinedFromOrigin Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static RequestAccessToTeamJoinedFromOrigin Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static RequestAccessToTeamJoinedFromOrigin Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>feedback</c>.</summary>
     public static RequestAccessToTeamJoinedFromOrigin Feedback { get; } = new("feedback");
 
-    /// <summary>The value <c>organization-teams</c>.</summary>
     public static RequestAccessToTeamJoinedFromOrigin OrganizationTeams { get; } = new("organization-teams");
 
     /// <summary>Converts a string to a <see cref="RequestAccessToTeamJoinedFromOrigin"/>.</summary>

@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagVersionsResponseVersionDataEnvironmentsValueRuleOutcomeSplit</c> object.</summary>
 public sealed record ListFlagVersionsResponseVersionDataEnvironmentsValueRuleOutcomeSplit
     : SdkModel,
         IListFlagVersionsResponseVersionDataEnvironmentsValueRuleOutcome
 {
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     public required ListFlagVersionsResponseVersionDataEnvironmentsValueRuleOutcomeSplitBase Base { get; init; }
 
-    /// <summary>The <c>defaultVariantId</c> field.</summary>
     [JsonPropertyName("defaultVariantId")]
     public required string DefaultVariantId { get; init; }
 
@@ -21,7 +18,6 @@ public sealed record ListFlagVersionsResponseVersionDataEnvironmentsValueRuleOut
     [JsonRequired]
     public string Type { get; init; } = "split";
 
-    /// <summary>The <c>weights</c> field.</summary>
     [JsonPropertyName("weights")]
     public required IReadOnlyDictionary<string, double> Weights { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponse</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponse : SdkModel
 {
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public required IReadOnlyList<GetMicrofrontendsInGroupResponseProject> Projects { get; init; }
 }

@@ -15,34 +15,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(StartRollingReleaseResponseRollingReleaseCanaryDeploymentSourceJsonConverter))]
 public readonly record struct StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource(string Value)
 {
-    /// <summary>The value <c>api-trigger-git-deploy</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource ApiTriggerGitDeploy { get; } = new("api-trigger-git-deploy");
 
-    /// <summary>The value <c>cli</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>clone/repo</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource CloneRepo { get; } = new("clone/repo");
 
-    /// <summary>The value <c>drop</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource Drop { get; } = new("drop");
 
-    /// <summary>The value <c>git</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource Git { get; } = new("git");
 
-    /// <summary>The value <c>git-deploy-hook</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource GitDeployHook { get; } = new("git-deploy-hook");
 
-    /// <summary>The value <c>import</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource Import { get; } = new("import");
 
-    /// <summary>The value <c>import/repo</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource ImportRepo { get; } = new("import/repo");
 
-    /// <summary>The value <c>redeploy</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource Redeploy { get; } = new("redeploy");
 
-    /// <summary>The value <c>v0-web</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseCanaryDeploymentSource V0Web { get; } = new("v0-web");
 
     /// <summary>

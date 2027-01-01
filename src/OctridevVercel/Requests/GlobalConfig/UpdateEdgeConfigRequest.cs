@@ -14,7 +14,6 @@ public sealed record UpdateEdgeConfigRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string SlugParameter { get; init; }
 

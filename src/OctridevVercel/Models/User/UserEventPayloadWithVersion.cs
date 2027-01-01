@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithVersion : SdkModel
 {
-    /// <summary>The <c>decision</c> field.</summary>
     [JsonPropertyName("decision")]
     public required UserEventPayloadWithVersionDecision Decision { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required string Version { get; init; }
 }

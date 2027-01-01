@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadProjectWithPreviousEndpoint : SdkModel
 {
-    /// <summary>The <c>previousEndpoint</c> field.</summary>
     [JsonPropertyName("previousEndpoint")]
     public required UserEventPayloadProjectWithPreviousEndpointPreviousEndpoint PreviousEndpoint { get; init; }
 
-    /// <summary>The <c>privateLinkEndpoint</c> field.</summary>
     [JsonPropertyName("privateLinkEndpoint")]
     public required UserEventPayloadProjectWithPreviousEndpointPrivateLinkEndpoint PrivateLinkEndpoint { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     public UserEventPayloadProjectWithPreviousEndpointScope? Scope { get; init; }
 }

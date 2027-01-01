@@ -12,40 +12,28 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocolJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol(string Value)
 {
-    /// <summary>The value <c>ai</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Ai { get; } = new("ai");
 
-    /// <summary>The value <c>authentication</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Authentication { get; } = new("authentication");
 
-    /// <summary>The value <c>checks</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Checks { get; } = new("checks");
 
-    /// <summary>The value <c>experimentation</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Experimentation { get; } = new("experimentation");
 
-    /// <summary>The value <c>logDrain</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol LogDrain { get; } = new("logDrain");
 
-    /// <summary>The value <c>messaging</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Messaging { get; } = new("messaging");
 
-    /// <summary>The value <c>observability</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Observability { get; } = new("observability");
 
-    /// <summary>The value <c>other</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Other { get; } = new("other");
 
-    /// <summary>The value <c>storage</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Storage { get; } = new("storage");
 
-    /// <summary>The value <c>traceDrain</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol TraceDrain { get; } = new("traceDrain");
 
-    /// <summary>The value <c>video</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Video { get; } = new("video");
 
-    /// <summary>The value <c>workflow</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductPrimaryProtocol Workflow { get; } = new("workflow");
 
     /// <summary>

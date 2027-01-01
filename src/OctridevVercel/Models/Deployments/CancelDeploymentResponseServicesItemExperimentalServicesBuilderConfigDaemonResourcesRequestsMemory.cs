@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemoryJsonConverter))]
 public readonly record struct CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory(string Value)
 {
-    /// <summary>The value <c>1Gi</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value1Gi { get; } = new("1Gi");
 
-    /// <summary>The value <c>2Gi</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value2Gi { get; } = new("2Gi");
 
-    /// <summary>The value <c>4Gi</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value4Gi { get; } = new("4Gi");
 
-    /// <summary>The value <c>8Gi</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value8Gi { get; } = new("8Gi");
 
     /// <summary>

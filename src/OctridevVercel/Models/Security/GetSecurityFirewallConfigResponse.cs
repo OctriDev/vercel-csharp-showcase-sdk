@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallConfigResponse</c> object.</summary>
 public sealed record GetSecurityFirewallConfigResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -22,17 +21,14 @@ public sealed record GetSecurityFirewallConfigResponse : SdkModel
         Versions = null!;
     }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GetSecurityFirewallConfigResponseActive? Active { get; init; }
 
-    /// <summary>The <c>draft</c> field.</summary>
     [JsonPropertyName("draft")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GetSecurityFirewallConfigResponseDraft? Draft { get; init; }
 
-    /// <summary>The <c>versions</c> field.</summary>
     [JsonPropertyName("versions")]
     [JsonRequired]
     public required IReadOnlyList<GetSecurityFirewallConfigResponseVersion> Versions { get; init; }

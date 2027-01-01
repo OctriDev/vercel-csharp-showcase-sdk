@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextGitProviderPrevious</c> object.</summary>
 public sealed record UserEventPayloadWithNextGitProviderPrevious : SdkModel
 {
-    /// <summary>The <c>gitProvider</c> field.</summary>
     [JsonPropertyName("gitProvider")]
     public required UserEventPayloadWithNextGitProviderPreviousGitProvider GitProvider { get; init; }
 
-    /// <summary>The <c>gitRepoId</c> field.</summary>
     [JsonPropertyName("gitRepoId")]
     public required string GitRepoId { get; init; }
 
-    /// <summary>The <c>gitRepositoryName</c> field.</summary>
     [JsonPropertyName("gitRepositoryName")]
     public required string GitRepositoryName { get; init; }
 }

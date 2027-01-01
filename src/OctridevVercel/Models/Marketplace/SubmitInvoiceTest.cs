@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Test mode</summary>
 public sealed record SubmitInvoiceTest : SdkModel
 {
-    /// <summary>The <c>validate</c> field.</summary>
     [JsonPropertyName("validate")]
     public bool? ValidateValue { get; init; }
 
-    /// <summary>The <c>result</c> field.</summary>
     [JsonPropertyName("result")]
     public SubmitInvoiceTestResult? Result { get; init; }
 }

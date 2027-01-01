@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdExpectationRef</c> object.</summary>
 public sealed record ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdExpectationRef : SdkModel
 {
-    /// <summary>The <c>invocationAttempt</c> field.</summary>
     [JsonPropertyName("invocationAttempt")]
     public required double InvocationAttempt { get; init; }
 
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>jobDefinitionId</c> field.</summary>
     [JsonPropertyName("jobDefinitionId")]
     public required string JobDefinitionId { get; init; }
 
-    /// <summary>The <c>jobRunAttempt</c> field.</summary>
     [JsonPropertyName("jobRunAttempt")]
     public required double JobRunAttempt { get; init; }
 }

@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorSupportsIconMaybeJsonConverter))]
 public readonly record struct ConnectConnectorSupportsIconMaybe(string Value)
 {
-    /// <summary>The value <c>maybe</c>.</summary>
     public static ConnectConnectorSupportsIconMaybe Maybe { get; } = new("maybe");
 
     /// <summary>Converts a string to a <see cref="ConnectConnectorSupportsIconMaybe"/>.</summary>

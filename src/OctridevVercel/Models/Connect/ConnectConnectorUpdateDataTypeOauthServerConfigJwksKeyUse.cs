@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorUpdateDataTypeOauthServerConfigJwksKeyUseJsonConverter))]
 public readonly record struct ConnectConnectorUpdateDataTypeOauthServerConfigJwksKeyUse(string Value)
 {
-    /// <summary>The value <c>sig</c>.</summary>
     public static ConnectConnectorUpdateDataTypeOauthServerConfigJwksKeyUse Sig { get; } = new("sig");
 
-    /// <summary>The value <c>enc</c>.</summary>
     public static ConnectConnectorUpdateDataTypeOauthServerConfigJwksKeyUse Enc { get; } = new("enc");
 
     /// <summary>

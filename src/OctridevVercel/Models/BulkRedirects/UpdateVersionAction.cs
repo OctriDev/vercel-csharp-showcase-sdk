@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateVersionActionJsonConverter))]
 public readonly record struct UpdateVersionAction(string Value)
 {
-    /// <summary>The value <c>promote</c>.</summary>
     public static UpdateVersionAction Promote { get; } = new("promote");
 
-    /// <summary>The value <c>restore</c>.</summary>
     public static UpdateVersionAction Restore { get; } = new("restore");
 
-    /// <summary>The value <c>discard</c>.</summary>
     public static UpdateVersionAction Discard { get; } = new("discard");
 
     /// <summary>Converts a string to a <see cref="UpdateVersionAction"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConnectorTokenRequestSubjectTypeOther</c> object.</summary>
 public sealed record GetConnectorTokenRequestSubjectTypeOther : SdkModel, IGetConnectorTokenRequestSubject
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 }

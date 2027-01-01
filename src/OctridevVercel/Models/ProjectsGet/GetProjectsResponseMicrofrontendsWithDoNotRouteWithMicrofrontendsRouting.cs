@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting</c> object.</summary>
 public sealed record GetProjectsResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
     : SdkModel,
         IGetProjectsResponseMicrofrontends
@@ -43,7 +42,6 @@ public sealed record GetProjectsResponseMicrofrontendsWithDoNotRouteWithMicrofro
     [JsonPropertyName("groupIds")]
     public required IReadOnlyList<string> GroupIds { get; init; }
 
-    /// <summary>The <c>isDefaultApp</c> field.</summary>
     [JsonPropertyName("isDefaultApp")]
     public bool? IsDefaultApp { get; init; }
 

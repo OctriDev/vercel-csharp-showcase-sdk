@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListDrivesResponse</c> object.</summary>
 public sealed record ListDrivesResponse : SdkModel
 {
-    /// <summary>The <c>drives</c> field.</summary>
     [JsonPropertyName("drives")]
     public required IReadOnlyList<Drive> Drives { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListDrivesResponsePagination Pagination { get; init; }
 }

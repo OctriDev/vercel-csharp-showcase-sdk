@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FlagEnvironmentsValueReuse</c> object.</summary>
 public sealed record FlagEnvironmentsValueReuse : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>environment</c> field.</summary>
     [JsonPropertyName("environment")]
     public required string Environment { get; init; }
 }

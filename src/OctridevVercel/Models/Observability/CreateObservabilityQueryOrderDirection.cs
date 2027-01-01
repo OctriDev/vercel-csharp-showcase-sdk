@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateObservabilityQueryOrderDirectionJsonConverter))]
 public readonly record struct CreateObservabilityQueryOrderDirection(string Value)
 {
-    /// <summary>The value <c>asc</c>.</summary>
     public static CreateObservabilityQueryOrderDirection Asc { get; } = new("asc");
 
-    /// <summary>The value <c>desc</c>.</summary>
     public static CreateObservabilityQueryOrderDirection Desc { get; } = new("desc");
 
     /// <summary>Converts a string to a <see cref="CreateObservabilityQueryOrderDirection"/>.</summary>

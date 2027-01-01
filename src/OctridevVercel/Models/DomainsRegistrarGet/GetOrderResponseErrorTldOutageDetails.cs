@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorTldOutageDetails</c> object.</summary>
 public sealed record GetOrderResponseErrorTldOutageDetails : SdkModel
 {
-    /// <summary>The <c>tlds</c> field.</summary>
     [JsonPropertyName("tlds")]
     public required IReadOnlyList<GetOrderResponseErrorTldOutageDetailsTld> Tlds { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRepositoryImageResponse</c> object.</summary>
 public sealed record GetRepositoryImageResponse : SdkModel
 {
     /// <summary>A single image with its tags, status and resolved Dockerfile layer history.</summary>

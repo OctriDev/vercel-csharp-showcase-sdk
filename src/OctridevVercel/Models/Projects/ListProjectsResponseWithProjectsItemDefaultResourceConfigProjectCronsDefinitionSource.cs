@@ -15,7 +15,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCronsDefinitionSourceJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCronsDefinitionSource(string Value)
 {
-    /// <summary>The value <c>api</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCronsDefinitionSource Api { get; } = new("api");
 
     /// <summary>

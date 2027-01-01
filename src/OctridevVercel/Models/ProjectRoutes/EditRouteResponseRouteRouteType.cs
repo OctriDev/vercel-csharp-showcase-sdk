@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(EditRouteResponseRouteRouteTypeJsonConverter))]
 public readonly record struct EditRouteResponseRouteRouteType(string Value)
 {
-    /// <summary>The value <c>redirect</c>.</summary>
     public static EditRouteResponseRouteRouteType Redirect { get; } = new("redirect");
 
-    /// <summary>The value <c>rewrite</c>.</summary>
     public static EditRouteResponseRouteRouteType Rewrite { get; } = new("rewrite");
 
-    /// <summary>The value <c>set_status</c>.</summary>
     public static EditRouteResponseRouteRouteType SetStatus { get; } = new("set_status");
 
-    /// <summary>The value <c>transform</c>.</summary>
     public static EditRouteResponseRouteRouteType Transform { get; } = new("transform");
 
     /// <summary>Converts a string to a <see cref="EditRouteResponseRouteRouteType"/>.</summary>

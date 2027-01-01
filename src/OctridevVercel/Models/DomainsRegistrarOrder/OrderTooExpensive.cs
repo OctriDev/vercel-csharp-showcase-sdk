@@ -16,7 +16,6 @@ public sealed record OrderTooExpensive : SdkModel, IBuySingleDomainBadRequestErr
     [JsonRequired]
     public string Code { get; init; } = "order_too_expensive";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

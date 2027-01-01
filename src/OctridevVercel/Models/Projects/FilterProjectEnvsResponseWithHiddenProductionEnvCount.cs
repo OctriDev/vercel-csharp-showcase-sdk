@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The list of environment variables for the given project</summary>
 public sealed record FilterProjectEnvsResponseWithHiddenProductionEnvCount : SdkModel, IFilterProjectEnvsResponse
 {
-    /// <summary>The <c>envs</c> field.</summary>
     [JsonPropertyName("envs")]
     public required IReadOnlyList<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnv> Envs { get; init; }
 
-    /// <summary>The <c>hiddenProductionEnvCount</c> field.</summary>
     [JsonPropertyName("hiddenProductionEnvCount")]
     public required double HiddenProductionEnvCount { get; init; }
 }

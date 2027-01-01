@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithRecoveryCodesActorTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithRecoveryCodesActorType(string Value)
 {
-    /// <summary>The value <c>admin</c>.</summary>
     public static UserEventPayloadWithRecoveryCodesActorType Admin { get; } = new("admin");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UserEventPayloadWithRecoveryCodesActorType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithRecoveryCodesActorType"/>.</summary>

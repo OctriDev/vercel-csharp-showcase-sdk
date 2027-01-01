@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FlagEnvironmentsValueFallthroughVariant</c> object.</summary>
 public sealed record FlagEnvironmentsValueFallthroughVariant : SdkModel, IFlagEnvironmentsValueFallthrough
 {
     /// <summary>Always <c>variant</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record FlagEnvironmentsValueFallthroughVariant : SdkModel, IFlagEn
     [JsonRequired]
     public string Type { get; init; } = "variant";
 
-    /// <summary>The <c>variantId</c> field.</summary>
     [JsonPropertyName("variantId")]
     public required string VariantId { get; init; }
 }

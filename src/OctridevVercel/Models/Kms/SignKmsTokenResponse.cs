@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SignKmsTokenResponse</c> object.</summary>
 public sealed record SignKmsTokenResponse : SdkModel
 {
     /// <summary>Algorithm of the signing key.</summary>

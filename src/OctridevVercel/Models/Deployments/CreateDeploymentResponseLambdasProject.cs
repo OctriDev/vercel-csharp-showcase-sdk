@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The public project information associated with the deployment.</summary>
 public sealed record CreateDeploymentResponseLambdasProject : SdkModel
 {
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public string? Framework { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

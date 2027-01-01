@@ -14,7 +14,6 @@ public sealed record PatchEdgeConfigItemsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyList<IPatchEdgeConfigItemsRequestItemsItem> Items { get; init; }
 }

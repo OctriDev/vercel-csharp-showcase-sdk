@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithInviteCode : SdkModel
 {
-    /// <summary>The <c>inviteCode</c> field.</summary>
     [JsonPropertyName("inviteCode")]
     public string? InviteCode { get; init; }
 }

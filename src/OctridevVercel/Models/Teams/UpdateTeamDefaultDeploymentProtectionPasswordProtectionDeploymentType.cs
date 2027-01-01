@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamDefaultDeploymentProtectionPasswordProtectionDeploymentTypeJsonConverter))]
 public readonly record struct UpdateTeamDefaultDeploymentProtectionPasswordProtectionDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UpdateTeamDefaultDeploymentProtectionPasswordProtectionDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateTeamDefaultDeploymentProtectionPasswordProtectionDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UpdateTeamDefaultDeploymentProtectionPasswordProtectionDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UpdateTeamDefaultDeploymentProtectionPasswordProtectionDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
     /// <summary>

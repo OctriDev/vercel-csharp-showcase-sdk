@@ -23,22 +23,18 @@ public sealed record UserEventPayloadWithNextDeploymentSourcesAndProjectId : Sdk
         ProjectName = null!;
     }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNextDeploymentSourcesAndProjectIdNext? Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNextDeploymentSourcesAndProjectIdPrevious? Previous { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     [JsonRequired]
     public required string ProjectName { get; init; }

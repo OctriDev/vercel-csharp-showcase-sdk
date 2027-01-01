@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptions</c> object.
-/// </summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptions : SdkModel
 {
     /// <summary>Whether or not to reset the billing cycle</summary>
@@ -16,7 +13,6 @@ public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigura
     [JsonPropertyName("couponRedemptionCode")]
     public string? CouponRedemptionCode { get; init; }
 
-    /// <summary>The <c>effectiveDate</c> field.</summary>
     [JsonPropertyName("effectiveDate")]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDate EffectiveDate { get; init; }
 

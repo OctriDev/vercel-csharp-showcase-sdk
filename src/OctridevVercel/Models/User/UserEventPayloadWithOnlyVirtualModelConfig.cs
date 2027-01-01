@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyVirtualModelConfig : SdkModel
 {
-    /// <summary>The <c>virtualModelConfig</c> field.</summary>
     [JsonPropertyName("virtualModelConfig")]
     public required UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig VirtualModelConfig { get; init; }
 }

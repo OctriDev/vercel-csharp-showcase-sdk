@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.UpdateDomainAutoRenewAsync"/>.</summary>
 public sealed record UpdateDomainAutoRenewRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonIgnore]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>autoRenew</c> field.</summary>
     [JsonPropertyName("autoRenew")]
     public required bool AutoRenew { get; init; }
 }

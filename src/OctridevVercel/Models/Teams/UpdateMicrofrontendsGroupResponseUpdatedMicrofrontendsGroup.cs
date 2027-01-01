@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsGroupResponseUpdatedMicrofrontendsGroup</c> object.</summary>
 public sealed record UpdateMicrofrontendsGroupResponseUpdatedMicrofrontendsGroup : SdkModel
 {
-    /// <summary>The <c>enablePolyrepoBranchRouting</c> field.</summary>
     [JsonPropertyName("enablePolyrepoBranchRouting")]
     public bool? EnablePolyrepoBranchRouting { get; init; }
 
-    /// <summary>The <c>fallbackEnvironment</c> field.</summary>
     [JsonPropertyName("fallbackEnvironment")]
     public string? FallbackEnvironment { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public string? Slug { get; init; }
 }

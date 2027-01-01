@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyCreditsResponseWithOrbSubscriptionIntent</c> object.</summary>
 public sealed record BuyCreditsResponseWithOrbSubscriptionIntent : SdkModel, IBuyCreditsResponse
 {
-    /// <summary>The <c>orbSubscriptionIntent</c> field.</summary>
     [JsonPropertyName("orbSubscriptionIntent")]
     public required BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent OrbSubscriptionIntent { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError

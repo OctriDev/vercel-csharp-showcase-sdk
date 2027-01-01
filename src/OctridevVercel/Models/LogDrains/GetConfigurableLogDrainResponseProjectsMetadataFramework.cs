@@ -12,226 +12,152 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurableLogDrainResponseProjectsMetadataFrameworkJsonConverter))]
 public readonly record struct GetConfigurableLogDrainResponseProjectsMetadataFramework(string Value)
 {
-    /// <summary>The value <c>actix-web</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework ActixWeb { get; } = new("actix-web");
 
-    /// <summary>The value <c>angular</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Angular { get; } = new("angular");
 
-    /// <summary>The value <c>ash</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Ash { get; } = new("ash");
 
-    /// <summary>The value <c>astro</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Astro { get; } = new("astro");
 
-    /// <summary>The value <c>axum</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Axum { get; } = new("axum");
 
-    /// <summary>The value <c>blitzjs</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Blitzjs { get; } = new("blitzjs");
 
-    /// <summary>The value <c>brunch</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Brunch { get; } = new("brunch");
 
-    /// <summary>The value <c>bun</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Bun { get; } = new("bun");
 
-    /// <summary>The value <c>container</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Container { get; } = new("container");
 
-    /// <summary>The value <c>create-react-app</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework CreateReactApp { get; } = new("create-react-app");
 
-    /// <summary>The value <c>django</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Django { get; } = new("django");
 
-    /// <summary>The value <c>docusaurus</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Docusaurus { get; } = new("docusaurus");
 
-    /// <summary>The value <c>docusaurus-2</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Docusaurus2 { get; } = new("docusaurus-2");
 
-    /// <summary>The value <c>dojo</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Dojo { get; } = new("dojo");
 
-    /// <summary>The value <c>eleventy</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Eleventy { get; } = new("eleventy");
 
-    /// <summary>The value <c>elysia</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Elysia { get; } = new("elysia");
 
-    /// <summary>The value <c>ember</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Ember { get; } = new("ember");
 
-    /// <summary>The value <c>eve</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Eve { get; } = new("eve");
 
-    /// <summary>The value <c>express</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Express { get; } = new("express");
 
-    /// <summary>The value <c>factory-eve</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework FactoryEve { get; } = new("factory-eve");
 
-    /// <summary>The value <c>fastapi</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Fastapi { get; } = new("fastapi");
 
-    /// <summary>The value <c>fasthtml</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Fasthtml { get; } = new("fasthtml");
 
-    /// <summary>The value <c>fastify</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Fastify { get; } = new("fastify");
 
-    /// <summary>The value <c>flask</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Flask { get; } = new("flask");
 
-    /// <summary>The value <c>gatsby</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Gatsby { get; } = new("gatsby");
 
-    /// <summary>The value <c>go</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Go { get; } = new("go");
 
-    /// <summary>The value <c>gridsome</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Gridsome { get; } = new("gridsome");
 
-    /// <summary>The value <c>h3</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework H3 { get; } = new("h3");
 
-    /// <summary>The value <c>hexo</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Hexo { get; } = new("hexo");
 
-    /// <summary>The value <c>hono</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Hono { get; } = new("hono");
 
-    /// <summary>The value <c>hugo</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Hugo { get; } = new("hugo");
 
-    /// <summary>The value <c>hydrogen</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Hydrogen { get; } = new("hydrogen");
 
-    /// <summary>The value <c>ionic-angular</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework IonicAngular { get; } = new("ionic-angular");
 
-    /// <summary>The value <c>ionic-react</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework IonicReact { get; } = new("ionic-react");
 
-    /// <summary>The value <c>jekyll</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Jekyll { get; } = new("jekyll");
 
-    /// <summary>The value <c>koa</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Koa { get; } = new("koa");
 
-    /// <summary>The value <c>mastra</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Mastra { get; } = new("mastra");
 
-    /// <summary>The value <c>middleman</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Middleman { get; } = new("middleman");
 
-    /// <summary>The value <c>nestjs</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Nestjs { get; } = new("nestjs");
 
-    /// <summary>The value <c>nextjs</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Nextjs { get; } = new("nextjs");
 
-    /// <summary>The value <c>nitro</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Nitro { get; } = new("nitro");
 
-    /// <summary>The value <c>node</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Node { get; } = new("node");
 
-    /// <summary>The value <c>nuxtjs</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Nuxtjs { get; } = new("nuxtjs");
 
-    /// <summary>The value <c>parcel</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Parcel { get; } = new("parcel");
 
-    /// <summary>The value <c>polymer</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Polymer { get; } = new("polymer");
 
-    /// <summary>The value <c>preact</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Preact { get; } = new("preact");
 
-    /// <summary>The value <c>python</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Python { get; } = new("python");
 
-    /// <summary>The value <c>react-router</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework ReactRouter { get; } = new("react-router");
 
-    /// <summary>The value <c>redwoodjs</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Redwoodjs { get; } = new("redwoodjs");
 
-    /// <summary>The value <c>remix</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Remix { get; } = new("remix");
 
-    /// <summary>The value <c>ruby</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Ruby { get; } = new("ruby");
 
-    /// <summary>The value <c>rust</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Rust { get; } = new("rust");
 
-    /// <summary>The value <c>saber</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Saber { get; } = new("saber");
 
-    /// <summary>The value <c>sanity</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Sanity { get; } = new("sanity");
 
-    /// <summary>The value <c>sanity-v2</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework SanityV2 { get; } = new("sanity-v2");
 
-    /// <summary>The value <c>sapper</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Sapper { get; } = new("sapper");
 
-    /// <summary>The value <c>scully</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Scully { get; } = new("scully");
 
-    /// <summary>The value <c>services</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Services { get; } = new("services");
 
-    /// <summary>The value <c>solidstart</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Solidstart { get; } = new("solidstart");
 
-    /// <summary>The value <c>solidstart-1</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Solidstart1 { get; } = new("solidstart-1");
 
-    /// <summary>The value <c>stencil</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Stencil { get; } = new("stencil");
 
-    /// <summary>The value <c>storybook</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Storybook { get; } = new("storybook");
 
-    /// <summary>The value <c>svelte</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Svelte { get; } = new("svelte");
 
-    /// <summary>The value <c>sveltekit</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Sveltekit { get; } = new("sveltekit");
 
-    /// <summary>The value <c>sveltekit-1</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Sveltekit1 { get; } = new("sveltekit-1");
 
-    /// <summary>The value <c>tanstack-start</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework TanstackStart { get; } = new("tanstack-start");
 
-    /// <summary>The value <c>tanstack-start-lovable</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework TanstackStartLovable { get; } = new("tanstack-start-lovable");
 
-    /// <summary>The value <c>umijs</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Umijs { get; } = new("umijs");
 
-    /// <summary>The value <c>vite</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Vite { get; } = new("vite");
 
-    /// <summary>The value <c>vitepress</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Vitepress { get; } = new("vitepress");
 
-    /// <summary>The value <c>vue</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Vue { get; } = new("vue");
 
-    /// <summary>The value <c>vuepress</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Vuepress { get; } = new("vuepress");
 
-    /// <summary>The value <c>xmcp</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Xmcp { get; } = new("xmcp");
 
-    /// <summary>The value <c>zola</c>.</summary>
     public static GetConfigurableLogDrainResponseProjectsMetadataFramework Zola { get; } = new("zola");
 
     /// <summary>

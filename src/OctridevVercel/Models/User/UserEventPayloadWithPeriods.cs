@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPeriods : SdkModel
 {
-    /// <summary>The <c>periods</c> field.</summary>
     [JsonPropertyName("periods")]
     public required IReadOnlyList<UserEventPayloadWithPeriodsPeriod> Periods { get; init; }
 }

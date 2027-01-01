@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateRollingReleaseConfigResponseWithObjectRollingReleaseRollingRelease</c> object.</summary>
 public sealed record UpdateRollingReleaseConfigResponseWithObjectRollingReleaseRollingRelease : SdkModel
 {
-    /// <summary>The <c>stages</c> field.</summary>
     [JsonPropertyName("stages")]
     public IReadOnlyList<UpdateRollingReleaseConfigResponseWithObjectRollingReleaseRollingReleaseStage>? Stages { get; init; }
 }

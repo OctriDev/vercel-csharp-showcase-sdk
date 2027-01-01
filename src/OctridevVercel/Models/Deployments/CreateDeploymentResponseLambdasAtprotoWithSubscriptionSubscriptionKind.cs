@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKind(string Value)
 {
-    /// <summary>The value <c>account</c>.</summary>
     public static CreateDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKind Account { get; } = new("account");
 
-    /// <summary>The value <c>commit</c>.</summary>
     public static CreateDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKind Commit { get; } = new("commit");
 
-    /// <summary>The value <c>identity</c>.</summary>
     public static CreateDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKind Identity { get; } = new("identity");
 
-    /// <summary>The value <c>sync</c>.</summary>
     public static CreateDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKind Sync { get; } = new("sync");
 
     /// <summary>

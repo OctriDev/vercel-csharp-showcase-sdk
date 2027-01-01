@@ -6,35 +6,27 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithGitUsernameAndTeamId : SdkModel
 {
-    /// <summary>The <c>bitbucketUsername</c> field.</summary>
     [JsonPropertyName("bitbucketUsername")]
     public string? BitbucketUsername { get; init; }
 
-    /// <summary>The <c>githubUsername</c> field.</summary>
     [JsonPropertyName("githubUsername")]
     public string? GithubUsername { get; init; }
 
-    /// <summary>The <c>gitlabUsername</c> field.</summary>
     [JsonPropertyName("gitlabUsername")]
     public string? GitlabUsername { get; init; }
 
-    /// <summary>The <c>gitUsername</c> field.</summary>
     [JsonPropertyName("gitUsername")]
     public string? GitUsername { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>teamName</c> field.</summary>
     [JsonPropertyName("teamName")]
     public required string TeamName { get; init; }
 
-    /// <summary>The <c>updatedUid</c> field.</summary>
     [JsonPropertyName("updatedUid")]
     public string? UpdatedUid { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public string? Username { get; init; }
 }

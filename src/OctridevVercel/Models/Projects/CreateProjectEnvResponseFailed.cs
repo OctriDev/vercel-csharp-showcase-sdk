@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectEnvResponseFailed</c> object.</summary>
 public sealed record CreateProjectEnvResponseFailed : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required CreateProjectEnvResponseFailedError Error { get; init; }
 }

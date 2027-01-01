@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayItems</c> object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayItems : SdkModel
 {
-    /// <summary>The <c>default</c> field.</summary>
     [JsonPropertyName("default")]
     public double? Default { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 

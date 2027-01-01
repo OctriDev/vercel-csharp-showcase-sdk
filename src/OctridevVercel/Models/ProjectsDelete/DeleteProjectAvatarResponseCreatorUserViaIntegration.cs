@@ -12,7 +12,6 @@ public sealed record DeleteProjectAvatarResponseCreatorUserViaIntegration
     : SdkModel,
         IDeleteProjectAvatarResponseCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration Integration { get; init; }
 

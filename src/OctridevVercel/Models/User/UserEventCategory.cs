@@ -16,73 +16,50 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventCategoryJsonConverter))]
 public readonly record struct UserEventCategory(string Value)
 {
-    /// <summary>The value <c>account</c>.</summary>
     public static UserEventCategory Account { get; } = new("account");
 
-    /// <summary>The value <c>ai</c>.</summary>
     public static UserEventCategory Ai { get; } = new("ai");
 
-    /// <summary>The value <c>ai-gateway</c>.</summary>
     public static UserEventCategory AiGateway { get; } = new("ai-gateway");
 
-    /// <summary>The value <c>billing</c>.</summary>
     public static UserEventCategory Billing { get; } = new("billing");
 
-    /// <summary>The value <c>connect</c>.</summary>
     public static UserEventCategory Connect { get; } = new("connect");
 
-    /// <summary>The value <c>deployment</c>.</summary>
     public static UserEventCategory Deployment { get; } = new("deployment");
 
-    /// <summary>The value <c>domain</c>.</summary>
     public static UserEventCategory Domain { get; } = new("domain");
 
-    /// <summary>The value <c>edge</c>.</summary>
     public static UserEventCategory Edge { get; } = new("edge");
 
-    /// <summary>The value <c>env-variable</c>.</summary>
     public static UserEventCategory EnvVariable { get; } = new("env-variable");
 
-    /// <summary>The value <c>feature-flags</c>.</summary>
     public static UserEventCategory FeatureFlags { get; } = new("feature-flags");
 
-    /// <summary>The value <c>firewall</c>.</summary>
     public static UserEventCategory Firewall { get; } = new("firewall");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static UserEventCategory Integration { get; } = new("integration");
 
-    /// <summary>The value <c>microfrontends</c>.</summary>
     public static UserEventCategory Microfrontends { get; } = new("microfrontends");
 
-    /// <summary>The value <c>network</c>.</summary>
     public static UserEventCategory Network { get; } = new("network");
 
-    /// <summary>The value <c>observability</c>.</summary>
     public static UserEventCategory Observability { get; } = new("observability");
 
-    /// <summary>The value <c>other</c>.</summary>
     public static UserEventCategory Other { get; } = new("other");
 
-    /// <summary>The value <c>project</c>.</summary>
     public static UserEventCategory Project { get; } = new("project");
 
-    /// <summary>The value <c>security</c>.</summary>
     public static UserEventCategory Security { get; } = new("security");
 
-    /// <summary>The value <c>storage</c>.</summary>
     public static UserEventCategory Storage { get; } = new("storage");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventCategory Team { get; } = new("team");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static UserEventCategory V0 { get; } = new("v0");
 
-    /// <summary>The value <c>vercel-app</c>.</summary>
     public static UserEventCategory VercelApp { get; } = new("vercel-app");
 
-    /// <summary>The value <c>workflow</c>.</summary>
     public static UserEventCategory Workflow { get; } = new("workflow");
 
     /// <summary>Converts a string to a <see cref="UserEventCategory"/>.</summary>

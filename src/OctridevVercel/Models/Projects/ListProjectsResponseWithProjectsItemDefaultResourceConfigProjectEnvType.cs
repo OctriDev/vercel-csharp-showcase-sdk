@@ -14,19 +14,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>plain</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvType Plain { get; } = new("plain");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvType Secret { get; } = new("secret");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvType Sensitive { get; } = new("sensitive");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectEnvType System { get; } = new("system");
 
     /// <summary>

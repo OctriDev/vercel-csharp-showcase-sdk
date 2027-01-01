@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEnableFunctionsBeta : SdkModel
 {
-    /// <summary>The <c>enableFunctionsBeta</c> field.</summary>
     [JsonPropertyName("enableFunctionsBeta")]
     public required bool EnableFunctionsBeta { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 }

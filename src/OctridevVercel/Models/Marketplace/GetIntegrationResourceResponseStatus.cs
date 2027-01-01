@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetIntegrationResourceResponseStatusJsonConverter))]
 public readonly record struct GetIntegrationResourceResponseStatus(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static GetIntegrationResourceResponseStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static GetIntegrationResourceResponseStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static GetIntegrationResourceResponseStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static GetIntegrationResourceResponseStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>resumed</c>.</summary>
     public static GetIntegrationResourceResponseStatus Resumed { get; } = new("resumed");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static GetIntegrationResourceResponseStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static GetIntegrationResourceResponseStatus Uninstalled { get; } = new("uninstalled");
 
     /// <summary>Converts a string to a <see cref="GetIntegrationResourceResponseStatus"/>.</summary>

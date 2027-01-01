@@ -21,17 +21,14 @@ public sealed record UserEventPayloadWithObjectOldSsoProtection : SdkModel
         SsoProtection = ssoProtection;
     }
 
-    /// <summary>The <c>oldSsoProtection</c> field.</summary>
     [JsonPropertyName("oldSsoProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection? OldSsoProtection { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     [JsonRequired]
     public required UserEventPayloadWithObjectOldSsoProtectionScope Scope { get; init; }
 
-    /// <summary>The <c>ssoProtection</c> field.</summary>
     [JsonPropertyName("ssoProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithObjectOldSsoProtectionSsoProtection? SsoProtection { get; init; }

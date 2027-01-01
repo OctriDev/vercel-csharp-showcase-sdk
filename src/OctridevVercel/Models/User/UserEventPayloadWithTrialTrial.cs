@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithTrialTrial</c> object.</summary>
 public sealed record UserEventPayloadWithTrialTrial : SdkModel
 {
-    /// <summary>The <c>end</c> field.</summary>
     [JsonPropertyName("end")]
     public required double End { get; init; }
 
-    /// <summary>The <c>start</c> field.</summary>
     [JsonPropertyName("start")]
     public required double Start { get; init; }
 }

@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNextConcurrentBuilds : SdkModel
 {
-    /// <summary>The <c>nextConcurrentBuilds</c> field.</summary>
     [JsonPropertyName("nextConcurrentBuilds")]
     public required double NextConcurrentBuilds { get; init; }
 
-    /// <summary>The <c>previousConcurrentBuilds</c> field.</summary>
     [JsonPropertyName("previousConcurrentBuilds")]
     public required double PreviousConcurrentBuilds { get; init; }
 }

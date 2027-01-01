@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithEnforcedTeamIdsTriggerJsonConverter))]
 public readonly record struct UserEventPayloadWithEnforcedTeamIdsTrigger(string Value)
 {
-    /// <summary>The value <c>directory_sync_updated</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger DirectorySyncUpdated { get; } = new("directory_sync_updated");
 
-    /// <summary>The value <c>domain_deleted</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger DomainDeleted { get; } = new("domain_deleted");
 
-    /// <summary>The value <c>domain_verified</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger DomainVerified { get; } = new("domain_verified");
 
-    /// <summary>The value <c>organization_deleted</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger OrganizationDeleted { get; } = new("organization_deleted");
 
-    /// <summary>The value <c>saml_updated</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger SamlUpdated { get; } = new("saml_updated");
 
-    /// <summary>The value <c>team_attached</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger TeamAttached { get; } = new("team_attached");
 
-    /// <summary>The value <c>team_participation_updated</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger TeamParticipationUpdated { get; } = new("team_participation_updated");
 
-    /// <summary>The value <c>team_removed</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger TeamRemoved { get; } = new("team_removed");
 
-    /// <summary>The value <c>toggle</c>.</summary>
     public static UserEventPayloadWithEnforcedTeamIdsTrigger Toggle { get; } = new("toggle");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithEnforcedTeamIdsTrigger"/>.</summary>

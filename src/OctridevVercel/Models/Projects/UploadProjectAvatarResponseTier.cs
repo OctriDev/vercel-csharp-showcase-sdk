@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseTierJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseTier(string Value)
 {
-    /// <summary>The value <c>priority</c>.</summary>
     public static UploadProjectAvatarResponseTier Priority { get; } = new("priority");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseTier"/>.</summary>

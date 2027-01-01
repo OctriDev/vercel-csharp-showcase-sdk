@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorUnavailableLegal</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorUnavailableLegal
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayRuleAction</c> object.</summary>
 public sealed record AiGatewayRuleAction : SdkModel
 {
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 
-    /// <summary>The <c>rewriteModel</c> field.</summary>
     [JsonPropertyName("rewriteModel")]
     public string? RewriteModel { get; init; }
 }

@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdValueActionJsonConverter))]
 public readonly record struct UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdValueAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdValueAction Bypass { get; } = new("bypass");
 
     /// <summary>

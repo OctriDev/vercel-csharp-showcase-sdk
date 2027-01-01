@@ -13,7 +13,6 @@ public sealed record AuthUserFeatureBlocks : SdkModel
     [JsonPropertyName("speedInsightsFree")]
     public AuthUserFeatureBlocksSpeedInsightsFree? SpeedInsightsFree { get; init; }
 
-    /// <summary>The <c>webAnalytics</c> field.</summary>
     [JsonPropertyName("webAnalytics")]
     public AuthUserFeatureBlocksWebAnalytics? WebAnalytics { get; init; }
 }

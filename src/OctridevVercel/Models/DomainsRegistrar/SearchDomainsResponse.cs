@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchDomainsResponse</c> object.</summary>
 public sealed record SearchDomainsResponse : SdkModel
 {
-    /// <summary>The <c>results</c> field.</summary>
     [JsonPropertyName("results")]
     public required IReadOnlyList<ISearchDomainsResponseResultsItem> Results { get; init; }
 }

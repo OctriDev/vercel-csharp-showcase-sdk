@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateCustomEnvironmentBranchMatcherTypeJsonConverter))]
 public readonly record struct UpdateCustomEnvironmentBranchMatcherType(string Value)
 {
-    /// <summary>The value <c>equals</c>.</summary>
     public static UpdateCustomEnvironmentBranchMatcherType EqualsOption { get; } = new("equals");
 
-    /// <summary>The value <c>startsWith</c>.</summary>
     public static UpdateCustomEnvironmentBranchMatcherType StartsWith { get; } = new("startsWith");
 
-    /// <summary>The value <c>endsWith</c>.</summary>
     public static UpdateCustomEnvironmentBranchMatcherType EndsWith { get; } = new("endsWith");
 
     /// <summary>Converts a string to a <see cref="UpdateCustomEnvironmentBranchMatcherType"/>.</summary>

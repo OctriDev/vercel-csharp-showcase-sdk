@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponseDrainsItemSourceSelfServed</c> object.</summary>
 public sealed record GetDrainsResponseDrainsItemSourceSelfServed : SdkModel, IGetDrainsResponseDrainsItemSource
 {
     /// <summary>Informational marker for a system-owned default drain.</summary>

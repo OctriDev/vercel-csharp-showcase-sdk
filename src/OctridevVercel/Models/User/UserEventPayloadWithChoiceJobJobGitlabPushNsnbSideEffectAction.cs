@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectActionJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction(string Value)
 {
-    /// <summary>The value <c>auto-approved-member</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction AutoApprovedMember { get; } = new("auto-approved-member");
 
-    /// <summary>The value <c>auto-approved-pending-invite</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction AutoApprovedPendingInvite { get; } = new("auto-approved-pending-invite");
 
     /// <summary>

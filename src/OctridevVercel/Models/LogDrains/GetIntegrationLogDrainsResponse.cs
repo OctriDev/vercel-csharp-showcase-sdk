@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationLogDrainsResponse</c> object.</summary>
 public sealed record GetIntegrationLogDrainsResponse : SdkModel
 {
     /// <summary>The branch regexp of log drain</summary>
@@ -50,7 +49,6 @@ public sealed record GetIntegrationLogDrainsResponse : SdkModel
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
@@ -62,7 +60,6 @@ public sealed record GetIntegrationLogDrainsResponse : SdkModel
     [JsonPropertyName("samplingRate")]
     public double? SamplingRate { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required IGetIntegrationLogDrainsResponseItemSource Source { get; init; }
 

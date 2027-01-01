@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyCreditsItem</c> object.</summary>
 public sealed record BuyCreditsItem : SdkModel
 {
     /// <summary>The type of item to purchase.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSessionSnapshotResponse</c> object.</summary>
 public sealed record GetSessionSnapshotResponse : SdkModel
 {
     /// <summary>

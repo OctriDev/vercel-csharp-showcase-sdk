@@ -3,27 +3,18 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>CreateIntegrationStoreDirectResponseStoreProductValueStringWithUiControlVercelCountryUiOptionWithoutLabel</c>
-/// object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductValueStringWithUiControlVercelCountryUiOptionWithoutLabel
     : SdkModel
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>disabled</c> field.</summary>
     [JsonPropertyName("disabled")]
     public CreateIntegrationStoreDirectResponseStoreProductStringWithUiControlVercelCountryUiOptionWithoutLabelDisabled? Disabled { get; init; }
 
-    /// <summary>The <c>hidden</c> field.</summary>
     [JsonPropertyName("hidden")]
     public CreateIntegrationStoreDirectResponseStoreProductStringWithUiControlVercelCountryUiOptionWithoutLabelHidden? Hidden { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

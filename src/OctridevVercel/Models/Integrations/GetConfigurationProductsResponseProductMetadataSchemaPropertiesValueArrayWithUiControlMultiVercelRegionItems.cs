@@ -3,31 +3,21 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionItems</c>
-/// object.
-/// </summary>
 public sealed record GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionItems
     : SdkModel
 {
-    /// <summary>The <c>default</c> field.</summary>
     [JsonPropertyName("default")]
     public string? Default { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>maxLength</c> field.</summary>
     [JsonPropertyName("maxLength")]
     public double? MaxLength { get; init; }
 
-    /// <summary>The <c>minLength</c> field.</summary>
     [JsonPropertyName("minLength")]
     public double? MinLength { get; init; }
 
-    /// <summary>The <c>pattern</c> field.</summary>
     [JsonPropertyName("pattern")]
     public string? Pattern { get; init; }
 

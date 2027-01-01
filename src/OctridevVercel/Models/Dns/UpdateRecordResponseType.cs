@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateRecordResponseTypeJsonConverter))]
 public readonly record struct UpdateRecordResponseType(string Value)
 {
-    /// <summary>The value <c>record</c>.</summary>
     public static UpdateRecordResponseType Record { get; } = new("record");
 
-    /// <summary>The value <c>record-sys</c>.</summary>
     public static UpdateRecordResponseType RecordSys { get; } = new("record-sys");
 
     /// <summary>Converts a string to a <see cref="UpdateRecordResponseType"/>.</summary>

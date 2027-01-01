@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRollingReleaseConfigResponse</c> object.</summary>
 public sealed record GetRollingReleaseConfigResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

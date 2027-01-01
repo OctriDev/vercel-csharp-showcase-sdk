@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>microfrontends</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class MicrofrontendsClient
 {
@@ -51,7 +50,6 @@ public class MicrofrontendsClient
     /// <c>teamId</c> or <c>slug</c> to specify the team context.
     /// </summary>
     /// <remarks>Get the microfrontends for a given group ID.</remarks>
-    /// <param name="groupId">The <c>groupId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

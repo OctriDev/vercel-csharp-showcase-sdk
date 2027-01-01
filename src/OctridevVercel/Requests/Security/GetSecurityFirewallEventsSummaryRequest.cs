@@ -6,34 +6,24 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.GetFirewallEventsSummaryAsync"/>.</summary>
 public sealed record GetSecurityFirewallEventsSummaryRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>startTimestamp</c> field.</summary>
     public double? StartTimestamp { get; init; }
 
-    /// <summary>The <c>endTimestamp</c> field.</summary>
     public double? EndTimestamp { get; init; }
 
-    /// <summary>The <c>hosts</c> field.</summary>
     public string? Hosts { get; init; }
 
-    /// <summary>The <c>ip</c> field.</summary>
     public IReadOnlyList<string>? Ip { get; init; }
 
-    /// <summary>The <c>isActive</c> field.</summary>
     public bool? IsActive { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     public IReadOnlyList<GetSecurityFirewallEventsSummaryAction>? Action { get; init; }
 
-    /// <summary>The <c>actionType</c> field.</summary>
     public IReadOnlyList<GetSecurityFirewallEventsSummaryActionType>? ActionType { get; init; }
 
-    /// <summary>The <c>ruleKind</c> field.</summary>
     public GetSecurityFirewallEventsSummaryRuleKind? RuleKind { get; init; }
 
-    /// <summary>The <c>ruleId</c> field.</summary>
     public IReadOnlyList<string>? RuleId { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

@@ -12,7 +12,6 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUserVia
 {
-    /// <summary>The <c>app</c> field.</summary>
     [JsonPropertyName("app")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUserViaAppApp App { get; init; }
 

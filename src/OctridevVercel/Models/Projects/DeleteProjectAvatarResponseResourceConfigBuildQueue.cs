@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseResourceConfigBuildQueue</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseResourceConfigBuildQueue : SdkModel
 {
-    /// <summary>The <c>configuration</c> field.</summary>
     [JsonPropertyName("configuration")]
     public DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration? Configuration { get; init; }
 }

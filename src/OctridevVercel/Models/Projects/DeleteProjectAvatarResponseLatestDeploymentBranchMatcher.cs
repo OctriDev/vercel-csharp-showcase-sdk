@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseLatestDeploymentBranchMatcher</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseLatestDeploymentBranchMatcher : SdkModel
 {
     /// <summary>The pattern to match against branch names</summary>

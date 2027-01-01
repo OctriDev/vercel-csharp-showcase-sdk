@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextScopesNextScopeJsonConverter))]
 public readonly record struct UserEventPayloadWithNextScopesNextScope(string Value)
 {
-    /// <summary>The value <c>email</c>.</summary>
     public static UserEventPayloadWithNextScopesNextScope Email { get; } = new("email");
 
-    /// <summary>The value <c>offline_access</c>.</summary>
     public static UserEventPayloadWithNextScopesNextScope OfflineAccess { get; } = new("offline_access");
 
-    /// <summary>The value <c>openid</c>.</summary>
     public static UserEventPayloadWithNextScopesNextScope Openid { get; } = new("openid");
 
-    /// <summary>The value <c>profile</c>.</summary>
     public static UserEventPayloadWithNextScopesNextScope Profile { get; } = new("profile");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNextScopesNextScope"/>.</summary>

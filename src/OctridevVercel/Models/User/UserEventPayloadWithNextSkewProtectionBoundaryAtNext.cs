@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextSkewProtectionBoundaryAtNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextSkewProtectionBoundaryAtNext : SdkModel
 {
-    /// <summary>The <c>skewProtectionBoundaryAt</c> field.</summary>
     [JsonPropertyName("skewProtectionBoundaryAt")]
     public required double SkewProtectionBoundaryAt { get; init; }
 }

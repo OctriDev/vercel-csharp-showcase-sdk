@@ -3,27 +3,18 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse</c>
-/// object.
-/// </summary>
 public sealed record ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
     : SdkModel
 {
-    /// <summary>The <c>digest</c> field.</summary>
     [JsonPropertyName("digest")]
     public required string Digest { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyDictionary<string, GlobalConfigItemValue?> Items { get; init; }
 
-    /// <summary>The <c>purpose</c> field.</summary>
     [JsonPropertyName("purpose")]
     public ReplaceInstallationsByIntegrationConfigurationIdResourcesResourceIdExperimentationGlobalConfigResponsePurpose? Purpose { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperationJsonConverter))]
 public readonly record struct PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation(string Value)
 {
-    /// <summary>The value <c>update</c>.</summary>
     public static PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation Update { get; } = new("update");
 
-    /// <summary>The value <c>upsert</c>.</summary>
     public static PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation Upsert { get; } = new("upsert");
 
     /// <summary>

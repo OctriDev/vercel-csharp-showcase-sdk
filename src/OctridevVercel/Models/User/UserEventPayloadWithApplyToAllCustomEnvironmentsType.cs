@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithApplyToAllCustomEnvironmentsTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithApplyToAllCustomEnvironmentsType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static UserEventPayloadWithApplyToAllCustomEnvironmentsType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>plain</c>.</summary>
     public static UserEventPayloadWithApplyToAllCustomEnvironmentsType Plain { get; } = new("plain");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static UserEventPayloadWithApplyToAllCustomEnvironmentsType Sensitive { get; } = new("sensitive");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static UserEventPayloadWithApplyToAllCustomEnvironmentsType System { get; } = new("system");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithApplyToAllCustomEnvironmentsType"/>.</summary>

@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>IssueCertResponse</c> object.</summary>
 public sealed record IssueCertResponse : SdkModel
 {
-    /// <summary>The <c>autoRenew</c> field.</summary>
     [JsonPropertyName("autoRenew")]
     public required bool AutoRenew { get; init; }
 
-    /// <summary>The <c>cns</c> field.</summary>
     [JsonPropertyName("cns")]
     public required IReadOnlyList<string> Cns { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required double ExpiresAt { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 }

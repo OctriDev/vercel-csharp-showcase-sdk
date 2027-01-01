@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCustomAlertTitle : SdkModel
 {
-    /// <summary>The <c>customAlertTitle</c> field.</summary>
     [JsonPropertyName("customAlertTitle")]
     public required string CustomAlertTitle { get; init; }
 }

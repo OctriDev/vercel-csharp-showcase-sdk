@@ -19,25 +19,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PrivateLinkEndpointStatusJsonConverter))]
 public readonly record struct PrivateLinkEndpointStatus(string Value)
 {
-    /// <summary>The value <c>available</c>.</summary>
     public static PrivateLinkEndpointStatus Available { get; } = new("available");
 
-    /// <summary>The value <c>creating</c>.</summary>
     public static PrivateLinkEndpointStatus Creating { get; } = new("creating");
 
-    /// <summary>The value <c>deleting</c>.</summary>
     public static PrivateLinkEndpointStatus Deleting { get; } = new("deleting");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static PrivateLinkEndpointStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>pending-acceptance</c>.</summary>
     public static PrivateLinkEndpointStatus PendingAcceptance { get; } = new("pending-acceptance");
 
-    /// <summary>The value <c>provisioning</c>.</summary>
     public static PrivateLinkEndpointStatus Provisioning { get; } = new("provisioning");
 
-    /// <summary>The value <c>rejected</c>.</summary>
     public static PrivateLinkEndpointStatus Rejected { get; } = new("rejected");
 
     /// <summary>Converts a string to a <see cref="PrivateLinkEndpointStatus"/>.</summary>

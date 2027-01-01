@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponse</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,7 +17,6 @@ public sealed record CreateIntegrationStoreDirectResponse : SdkModel
         Store = store;
     }
 
-    /// <summary>The <c>store</c> field.</summary>
     [JsonPropertyName("store")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required CreateIntegrationStoreDirectResponseStore? Store { get; init; }

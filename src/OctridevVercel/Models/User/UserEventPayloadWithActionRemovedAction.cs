@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithActionRemovedActionJsonConverter))]
 public readonly record struct UserEventPayloadWithActionRemovedAction(string Value)
 {
-    /// <summary>The value <c>created</c>.</summary>
     public static UserEventPayloadWithActionRemovedAction Created { get; } = new("created");
 
-    /// <summary>The value <c>removed</c>.</summary>
     public static UserEventPayloadWithActionRemovedAction Removed { get; } = new("removed");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithActionRemovedAction"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithLimitRouteRouteTransformWithTargetTarget</c> object.</summary>
 public sealed record GetRoutesResponseWithLimitRouteRouteTransformWithTargetTarget : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required GetRoutesResponseWithLimitRouteRouteTransformWithTargetTargetKey Key { get; init; }
 }

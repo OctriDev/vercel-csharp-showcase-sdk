@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNewTeamAndUrl : SdkModel
 {
-    /// <summary>The <c>newTeam</c> field.</summary>
     [JsonPropertyName("newTeam")]
     public UserEventPayloadWithNewTeamAndUrlNewTeam? NewTeam { get; init; }
 
-    /// <summary>The <c>oldTeam</c> field.</summary>
     [JsonPropertyName("oldTeam")]
     public UserEventPayloadWithNewTeamAndUrlOldTeam? OldTeam { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

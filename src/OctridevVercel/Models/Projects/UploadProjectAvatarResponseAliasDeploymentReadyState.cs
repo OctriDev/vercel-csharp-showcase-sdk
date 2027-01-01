@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseAliasDeploymentReadyStateJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseAliasDeploymentReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static UploadProjectAvatarResponseAliasDeploymentReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static UploadProjectAvatarResponseAliasDeploymentReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static UploadProjectAvatarResponseAliasDeploymentReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static UploadProjectAvatarResponseAliasDeploymentReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static UploadProjectAvatarResponseAliasDeploymentReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static UploadProjectAvatarResponseAliasDeploymentReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static UploadProjectAvatarResponseAliasDeploymentReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseAliasDeploymentReadyState"/>.</summary>

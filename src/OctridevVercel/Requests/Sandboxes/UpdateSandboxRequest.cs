@@ -60,7 +60,6 @@ public sealed record UpdateSandboxRequest
     [JsonPropertyName("keepLastSnapshots")]
     public UpdateSandboxRequestKeepLastSnapshots? KeepLastSnapshots { get; init; }
 
-    /// <summary>The <c>networkPolicy</c> field.</summary>
     [JsonPropertyName("networkPolicy")]
     public IUpdateSandboxRequestNetworkPolicy? NetworkPolicy { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>projects</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class ProjectsClient
 {
@@ -1008,7 +1007,6 @@ public class ProjectsClient
     /// <c>description</c> to record the reason. A successful response confirms that the rollback request was created.
     /// </summary>
     /// <remarks>Allows users to rollback to a deployment.</remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="deploymentId">The ID of the deployment to rollback to</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
@@ -1046,8 +1044,6 @@ public class ProjectsClient
     /// field in the request body and identify the project and deployment in the path. The request body is optional.
     /// </summary>
     /// <remarks>Updates the reason for a rollback, without changing the rollback status itself.</remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -1121,8 +1117,6 @@ public class ProjectsClient
     /// Allows users to promote a deployment to production. Note: This does NOT rebuild the deployment. If you need
     /// that, then call create-deployments endpoint.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -1155,7 +1149,6 @@ public class ProjectsClient
     /// that failed to map to the requested deployment. Use <c>limit</c> to cap the number of aliases returned.
     /// </summary>
     /// <remarks>Get a list of aliases related to the last promote request with their mapping status</remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

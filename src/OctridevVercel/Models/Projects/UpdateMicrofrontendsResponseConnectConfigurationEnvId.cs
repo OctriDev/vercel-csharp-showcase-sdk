@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseConnectConfigurationEnvIdJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseConnectConfigurationEnvId(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateMicrofrontendsResponseConnectConfigurationEnvId Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UpdateMicrofrontendsResponseConnectConfigurationEnvId Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponseConnectConfigurationEnvId"/>.</summary>

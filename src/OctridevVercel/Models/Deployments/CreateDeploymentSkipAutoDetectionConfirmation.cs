@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentSkipAutoDetectionConfirmationJsonConverter))]
 public readonly record struct CreateDeploymentSkipAutoDetectionConfirmation(string Value)
 {
-    /// <summary>The value <c>0</c>.</summary>
     public static CreateDeploymentSkipAutoDetectionConfirmation Value0 { get; } = new("0");
 
-    /// <summary>The value <c>1</c>.</summary>
     public static CreateDeploymentSkipAutoDetectionConfirmation Value1 { get; } = new("1");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentSkipAutoDetectionConfirmation"/>.</summary>

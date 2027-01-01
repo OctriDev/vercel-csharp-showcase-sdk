@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamSamlRolesValueWithTeamRolesTeamRoleJsonConverter))]
 public readonly record struct TeamSamlRolesValueWithTeamRolesTeamRole(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static TeamSamlRolesValueWithTeamRolesTeamRole ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>Converts a string to a <see cref="TeamSamlRolesValueWithTeamRolesTeamRole"/>.</summary>

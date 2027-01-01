@@ -14,49 +14,34 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PutFirewallConfigResponseActiveConditionConditionGroupConditionOpJsonConverter))]
 public readonly record struct PutFirewallConfigResponseActiveConditionConditionGroupConditionOp(string Value)
 {
-    /// <summary>The value <c>eq</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Eq { get; } = new("eq");
 
-    /// <summary>The value <c>ex</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Ex { get; } = new("ex");
 
-    /// <summary>The value <c>gt</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Gt { get; } = new("gt");
 
-    /// <summary>The value <c>gte</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Gte { get; } = new("gte");
 
-    /// <summary>The value <c>inc</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Inc { get; } = new("inc");
 
-    /// <summary>The value <c>list</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp List { get; } = new("list");
 
-    /// <summary>The value <c>lt</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Lt { get; } = new("lt");
 
-    /// <summary>The value <c>lte</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Lte { get; } = new("lte");
 
-    /// <summary>The value <c>neq</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Neq { get; } = new("neq");
 
-    /// <summary>The value <c>nex</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Nex { get; } = new("nex");
 
-    /// <summary>The value <c>ninc</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Ninc { get; } = new("ninc");
 
-    /// <summary>The value <c>pre</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Pre { get; } = new("pre");
 
-    /// <summary>The value <c>re</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Re { get; } = new("re");
 
-    /// <summary>The value <c>sub</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Sub { get; } = new("sub");
 
-    /// <summary>The value <c>suf</c>.</summary>
     public static PutFirewallConfigResponseActiveConditionConditionGroupConditionOp Suf { get; } = new("suf");
 
     /// <summary>

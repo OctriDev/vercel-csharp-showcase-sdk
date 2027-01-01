@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamEnablePreviewFeedbackJsonConverter))]
 public readonly record struct TeamEnablePreviewFeedback(string Value)
 {
-    /// <summary>The value <c>default</c>.</summary>
     public static TeamEnablePreviewFeedback Default { get; } = new("default");
 
-    /// <summary>The value <c>default-force</c>.</summary>
     public static TeamEnablePreviewFeedback DefaultForce { get; } = new("default-force");
 
-    /// <summary>The value <c>off</c>.</summary>
     public static TeamEnablePreviewFeedback Off { get; } = new("off");
 
-    /// <summary>The value <c>off-force</c>.</summary>
     public static TeamEnablePreviewFeedback OffForce { get; } = new("off-force");
 
-    /// <summary>The value <c>on</c>.</summary>
     public static TeamEnablePreviewFeedback On { get; } = new("on");
 
-    /// <summary>The value <c>on-force</c>.</summary>
     public static TeamEnablePreviewFeedback OnForce { get; } = new("on-force");
 
     /// <summary>Converts a string to a <see cref="TeamEnablePreviewFeedback"/>.</summary>

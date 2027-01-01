@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>InviteUserToTeamBody</c> object.</summary>
 public sealed record InviteUserToTeamBody : SdkModel
 {
     /// <summary>The email address of the user to invite</summary>
@@ -14,7 +13,6 @@ public sealed record InviteUserToTeamBody : SdkModel
     [JsonPropertyName("role")]
     public InviteUserToTeamBodyRole? Role { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyList<InviteUserToTeamBodyProject>? Projects { get; init; }
 }

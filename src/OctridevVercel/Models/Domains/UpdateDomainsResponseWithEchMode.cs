@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDomainsResponseWithEchMode</c> object.</summary>
 public sealed record UpdateDomainsResponseWithEchMode : SdkModel, IUpdateDomainsResponse
 {
-    /// <summary>The <c>customNameservers</c> field.</summary>
     [JsonPropertyName("customNameservers")]
     public IReadOnlyList<string>? CustomNameservers { get; init; }
 
-    /// <summary>The <c>echMode</c> field.</summary>
     [JsonPropertyName("echMode")]
     public required UpdateDomainsResponseWithEchModeEchMode EchMode { get; init; }
 
-    /// <summary>The <c>renew</c> field.</summary>
     [JsonPropertyName("renew")]
     public bool? Renew { get; init; }
 
-    /// <summary>The <c>zone</c> field.</summary>
     [JsonPropertyName("zone")]
     public bool? Zone { get; init; }
 }

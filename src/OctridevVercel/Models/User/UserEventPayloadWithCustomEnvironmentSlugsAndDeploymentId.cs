@@ -6,55 +6,42 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId : SdkModel
 {
-    /// <summary>The <c>customEnvironmentSlugs</c> field.</summary>
     [JsonPropertyName("customEnvironmentSlugs")]
     public IReadOnlyList<string>? CustomEnvironmentSlugs { get; init; }
 
-    /// <summary>The <c>edgeConfigId</c> field.</summary>
     [JsonPropertyName("edgeConfigId")]
     public string? EdgeConfigId { get; init; }
 
-    /// <summary>The <c>edgeConfigTokenId</c> field.</summary>
     [JsonPropertyName("edgeConfigTokenId")]
     public string? EdgeConfigTokenId { get; init; }
 
-    /// <summary>The <c>gitBranch</c> field.</summary>
     [JsonPropertyName("gitBranch")]
     public string? GitBranch { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>ipAddress</c> field.</summary>
     [JsonPropertyName("ipAddress")]
     public string? IpAddress { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public string? Source { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget? Target { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public required string DeploymentId { get; init; }
 
-    /// <summary>The <c>deploymentUrl</c> field.</summary>
     [JsonPropertyName("deploymentUrl")]
     public required string DeploymentUrl { get; init; }
 }

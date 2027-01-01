@@ -23,12 +23,10 @@ public sealed record UpdateFirewallConfigBodyRulesInsert : SdkModel, IUpdateFire
     [JsonPropertyName("action")]
     public string Action { get; } = "rules.insert";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonRequired]
     public required UpdateFirewallConfigBodyRulesInsertValue Value { get; init; }

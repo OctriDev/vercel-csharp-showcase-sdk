@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SessionStatusJsonConverter))]
 public readonly record struct SessionStatus(string Value)
 {
-    /// <summary>The value <c>aborted</c>.</summary>
     public static SessionStatus Aborted { get; } = new("aborted");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static SessionStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static SessionStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>running</c>.</summary>
     public static SessionStatus Running { get; } = new("running");
 
-    /// <summary>The value <c>snapshotting</c>.</summary>
     public static SessionStatus Snapshotting { get; } = new("snapshotting");
 
-    /// <summary>The value <c>stopped</c>.</summary>
     public static SessionStatus Stopped { get; } = new("stopped");
 
-    /// <summary>The value <c>stopping</c>.</summary>
     public static SessionStatus Stopping { get; } = new("stopping");
 
     /// <summary>Converts a string to a <see cref="SessionStatus"/>.</summary>

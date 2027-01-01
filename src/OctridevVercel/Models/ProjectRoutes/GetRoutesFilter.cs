@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesFilterJsonConverter))]
 public readonly record struct GetRoutesFilter(string Value)
 {
-    /// <summary>The value <c>rewrite</c>.</summary>
     public static GetRoutesFilter Rewrite { get; } = new("rewrite");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetRoutesFilter Redirect { get; } = new("redirect");
 
-    /// <summary>The value <c>set_status</c>.</summary>
     public static GetRoutesFilter SetStatus { get; } = new("set_status");
 
-    /// <summary>The value <c>transform</c>.</summary>
     public static GetRoutesFilter Transform { get; } = new("transform");
 
     /// <summary>Converts a string to a <see cref="GetRoutesFilter"/>.</summary>

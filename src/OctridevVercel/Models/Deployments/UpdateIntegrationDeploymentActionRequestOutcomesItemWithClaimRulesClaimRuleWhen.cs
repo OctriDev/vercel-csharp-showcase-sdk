@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRuleWhen</c> object.
-/// </summary>
 public sealed record UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRuleWhen : SdkModel
 {
     /// <summary>Applies only when the token is minted for one of these roles.</summary>

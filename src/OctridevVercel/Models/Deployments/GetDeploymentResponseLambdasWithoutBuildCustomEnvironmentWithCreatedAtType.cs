@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType Production { get; } = new("production");
 
     /// <summary>

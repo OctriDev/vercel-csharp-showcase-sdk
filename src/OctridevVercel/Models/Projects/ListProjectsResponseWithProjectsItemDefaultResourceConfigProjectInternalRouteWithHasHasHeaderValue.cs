@@ -3,14 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectInternalRouteWithHasHasHeaderValue</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectInternalRouteWithHasHasHeaderValue
     : SdkModel
 {
-    /// <summary>The <c>eq</c> field.</summary>
     [JsonPropertyName("eq")]
     public required string Eq { get; init; }
 }

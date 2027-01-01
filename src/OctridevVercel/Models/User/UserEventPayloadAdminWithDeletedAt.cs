@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadAdminWithDeletedAt : SdkModel
 {
-    /// <summary>The <c>deletedAt</c> field.</summary>
     [JsonPropertyName("deletedAt")]
     public double? DeletedAt { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public required string Username { get; init; }
 
@@ -18,7 +16,6 @@ public sealed record UserEventPayloadAdminWithDeletedAt : SdkModel
     [JsonPropertyName("actorId")]
     public required string ActorId { get; init; }
 
-    /// <summary>The <c>actorName</c> field.</summary>
     [JsonPropertyName("actorName")]
     public string? ActorName { get; init; }
 

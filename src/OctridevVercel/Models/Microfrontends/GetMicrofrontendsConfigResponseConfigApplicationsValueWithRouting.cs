@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsConfigResponseConfigApplicationsValueWithRouting</c> object.</summary>
 public sealed record GetMicrofrontendsConfigResponseConfigApplicationsValueWithRouting
     : SdkModel,
         IGetMicrofrontendsConfigResponseConfigApplicationsValue
@@ -42,7 +41,6 @@ public sealed record GetMicrofrontendsConfigResponseConfigApplicationsValueWithR
     [JsonPropertyName("routing")]
     public required IReadOnlyList<GetMicrofrontendsConfigResponseConfigApplicationsValueWithRoutingRouting> Routing { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 }

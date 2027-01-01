@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SearchRepoResponseWithGitAccountProviderBitbucketRepoProviderJsonConverter))]
 public readonly record struct SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider CursorOrigin { get; } = new("cursor-origin");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider Vercel { get; } = new("vercel");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseAtprotoWithSubscription</c> object.</summary>
 public sealed record CancelDeploymentResponseAtprotoWithSubscription : SdkModel, ICancelDeploymentResponseAtproto
 {
     /// <summary>Always <c>true</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record CancelDeploymentResponseAtprotoWithSubscription : SdkModel,
     [JsonRequired]
     public bool Enabled { get; init; } = true;
 
-    /// <summary>The <c>subscription</c> field.</summary>
     [JsonPropertyName("subscription")]
     public required CancelDeploymentResponseAtprotoWithSubscriptionSubscription Subscription { get; init; }
 }

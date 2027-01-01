@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurableLogDrainResponseProjectsMetadata</c> object.</summary>
 public sealed record GetConfigurableLogDrainResponseProjectsMetadata : SdkModel
 {
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public GetConfigurableLogDrainResponseProjectsMetadataFramework? Framework { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>latestDeployment</c> field.</summary>
     [JsonPropertyName("latestDeployment")]
     public string? LatestDeployment { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

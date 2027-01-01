@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AddRouteResponseRouteRouteMitigateActionJsonConverter))]
 public readonly record struct AddRouteResponseRouteRouteMitigateAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static AddRouteResponseRouteRouteMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static AddRouteResponseRouteRouteMitigateAction Deny { get; } = new("deny");
 
     /// <summary>Converts a string to a <see cref="AddRouteResponseRouteRouteMitigateAction"/>.</summary>

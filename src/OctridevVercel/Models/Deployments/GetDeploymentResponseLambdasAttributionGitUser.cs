@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Git provider user associated with the commit author email (only set if resolved)</summary>
 public sealed record GetDeploymentResponseLambdasAttributionGitUser : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required GetDeploymentResponseLambdasAttributionGitUserId Id { get; init; }
 

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The Vercel Auth setting for the project (historically named \"SSO Protection\")</summary>
 public sealed record CreateProjectSsoProtection : SdkModel
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required CreateProjectSsoProtectionDeploymentType DeploymentType { get; init; }
 }

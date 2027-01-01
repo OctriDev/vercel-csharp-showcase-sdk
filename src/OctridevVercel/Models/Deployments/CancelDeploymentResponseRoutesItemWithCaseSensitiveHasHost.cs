@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseRoutesItemWithCaseSensitiveHasHost</c> object.</summary>
 public sealed record CancelDeploymentResponseRoutesItemWithCaseSensitiveHasHost
     : SdkModel,
         ICancelDeploymentResponseRoutesItemWithCaseSensitiveHas
@@ -13,7 +12,6 @@ public sealed record CancelDeploymentResponseRoutesItemWithCaseSensitiveHasHost
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required CancelDeploymentResponseRoutesItemWithCaseSensitiveHasHostValue Value { get; init; }
 }

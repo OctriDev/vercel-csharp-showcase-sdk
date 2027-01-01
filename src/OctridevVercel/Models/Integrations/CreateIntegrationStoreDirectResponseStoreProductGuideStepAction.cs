@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProductGuideStepAction</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductGuideStepAction : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required CreateIntegrationStoreDirectResponseStoreProductGuideStepActionType Type { get; init; }
 }

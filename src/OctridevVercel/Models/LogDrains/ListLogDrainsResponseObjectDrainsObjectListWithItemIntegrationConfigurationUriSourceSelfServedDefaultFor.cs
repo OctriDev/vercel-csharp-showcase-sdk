@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSourceSelfServedDefaultForJsonConverter))]
 public readonly record struct ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSourceSelfServedDefaultFor(string Value)
 {
-    /// <summary>The value <c>eve-tracing</c>.</summary>
     public static ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSourceSelfServedDefaultFor EveTracing { get; } = new("eve-tracing");
 
     /// <summary>

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType(string Value)
 {
-    /// <summary>The value <c>elastic</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>fixed</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType Fixed { get; } = new("fixed");
 
     /// <summary>

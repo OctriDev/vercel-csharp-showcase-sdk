@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithInvoiceCollection : SdkModel
 {
-    /// <summary>The <c>invoiceCollection</c> field.</summary>
     [JsonPropertyName("invoiceCollection")]
     public required bool InvoiceCollection { get; init; }
 }

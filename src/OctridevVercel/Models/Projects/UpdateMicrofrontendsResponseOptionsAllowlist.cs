@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseOptionsAllowlist</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseOptionsAllowlist : SdkModel
 {
-    /// <summary>The <c>paths</c> field.</summary>
     [JsonPropertyName("paths")]
     public required IReadOnlyList<UpdateMicrofrontendsResponseOptionsAllowlistPath> Paths { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSandboxesSessionsBySessionIdSnapshotV2Response</c> object.</summary>
 public sealed record CreateSandboxesSessionsBySessionIdSnapshotV2Response : SdkModel
 {
     /// <summary>

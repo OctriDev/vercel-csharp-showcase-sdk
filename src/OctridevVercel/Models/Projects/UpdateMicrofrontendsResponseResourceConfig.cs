@@ -3,62 +3,47 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseResourceConfig</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseResourceConfig : SdkModel
 {
-    /// <summary>The <c>buildMachineElasticLastUpdated</c> field.</summary>
     [JsonPropertyName("buildMachineElasticLastUpdated")]
     public double? BuildMachineElasticLastUpdated { get; init; }
 
-    /// <summary>The <c>buildMachineElasticReason</c> field.</summary>
     [JsonPropertyName("buildMachineElasticReason")]
     public UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason? BuildMachineElasticReason { get; init; }
 
-    /// <summary>The <c>buildMachineElasticTransition</c> field.</summary>
     [JsonPropertyName("buildMachineElasticTransition")]
     public UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition? BuildMachineElasticTransition { get; init; }
 
-    /// <summary>The <c>buildMachineSelection</c> field.</summary>
     [JsonPropertyName("buildMachineSelection")]
     public UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection? BuildMachineSelection { get; init; }
 
-    /// <summary>The <c>buildMachineType</c> field.</summary>
     [JsonPropertyName("buildMachineType")]
     public UpdateMicrofrontendsResponseResourceConfigBuildMachineType? BuildMachineType { get; init; }
 
-    /// <summary>The <c>buildQueue</c> field.</summary>
     [JsonPropertyName("buildQueue")]
     public UpdateMicrofrontendsResponseResourceConfigBuildQueue? BuildQueue { get; init; }
 
-    /// <summary>The <c>elasticConcurrencyEnabled</c> field.</summary>
     [JsonPropertyName("elasticConcurrencyEnabled")]
     public bool? ElasticConcurrencyEnabled { get; init; }
 
-    /// <summary>The <c>enableFunctionsBeta</c> field.</summary>
     [JsonPropertyName("enableFunctionsBeta")]
     public bool? EnableFunctionsBeta { get; init; }
 
-    /// <summary>The <c>fluid</c> field.</summary>
     [JsonPropertyName("fluid")]
     public bool? Fluid { get; init; }
 
-    /// <summary>The <c>functionDefaultMemoryType</c> field.</summary>
     [JsonPropertyName("functionDefaultMemoryType")]
     public UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType? FunctionDefaultMemoryType { get; init; }
 
-    /// <summary>The <c>functionDefaultRegions</c> field.</summary>
     [JsonPropertyName("functionDefaultRegions")]
     public required IReadOnlyList<string> FunctionDefaultRegions { get; init; }
 
-    /// <summary>The <c>functionDefaultTimeout</c> field.</summary>
     [JsonPropertyName("functionDefaultTimeout")]
     public double? FunctionDefaultTimeout { get; init; }
 
-    /// <summary>The <c>functionZeroConfigFailover</c> field.</summary>
     [JsonPropertyName("functionZeroConfigFailover")]
     public bool? FunctionZeroConfigFailover { get; init; }
 
-    /// <summary>The <c>isNSNBDisabled</c> field.</summary>
     [JsonPropertyName("isNSNBDisabled")]
     public bool? IsNsnbDisabled { get; init; }
 

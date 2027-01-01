@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks</c> object.</summary>
 public sealed record GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks
     : SdkModel,
         IGetVercelCiInvocationTreeResponseInvocationSource
@@ -13,15 +12,12 @@ public sealed record GetVercelCiInvocationTreeResponseInvocationSourceVercelNati
     [JsonRequired]
     public string Type { get; init; } = "vercel-native-checks";
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public required string DeploymentId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>deploymentTargetSlug</c> field.</summary>
     [JsonPropertyName("deploymentTargetSlug")]
     public required string DeploymentTargetSlug { get; init; }
 }

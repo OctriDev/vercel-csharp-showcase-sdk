@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithObjectJob : SdkModel
 {
-    /// <summary>The <c>job</c> field.</summary>
     [JsonPropertyName("job")]
     public required UserEventPayloadWithObjectJobJob Job { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithObjectJobProject Project { get; init; }
 }

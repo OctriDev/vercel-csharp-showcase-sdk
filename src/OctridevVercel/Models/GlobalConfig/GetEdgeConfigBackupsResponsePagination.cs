@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetEdgeConfigBackupsResponsePagination</c> object.</summary>
 public sealed record GetEdgeConfigBackupsResponsePagination : SdkModel
 {
-    /// <summary>The <c>hasNext</c> field.</summary>
     [JsonPropertyName("hasNext")]
     public required bool HasNext { get; init; }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     public string? Next { get; init; }
 }

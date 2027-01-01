@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorWithStringCode</c> object.</summary>
 public sealed record GetOrderResponseErrorWithStringCode : SdkModel, IGetOrderResponseError
 {
-    /// <summary>The <c>code</c> field.</summary>
     [JsonPropertyName("code")]
     public required string Code { get; init; }
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public JsonNode? Details { get; init; }
 }

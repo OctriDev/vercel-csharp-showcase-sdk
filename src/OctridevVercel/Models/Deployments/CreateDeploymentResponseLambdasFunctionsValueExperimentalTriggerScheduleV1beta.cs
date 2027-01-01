@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggerScheduleV1beta</c> object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggerScheduleV1beta
     : SdkModel,
         ICreateDeploymentResponseLambdasFunctionsValueExperimentalTrigger

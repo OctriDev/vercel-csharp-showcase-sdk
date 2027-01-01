@@ -3,28 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject</c> object.
-/// </summary>
 public sealed record UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject : SdkModel
 {
-    /// <summary>The <c>algo</c> field.</summary>
     [JsonPropertyName("algo")]
     public required UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo Algo { get; init; }
 
-    /// <summary>The <c>window</c> field.</summary>
     [JsonPropertyName("window")]
     public required double Window { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     [JsonPropertyName("limit")]
     public required double Limit { get; init; }
 
-    /// <summary>The <c>keys</c> field.</summary>
     [JsonPropertyName("keys")]
     public required IReadOnlyList<string> Keys { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public string? Action { get; init; }
 }

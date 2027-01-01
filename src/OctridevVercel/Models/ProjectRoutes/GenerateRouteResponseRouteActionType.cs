@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GenerateRouteResponseRouteActionTypeJsonConverter))]
 public readonly record struct GenerateRouteResponseRouteActionType(string Value)
 {
-    /// <summary>The value <c>modify</c>.</summary>
     public static GenerateRouteResponseRouteActionType Modify { get; } = new("modify");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GenerateRouteResponseRouteActionType Redirect { get; } = new("redirect");
 
-    /// <summary>The value <c>rewrite</c>.</summary>
     public static GenerateRouteResponseRouteActionType Rewrite { get; } = new("rewrite");
 
-    /// <summary>The value <c>set-status</c>.</summary>
     public static GenerateRouteResponseRouteActionType SetStatus { get; } = new("set-status");
 
     /// <summary>Converts a string to a <see cref="GenerateRouteResponseRouteActionType"/>.</summary>

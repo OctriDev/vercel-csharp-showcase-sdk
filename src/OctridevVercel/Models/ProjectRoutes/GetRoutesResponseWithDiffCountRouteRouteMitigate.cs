@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithDiffCountRouteRouteMitigate</c> object.</summary>
 public sealed record GetRoutesResponseWithDiffCountRouteRouteMitigate : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required GetRoutesResponseWithDiffCountRouteRouteMitigateAction Action { get; init; }
 }

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithTrialPlanJsonConverter))]
 public readonly record struct UserEventPayloadWithTrialPlan(string Value)
 {
-    /// <summary>The value <c>enterprise</c>.</summary>
     public static UserEventPayloadWithTrialPlan Enterprise { get; } = new("enterprise");
 
-    /// <summary>The value <c>hobby</c>.</summary>
     public static UserEventPayloadWithTrialPlan Hobby { get; } = new("hobby");
 
-    /// <summary>The value <c>pro</c>.</summary>
     public static UserEventPayloadWithTrialPlan Pro { get; } = new("pro");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithTrialPlan"/>.</summary>

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PutFirewallConfigResponseActiveManagedRulesOwaspActionJsonConverter))]
 public readonly record struct PutFirewallConfigResponseActiveManagedRulesOwaspAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static PutFirewallConfigResponseActiveManagedRulesOwaspAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static PutFirewallConfigResponseActiveManagedRulesOwaspAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static PutFirewallConfigResponseActiveManagedRulesOwaspAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="PutFirewallConfigResponseActiveManagedRulesOwaspAction"/>.</summary>

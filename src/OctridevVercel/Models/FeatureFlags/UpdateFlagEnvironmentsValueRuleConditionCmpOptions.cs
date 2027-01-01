@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagEnvironmentsValueRuleConditionCmpOptions</c> object.</summary>
 public sealed record UpdateFlagEnvironmentsValueRuleConditionCmpOptions : SdkModel
 {
-    /// <summary>The <c>ignoreCase</c> field.</summary>
     [JsonPropertyName("ignoreCase")]
     public bool? IgnoreCase { get; init; }
 }

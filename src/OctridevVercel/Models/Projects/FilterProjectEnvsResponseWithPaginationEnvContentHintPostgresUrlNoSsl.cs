@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FilterProjectEnvsResponseWithPaginationEnvContentHintPostgresUrlNoSsl</c> object.</summary>
 public sealed record FilterProjectEnvsResponseWithPaginationEnvContentHintPostgresUrlNoSsl
     : SdkModel,
         IFilterProjectEnvsResponseWithPaginationEnvContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

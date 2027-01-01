@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadV0GeolocationCity</c> object.</summary>
 public sealed record UserEventPayloadV0GeolocationCity : SdkModel
 {
-    /// <summary>The <c>names</c> field.</summary>
     [JsonPropertyName("names")]
     public required UserEventPayloadV0GeolocationCityNames Names { get; init; }
 }

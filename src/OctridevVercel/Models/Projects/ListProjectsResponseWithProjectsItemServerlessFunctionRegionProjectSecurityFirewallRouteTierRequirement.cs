@@ -15,7 +15,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteTierRequirementJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteTierRequirement(string Value)
 {
-    /// <summary>The value <c>priority</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteTierRequirement Priority { get; } = new("priority");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDomainProjectDomainsResponse</c> object.</summary>
 public sealed record GetDomainProjectDomainsResponse : SdkModel
 {
     /// <summary>
@@ -13,7 +12,6 @@ public sealed record GetDomainProjectDomainsResponse : SdkModel
     [JsonPropertyName("pagination")]
     public required Pagination Pagination { get; init; }
 
-    /// <summary>The <c>projectDomains</c> field.</summary>
     [JsonPropertyName("projectDomains")]
     public required IReadOnlyList<GetDomainProjectDomainsResponseProjectDomain> ProjectDomains { get; init; }
 }

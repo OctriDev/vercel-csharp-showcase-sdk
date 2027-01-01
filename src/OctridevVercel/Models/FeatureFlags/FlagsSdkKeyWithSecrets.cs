@@ -9,27 +9,21 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record FlagsSdkKeyWithSecrets : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public required string CreatedBy { get; init; }
 
-    /// <summary>The <c>deletedAt</c> field.</summary>
     [JsonPropertyName("deletedAt")]
     public double? DeletedAt { get; init; }
 
-    /// <summary>The <c>environment</c> field.</summary>
     [JsonPropertyName("environment")]
     public required string Environment { get; init; }
 
-    /// <summary>The <c>hashKey</c> field.</summary>
     [JsonPropertyName("hashKey")]
     public required string HashKey { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 
@@ -41,15 +35,12 @@ public sealed record FlagsSdkKeyWithSecrets : SdkModel
     [JsonPropertyName("partialKeyValue")]
     public required string PartialKeyValue { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required FlagsSdkKeyWithSecretsType Type { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 

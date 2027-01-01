@@ -92,11 +92,9 @@ public sealed record UpdateConnectorRequest
     [JsonPropertyName("icon")]
     public string? Icon { get; init; }
 
-    /// <summary>The <c>backgroundColor</c> field.</summary>
     [JsonPropertyName("backgroundColor")]
     public string? BackgroundColor { get; init; }
 
-    /// <summary>The <c>accentColor</c> field.</summary>
     [JsonPropertyName("accentColor")]
     public string? AccentColor { get; init; }
 

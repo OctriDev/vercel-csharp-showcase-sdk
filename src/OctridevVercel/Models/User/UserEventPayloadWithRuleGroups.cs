@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithRuleGroups : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>ruleGroups</c> field.</summary>
     [JsonPropertyName("ruleGroups")]
     public required IReadOnlyDictionary<string, UserEventPayloadWithRuleGroupsRuleGroupsValue> RuleGroups { get; init; }
 
-    /// <summary>The <c>rulesetName</c> field.</summary>
     [JsonPropertyName("rulesetName")]
     public required string RulesetName { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher</c> object.</summary>
 public sealed record UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher : SdkModel
 {
     /// <summary>The pattern to match against branch names</summary>

@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemTypeJsonConverter))]
 public readonly record struct BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemType(string Value)
 {
-    /// <summary>The value <c>purchase</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemType Purchase { get; } = new("purchase");
 
-    /// <summary>The value <c>renewal</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemType Renewal { get; } = new("renewal");
 
-    /// <summary>The value <c>transfer</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemType Transfer { get; } = new("transfer");
 
     /// <summary>

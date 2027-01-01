@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAuthor : SdkModel
 {
-    /// <summary>The <c>accessGroup</c> field.</summary>
     [JsonPropertyName("accessGroup")]
     public required UserEventPayloadWithAuthorAccessGroup AccessGroup { get; init; }
 
-    /// <summary>The <c>author</c> field.</summary>
     [JsonPropertyName("author")]
     public required string Author { get; init; }
 }

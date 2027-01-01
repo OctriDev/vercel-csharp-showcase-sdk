@@ -46,7 +46,6 @@ public sealed record GetConfigurationsResponseObjectListWithOptionalItemCreatedA
     [JsonPropertyName("disabledAt")]
     public double? DisabledAt { get; init; }
 
-    /// <summary>The <c>disabledReason</c> field.</summary>
     [JsonPropertyName("disabledReason")]
     public GetConfigurationsResponseObjectListWithOptionalItemCreatedAtDisabledReason? DisabledReason { get; init; }
 
@@ -104,7 +103,6 @@ public sealed record GetConfigurationsResponseObjectListWithOptionalItemCreatedA
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public GetConfigurationsResponseObjectListWithOptionalItemCreatedAtType? Type { get; init; }
 

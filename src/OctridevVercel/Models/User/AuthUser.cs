@@ -97,15 +97,12 @@ public sealed record AuthUser : SdkModel, IGetAuthUserResponseUser
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>importFlowGitNamespace</c> field.</summary>
     [JsonPropertyName("importFlowGitNamespace")]
     public AuthUserImportFlowGitNamespace? ImportFlowGitNamespace { get; init; }
 
-    /// <summary>The <c>importFlowGitNamespaceId</c> field.</summary>
     [JsonPropertyName("importFlowGitNamespaceId")]
     public AuthUserImportFlowGitNamespaceId? ImportFlowGitNamespaceId { get; init; }
 
-    /// <summary>The <c>importFlowGitProvider</c> field.</summary>
     [JsonPropertyName("importFlowGitProvider")]
     public AuthUserImportFlowGitProvider? ImportFlowGitProvider { get; init; }
 
@@ -124,7 +121,6 @@ public sealed record AuthUser : SdkModel, IGetAuthUserResponseUser
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Name { get; init; }
 
-    /// <summary>The <c>preferredScopesAndGitNamespaces</c> field.</summary>
     [JsonPropertyName("preferredScopesAndGitNamespaces")]
     public IReadOnlyList<AuthUserPreferredScopesAndGitNamespace>? PreferredScopesAndGitNamespaces { get; init; }
 

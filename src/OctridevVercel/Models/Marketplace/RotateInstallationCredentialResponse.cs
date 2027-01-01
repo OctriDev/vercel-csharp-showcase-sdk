@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RotateInstallationCredentialResponse</c> object.</summary>
 public sealed record RotateInstallationCredentialResponse : SdkModel
 {
-    /// <summary>The <c>access_token</c> field.</summary>
     [JsonPropertyName("access_token")]
     public required string AccessToken { get; init; }
 
-    /// <summary>The <c>expires_in</c> field.</summary>
     [JsonPropertyName("expires_in")]
     public required double ExpiresIn { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     public required string Scope { get; init; }
 

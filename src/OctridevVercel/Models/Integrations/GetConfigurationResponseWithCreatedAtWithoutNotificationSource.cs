@@ -15,34 +15,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithCreatedAtWithoutNotificationSourceJsonConverter))]
 public readonly record struct GetConfigurationResponseWithCreatedAtWithoutNotificationSource(string Value)
 {
-    /// <summary>The value <c>backoffice</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource Backoffice { get; } = new("backoffice");
 
-    /// <summary>The value <c>cli</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>deploy-button</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource DeployButton { get; } = new("deploy-button");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource External { get; } = new("external");
 
-    /// <summary>The value <c>import-recommended-integrations</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource ImportRecommendedIntegrations { get; } = new("import-recommended-integrations");
 
-    /// <summary>The value <c>marketplace</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource Marketplace { get; } = new("marketplace");
 
-    /// <summary>The value <c>oauth</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource Oauth { get; } = new("oauth");
 
-    /// <summary>The value <c>organization</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource Organization { get; } = new("organization");
 
-    /// <summary>The value <c>resource-claims</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource ResourceClaims { get; } = new("resource-claims");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static GetConfigurationResponseWithCreatedAtWithoutNotificationSource V0 { get; } = new("v0");
 
     /// <summary>

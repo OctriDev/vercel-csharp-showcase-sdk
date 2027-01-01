@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectTokenResponse</c> object.</summary>
 public sealed record GetProjectTokenResponse : SdkModel
 {
-    /// <summary>The <c>token</c> field.</summary>
     [JsonPropertyName("token")]
     public required string Token { get; init; }
 }

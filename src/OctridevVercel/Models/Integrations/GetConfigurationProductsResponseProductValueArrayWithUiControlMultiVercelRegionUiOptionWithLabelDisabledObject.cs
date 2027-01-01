@@ -3,17 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>
-/// GetConfigurationProductsResponseProductValueArrayWithUiControlMultiVercelRegionUiOptionWithLabelDisabledObject
-/// </c>
-/// object.
-/// </summary>
 public sealed record GetConfigurationProductsResponseProductValueArrayWithUiControlMultiVercelRegionUiOptionWithLabelDisabledObject
     : SdkModel
 {
-    /// <summary>The <c>expr</c> field.</summary>
     [JsonPropertyName("expr")]
     public required string Expr { get; init; }
 }

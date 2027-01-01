@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyIpInsertValue</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyIpInsertValue : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateFirewallConfigBodyIpInsertValueAction Action { get; init; }
 }

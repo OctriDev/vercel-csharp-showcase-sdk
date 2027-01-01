@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpsertAiGatewayBudgetDefaultScopeTypeJsonConverter))]
 public readonly record struct UpsertAiGatewayBudgetDefaultScopeType(string Value)
 {
-    /// <summary>The value <c>team</c>.</summary>
     public static UpsertAiGatewayBudgetDefaultScopeType Team { get; } = new("team");
 
-    /// <summary>The value <c>project</c>.</summary>
     public static UpsertAiGatewayBudgetDefaultScopeType Project { get; } = new("project");
 
-    /// <summary>The value <c>api-key</c>.</summary>
     public static UpsertAiGatewayBudgetDefaultScopeType ApiKey { get; } = new("api-key");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UpsertAiGatewayBudgetDefaultScopeType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UpsertAiGatewayBudgetDefaultScopeType"/>.</summary>

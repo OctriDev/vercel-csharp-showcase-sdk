@@ -12,7 +12,6 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     : SdkModel,
         IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreatorUserViaIntegrationIntegration Integration { get; init; }
 

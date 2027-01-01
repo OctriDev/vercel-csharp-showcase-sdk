@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadGoogleDecision</c> object.</summary>
 public sealed record UserEventPayloadGoogleDecision : SdkModel
 {
-    /// <summary>The <c>authoritative</c> field.</summary>
     [JsonPropertyName("authoritative")]
     public required bool Authoritative { get; init; }
 
-    /// <summary>The <c>basis</c> field.</summary>
     [JsonPropertyName("basis")]
     public required UserEventPayloadGoogleDecisionBasis Basis { get; init; }
 
-    /// <summary>The <c>emailDomain</c> field.</summary>
     [JsonPropertyName("emailDomain")]
     public required string EmailDomain { get; init; }
 
-    /// <summary>The <c>emailVerified</c> field.</summary>
     [JsonPropertyName("emailVerified")]
     public required bool EmailVerified { get; init; }
 
-    /// <summary>The <c>hostedDomainMatch</c> field.</summary>
     [JsonPropertyName("hostedDomainMatch")]
     public required bool HostedDomainMatch { get; init; }
 
-    /// <summary>The <c>mxOutcome</c> field.</summary>
     [JsonPropertyName("mxOutcome")]
     public required UserEventPayloadGoogleDecisionMxOutcome MxOutcome { get; init; }
 }

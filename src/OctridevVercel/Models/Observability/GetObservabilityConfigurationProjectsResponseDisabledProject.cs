@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetObservabilityConfigurationProjectsResponseDisabledProject</c> object.</summary>
 public sealed record GetObservabilityConfigurationProjectsResponseDisabledProject : SdkModel
 {
-    /// <summary>The <c>disabledAt</c> field.</summary>
     [JsonPropertyName("disabledAt")]
     public required double DisabledAt { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 }

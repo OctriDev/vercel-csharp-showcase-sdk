@@ -3,32 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue</c> object.
-/// </summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction Action { get; init; }
 
-    /// <summary>The <c>actionDuration</c> field.</summary>
     [JsonPropertyName("actionDuration")]
     public string? ActionDuration { get; init; }
 
-    /// <summary>The <c>bypassSystem</c> field.</summary>
     [JsonPropertyName("bypassSystem")]
     public bool? BypassSystem { get; init; }
 
-    /// <summary>The <c>logHeaders</c> field.</summary>
     [JsonPropertyName("logHeaders")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders? LogHeaders { get; init; }
 
-    /// <summary>The <c>rateLimit</c> field.</summary>
     [JsonPropertyName("rateLimit")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit? RateLimit { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect? Redirect { get; init; }
 }

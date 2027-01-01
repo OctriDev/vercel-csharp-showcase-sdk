@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthUserActiveDashboardViewRecentsViewPreferenceJsonConverter))]
 public readonly record struct AuthUserActiveDashboardViewRecentsViewPreference(string Value)
 {
-    /// <summary>The value <c>closed</c>.</summary>
     public static AuthUserActiveDashboardViewRecentsViewPreference Closed { get; } = new("closed");
 
-    /// <summary>The value <c>open</c>.</summary>
     public static AuthUserActiveDashboardViewRecentsViewPreference Open { get; } = new("open");
 
     /// <summary>Converts a string to a <see cref="AuthUserActiveDashboardViewRecentsViewPreference"/>.</summary>

@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="StorageClient.CreateStoresBlobAsync"/>.</summary>
 public sealed record CreateStorageStoresBlobRequest
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>region</c> field.</summary>
     [JsonPropertyName("region")]
     public CreateStorageStoresBlobRegion? Region { get; init; }
 
-    /// <summary>The <c>access</c> field.</summary>
     [JsonPropertyName("access")]
     public CreateStorageStoresBlobAccess? Access { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConnectorAuthorizationRequestResponseConnector</c> object.</summary>
 public sealed record CreateConnectorAuthorizationRequestResponseConnector : SdkModel
 {
     /// <summary>

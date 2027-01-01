@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextIssuerModeNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextIssuerModeNext : SdkModel
 {
-    /// <summary>The <c>issuerMode</c> field.</summary>
     [JsonPropertyName("issuerMode")]
     public required UserEventPayloadWithNextIssuerModeNextIssuerMode IssuerMode { get; init; }
 }

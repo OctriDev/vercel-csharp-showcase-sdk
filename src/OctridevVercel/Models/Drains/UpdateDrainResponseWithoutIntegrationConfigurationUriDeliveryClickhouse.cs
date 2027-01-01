@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse</c> object.</summary>
 public sealed record UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse
     : SdkModel,
         IUpdateDrainResponseWithoutIntegrationConfigurationUriDelivery
 {
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required string Endpoint { get; init; }
 
-    /// <summary>The <c>table</c> field.</summary>
     [JsonPropertyName("table")]
     public required string Table { get; init; }
 

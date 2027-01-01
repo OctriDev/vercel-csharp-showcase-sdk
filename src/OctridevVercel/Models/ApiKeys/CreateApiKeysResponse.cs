@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateApiKeysResponse</c> object.</summary>
 public sealed record CreateApiKeysResponse : SdkModel
 {
     /// <summary>

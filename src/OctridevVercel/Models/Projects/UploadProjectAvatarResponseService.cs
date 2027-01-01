@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseService</c> object.</summary>
 public sealed record UploadProjectAvatarResponseService : SdkModel
 {
     /// <summary>Framework slug, when the service has one (omitted otherwise).</summary>

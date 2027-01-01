@@ -3,42 +3,32 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ImportResourceBillingPlan</c> object.</summary>
 public sealed record ImportResourceBillingPlan : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required ImportResourceBillingPlanType Type { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>paymentMethodRequired</c> field.</summary>
     [JsonPropertyName("paymentMethodRequired")]
     public bool? PaymentMethodRequired { get; init; }
 
-    /// <summary>The <c>cost</c> field.</summary>
     [JsonPropertyName("cost")]
     public string? Cost { get; init; }
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public IReadOnlyList<ImportResourceBillingPlanDetail>? Details { get; init; }
 
-    /// <summary>The <c>highlightedDetails</c> field.</summary>
     [JsonPropertyName("highlightedDetails")]
     public IReadOnlyList<ImportResourceBillingPlanHighlightedDetail>? HighlightedDetails { get; init; }
 
-    /// <summary>The <c>effectiveDate</c> field.</summary>
     [JsonPropertyName("effectiveDate")]
     public string? EffectiveDate { get; init; }
 }

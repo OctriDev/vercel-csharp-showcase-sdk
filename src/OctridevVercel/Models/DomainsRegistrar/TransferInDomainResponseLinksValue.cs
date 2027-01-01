@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TransferInDomainResponseLinksValue</c> object.</summary>
 public sealed record TransferInDomainResponseLinksValue : SdkModel
 {
-    /// <summary>The <c>href</c> field.</summary>
     [JsonPropertyName("href")]
     public required string Href { get; init; }
 
-    /// <summary>The <c>method</c> field.</summary>
     [JsonPropertyName("method")]
     public required TransferInDomainResponseLinksValueMethod Method { get; init; }
 }

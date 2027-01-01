@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveLocale</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveLocale : SdkModel
 {
-    /// <summary>The <c>cookie</c> field.</summary>
     [JsonPropertyName("cookie")]
     public string? Cookie { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public IReadOnlyDictionary<string, string>? Redirect { get; init; }
 }

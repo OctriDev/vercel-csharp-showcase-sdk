@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets</c> object.</summary>
 public sealed record UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets
     : SdkModel,
         IUpdateIntegrationDeploymentActionRequestOutcomesItem
 {
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 
-    /// <summary>The <c>secrets</c> field.</summary>
     [JsonPropertyName("secrets")]
     public required IReadOnlyList<UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecret> Secrets { get; init; }
 }

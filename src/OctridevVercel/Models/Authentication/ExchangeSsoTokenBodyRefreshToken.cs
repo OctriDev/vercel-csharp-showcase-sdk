@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ExchangeSsoTokenBodyRefreshToken</c> object.</summary>
 public sealed record ExchangeSsoTokenBodyRefreshToken : SdkModel, IExchangeSsoTokenBody
 {
     /// <summary>The refresh token received from previous token exchange</summary>

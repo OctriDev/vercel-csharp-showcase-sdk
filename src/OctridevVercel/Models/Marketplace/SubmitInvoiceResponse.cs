@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SubmitInvoiceResponse</c> object.</summary>
 public sealed record SubmitInvoiceResponse : SdkModel
 {
-    /// <summary>The <c>invoiceId</c> field.</summary>
     [JsonPropertyName("invoiceId")]
     public string? InvoiceId { get; init; }
 
-    /// <summary>The <c>test</c> field.</summary>
     [JsonPropertyName("test")]
     public bool? Test { get; init; }
 
-    /// <summary>The <c>validationErrors</c> field.</summary>
     [JsonPropertyName("validationErrors")]
     public IReadOnlyList<string>? ValidationErrors { get; init; }
 }

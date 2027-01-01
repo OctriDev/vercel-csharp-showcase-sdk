@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RateLimitNotice</c> object.</summary>
 public sealed record RateLimitNotice : SdkModel
 {
-    /// <summary>The <c>remaining</c> field.</summary>
     [JsonPropertyName("remaining")]
     public required long Remaining { get; init; }
 
-    /// <summary>The <c>reset</c> field.</summary>
     [JsonPropertyName("reset")]
     public required long Reset { get; init; }
 
-    /// <summary>The <c>resetMs</c> field.</summary>
     [JsonPropertyName("resetMs")]
     public required long ResetMs { get; init; }
 
-    /// <summary>The <c>total</c> field.</summary>
     [JsonPropertyName("total")]
     public required long Total { get; init; }
 }

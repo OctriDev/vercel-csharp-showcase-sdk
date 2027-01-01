@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamMemberTeamPermissionJsonConverter))]
 public readonly record struct UpdateTeamMemberTeamPermission(string Value)
 {
-    /// <summary>The value <c>ConnectorManager</c>.</summary>
     public static UpdateTeamMemberTeamPermission ConnectorManager { get; } = new("ConnectorManager");
 
-    /// <summary>The value <c>IntegrationManager</c>.</summary>
     public static UpdateTeamMemberTeamPermission IntegrationManager { get; } = new("IntegrationManager");
 
-    /// <summary>The value <c>CreateProject</c>.</summary>
     public static UpdateTeamMemberTeamPermission CreateProject { get; } = new("CreateProject");
 
-    /// <summary>The value <c>FullProductionDeployment</c>.</summary>
     public static UpdateTeamMemberTeamPermission FullProductionDeployment { get; } = new("FullProductionDeployment");
 
-    /// <summary>The value <c>UsageViewer</c>.</summary>
     public static UpdateTeamMemberTeamPermission UsageViewer { get; } = new("UsageViewer");
 
-    /// <summary>The value <c>EnvVariableManager</c>.</summary>
     public static UpdateTeamMemberTeamPermission EnvVariableManager { get; } = new("EnvVariableManager");
 
-    /// <summary>The value <c>EnvironmentManager</c>.</summary>
     public static UpdateTeamMemberTeamPermission EnvironmentManager { get; } = new("EnvironmentManager");
 
-    /// <summary>The value <c>WorkflowDecryptor</c>.</summary>
     public static UpdateTeamMemberTeamPermission WorkflowDecryptor { get; } = new("WorkflowDecryptor");
 
-    /// <summary>The value <c>OrgAdmin</c>.</summary>
     public static UpdateTeamMemberTeamPermission OrgAdmin { get; } = new("OrgAdmin");
 
-    /// <summary>The value <c>OrgViewer</c>.</summary>
     public static UpdateTeamMemberTeamPermission OrgViewer { get; } = new("OrgViewer");
 
-    /// <summary>The value <c>AiGatewaySettings</c>.</summary>
     public static UpdateTeamMemberTeamPermission AiGatewaySettings { get; } = new("AiGatewaySettings");
 
-    /// <summary>The value <c>AiGatewayCredits</c>.</summary>
     public static UpdateTeamMemberTeamPermission AiGatewayCredits { get; } = new("AiGatewayCredits");
 
-    /// <summary>The value <c>AiGatewayUser</c>.</summary>
     public static UpdateTeamMemberTeamPermission AiGatewayUser { get; } = new("AiGatewayUser");
 
-    /// <summary>The value <c>AiGatewayBudgetManager</c>.</summary>
     public static UpdateTeamMemberTeamPermission AiGatewayBudgetManager { get; } = new("AiGatewayBudgetManager");
 
-    /// <summary>The value <c>AiGatewayTranscriptsManager</c>.</summary>
     public static UpdateTeamMemberTeamPermission AiGatewayTranscriptsManager { get; } = new("AiGatewayTranscriptsManager");
 
-    /// <summary>The value <c>AiGatewayTranscriptsViewer</c>.</summary>
     public static UpdateTeamMemberTeamPermission AiGatewayTranscriptsViewer { get; } = new("AiGatewayTranscriptsViewer");
 
-    /// <summary>The value <c>V0Builder</c>.</summary>
     public static UpdateTeamMemberTeamPermission V0Builder { get; } = new("V0Builder");
 
-    /// <summary>The value <c>V0Chatter</c>.</summary>
     public static UpdateTeamMemberTeamPermission V0Chatter { get; } = new("V0Chatter");
 
-    /// <summary>The value <c>V0Viewer</c>.</summary>
     public static UpdateTeamMemberTeamPermission V0Viewer { get; } = new("V0Viewer");
 
     /// <summary>Converts a string to a <see cref="UpdateTeamMemberTeamPermission"/>.</summary>

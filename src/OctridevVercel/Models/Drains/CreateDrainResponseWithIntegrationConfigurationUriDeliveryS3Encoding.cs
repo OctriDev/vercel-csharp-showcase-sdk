@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3EncodingJsonConverter))]
 public readonly record struct CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3Encoding(string Value)
 {
-    /// <summary>The value <c>json</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3Encoding Json { get; } = new("json");
 
-    /// <summary>The value <c>ndjson</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3Encoding Ndjson { get; } = new("ndjson");
 
     /// <summary>

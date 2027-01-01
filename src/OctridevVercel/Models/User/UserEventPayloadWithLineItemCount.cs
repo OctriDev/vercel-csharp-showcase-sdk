@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithLineItemCount : SdkModel
 {
-    /// <summary>The <c>amount</c> field.</summary>
     [JsonPropertyName("amount")]
     public required double Amount { get; init; }
 
-    /// <summary>The <c>invoiceId</c> field.</summary>
     [JsonPropertyName("invoiceId")]
     public required string InvoiceId { get; init; }
 
-    /// <summary>The <c>lineItemCount</c> field.</summary>
     [JsonPropertyName("lineItemCount")]
     public required double LineItemCount { get; init; }
 
-    /// <summary>The <c>refundReason</c> field.</summary>
     [JsonPropertyName("refundReason")]
     public required string RefundReason { get; init; }
 }

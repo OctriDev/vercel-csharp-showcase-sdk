@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyToken</c> object.
-/// </summary>
 public sealed record CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyToken
     : SdkModel,
         ICreateProjectEnvResponseCreatedObjectContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

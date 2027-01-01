@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithModeOrganizationPreviousModeJsonConverter))]
 public readonly record struct UserEventPayloadWithModeOrganizationPreviousMode(string Value)
 {
-    /// <summary>The value <c>organization</c>.</summary>
     public static UserEventPayloadWithModeOrganizationPreviousMode Organization { get; } = new("organization");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadWithModeOrganizationPreviousMode Team { get; } = new("team");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithModeOrganizationPreviousMode"/>.</summary>

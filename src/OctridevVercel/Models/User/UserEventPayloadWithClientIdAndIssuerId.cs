@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithClientIdAndIssuerId : SdkModel
 {
-    /// <summary>The <c>clientId</c> field.</summary>
     [JsonPropertyName("clientId")]
     public string? ClientId { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public IReadOnlyList<string>? Environments { get; init; }
 
-    /// <summary>The <c>issuerId</c> field.</summary>
     [JsonPropertyName("issuerId")]
     public required string IssuerId { get; init; }
 
-    /// <summary>The <c>issuerName</c> field.</summary>
     [JsonPropertyName("issuerName")]
     public required string IssuerName { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 }

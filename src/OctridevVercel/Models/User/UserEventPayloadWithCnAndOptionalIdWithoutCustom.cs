@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCnAndOptionalIdWithoutCustom : SdkModel
 {
-    /// <summary>The <c>cn</c> field.</summary>
     [JsonPropertyName("cn")]
     public string? Cn { get; init; }
 
-    /// <summary>The <c>cns</c> field.</summary>
     [JsonPropertyName("cns")]
     public IReadOnlyList<string>? Cns { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 }

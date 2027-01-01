@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetObservabilitySchemaByMetricIdResponse</c> object.</summary>
 public sealed record GetObservabilitySchemaByMetricIdResponse : SdkModel
 {
-    /// <summary>The <c>aggregations</c> field.</summary>
     [JsonPropertyName("aggregations")]
     public required IReadOnlyList<string> Aggregations { get; init; }
 
-    /// <summary>The <c>defaultAggregation</c> field.</summary>
     [JsonPropertyName("defaultAggregation")]
     public required string DefaultAggregation { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public required string Description { get; init; }
 
-    /// <summary>The <c>dimensions</c> field.</summary>
     [JsonPropertyName("dimensions")]
     public required IReadOnlyList<GetObservabilitySchemaByMetricIdResponseDimension> Dimensions { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>unit</c> field.</summary>
     [JsonPropertyName("unit")]
     public required string Unit { get; init; }
 }

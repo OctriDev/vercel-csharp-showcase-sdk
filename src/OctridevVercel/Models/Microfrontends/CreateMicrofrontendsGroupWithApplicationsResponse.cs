@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateMicrofrontendsGroupWithApplicationsResponse</c> object.</summary>
 public sealed record CreateMicrofrontendsGroupWithApplicationsResponse : SdkModel
 {
-    /// <summary>The <c>newMicrofrontendsGroup</c> field.</summary>
     [JsonPropertyName("newMicrofrontendsGroup")]
     public required CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup NewMicrofrontendsGroup { get; init; }
 }

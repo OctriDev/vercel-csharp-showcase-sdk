@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallEventsResponseAction</c> object.</summary>
 public sealed record GetSecurityFirewallEventsResponseAction : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -25,52 +24,42 @@ public sealed record GetSecurityFirewallEventsResponseAction : SdkModel
         StartTime = null!;
     }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     [JsonRequired]
     public required string Action { get; init; }
 
-    /// <summary>The <c>action_type</c> field.</summary>
     [JsonPropertyName("action_type")]
     [JsonRequired]
     public required string ActionType { get; init; }
 
-    /// <summary>The <c>count</c> field.</summary>
     [JsonPropertyName("count")]
     [JsonRequired]
     public required double Count { get; init; }
 
-    /// <summary>The <c>endTime</c> field.</summary>
     [JsonPropertyName("endTime")]
     [JsonRequired]
     public required string EndTime { get; init; }
 
-    /// <summary>The <c>host</c> field.</summary>
     [JsonPropertyName("host")]
     [JsonRequired]
     public required string Host { get; init; }
 
-    /// <summary>The <c>isActive</c> field.</summary>
     [JsonPropertyName("isActive")]
     [JsonRequired]
     public required bool IsActive { get; init; }
 
-    /// <summary>The <c>public_ip</c> field.</summary>
     [JsonPropertyName("public_ip")]
     [JsonRequired]
     public required string PublicIp { get; init; }
 
-    /// <summary>The <c>ruleId</c> field.</summary>
     [JsonPropertyName("ruleId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? RuleId { get; init; }
 
-    /// <summary>The <c>ruleName</c> field.</summary>
     [JsonPropertyName("ruleName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? RuleName { get; init; }
 
-    /// <summary>The <c>startTime</c> field.</summary>
     [JsonPropertyName("startTime")]
     [JsonRequired]
     public required string StartTime { get; init; }

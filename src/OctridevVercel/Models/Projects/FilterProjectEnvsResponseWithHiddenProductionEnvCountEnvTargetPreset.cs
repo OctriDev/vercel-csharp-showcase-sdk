@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvTargetPresetJsonConverter))]
 public readonly record struct FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvTargetPreset(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvTargetPreset Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvTargetPreset Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvTargetPreset Production { get; } = new("production");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetTldResponse</c> object.</summary>
 public sealed record GetTldResponse : SdkModel
 {
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagResponseEnvironmentsValueRuleOutcomeVariant</c> object.</summary>
 public sealed record UpdateFlagResponseEnvironmentsValueRuleOutcomeVariant
     : SdkModel,
         IUpdateFlagResponseEnvironmentsValueRuleOutcome
@@ -13,7 +12,6 @@ public sealed record UpdateFlagResponseEnvironmentsValueRuleOutcomeVariant
     [JsonRequired]
     public string Type { get; init; } = "variant";
 
-    /// <summary>The <c>variantId</c> field.</summary>
     [JsonPropertyName("variantId")]
     public required string VariantId { get; init; }
 }

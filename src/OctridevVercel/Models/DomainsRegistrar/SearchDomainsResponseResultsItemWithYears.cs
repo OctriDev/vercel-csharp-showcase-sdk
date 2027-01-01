@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchDomainsResponseResultsItemWithYears</c> object.</summary>
 public sealed record SearchDomainsResponseResultsItemWithYears : SdkModel, ISearchDomainsResponseResultsItem
 {
     /// <summary>A valid domain name</summary>
@@ -15,19 +14,15 @@ public sealed record SearchDomainsResponseResultsItemWithYears : SdkModel, ISear
     [JsonRequired]
     public bool Available { get; init; } = true;
 
-    /// <summary>The <c>years</c> field.</summary>
     [JsonPropertyName("years")]
     public required double Years { get; init; }
 
-    /// <summary>The <c>price</c> field.</summary>
     [JsonPropertyName("price")]
     public required double Price { get; init; }
 
-    /// <summary>The <c>renewalPrice</c> field.</summary>
     [JsonPropertyName("renewalPrice")]
     public required double RenewalPrice { get; init; }
 
-    /// <summary>The <c>premium</c> field.</summary>
     [JsonPropertyName("premium")]
     public required bool Premium { get; init; }
 }

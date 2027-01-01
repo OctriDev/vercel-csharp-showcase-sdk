@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithUserNameBudgetRefreshPeriodJsonConverter))]
 public readonly record struct UserEventPayloadWithUserNameBudgetRefreshPeriod(string Value)
 {
-    /// <summary>The value <c>daily</c>.</summary>
     public static UserEventPayloadWithUserNameBudgetRefreshPeriod Daily { get; } = new("daily");
 
-    /// <summary>The value <c>monthly</c>.</summary>
     public static UserEventPayloadWithUserNameBudgetRefreshPeriod Monthly { get; } = new("monthly");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static UserEventPayloadWithUserNameBudgetRefreshPeriod None { get; } = new("none");
 
-    /// <summary>The value <c>weekly</c>.</summary>
     public static UserEventPayloadWithUserNameBudgetRefreshPeriod Weekly { get; } = new("weekly");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithUserNameBudgetRefreshPeriod"/>.</summary>

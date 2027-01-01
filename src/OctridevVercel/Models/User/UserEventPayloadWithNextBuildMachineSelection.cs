@@ -10,31 +10,24 @@ public sealed record UserEventPayloadWithNextBuildMachineSelection : SdkModel
     [JsonPropertyName("deploymentId")]
     public string? DeploymentId { get; init; }
 
-    /// <summary>The <c>isSystemInitiated</c> field.</summary>
     [JsonPropertyName("isSystemInitiated")]
     public bool? IsSystemInitiated { get; init; }
 
-    /// <summary>The <c>nextBuildMachineSelection</c> field.</summary>
     [JsonPropertyName("nextBuildMachineSelection")]
     public required string NextBuildMachineSelection { get; init; }
 
-    /// <summary>The <c>nextBuildMachineType</c> field.</summary>
     [JsonPropertyName("nextBuildMachineType")]
     public required string NextBuildMachineType { get; init; }
 
-    /// <summary>The <c>previousBuildMachineSelection</c> field.</summary>
     [JsonPropertyName("previousBuildMachineSelection")]
     public required string PreviousBuildMachineSelection { get; init; }
 
-    /// <summary>The <c>previousBuildMachineType</c> field.</summary>
     [JsonPropertyName("previousBuildMachineType")]
     public string? PreviousBuildMachineType { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 

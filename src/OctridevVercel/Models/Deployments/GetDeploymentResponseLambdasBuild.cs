@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasBuild</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasBuild : SdkModel
 {
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public required IReadOnlyList<string> Env { get; init; }
 }

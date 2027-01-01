@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithCreateDeploymentsCreateDeploymentsJsonConverter))]
 public readonly record struct UserEventPayloadWithCreateDeploymentsCreateDeployments(string Value)
 {
-    /// <summary>The value <c>disabled</c>.</summary>
     public static UserEventPayloadWithCreateDeploymentsCreateDeployments Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static UserEventPayloadWithCreateDeploymentsCreateDeployments Enabled { get; } = new("enabled");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithCreateDeploymentsCreateDeployments"/>.</summary>

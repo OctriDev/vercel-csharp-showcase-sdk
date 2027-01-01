@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResponseTargetsValueReadySubstateJsonConverter))]
 public readonly record struct UpdateProjectResponseTargetsValueReadySubstate(string Value)
 {
-    /// <summary>The value <c>PROMOTED</c>.</summary>
     public static UpdateProjectResponseTargetsValueReadySubstate Promoted { get; } = new("PROMOTED");
 
-    /// <summary>The value <c>ROLLING</c>.</summary>
     public static UpdateProjectResponseTargetsValueReadySubstate Rolling { get; } = new("ROLLING");
 
-    /// <summary>The value <c>STAGED</c>.</summary>
     public static UpdateProjectResponseTargetsValueReadySubstate Staged { get; } = new("STAGED");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResponseTargetsValueReadySubstate"/>.</summary>

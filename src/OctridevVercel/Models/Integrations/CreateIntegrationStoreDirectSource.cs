@@ -12,34 +12,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectSourceJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectSource(string Value)
 {
-    /// <summary>The value <c>marketplace</c>.</summary>
     public static CreateIntegrationStoreDirectSource Marketplace { get; } = new("marketplace");
 
-    /// <summary>The value <c>deploy-button</c>.</summary>
     public static CreateIntegrationStoreDirectSource DeployButton { get; } = new("deploy-button");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static CreateIntegrationStoreDirectSource External { get; } = new("external");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static CreateIntegrationStoreDirectSource V0 { get; } = new("v0");
 
-    /// <summary>The value <c>resource-claims</c>.</summary>
     public static CreateIntegrationStoreDirectSource ResourceClaims { get; } = new("resource-claims");
 
-    /// <summary>The value <c>cli</c>.</summary>
     public static CreateIntegrationStoreDirectSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>oauth</c>.</summary>
     public static CreateIntegrationStoreDirectSource Oauth { get; } = new("oauth");
 
-    /// <summary>The value <c>backoffice</c>.</summary>
     public static CreateIntegrationStoreDirectSource Backoffice { get; } = new("backoffice");
 
-    /// <summary>The value <c>import-recommended-integrations</c>.</summary>
     public static CreateIntegrationStoreDirectSource ImportRecommendedIntegrations { get; } = new("import-recommended-integrations");
 
-    /// <summary>The value <c>organization</c>.</summary>
     public static CreateIntegrationStoreDirectSource Organization { get; } = new("organization");
 
     /// <summary>Converts a string to a <see cref="CreateIntegrationStoreDirectSource"/>.</summary>

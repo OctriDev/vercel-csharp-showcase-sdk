@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>VcrImageLayerEnv</c> object.</summary>
 public sealed record VcrImageLayerEnv : SdkModel, IVcrImageLayer
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -21,12 +20,10 @@ public sealed record VcrImageLayerEnv : SdkModel, IVcrImageLayer
         Env = env;
     }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? CreatedBy { get; init; }
 
-    /// <summary>The <c>digest</c> field.</summary>
     [JsonPropertyName("digest")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Digest { get; init; }
@@ -36,12 +33,10 @@ public sealed record VcrImageLayerEnv : SdkModel, IVcrImageLayer
     [JsonRequired]
     public required VcrImageLayerEnvOperation Operation { get; init; }
 
-    /// <summary>The <c>sizeBytes</c> field.</summary>
     [JsonPropertyName("sizeBytes")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? SizeBytes { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Env { get; init; }

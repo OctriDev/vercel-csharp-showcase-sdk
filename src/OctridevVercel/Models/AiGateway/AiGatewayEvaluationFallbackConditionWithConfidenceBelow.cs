@@ -8,11 +8,9 @@ public sealed record AiGatewayEvaluationFallbackConditionWithConfidenceBelow
     : SdkModel,
         IAiGatewayEvaluationFallbackCondition
 {
-    /// <summary>The <c>confidenceBelow</c> field.</summary>
     [JsonPropertyName("confidenceBelow")]
     public required double ConfidenceBelow { get; init; }
 
-    /// <summary>The <c>question</c> field.</summary>
     [JsonPropertyName("question")]
     public string? Question { get; init; }
 }

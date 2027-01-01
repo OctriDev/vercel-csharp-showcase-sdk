@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatusJsonConverter))]
 public readonly record struct BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>running</c>.</summary>
     public static BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus Running { get; } = new("running");
 
     /// <summary>

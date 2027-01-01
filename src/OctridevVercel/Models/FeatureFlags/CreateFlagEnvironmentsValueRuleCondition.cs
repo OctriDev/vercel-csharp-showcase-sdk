@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagEnvironmentsValueRuleCondition</c> object.</summary>
 public sealed record CreateFlagEnvironmentsValueRuleCondition : SdkModel
 {
-    /// <summary>The <c>lhs</c> field.</summary>
     [JsonPropertyName("lhs")]
     public required ICreateFlagEnvironmentsValueRuleConditionLhs Lhs { get; init; }
 
-    /// <summary>The <c>cmp</c> field.</summary>
     [JsonPropertyName("cmp")]
     public required CreateFlagEnvironmentsValueRuleConditionCmp Cmp { get; init; }
 
-    /// <summary>The <c>rhs</c> field.</summary>
     [JsonPropertyName("rhs")]
     public CreateFlagEnvironmentsValueRuleConditionRhs? Rhs { get; init; }
 
-    /// <summary>The <c>cmpOptions</c> field.</summary>
     [JsonPropertyName("cmpOptions")]
     public CreateFlagEnvironmentsValueRuleConditionCmpOptions? CmpOptions { get; init; }
 }

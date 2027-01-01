@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagVersionsResponseVersionMetadata</c> object.</summary>
 public sealed record ListFlagVersionsResponseVersionMetadata : SdkModel
 {
-    /// <summary>The <c>creator</c> field.</summary>
     [JsonPropertyName("creator")]
     public ListFlagVersionsResponseVersionMetadataCreator? Creator { get; init; }
 }

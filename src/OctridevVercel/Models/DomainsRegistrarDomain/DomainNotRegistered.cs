@@ -22,7 +22,6 @@ public sealed record DomainNotRegistered
     [JsonRequired]
     public string Code { get; init; } = "domain_not_registered";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectResponseMicrofrontendsWithIsDefaultApp</c> object.</summary>
 public sealed record UpdateProjectResponseMicrofrontendsWithIsDefaultApp
     : SdkModel,
         IUpdateProjectResponseMicrofrontends

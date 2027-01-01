@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseEnvTypeJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseEnvType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static UploadProjectAvatarResponseEnvType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>plain</c>.</summary>
     public static UploadProjectAvatarResponseEnvType Plain { get; } = new("plain");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static UploadProjectAvatarResponseEnvType Secret { get; } = new("secret");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static UploadProjectAvatarResponseEnvType Sensitive { get; } = new("sensitive");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static UploadProjectAvatarResponseEnvType System { get; } = new("system");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseEnvType"/>.</summary>

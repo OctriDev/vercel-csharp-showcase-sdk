@@ -3,18 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListActionMitigateRedirect</c>
-/// object.
-/// </summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListActionMitigateRedirect
     : SdkModel
 {
-    /// <summary>The <c>location</c> field.</summary>
     [JsonPropertyName("location")]
     public required string Location { get; init; }
 
-    /// <summary>The <c>permanent</c> field.</summary>
     [JsonPropertyName("permanent")]
     public required bool Permanent { get; init; }
 }

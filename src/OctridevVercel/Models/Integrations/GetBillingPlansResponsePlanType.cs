@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetBillingPlansResponsePlanTypeJsonConverter))]
 public readonly record struct GetBillingPlansResponsePlanType(string Value)
 {
-    /// <summary>The value <c>prepayment</c>.</summary>
     public static GetBillingPlansResponsePlanType Prepayment { get; } = new("prepayment");
 
-    /// <summary>The value <c>subscription</c>.</summary>
     public static GetBillingPlansResponsePlanType Subscription { get; } = new("subscription");
 
     /// <summary>Converts a string to a <see cref="GetBillingPlansResponsePlanType"/>.</summary>

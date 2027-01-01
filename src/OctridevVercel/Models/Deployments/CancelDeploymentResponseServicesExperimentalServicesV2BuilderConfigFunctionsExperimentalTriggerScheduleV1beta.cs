@@ -3,11 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>CancelDeploymentResponseServicesExperimentalServicesV2BuilderConfigFunctionsExperimentalTriggerScheduleV1beta</c>
-/// object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesExperimentalServicesV2BuilderConfigFunctionsExperimentalTriggerScheduleV1beta
     : SdkModel,
         ICancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTrigger

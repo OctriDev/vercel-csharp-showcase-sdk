@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithConvertedFromTrial : SdkModel
 {
-    /// <summary>The <c>convertedFromTrial</c> field.</summary>
     [JsonPropertyName("convertedFromTrial")]
     public required bool ConvertedFromTrial { get; init; }
 
-    /// <summary>The <c>invoiceId</c> field.</summary>
     [JsonPropertyName("invoiceId")]
     public required string InvoiceId { get; init; }
 
-    /// <summary>The <c>plan</c> field.</summary>
     [JsonPropertyName("plan")]
     public required UserEventPayloadWithConvertedFromTrialPlan Plan { get; init; }
 }

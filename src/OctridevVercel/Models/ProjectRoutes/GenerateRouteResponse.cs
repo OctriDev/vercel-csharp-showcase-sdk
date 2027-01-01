@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateRouteResponse</c> object.</summary>
 public sealed record GenerateRouteResponse : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public string? Error { get; init; }
 
-    /// <summary>The <c>route</c> field.</summary>
     [JsonPropertyName("route")]
     public GenerateRouteResponseRoute? Route { get; init; }
 }

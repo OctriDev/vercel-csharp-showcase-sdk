@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>vcr</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class VcrClient
 {
@@ -141,7 +140,6 @@ public class VcrClient
     /// select the project; IDs take precedence over names when identifying the project.
     /// </summary>
     /// <remarks>Fetch a container registry repository for a project by ID or name.</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -181,7 +179,6 @@ public class VcrClient
     /// subscriber-vcr reclaims every image (manifests, blobs, tags and rows) and finally deletes the repository row
     /// asynchronously via the VcrRepositoryRemoved event.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -218,7 +215,6 @@ public class VcrClient
     /// continue through paginated results.
     /// </summary>
     /// <remarks>List images for a container registry repository, including their tags.</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -262,7 +258,6 @@ public class VcrClient
     /// Follows every page, asking for the next one only when the items before it were read. Stop reading to stop
     /// asking.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -285,7 +280,6 @@ public class VcrClient
     /// <remarks>
     /// Follows every page, asking for the next one only when the one before it was read. Stop reading to stop asking.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -316,7 +310,6 @@ public class VcrClient
     /// grant and its creation time.
     /// </summary>
     /// <remarks>Grant a team access to a VCR repository. Sharing applies to the whole repository.</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -356,7 +349,6 @@ public class VcrClient
     /// team whose permission you want to remove. The operation removes the team's repository-wide access grant.
     /// </summary>
     /// <remarks>Revoke a team's access to a VCR repository.</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -394,7 +386,6 @@ public class VcrClient
     /// <c>idOrName</c> to identify the repository, and use <c>cursor</c> to continue through paginated results.
     /// </summary>
     /// <remarks>List the teams a VCR repository is shared with.</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -436,7 +427,6 @@ public class VcrClient
     /// Follows every page, asking for the next one only when the items before it were read. Stop reading to stop
     /// asking.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -458,7 +448,6 @@ public class VcrClient
     /// <remarks>
     /// Follows every page, asking for the next one only when the one before it was read. Stop reading to stop asking.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -489,7 +478,6 @@ public class VcrClient
     /// project identifiers.
     /// </summary>
     /// <remarks>Revoke every team's access to a VCR repository. Clearing an unshared repository is a no-op.</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -526,7 +514,6 @@ public class VcrClient
     /// <c>nextCursor</c> when another page is available.
     /// </summary>
     /// <remarks>List a repository's tags.</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -571,7 +558,6 @@ public class VcrClient
     /// Follows every page, asking for the next one only when the items before it were read. Stop reading to stop
     /// asking.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -594,7 +580,6 @@ public class VcrClient
     /// <remarks>
     /// Follows every page, asking for the next one only when the one before it was read. Stop reading to stop asking.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -627,8 +612,6 @@ public class VcrClient
     /// <remarks>
     /// Fetch a single tag from a repository, including the backing image's metadata and VHS-readiness status.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
-    /// <param name="tag">The <c>tag</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -674,7 +657,6 @@ public class VcrClient
     /// discriminated layer details for UI rendering. The image may be addressed by its internal id (<c>image_...</c>)
     /// or by its manifest digest (<c>sha256:...</c>).
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="imageIdOrDigest">
     /// The internal image id (<c>image_...</c>) or the image manifest digest (<c>sha256:...</c>).
     /// </param>
@@ -723,8 +705,6 @@ public class VcrClient
     /// Schedule an image for deletion. The image is marked so it disappears from list/get immediately; subscriber-vcr
     /// reclaims the manifest, blobs, tags and row asynchronously via the VcrManifestRemoved event.
     /// </remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
-    /// <param name="imageId">The <c>imageId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDomainConfigStrictJsonConverter))]
 public readonly record struct GetDomainConfigStrict(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static GetDomainConfigStrict True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static GetDomainConfigStrict False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="GetDomainConfigStrict"/>.</summary>

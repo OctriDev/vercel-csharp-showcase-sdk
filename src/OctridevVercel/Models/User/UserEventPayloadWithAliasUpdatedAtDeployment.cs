@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithAliasUpdatedAtDeployment</c> object.</summary>
 public sealed record UserEventPayloadWithAliasUpdatedAtDeployment : SdkModel
 {
     /// <summary>
@@ -15,23 +14,18 @@ public sealed record UserEventPayloadWithAliasUpdatedAtDeployment : SdkModel
     [JsonPropertyName("allowListedReadyStateReasonInternal")]
     public UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal? AllowListedReadyStateReasonInternal { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>meta</c> field.</summary>
     [JsonPropertyName("meta")]
     public required IReadOnlyDictionary<string, string> Meta { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>readyState</c> field.</summary>
     [JsonPropertyName("readyState")]
     public string? ReadyState { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPasswordProtectionDeploymentTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPasswordProtectionDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPasswordProtectionDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPasswordProtectionDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPasswordProtectionDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPasswordProtectionDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>

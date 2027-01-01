@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseFeatures</c> object.</summary>
 public sealed record CreateProjectResponseFeatures : SdkModel
 {
-    /// <summary>The <c>webAnalytics</c> field.</summary>
     [JsonPropertyName("webAnalytics")]
     public bool? WebAnalytics { get; init; }
 }

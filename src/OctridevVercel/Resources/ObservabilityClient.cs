@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>observability</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class ObservabilityClient
 {
@@ -138,7 +137,6 @@ public class ObservabilityClient
     /// Retrieves the Observability schema for a specific metric. Supply <c>metricId</c> to get the metric's supported
     /// aggregations, dimensions, unit, and default aggregation.
     /// </summary>
-    /// <param name="metricId">The <c>metricId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The decoded response body.</returns>

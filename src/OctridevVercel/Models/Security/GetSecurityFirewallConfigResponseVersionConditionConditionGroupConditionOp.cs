@@ -14,49 +14,34 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOpJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp(string Value)
 {
-    /// <summary>The value <c>eq</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Eq { get; } = new("eq");
 
-    /// <summary>The value <c>ex</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Ex { get; } = new("ex");
 
-    /// <summary>The value <c>gt</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Gt { get; } = new("gt");
 
-    /// <summary>The value <c>gte</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Gte { get; } = new("gte");
 
-    /// <summary>The value <c>inc</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Inc { get; } = new("inc");
 
-    /// <summary>The value <c>list</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp List { get; } = new("list");
 
-    /// <summary>The value <c>lt</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Lt { get; } = new("lt");
 
-    /// <summary>The value <c>lte</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Lte { get; } = new("lte");
 
-    /// <summary>The value <c>neq</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Neq { get; } = new("neq");
 
-    /// <summary>The value <c>nex</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Nex { get; } = new("nex");
 
-    /// <summary>The value <c>ninc</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Ninc { get; } = new("ninc");
 
-    /// <summary>The value <c>pre</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Pre { get; } = new("pre");
 
-    /// <summary>The value <c>re</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Re { get; } = new("re");
 
-    /// <summary>The value <c>sub</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Sub { get; } = new("sub");
 
-    /// <summary>The value <c>suf</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionConditionConditionGroupConditionOp Suf { get; } = new("suf");
 
     /// <summary>

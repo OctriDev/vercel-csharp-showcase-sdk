@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamDeploymentStorageRolloutMeterReasonJsonConverter))]
 public readonly record struct TeamDeploymentStorageRolloutMeterReason(string Value)
 {
-    /// <summary>The value <c>low_scheduled</c>.</summary>
     public static TeamDeploymentStorageRolloutMeterReason LowScheduled { get; } = new("low_scheduled");
 
-    /// <summary>The value <c>medium_scheduled</c>.</summary>
     public static TeamDeploymentStorageRolloutMeterReason MediumScheduled { get; } = new("medium_scheduled");
 
-    /// <summary>The value <c>retention_opt_out</c>.</summary>
     public static TeamDeploymentStorageRolloutMeterReason RetentionOptOut { get; } = new("retention_opt_out");
 
     /// <summary>Converts a string to a <see cref="TeamDeploymentStorageRolloutMeterReason"/>.</summary>

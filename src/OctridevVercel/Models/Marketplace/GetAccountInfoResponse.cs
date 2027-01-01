@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetAccountInfoResponse</c> object.</summary>
 public sealed record GetAccountInfoResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

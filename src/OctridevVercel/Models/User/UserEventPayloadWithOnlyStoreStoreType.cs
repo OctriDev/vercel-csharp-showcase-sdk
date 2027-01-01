@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithOnlyStoreStoreTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithOnlyStoreStoreType(string Value)
 {
-    /// <summary>The value <c>blob</c>.</summary>
     public static UserEventPayloadWithOnlyStoreStoreType Blob { get; } = new("blob");
 
-    /// <summary>The value <c>edge-config</c>.</summary>
     public static UserEventPayloadWithOnlyStoreStoreType EdgeConfig { get; } = new("edge-config");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static UserEventPayloadWithOnlyStoreStoreType Integration { get; } = new("integration");
 
-    /// <summary>The value <c>postgres</c>.</summary>
     public static UserEventPayloadWithOnlyStoreStoreType Postgres { get; } = new("postgres");
 
-    /// <summary>The value <c>redis</c>.</summary>
     public static UserEventPayloadWithOnlyStoreStoreType Redis { get; } = new("redis");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithOnlyStoreStoreType"/>.</summary>

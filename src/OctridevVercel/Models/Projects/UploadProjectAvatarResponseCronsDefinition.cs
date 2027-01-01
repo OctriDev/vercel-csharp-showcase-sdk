@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseCronsDefinition</c> object.</summary>
 public sealed record UploadProjectAvatarResponseCronsDefinition : SdkModel
 {
     /// <summary>A human-readable description of what this cron job does.</summary>

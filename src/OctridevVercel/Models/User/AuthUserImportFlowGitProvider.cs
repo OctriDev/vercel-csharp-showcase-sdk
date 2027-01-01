@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthUserImportFlowGitProviderJsonConverter))]
 public readonly record struct AuthUserImportFlowGitProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static AuthUserImportFlowGitProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static AuthUserImportFlowGitProvider CursorOrigin { get; } = new("cursor-origin");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static AuthUserImportFlowGitProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static AuthUserImportFlowGitProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static AuthUserImportFlowGitProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static AuthUserImportFlowGitProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static AuthUserImportFlowGitProvider Vercel { get; } = new("vercel");
 
     /// <summary>Converts a string to a <see cref="AuthUserImportFlowGitProvider"/>.</summary>

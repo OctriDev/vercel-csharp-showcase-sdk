@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateResourceSecretsObject</c> object.</summary>
 public sealed record UpdateResourceSecretsObject : SdkModel
 {
-    /// <summary>The <c>secrets</c> field.</summary>
     [JsonPropertyName("secrets")]
     public required IReadOnlyList<UpdateResourceSecretsObjectSecret> Secrets { get; init; }
 

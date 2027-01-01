@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamBillingPlanJsonConverter))]
 public readonly record struct TeamBillingPlan(string Value)
 {
-    /// <summary>The value <c>enterprise</c>.</summary>
     public static TeamBillingPlan Enterprise { get; } = new("enterprise");
 
-    /// <summary>The value <c>hobby</c>.</summary>
     public static TeamBillingPlan Hobby { get; } = new("hobby");
 
-    /// <summary>The value <c>pro</c>.</summary>
     public static TeamBillingPlan Pro { get; } = new("pro");
 
     /// <summary>Converts a string to a <see cref="TeamBillingPlan"/>.</summary>

@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTargetTarget</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTargetTarget : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTargetTargetKey Key { get; init; }
 }

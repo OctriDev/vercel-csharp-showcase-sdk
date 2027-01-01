@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>Metadata for {@link principalId}.</summary>
 public sealed record UserEventPrincipalExternal : SdkModel, IUserEventPrincipal
 {
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public string? Email { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 

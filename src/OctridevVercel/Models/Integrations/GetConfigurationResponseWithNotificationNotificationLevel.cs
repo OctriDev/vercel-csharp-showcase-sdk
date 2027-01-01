@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithNotificationNotificationLevelJsonConverter))]
 public readonly record struct GetConfigurationResponseWithNotificationNotificationLevel(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static GetConfigurationResponseWithNotificationNotificationLevel Error { get; } = new("error");
 
-    /// <summary>The value <c>info</c>.</summary>
     public static GetConfigurationResponseWithNotificationNotificationLevel Info { get; } = new("info");
 
-    /// <summary>The value <c>warn</c>.</summary>
     public static GetConfigurationResponseWithNotificationNotificationLevel Warn { get; } = new("warn");
 
     /// <summary>

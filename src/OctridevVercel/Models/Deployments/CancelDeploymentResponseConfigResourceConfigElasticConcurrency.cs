@@ -16,13 +16,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseConfigResourceConfigElasticConcurrencyJsonConverter))]
 public readonly record struct CancelDeploymentResponseConfigResourceConfigElasticConcurrency(string Value)
 {
-    /// <summary>The value <c>PROJECT_SETTING</c>.</summary>
     public static CancelDeploymentResponseConfigResourceConfigElasticConcurrency ProjectSetting { get; } = new("PROJECT_SETTING");
 
-    /// <summary>The value <c>SKIP_QUEUE</c>.</summary>
     public static CancelDeploymentResponseConfigResourceConfigElasticConcurrency SkipQueue { get; } = new("SKIP_QUEUE");
 
-    /// <summary>The value <c>TEAM_SETTING</c>.</summary>
     public static CancelDeploymentResponseConfigResourceConfigElasticConcurrency TeamSetting { get; } = new("TEAM_SETTING");
 
     /// <summary>

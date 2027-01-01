@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The Global Config.</summary>
 public sealed record GlobalConfigToken : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>edgeConfigId</c> field.</summary>
     [JsonPropertyName("edgeConfigId")]
     public required string EdgeConfigId { get; init; }
 
@@ -18,7 +16,6 @@ public sealed record GlobalConfigToken : SdkModel
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public required string Label { get; init; }
 

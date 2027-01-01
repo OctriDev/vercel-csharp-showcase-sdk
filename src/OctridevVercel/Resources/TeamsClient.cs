@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>teams</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class TeamsClient
 {
@@ -519,7 +518,6 @@ public class TeamsClient
     /// </summary>
     /// <remarks>Updates a microfrontends group's settings.</remarks>
     /// <param name="teamId">The Team identifier to perform the request on behalf of.</param>
-    /// <param name="groupId">The <c>groupId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

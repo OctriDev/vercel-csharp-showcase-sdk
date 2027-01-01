@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>StageRedirectsResponse</c> object.</summary>
 public sealed record StageRedirectsResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,12 +18,10 @@ public sealed record StageRedirectsResponse : SdkModel
         Version = null!;
     }
 
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Alias { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     [JsonRequired]
     public required StageRedirectsResponseVersion Version { get; init; }

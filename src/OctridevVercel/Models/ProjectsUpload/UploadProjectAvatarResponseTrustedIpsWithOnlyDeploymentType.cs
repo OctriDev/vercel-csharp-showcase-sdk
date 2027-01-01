@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType</c> object.</summary>
 public sealed record UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType
     : SdkModel,
         IUploadProjectAvatarResponseTrustedIps
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType DeploymentType { get; init; }
 }

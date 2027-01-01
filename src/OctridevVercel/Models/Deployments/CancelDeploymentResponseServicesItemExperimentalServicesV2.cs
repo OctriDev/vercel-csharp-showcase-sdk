@@ -15,7 +15,6 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2
     [JsonPropertyName("bindings")]
     public IReadOnlyList<CancelDeploymentResponseServicesItemExperimentalServicesV2Binding>? Bindings { get; init; }
 
-    /// <summary>The <c>buildCommand</c> field.</summary>
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
@@ -23,7 +22,6 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2
     [JsonPropertyName("builder")]
     public required CancelDeploymentResponseServicesItemExperimentalServicesV2Builder Builder { get; init; }
 
-    /// <summary>The <c>cleanUrls</c> field.</summary>
     [JsonPropertyName("cleanUrls")]
     public bool? CleanUrls { get; init; }
 
@@ -31,7 +29,6 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2
     [JsonPropertyName("command")]
     public IReadOnlyList<string>? Command { get; init; }
 
-    /// <summary>The <c>devCommand</c> field.</summary>
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
@@ -39,7 +36,6 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2
     [JsonPropertyName("entrypoint")]
     public string? Entrypoint { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public string? Framework { get; init; }
 
@@ -47,31 +43,24 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2
     [JsonPropertyName("functions")]
     public IReadOnlyDictionary<string, CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue>? Functions { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public IReadOnlyList<CancelDeploymentResponseServicesItemExperimentalServicesV2Header>? Headers { get; init; }
 
-    /// <summary>The <c>ignoreCommand</c> field.</summary>
     [JsonPropertyName("ignoreCommand")]
     public string? IgnoreCommand { get; init; }
 
-    /// <summary>The <c>installCommand</c> field.</summary>
     [JsonPropertyName("installCommand")]
     public string? InstallCommand { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>outputDirectory</c> field.</summary>
     [JsonPropertyName("outputDirectory")]
     public string? OutputDirectory { get; init; }
 
-    /// <summary>The <c>redirects</c> field.</summary>
     [JsonPropertyName("redirects")]
     public IReadOnlyList<CancelDeploymentResponseServicesItemExperimentalServicesV2Redirect>? Redirects { get; init; }
 
-    /// <summary>The <c>rewrites</c> field.</summary>
     [JsonPropertyName("rewrites")]
     public IReadOnlyList<CancelDeploymentResponseServicesItemExperimentalServicesV2Rewrite>? Rewrites { get; init; }
 
@@ -79,11 +68,9 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2
     [JsonPropertyName("root")]
     public required string Root { get; init; }
 
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     public IReadOnlyList<ICancelDeploymentResponseServicesItemExperimentalServicesV2Route>? Routes { get; init; }
 
-    /// <summary>The <c>runtime</c> field.</summary>
     [JsonPropertyName("runtime")]
     public string? Runtime { get; init; }
 
@@ -92,7 +79,6 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2
     [JsonRequired]
     public string Schema { get; init; } = "experimentalServicesV2";
 
-    /// <summary>The <c>trailingSlash</c> field.</summary>
     [JsonPropertyName("trailingSlash")]
     public bool? TrailingSlash { get; init; }
 }

@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithEventsEvent</c> object.</summary>
 public sealed record UserEventPayloadWithEventsEvent : SdkModel
 {
-    /// <summary>The <c>cacheCreationInputTokens</c> field.</summary>
     [JsonPropertyName("cacheCreationInputTokens")]
     public required double CacheCreationInputTokens { get; init; }
 
-    /// <summary>The <c>cacheReadInputTokens</c> field.</summary>
     [JsonPropertyName("cacheReadInputTokens")]
     public required double CacheReadInputTokens { get; init; }
 
-    /// <summary>The <c>eventId</c> field.</summary>
     [JsonPropertyName("eventId")]
     public required string EventId { get; init; }
 
-    /// <summary>The <c>inputTokens</c> field.</summary>
     [JsonPropertyName("inputTokens")]
     public required double InputTokens { get; init; }
 
-    /// <summary>The <c>modelId</c> field.</summary>
     [JsonPropertyName("modelId")]
     public required string ModelId { get; init; }
 
-    /// <summary>The <c>outputTokens</c> field.</summary>
     [JsonPropertyName("outputTokens")]
     public required double OutputTokens { get; init; }
 
-    /// <summary>The <c>timestamp</c> field.</summary>
     [JsonPropertyName("timestamp")]
     public required string Timestamp { get; init; }
 
-    /// <summary>The <c>totalTokens</c> field.</summary>
     [JsonPropertyName("totalTokens")]
     public required double TotalTokens { get; init; }
 }

@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateAttackChallengeModeBodyWithAttackModeActiveUntil</c> object.</summary>
 public sealed record UpdateAttackChallengeModeBodyWithAttackModeActiveUntil : SdkModel, IUpdateAttackChallengeModeBody
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>attackModeEnabled</c> field.</summary>
     [JsonPropertyName("attackModeEnabled")]
     public required bool AttackModeEnabled { get; init; }
 
-    /// <summary>The <c>attackModeActiveUntil</c> field.</summary>
     [JsonPropertyName("attackModeActiveUntil")]
     public required double AttackModeActiveUntil { get; init; }
 }

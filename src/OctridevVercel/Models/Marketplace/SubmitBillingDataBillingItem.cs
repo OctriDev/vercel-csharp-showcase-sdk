@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SubmitBillingDataBillingItem</c> object.</summary>
 public sealed record SubmitBillingDataBillingItem : SdkModel
 {
     /// <summary>Partner's billing plan ID.</summary>

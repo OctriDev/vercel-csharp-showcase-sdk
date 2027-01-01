@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListVercelCiInvocationsSourceJsonConverter))]
 public readonly record struct ListVercelCiInvocationsSource(string Value)
 {
-    /// <summary>The value <c>vercel-ci</c>.</summary>
     public static ListVercelCiInvocationsSource VercelCi { get; } = new("vercel-ci");
 
-    /// <summary>The value <c>vercel-native-checks</c>.</summary>
     public static ListVercelCiInvocationsSource VercelNativeChecks { get; } = new("vercel-native-checks");
 
     /// <summary>Converts a string to a <see cref="ListVercelCiInvocationsSource"/>.</summary>

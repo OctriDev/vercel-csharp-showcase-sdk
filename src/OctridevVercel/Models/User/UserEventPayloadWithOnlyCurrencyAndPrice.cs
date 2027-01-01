@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyCurrencyAndPrice : SdkModel
 {
-    /// <summary>The <c>currency</c> field.</summary>
     [JsonPropertyName("currency")]
     public string? Currency { get; init; }
 
-    /// <summary>The <c>price</c> field.</summary>
     [JsonPropertyName("price")]
     public double? Price { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind</c> object.</summary>
 public sealed record CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind
     : SdkModel,
         ICreateFlagSegmentRequestDataRulesItemConditionsItemLhs
@@ -22,17 +21,14 @@ public sealed record CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithK
         Attribute = null!;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     [JsonRequired]
     public required string Kind { get; init; }
 
-    /// <summary>The <c>attribute</c> field.</summary>
     [JsonPropertyName("attribute")]
     [JsonRequired]
     public required string Attribute { get; init; }

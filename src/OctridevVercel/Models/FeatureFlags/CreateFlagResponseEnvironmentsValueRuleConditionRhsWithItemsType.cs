@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateFlagResponseEnvironmentsValueRuleConditionRhsWithItemsTypeJsonConverter))]
 public readonly record struct CreateFlagResponseEnvironmentsValueRuleConditionRhsWithItemsType(string Value)
 {
-    /// <summary>The value <c>list</c>.</summary>
     public static CreateFlagResponseEnvironmentsValueRuleConditionRhsWithItemsType List { get; } = new("list");
 
-    /// <summary>The value <c>list/inline</c>.</summary>
     public static CreateFlagResponseEnvironmentsValueRuleConditionRhsWithItemsType ListInline { get; } = new("list/inline");
 
     /// <summary>

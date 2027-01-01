@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyGithubLogin : SdkModel
 {
-    /// <summary>The <c>githubLogin</c> field.</summary>
     [JsonPropertyName("githubLogin")]
     public required string GithubLogin { get; init; }
 }

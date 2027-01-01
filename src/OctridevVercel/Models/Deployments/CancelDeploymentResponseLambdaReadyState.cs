@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseLambdaReadyStateJsonConverter))]
 public readonly record struct CancelDeploymentResponseLambdaReadyState(string Value)
 {
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static CancelDeploymentResponseLambdaReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static CancelDeploymentResponseLambdaReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static CancelDeploymentResponseLambdaReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static CancelDeploymentResponseLambdaReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseLambdaReadyState"/>.</summary>

@@ -11,7 +11,6 @@ public sealed record CreateDeploymentResponseLambdasCustomEnvironmentWithOnlyId
     : SdkModel,
         ICreateDeploymentResponseLambdasCustomEnvironment
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 }

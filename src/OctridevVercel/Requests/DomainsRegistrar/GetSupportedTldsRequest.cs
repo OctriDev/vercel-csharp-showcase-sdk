@@ -6,6 +6,5 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.GetSupportedTldsAsync"/>.</summary>
 public sealed record GetSupportedTldsRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     public string? TeamId { get; init; }
 }

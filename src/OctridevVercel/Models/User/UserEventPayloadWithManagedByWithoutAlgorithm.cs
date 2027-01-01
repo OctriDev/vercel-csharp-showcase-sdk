@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithManagedByWithoutAlgorithm : SdkModel
 {
-    /// <summary>The <c>issuerId</c> field.</summary>
     [JsonPropertyName("issuerId")]
     public required string IssuerId { get; init; }
 
-    /// <summary>The <c>issuerName</c> field.</summary>
     [JsonPropertyName("issuerName")]
     public required string IssuerName { get; init; }
 
-    /// <summary>The <c>managedBy</c> field.</summary>
     [JsonPropertyName("managedBy")]
     public string? ManagedBy { get; init; }
 }

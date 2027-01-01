@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponseDrainsItemFilterV2FilterBasic</c> object.</summary>
 public sealed record GetDrainsResponseDrainsItemFilterV2FilterBasic
     : SdkModel,
         IGetDrainsResponseDrainsItemFilterV2Filter
 {
-    /// <summary>The <c>deployment</c> field.</summary>
     [JsonPropertyName("deployment")]
     public GetDrainsResponseDrainsItemFilterV2FilterBasicDeployment? Deployment { get; init; }
 
-    /// <summary>The <c>log</c> field.</summary>
     [JsonPropertyName("log")]
     public GetDrainsResponseDrainsItemFilterV2FilterBasicLog? Log { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public GetDrainsResponseDrainsItemFilterV2FilterBasicProject? Project { get; init; }
 

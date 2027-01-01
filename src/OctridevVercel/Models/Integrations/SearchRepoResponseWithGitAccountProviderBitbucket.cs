@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchRepoResponseWithGitAccountProviderBitbucket</c> object.</summary>
 public sealed record SearchRepoResponseWithGitAccountProviderBitbucket : SdkModel
 {
-    /// <summary>The <c>gitAccount</c> field.</summary>
     [JsonPropertyName("gitAccount")]
     public required SearchRepoResponseWithGitAccountProviderBitbucketGitAccount GitAccount { get; init; }
 
-    /// <summary>The <c>repos</c> field.</summary>
     [JsonPropertyName("repos")]
     public required IReadOnlyList<SearchRepoResponseWithGitAccountProviderBitbucketRepo> Repos { get; init; }
 }

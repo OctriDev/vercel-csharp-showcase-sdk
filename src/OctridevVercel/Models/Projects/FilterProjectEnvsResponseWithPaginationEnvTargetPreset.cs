@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FilterProjectEnvsResponseWithPaginationEnvTargetPresetJsonConverter))]
 public readonly record struct FilterProjectEnvsResponseWithPaginationEnvTargetPreset(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvTargetPreset Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvTargetPreset Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvTargetPreset Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="FilterProjectEnvsResponseWithPaginationEnvTargetPreset"/>.</summary>

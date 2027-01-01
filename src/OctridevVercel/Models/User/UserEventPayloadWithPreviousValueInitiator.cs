@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithPreviousValueInitiatorJsonConverter))]
 public readonly record struct UserEventPayloadWithPreviousValueInitiator(string Value)
 {
-    /// <summary>The value <c>system</c>.</summary>
     public static UserEventPayloadWithPreviousValueInitiator System { get; } = new("system");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UserEventPayloadWithPreviousValueInitiator User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithPreviousValueInitiator"/>.</summary>

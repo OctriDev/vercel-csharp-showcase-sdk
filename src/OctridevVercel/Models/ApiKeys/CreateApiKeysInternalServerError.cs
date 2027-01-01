@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateApiKeysInternalServerError</c> object.</summary>
 public sealed record CreateApiKeysInternalServerError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required CreateApiKeysInternalServerErrorError Error { get; init; }
 }

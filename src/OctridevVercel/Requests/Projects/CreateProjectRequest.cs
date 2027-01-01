@@ -39,7 +39,6 @@ public sealed record CreateProjectRequest : IClearable
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 

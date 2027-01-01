@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHandleJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHandle(string Value)
 {
-    /// <summary>The value <c>finalize</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHandle FinalizeOption { get; } = new("finalize");
 
-    /// <summary>The value <c>init</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHandle Init { get; } = new("init");
 
     /// <summary>

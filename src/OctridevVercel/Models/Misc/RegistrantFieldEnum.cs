@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RegistrantFieldEnum</c> object.</summary>
 public sealed record RegistrantFieldEnum : SdkModel, IRegistrantField
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public required string Description { get; init; }
 
-    /// <summary>The <c>required</c> field.</summary>
     [JsonPropertyName("required")]
     public required bool Required { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 
-    /// <summary>The <c>validation</c> field.</summary>
     [JsonPropertyName("validation")]
     public string? Validation { get; init; }
 
-    /// <summary>The <c>required_when</c> field.</summary>
     [JsonPropertyName("required_when")]
     public RegistrantFieldEnumRequiredWhen? RequiredWhen { get; init; }
 
@@ -31,11 +25,9 @@ public sealed record RegistrantFieldEnum : SdkModel, IRegistrantField
     [JsonRequired]
     public string Type { get; init; } = "enum";
 
-    /// <summary>The <c>options</c> field.</summary>
     [JsonPropertyName("options")]
     public required IReadOnlyList<RegistrantFieldEnumOption> Options { get; init; }
 
-    /// <summary>The <c>fields</c> field.</summary>
     [JsonPropertyName("fields")]
     public IReadOnlyDictionary<string, JsonNode?>? Fields { get; init; }
 }

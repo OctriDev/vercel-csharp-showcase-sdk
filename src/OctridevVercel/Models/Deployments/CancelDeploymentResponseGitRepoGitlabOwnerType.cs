@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseGitRepoGitlabOwnerTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseGitRepoGitlabOwnerType(string Value)
 {
-    /// <summary>The value <c>team</c>.</summary>
     public static CancelDeploymentResponseGitRepoGitlabOwnerType Team { get; } = new("team");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static CancelDeploymentResponseGitRepoGitlabOwnerType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseGitRepoGitlabOwnerType"/>.</summary>

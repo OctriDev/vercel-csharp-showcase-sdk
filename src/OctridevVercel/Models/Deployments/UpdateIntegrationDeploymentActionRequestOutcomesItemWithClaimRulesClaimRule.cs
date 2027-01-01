@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRule</c> object.
-/// </summary>
 public sealed record UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRule : SdkModel
 {
-    /// <summary>The <c>when</c> field.</summary>
     [JsonPropertyName("when")]
     public UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRuleWhen? When { get; init; }
 

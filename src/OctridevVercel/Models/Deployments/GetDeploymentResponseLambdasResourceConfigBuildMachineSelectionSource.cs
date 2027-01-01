@@ -15,22 +15,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSourceJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource(string Value)
 {
-    /// <summary>The value <c>deployment-override</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource DeploymentOverride { get; } = new("deployment-override");
 
-    /// <summary>The value <c>elastic-algorithm</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource ElasticAlgorithm { get; } = new("elastic-algorithm");
 
-    /// <summary>The value <c>plan-default</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource PlanDefault { get; } = new("plan-default");
 
-    /// <summary>The value <c>project-setting</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource ProjectSetting { get; } = new("project-setting");
 
-    /// <summary>The value <c>team-entitlement</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource TeamEntitlement { get; } = new("team-entitlement");
 
-    /// <summary>The value <c>team-setting</c>.</summary>
     public static GetDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource TeamSetting { get; } = new("team-setting");
 
     /// <summary>

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Resource boundary, or <c>null</c> when the policy has none.</summary>
 public sealed record UserEventPayloadWithAfterAfterResources : SdkModel
 {
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public required IReadOnlyList<string> ProjectIds { get; init; }
 }

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceJobJobNowCommentProviderJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceJobJobNowCommentProvider(string Value)
 {
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobNowCommentProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobNowCommentProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobNowCommentProvider GithubLimited { get; } = new("github-limited");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithChoiceJobJobNowCommentProvider"/>.</summary>

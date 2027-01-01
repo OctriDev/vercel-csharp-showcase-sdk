@@ -14,7 +14,6 @@ public sealed record CreateNetworkRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>awsAvailabilityZoneIds</c> field.</summary>
     [JsonPropertyName("awsAvailabilityZoneIds")]
     public IReadOnlyList<string>? AwsAvailabilityZoneIds { get; init; }
 

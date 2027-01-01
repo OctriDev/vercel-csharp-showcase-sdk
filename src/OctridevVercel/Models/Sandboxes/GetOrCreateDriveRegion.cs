@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetOrCreateDriveRegionJsonConverter))]
 public readonly record struct GetOrCreateDriveRegion(string Value)
 {
-    /// <summary>The value <c>iad1</c>.</summary>
     public static GetOrCreateDriveRegion Iad1 { get; } = new("iad1");
 
-    /// <summary>The value <c>sfo1</c>.</summary>
     public static GetOrCreateDriveRegion Sfo1 { get; } = new("sfo1");
 
-    /// <summary>The value <c>cle1</c>.</summary>
     public static GetOrCreateDriveRegion Cle1 { get; } = new("cle1");
 
-    /// <summary>The value <c>cdg1</c>.</summary>
     public static GetOrCreateDriveRegion Cdg1 { get; } = new("cdg1");
 
-    /// <summary>The value <c>fra1</c>.</summary>
     public static GetOrCreateDriveRegion Fra1 { get; } = new("fra1");
 
-    /// <summary>The value <c>arn1</c>.</summary>
     public static GetOrCreateDriveRegion Arn1 { get; } = new("arn1");
 
-    /// <summary>The value <c>sin1</c>.</summary>
     public static GetOrCreateDriveRegion Sin1 { get; } = new("sin1");
 
-    /// <summary>The value <c>pdx1</c>.</summary>
     public static GetOrCreateDriveRegion Pdx1 { get; } = new("pdx1");
 
-    /// <summary>The value <c>lhr1</c>.</summary>
     public static GetOrCreateDriveRegion Lhr1 { get; } = new("lhr1");
 
-    /// <summary>The value <c>icn1</c>.</summary>
     public static GetOrCreateDriveRegion Icn1 { get; } = new("icn1");
 
-    /// <summary>The value <c>bom1</c>.</summary>
     public static GetOrCreateDriveRegion Bom1 { get; } = new("bom1");
 
-    /// <summary>The value <c>cpt1</c>.</summary>
     public static GetOrCreateDriveRegion Cpt1 { get; } = new("cpt1");
 
-    /// <summary>The value <c>dub1</c>.</summary>
     public static GetOrCreateDriveRegion Dub1 { get; } = new("dub1");
 
-    /// <summary>The value <c>gru1</c>.</summary>
     public static GetOrCreateDriveRegion Gru1 { get; } = new("gru1");
 
-    /// <summary>The value <c>hkg1</c>.</summary>
     public static GetOrCreateDriveRegion Hkg1 { get; } = new("hkg1");
 
-    /// <summary>The value <c>syd1</c>.</summary>
     public static GetOrCreateDriveRegion Syd1 { get; } = new("syd1");
 
-    /// <summary>The value <c>yul1</c>.</summary>
     public static GetOrCreateDriveRegion Yul1 { get; } = new("yul1");
 
-    /// <summary>The value <c>hnd1</c>.</summary>
     public static GetOrCreateDriveRegion Hnd1 { get; } = new("hnd1");
 
-    /// <summary>The value <c>kix1</c>.</summary>
     public static GetOrCreateDriveRegion Kix1 { get; } = new("kix1");
 
     /// <summary>Converts a string to a <see cref="GetOrCreateDriveRegion"/>.</summary>

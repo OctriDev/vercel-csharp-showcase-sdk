@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithSampleRatePercentPrevious</c> object.</summary>
 public sealed record UserEventPayloadWithSampleRatePercentPrevious : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,12 +18,10 @@ public sealed record UserEventPayloadWithSampleRatePercentPrevious : SdkModel
         SpendLimitInDollars = spendLimitInDollars;
     }
 
-    /// <summary>The <c>sampleRatePercent</c> field.</summary>
     [JsonPropertyName("sampleRatePercent")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? SampleRatePercent { get; init; }
 
-    /// <summary>The <c>spendLimitInDollars</c> field.</summary>
     [JsonPropertyName("spendLimitInDollars")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? SpendLimitInDollars { get; init; }

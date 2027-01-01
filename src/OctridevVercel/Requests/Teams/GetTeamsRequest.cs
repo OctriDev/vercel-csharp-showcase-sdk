@@ -6,6 +6,5 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="TeamsClient.GetAsync"/>.</summary>
 public sealed record GetTeamsRequest
 {
-    /// <summary>The <c>slug</c> field.</summary>
     public string? Slug { get; init; }
 }

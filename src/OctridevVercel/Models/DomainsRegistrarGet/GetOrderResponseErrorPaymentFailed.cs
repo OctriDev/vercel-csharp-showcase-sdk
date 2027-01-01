@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorPaymentFailed</c> object.</summary>
 public sealed record GetOrderResponseErrorPaymentFailed : SdkModel, IGetOrderResponseError
 {
     /// <summary>Always <c>payment-failed</c>.</summary>

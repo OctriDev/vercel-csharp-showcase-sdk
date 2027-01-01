@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMaxUses : SdkModel
 {
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required string ExpiresAt { get; init; }
 
-    /// <summary>The <c>maxUses</c> field.</summary>
     [JsonPropertyName("maxUses")]
     public required double MaxUses { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>publicId</c> field.</summary>
     [JsonPropertyName("publicId")]
     public required string PublicId { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public required string Role { get; init; }
 }

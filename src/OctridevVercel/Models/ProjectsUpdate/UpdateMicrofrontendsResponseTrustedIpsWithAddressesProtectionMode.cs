@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionModeJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode(string Value)
 {
-    /// <summary>The value <c>additional</c>.</summary>
     public static UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode Additional { get; } = new("additional");
 
-    /// <summary>The value <c>exclusive</c>.</summary>
     public static UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode Exclusive { get; } = new("exclusive");
 
     /// <summary>

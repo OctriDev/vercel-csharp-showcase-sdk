@@ -10,27 +10,21 @@ public sealed record UserEventPayloadWithIsDowngradeWithoutActorId : SdkModel
     [JsonPropertyName("automated")]
     public bool? Automated { get; init; }
 
-    /// <summary>The <c>isDowngrade</c> field.</summary>
     [JsonPropertyName("isDowngrade")]
     public bool? IsDowngrade { get; init; }
 
-    /// <summary>The <c>isReactivate</c> field.</summary>
     [JsonPropertyName("isReactivate")]
     public bool? IsReactivate { get; init; }
 
-    /// <summary>The <c>isTrialUpgrade</c> field.</summary>
     [JsonPropertyName("isTrialUpgrade")]
     public bool? IsTrialUpgrade { get; init; }
 
-    /// <summary>The <c>plan</c> field.</summary>
     [JsonPropertyName("plan")]
     public required string Plan { get; init; }
 
-    /// <summary>The <c>prevPlan</c> field.</summary>
     [JsonPropertyName("prevPlan")]
     public string? PrevPlan { get; init; }
 
-    /// <summary>The <c>priorPlan</c> field.</summary>
     [JsonPropertyName("priorPlan")]
     public string? PriorPlan { get; init; }
 
@@ -41,19 +35,15 @@ public sealed record UserEventPayloadWithIsDowngradeWithoutActorId : SdkModel
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 
-    /// <summary>The <c>removedMemberCount</c> field.</summary>
     [JsonPropertyName("removedMemberCount")]
     public double? RemovedMemberCount { get; init; }
 
-    /// <summary>The <c>removedUsers</c> field.</summary>
     [JsonPropertyName("removedUsers")]
     public IReadOnlyDictionary<string, UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue>? RemovedUsers { get; init; }
 
-    /// <summary>The <c>timestamp</c> field.</summary>
     [JsonPropertyName("timestamp")]
     public double? Timestamp { get; init; }
 
-    /// <summary>The <c>userAgent</c> field.</summary>
     [JsonPropertyName("userAgent")]
     public string? UserAgent { get; init; }
 }

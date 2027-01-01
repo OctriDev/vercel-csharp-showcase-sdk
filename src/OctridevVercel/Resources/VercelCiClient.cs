@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>vercelCi</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class VercelCiClient
 {
@@ -242,7 +241,6 @@ public class VercelCiClient
     /// failure reason when one is available.
     /// </summary>
     /// <remarks>Get task analysis</remarks>
-    /// <param name="analysisId">The <c>analysisId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -281,7 +279,6 @@ public class VercelCiClient
     /// response includes the pull request URL and the names of changed tasks.
     /// </summary>
     /// <remarks>Create task configuration pull request</remarks>
-    /// <param name="analysisId">The <c>analysisId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -326,7 +323,6 @@ public class VercelCiClient
     /// path and recommendation reasons.
     /// </summary>
     /// <remarks>List task analysis tasks</remarks>
-    /// <param name="analysisId">The <c>analysisId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -371,7 +367,6 @@ public class VercelCiClient
     /// attempt records and repository details.
     /// </summary>
     /// <remarks>List Invocation Attempts</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -417,7 +412,6 @@ public class VercelCiClient
     /// event is sent when the attempt finishes (<c>completed</c>) or the stream reaches its maximum duration
     /// (<c>timeout</c>), after which clients should reconnect.
     /// </remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -463,8 +457,6 @@ public class VercelCiClient
     /// repositories.
     /// </summary>
     /// <remarks>Get Invocation</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -506,8 +498,6 @@ public class VercelCiClient
     /// number.
     /// </summary>
     /// <remarks>Retry Invocation</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -549,8 +539,6 @@ public class VercelCiClient
     /// name, command, and creation time.
     /// </summary>
     /// <remarks>List Job Definitions</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -592,9 +580,6 @@ public class VercelCiClient
     /// command, and creation time.
     /// </summary>
     /// <remarks>Get Job Definition</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
-    /// <param name="jobDefinitionId">The <c>jobDefinitionId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -639,9 +624,6 @@ public class VercelCiClient
     /// run attempt number and creation time, with start and completion details when available.
     /// </summary>
     /// <remarks>List Job Runs</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
-    /// <param name="jobDefinitionId">The <c>jobDefinitionId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -686,10 +668,6 @@ public class VercelCiClient
     /// time and any available start and completion details.
     /// </summary>
     /// <remarks>Get Job Run</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
-    /// <param name="jobDefinitionId">The <c>jobDefinitionId</c> in the path.</param>
-    /// <param name="runAttempt">The <c>runAttempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -737,10 +715,6 @@ public class VercelCiClient
     /// identifier, name, operation, dependencies, and creation time.
     /// </summary>
     /// <remarks>List Task Definitions</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
-    /// <param name="jobDefinitionId">The <c>jobDefinitionId</c> in the path.</param>
-    /// <param name="runAttempt">The <c>runAttempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -789,10 +763,6 @@ public class VercelCiClient
     /// completion, and deployment binding details.
     /// </summary>
     /// <remarks>List Task Runs</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
-    /// <param name="jobDefinitionId">The <c>jobDefinitionId</c> in the path.</param>
-    /// <param name="runAttempt">The <c>runAttempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -845,8 +815,6 @@ public class VercelCiClient
     /// message.
     /// </summary>
     /// <remarks>Get Invocation Logs</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -899,8 +867,6 @@ public class VercelCiClient
     /// tasks. With <c>search</c>, every matching task is searched at once and only tasks with matching lines are
     /// returned.
     /// </remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -998,10 +964,6 @@ public class VercelCiClient
     /// <c>since</c> to retrieve lines from a specified point. Set <c>follow</c> to 1 to request ongoing log output.
     /// </summary>
     /// <remarks>Get Job Run Logs</remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
-    /// <param name="jobDefinitionId">The <c>jobDefinitionId</c> in the path.</param>
-    /// <param name="runAttempt">The <c>runAttempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -1060,12 +1022,6 @@ public class VercelCiClient
     /// Get Task Run Logs With <c>follow=1</c> the response is a newline-delimited JSON stream of log lines that ends
     /// once the task run has finished and its logs are flushed, or when the stream reaches its maximum duration.
     /// </remarks>
-    /// <param name="invocationId">The <c>invocationId</c> in the path.</param>
-    /// <param name="attempt">The <c>attempt</c> in the path.</param>
-    /// <param name="jobDefinitionId">The <c>jobDefinitionId</c> in the path.</param>
-    /// <param name="runAttempt">The <c>runAttempt</c> in the path.</param>
-    /// <param name="taskDefinitionId">The <c>taskDefinitionId</c> in the path.</param>
-    /// <param name="taskRunAttempt">The <c>taskRunAttempt</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

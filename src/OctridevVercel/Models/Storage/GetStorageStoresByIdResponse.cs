@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetStorageStoresByIdResponse</c> object.</summary>
 public sealed record GetStorageStoresByIdResponse : SdkModel
 {
-    /// <summary>The <c>store</c> field.</summary>
     [JsonPropertyName("store")]
     public required GetStorageStoresByIdResponseStore Store { get; init; }
 }

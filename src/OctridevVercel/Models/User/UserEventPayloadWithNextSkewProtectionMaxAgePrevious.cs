@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextSkewProtectionMaxAgePrevious</c> object.</summary>
 public sealed record UserEventPayloadWithNextSkewProtectionMaxAgePrevious : SdkModel
 {
-    /// <summary>The <c>skewProtectionMaxAge</c> field.</summary>
     [JsonPropertyName("skewProtectionMaxAge")]
     public double? SkewProtectionMaxAge { get; init; }
 }

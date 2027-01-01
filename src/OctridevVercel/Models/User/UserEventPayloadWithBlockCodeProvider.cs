@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithBlockCodeProviderJsonConverter))]
 public readonly record struct UserEventPayloadWithBlockCodeProvider(string Value)
 {
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadWithBlockCodeProvider Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>stripe</c>.</summary>
     public static UserEventPayloadWithBlockCodeProvider Stripe { get; } = new("stripe");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithBlockCodeProvider"/>.</summary>

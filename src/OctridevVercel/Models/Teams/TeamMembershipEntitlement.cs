@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TeamMembershipEntitlement</c> object.</summary>
 public sealed record TeamMembershipEntitlement : SdkModel
 {
-    /// <summary>The <c>entitlement</c> field.</summary>
     [JsonPropertyName("entitlement")]
     public required string Entitlement { get; init; }
 }

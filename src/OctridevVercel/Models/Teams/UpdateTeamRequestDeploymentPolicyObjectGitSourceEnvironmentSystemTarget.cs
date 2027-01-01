@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironmentSystemTargetJsonConverter))]
 public readonly record struct UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironmentSystemTarget(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironmentSystemTarget Production { get; } = new("production");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironmentSystemTarget Preview { get; } = new("preview");
 
     /// <summary>

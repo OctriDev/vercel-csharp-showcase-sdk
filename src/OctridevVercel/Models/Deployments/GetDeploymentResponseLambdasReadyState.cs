@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasReadyStateJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static GetDeploymentResponseLambdasReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static GetDeploymentResponseLambdasReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static GetDeploymentResponseLambdasReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static GetDeploymentResponseLambdasReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static GetDeploymentResponseLambdasReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static GetDeploymentResponseLambdasReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static GetDeploymentResponseLambdasReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasReadyState"/>.</summary>

@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseTrustedIpsWithAddresses</c> object.</summary>
 public sealed record UploadProjectAvatarResponseTrustedIpsWithAddresses
     : SdkModel,
         IUploadProjectAvatarResponseTrustedIps
 {
-    /// <summary>The <c>addresses</c> field.</summary>
     [JsonPropertyName("addresses")]
     public required IReadOnlyList<UploadProjectAvatarResponseTrustedIpsWithAddressesAddress> Addresses { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType DeploymentType { get; init; }
 
-    /// <summary>The <c>protectionMode</c> field.</summary>
     [JsonPropertyName("protectionMode")]
     public required UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode ProtectionMode { get; init; }
 }

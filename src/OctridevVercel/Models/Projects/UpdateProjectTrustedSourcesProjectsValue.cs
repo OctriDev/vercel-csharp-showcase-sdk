@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectTrustedSourcesProjectsValue</c> object.</summary>
 public sealed record UpdateProjectTrustedSourcesProjectsValue : SdkModel
 {
     /// <summary>The label or description of the trusted source</summary>

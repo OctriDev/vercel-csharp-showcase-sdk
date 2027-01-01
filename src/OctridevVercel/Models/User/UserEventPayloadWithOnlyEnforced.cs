@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyEnforced : SdkModel
 {
-    /// <summary>The <c>enforced</c> field.</summary>
     [JsonPropertyName("enforced")]
     public required bool Enforced { get; init; }
 }

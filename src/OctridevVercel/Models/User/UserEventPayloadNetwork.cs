@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadNetwork : SdkModel
 {
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required UserEventPayloadNetworkEndpoint Endpoint { get; init; }
 
-    /// <summary>The <c>networkName</c> field.</summary>
     [JsonPropertyName("networkName")]
     public string? NetworkName { get; init; }
 

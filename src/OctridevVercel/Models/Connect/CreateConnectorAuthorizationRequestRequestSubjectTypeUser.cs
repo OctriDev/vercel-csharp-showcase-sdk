@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConnectorAuthorizationRequestRequestSubjectTypeUser</c> object.</summary>
 public sealed record CreateConnectorAuthorizationRequestRequestSubjectTypeUser
     : SdkModel,
         ICreateConnectorAuthorizationRequestRequestSubject
@@ -12,11 +11,9 @@ public sealed record CreateConnectorAuthorizationRequestRequestSubjectTypeUser
     [JsonPropertyName("type")]
     public string Type { get; } = "user";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>issuer</c> field.</summary>
     [JsonPropertyName("issuer")]
     public string? Issuer { get; init; }
 }

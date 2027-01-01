@@ -3,22 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesV2RewriteMissingWithKey</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2RewriteMissingWithKey
     : SdkModel,
         ICancelDeploymentResponseServicesItemExperimentalServicesV2RewriteMissing
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required CancelDeploymentResponseServicesItemExperimentalServicesV2RewriteMissingWithKeyType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public CancelDeploymentResponseServicesItemExperimentalServicesV2RewriteMissingWithKeyValue? Value { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextFunctionDefaultMemoryTypeNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextFunctionDefaultMemoryTypeNext : SdkModel
 {
-    /// <summary>The <c>functionDefaultMemoryType</c> field.</summary>
     [JsonPropertyName("functionDefaultMemoryType")]
     public required string FunctionDefaultMemoryType { get; init; }
 }

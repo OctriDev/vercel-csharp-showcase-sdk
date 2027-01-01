@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayBudgetRefreshPeriodJsonConverter))]
 public readonly record struct AiGatewayBudgetRefreshPeriod(string Value)
 {
-    /// <summary>The value <c>daily</c>.</summary>
     public static AiGatewayBudgetRefreshPeriod Daily { get; } = new("daily");
 
-    /// <summary>The value <c>monthly</c>.</summary>
     public static AiGatewayBudgetRefreshPeriod Monthly { get; } = new("monthly");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static AiGatewayBudgetRefreshPeriod None { get; } = new("none");
 
-    /// <summary>The value <c>weekly</c>.</summary>
     public static AiGatewayBudgetRefreshPeriod Weekly { get; } = new("weekly");
 
     /// <summary>Converts a string to a <see cref="AiGatewayBudgetRefreshPeriod"/>.</summary>

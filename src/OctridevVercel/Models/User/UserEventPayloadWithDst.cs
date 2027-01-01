@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithDst : SdkModel
 {
-    /// <summary>The <c>dst</c> field.</summary>
     [JsonPropertyName("dst")]
     public required string Dst { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public required string Src { get; init; }
 }

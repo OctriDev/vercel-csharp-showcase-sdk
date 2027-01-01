@@ -6,9 +6,7 @@ namespace OctridevVercel;
 /// <summary>When 1, stream the tree as newline-delimited JSON until the attempt finishes.</summary>
 public enum GetVercelCiInvocationTreeFollow
 {
-    /// <summary>The value <c>0</c>.</summary>
     Value0 = 0,
 
-    /// <summary>The value <c>1</c>.</summary>
     Value1 = 1,
 }

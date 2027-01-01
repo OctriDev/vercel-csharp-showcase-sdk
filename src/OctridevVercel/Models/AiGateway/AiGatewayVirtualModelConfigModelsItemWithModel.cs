@@ -10,11 +10,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record AiGatewayVirtualModelConfigModelsItemWithModel : SdkModel
 {
-    /// <summary>The <c>model</c> field.</summary>
     [JsonPropertyName("model")]
     public required string Model { get; init; }
 
-    /// <summary>The <c>when</c> field.</summary>
     [JsonPropertyName("when")]
     public required IAiGatewayEvaluationFallbackCondition When { get; init; }
 }

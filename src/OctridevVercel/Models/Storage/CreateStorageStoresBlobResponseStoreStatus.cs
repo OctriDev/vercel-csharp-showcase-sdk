@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateStorageStoresBlobResponseStoreStatusJsonConverter))]
 public readonly record struct CreateStorageStoresBlobResponseStoreStatus(string Value)
 {
-    /// <summary>The value <c>available</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus Available { get; } = new("available");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>initializing</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus Initializing { get; } = new("initializing");
 
-    /// <summary>The value <c>limits-exceeded-suspended</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus LimitsExceededSuspended { get; } = new("limits-exceeded-suspended");
 
-    /// <summary>The value <c>limits-exceeded-suspended-store-count</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus LimitsExceededSuspendedStoreCount { get; } = new("limits-exceeded-suspended-store-count");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreStatus Uninstalled { get; } = new("uninstalled");
 
     /// <summary>Converts a string to a <see cref="CreateStorageStoresBlobResponseStoreStatus"/>.</summary>

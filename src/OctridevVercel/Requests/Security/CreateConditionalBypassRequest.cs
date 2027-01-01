@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.CreateConditionalBypassAsync"/>.</summary>
 public sealed record CreateConditionalBypassRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonIgnore]
     public string? Slug { get; init; }
 
@@ -18,15 +16,12 @@ public sealed record CreateConditionalBypassRequest
     [JsonIgnore]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>conditionGroup</c> field.</summary>
     [JsonPropertyName("conditionGroup")]
     public required IReadOnlyList<CreateConditionalBypassConditionGroup> ConditionGroup { get; init; }
 
-    /// <summary>The <c>note</c> field.</summary>
     [JsonPropertyName("note")]
     public string? Note { get; init; }
 

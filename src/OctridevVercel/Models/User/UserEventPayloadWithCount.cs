@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCount : SdkModel
 {
-    /// <summary>The <c>count</c> field.</summary>
     [JsonPropertyName("count")]
     public required double Count { get; init; }
 
-    /// <summary>The <c>documents</c> field.</summary>
     [JsonPropertyName("documents")]
     public required IReadOnlyList<UserEventPayloadWithCountDocument> Documents { get; init; }
 }

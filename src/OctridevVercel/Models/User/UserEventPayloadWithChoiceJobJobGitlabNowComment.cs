@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobGitlabNowComment</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobGitlabNowComment : SdkModel, IUserEventPayloadWithChoiceJobJob
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvId</c> field.</summary>
     [JsonPropertyName("customEnvId")]
     public string? CustomEnvId { get; init; }
 
-    /// <summary>The <c>eventful</c> field.</summary>
     [JsonPropertyName("eventful")]
     public bool? Eventful { get; init; }
 
-    /// <summary>The <c>gitComments</c> field.</summary>
     [JsonPropertyName("gitComments")]
     public UserEventPayloadWithChoiceJobJobGitlabNowCommentGitComments? GitComments { get; init; }
 
@@ -26,19 +21,15 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabNowComment : SdkModel
     [JsonPropertyName("headInfo")]
     public required UserEventPayloadWithChoiceJobJobGitlabNowCommentHeadInfo HeadInfo { get; init; }
 
-    /// <summary>The <c>linkedProjectId</c> field.</summary>
     [JsonPropertyName("linkedProjectId")]
     public string? LinkedProjectId { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public required double PrId { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithChoiceJobJobGitlabNowCommentProject Project { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
@@ -47,11 +38,9 @@ public sealed record UserEventPayloadWithChoiceJobJobGitlabNowComment : SdkModel
     [JsonRequired]
     public string Provider { get; init; } = "gitlab";
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 

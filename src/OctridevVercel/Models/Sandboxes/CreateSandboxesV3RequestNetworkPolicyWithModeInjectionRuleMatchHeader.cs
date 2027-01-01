@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRuleMatchHeader</c> object.</summary>
 public sealed record CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRuleMatchHeader : SdkModel
 {
     /// <summary>Matcher for the entry key (header name or query key).</summary>

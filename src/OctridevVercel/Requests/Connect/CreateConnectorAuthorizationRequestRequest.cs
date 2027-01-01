@@ -6,55 +6,42 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="ConnectClient.CreateConnectorAuthorizationRequestAsync"/>.</summary>
 public sealed record CreateConnectorAuthorizationRequestRequest
 {
-    /// <summary>The <c>subject</c> field.</summary>
     [JsonPropertyName("subject")]
     public ICreateConnectorAuthorizationRequestRequestSubject? Subject { get; init; }
 
-    /// <summary>The <c>installationId</c> field.</summary>
     [JsonPropertyName("installationId")]
     public string? InstallationId { get; init; }
 
-    /// <summary>The <c>audience</c> field.</summary>
     [JsonPropertyName("audience")]
     public IReadOnlyList<string>? Audience { get; init; }
 
-    /// <summary>The <c>scopes</c> field.</summary>
     [JsonPropertyName("scopes")]
     public IReadOnlyList<string>? Scopes { get; init; }
 
-    /// <summary>The <c>resources</c> field.</summary>
     [JsonPropertyName("resources")]
     public IReadOnlyList<string>? Resources { get; init; }
 
-    /// <summary>The <c>authorizationDetails</c> field.</summary>
     [JsonPropertyName("authorizationDetails")]
     public IReadOnlyList<CreateConnectorAuthorizationRequestAuthorizationDetail>? AuthorizationDetails { get; init; }
 
-    /// <summary>The <c>validityBufferMs</c> field.</summary>
     [JsonPropertyName("validityBufferMs")]
     public double? ValidityBufferMs { get; init; }
 
-    /// <summary>The <c>returnUrl</c> field.</summary>
     [JsonPropertyName("returnUrl")]
     public string? ReturnUrl { get; init; }
 
-    /// <summary>The <c>webhook</c> field.</summary>
     [JsonPropertyName("webhook")]
     public string? Webhook { get; init; }
 
-    /// <summary>The <c>prompt</c> field.</summary>
     [JsonPropertyName("prompt")]
     public string? Prompt { get; init; }
 
-    /// <summary>The <c>deviceCode</c> field.</summary>
     [JsonPropertyName("deviceCode")]
     public bool? DeviceCode { get; init; }
 
-    /// <summary>The <c>expiresInMs</c> field.</summary>
     [JsonPropertyName("expiresInMs")]
     public double? ExpiresInMs { get; init; }
 
-    /// <summary>The <c>additionalParams</c> field.</summary>
     [JsonPropertyName("additionalParams")]
     public IReadOnlyDictionary<string, string>? AdditionalParams { get; init; }
 }

@@ -21,11 +21,9 @@ public sealed record UpdateTeamMemberRequest
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<UpdateTeamMemberTeamPermission>? TeamPermissions { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyList<UpdateTeamMemberProject>? Projects { get; init; }
 
-    /// <summary>The <c>joinedFrom</c> field.</summary>
     [JsonPropertyName("joinedFrom")]
     public UpdateTeamMemberJoinedFrom? JoinedFrom { get; init; }
 }

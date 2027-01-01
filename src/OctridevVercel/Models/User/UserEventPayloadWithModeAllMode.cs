@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithModeAllModeJsonConverter))]
 public readonly record struct UserEventPayloadWithModeAllMode(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithModeAllMode All { get; } = new("all");
 
-    /// <summary>The value <c>email-domain</c>.</summary>
     public static UserEventPayloadWithModeAllMode EmailDomain { get; } = new("email-domain");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static UserEventPayloadWithModeAllMode None { get; } = new("none");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithModeAllMode"/>.</summary>

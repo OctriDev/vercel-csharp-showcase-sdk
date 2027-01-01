@@ -16,7 +16,6 @@ public sealed record GetMicrofrontendsConfigResponseConfigApplicationsValueWithD
     [JsonPropertyName("fallback")]
     public required string Fallback { get; init; }
 
-    /// <summary>The <c>local</c> field.</summary>
     [JsonPropertyName("local")]
     public GetMicrofrontendsConfigResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal? Local { get; init; }
 

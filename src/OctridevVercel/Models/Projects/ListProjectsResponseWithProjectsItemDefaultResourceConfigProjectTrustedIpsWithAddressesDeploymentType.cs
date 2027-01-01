@@ -15,19 +15,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentType Production { get; } = new("production");
 
     /// <summary>

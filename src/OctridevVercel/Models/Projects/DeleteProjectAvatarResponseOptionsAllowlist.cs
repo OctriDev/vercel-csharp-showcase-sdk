@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseOptionsAllowlist</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseOptionsAllowlist : SdkModel
 {
-    /// <summary>The <c>paths</c> field.</summary>
     [JsonPropertyName("paths")]
     public required IReadOnlyList<DeleteProjectAvatarResponseOptionsAllowlistPath> Paths { get; init; }
 }

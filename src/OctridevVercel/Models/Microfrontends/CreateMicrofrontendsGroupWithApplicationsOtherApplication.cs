@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateMicrofrontendsGroupWithApplicationsOtherApplication</c> object.</summary>
 public sealed record CreateMicrofrontendsGroupWithApplicationsOtherApplication : SdkModel
 {
     /// <summary>The id of the project that will be used in the new microfrontend group</summary>

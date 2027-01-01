@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectsResponseLatestDeploymentReadyStateJsonConverter))]
 public readonly record struct GetProjectsResponseLatestDeploymentReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static GetProjectsResponseLatestDeploymentReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static GetProjectsResponseLatestDeploymentReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static GetProjectsResponseLatestDeploymentReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static GetProjectsResponseLatestDeploymentReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static GetProjectsResponseLatestDeploymentReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static GetProjectsResponseLatestDeploymentReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static GetProjectsResponseLatestDeploymentReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="GetProjectsResponseLatestDeploymentReadyState"/>.</summary>

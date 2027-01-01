@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider</c> object.</summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider : SdkModel
 {
     /// <summary>The currency conversion rate used by the provider</summary>

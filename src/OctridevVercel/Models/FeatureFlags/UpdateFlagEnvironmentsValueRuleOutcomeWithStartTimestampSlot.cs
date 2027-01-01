@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagEnvironmentsValueRuleOutcomeWithStartTimestampSlot</c> object.</summary>
 public sealed record UpdateFlagEnvironmentsValueRuleOutcomeWithStartTimestampSlot : SdkModel
 {
     /// <summary>Promille of traffic for rollToVariant (0-100_000, where 1_000 = 1%)</summary>

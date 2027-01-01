@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamLimitedLimitedByJsonConverter))]
 public readonly record struct TeamLimitedLimitedBy(string Value)
 {
-    /// <summary>The value <c>invalidated</c>.</summary>
     public static TeamLimitedLimitedBy Invalidated { get; } = new("invalidated");
 
-    /// <summary>The value <c>mfa</c>.</summary>
     public static TeamLimitedLimitedBy Mfa { get; } = new("mfa");
 
-    /// <summary>The value <c>scope</c>.</summary>
     public static TeamLimitedLimitedBy Scope { get; } = new("scope");
 
     /// <summary>Converts a string to a <see cref="TeamLimitedLimitedBy"/>.</summary>

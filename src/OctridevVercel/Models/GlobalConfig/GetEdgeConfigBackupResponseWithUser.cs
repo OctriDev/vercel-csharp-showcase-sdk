@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetEdgeConfigBackupResponseWithUser</c> object.</summary>
 public sealed record GetEdgeConfigBackupResponseWithUser : SdkModel, IGetEdgeConfigBackupResponse
 {
-    /// <summary>The <c>backup</c> field.</summary>
     [JsonPropertyName("backup")]
     public required GetEdgeConfigBackupResponseWithUserBackup Backup { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>lastModified</c> field.</summary>
     [JsonPropertyName("lastModified")]
     public required double LastModified { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     [JsonPropertyName("metadata")]
     public required GetEdgeConfigBackupResponseWithUserMetadata Metadata { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     public required GetEdgeConfigBackupResponseWithUserUser User { get; init; }
 }

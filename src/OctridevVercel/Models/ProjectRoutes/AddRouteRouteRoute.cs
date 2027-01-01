@@ -3,42 +3,32 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRouteRouteRoute</c> object.</summary>
 public sealed record AddRouteRouteRoute : SdkModel
 {
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public required string Src { get; init; }
 
-    /// <summary>The <c>dest</c> field.</summary>
     [JsonPropertyName("dest")]
     public string? Dest { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public IReadOnlyDictionary<string, JsonNode?>? Headers { get; init; }
 
-    /// <summary>The <c>caseSensitive</c> field.</summary>
     [JsonPropertyName("caseSensitive")]
     public bool? CaseSensitive { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public long? Status { get; init; }
 
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public IReadOnlyList<AddRouteRouteRouteHas>? Has { get; init; }
 
-    /// <summary>The <c>missing</c> field.</summary>
     [JsonPropertyName("missing")]
     public IReadOnlyList<AddRouteRouteRouteMissing>? Missing { get; init; }
 
-    /// <summary>The <c>transforms</c> field.</summary>
     [JsonPropertyName("transforms")]
     public IReadOnlyList<AddRouteRouteRouteTransform>? Transforms { get; init; }
 
-    /// <summary>The <c>respectOriginCacheControl</c> field.</summary>
     [JsonPropertyName("respectOriginCacheControl")]
     public bool? RespectOriginCacheControl { get; init; }
 }

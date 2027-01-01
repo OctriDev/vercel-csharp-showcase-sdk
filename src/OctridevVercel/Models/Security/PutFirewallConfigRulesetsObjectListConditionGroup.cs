@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PutFirewallConfigRulesetsObjectListConditionGroup</c> object.</summary>
 public sealed record PutFirewallConfigRulesetsObjectListConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<PutFirewallConfigRulesetsObjectListConditionGroupCondition> Conditions { get; init; }
 }

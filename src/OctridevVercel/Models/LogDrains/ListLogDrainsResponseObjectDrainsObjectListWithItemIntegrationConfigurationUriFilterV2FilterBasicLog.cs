@@ -3,19 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriFilterV2FilterBasicLog</c>
-/// object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriFilterV2FilterBasicLog
     : SdkModel
 {
-    /// <summary>The <c>legacy_excludeCachedStaticAssetLogs</c> field.</summary>
     [JsonPropertyName("legacy_excludeCachedStaticAssetLogs")]
     public bool? LegacyExcludeCachedStaticAssetLogs { get; init; }
 
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public IReadOnlyList<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriFilterV2FilterBasicLogSource>? Sources { get; init; }
 }

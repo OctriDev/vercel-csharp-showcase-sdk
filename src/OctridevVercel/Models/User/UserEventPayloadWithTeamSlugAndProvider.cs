@@ -22,11 +22,9 @@ public sealed record UserEventPayloadWithTeamSlugAndProvider : SdkModel
     [JsonPropertyName("stripeOrganisation")]
     public string? StripeOrganisation { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>teamSlug</c> field.</summary>
     [JsonPropertyName("teamSlug")]
     public required string TeamSlug { get; init; }
 }

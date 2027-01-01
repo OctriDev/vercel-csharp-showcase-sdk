@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRecordsResponseWithOnlyRecords</c> object.</summary>
 public sealed record GetRecordsResponseWithOnlyRecords : SdkModel
 {
-    /// <summary>The <c>records</c> field.</summary>
     [JsonPropertyName("records")]
     public required IReadOnlyList<GetRecordsResponseWithOnlyRecordsRecord> Records { get; init; }
 }

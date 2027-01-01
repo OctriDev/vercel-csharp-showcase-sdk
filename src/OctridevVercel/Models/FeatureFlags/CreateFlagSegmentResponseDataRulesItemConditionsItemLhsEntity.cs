@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntity</c> object.</summary>
 public sealed record CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntity
     : SdkModel,
         ICreateFlagSegmentResponseDataRulesItemConditionsItemLhs
 {
-    /// <summary>The <c>attribute</c> field.</summary>
     [JsonPropertyName("attribute")]
     public required string Attribute { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 

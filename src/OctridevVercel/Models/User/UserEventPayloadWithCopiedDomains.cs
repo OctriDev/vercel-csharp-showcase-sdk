@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCopiedDomains : SdkModel
 {
-    /// <summary>The <c>copiedDomains</c> field.</summary>
     [JsonPropertyName("copiedDomains")]
     public required IReadOnlyList<string> CopiedDomains { get; init; }
 
-    /// <summary>The <c>enabledOrganizationEmu</c> field.</summary>
     [JsonPropertyName("enabledOrganizationEmu")]
     public required bool EnabledOrganizationEmu { get; init; }
 
-    /// <summary>The <c>enabledTeamIds</c> field.</summary>
     [JsonPropertyName("enabledTeamIds")]
     public required IReadOnlyList<string> EnabledTeamIds { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonPropertyName("organizationId")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>teamSlug</c> field.</summary>
     [JsonPropertyName("teamSlug")]
     public required string TeamSlug { get; init; }
 }

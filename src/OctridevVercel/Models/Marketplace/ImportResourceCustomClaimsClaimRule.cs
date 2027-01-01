@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ImportResourceCustomClaimsClaimRule</c> object.</summary>
 public sealed record ImportResourceCustomClaimsClaimRule : SdkModel
 {
-    /// <summary>The <c>when</c> field.</summary>
     [JsonPropertyName("when")]
     public ImportResourceCustomClaimsClaimRuleWhen? When { get; init; }
 

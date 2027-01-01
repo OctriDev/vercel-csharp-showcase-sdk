@@ -22,12 +22,10 @@ public sealed record UpdateFirewallConfigBodyCrsDisable : SdkModel, IUpdateFirew
     [JsonPropertyName("action")]
     public string Action { get; } = "crs.disable";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public JsonNode? Value { get; init; }
 }

@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextProjectPreviousProjectStaticIps</c> object.</summary>
 public sealed record UserEventPayloadWithNextProjectPreviousProjectStaticIps : SdkModel
 {
-    /// <summary>The <c>buildRegion</c> field.</summary>
     [JsonPropertyName("buildRegion")]
     public string? BuildRegion { get; init; }
 
-    /// <summary>The <c>builds</c> field.</summary>
     [JsonPropertyName("builds")]
     public bool? Builds { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>regions</c> field.</summary>
     [JsonPropertyName("regions")]
     public IReadOnlyList<string>? Regions { get; init; }
 }

@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser
     : SdkModel,
         IUpdateMicrofrontendsResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

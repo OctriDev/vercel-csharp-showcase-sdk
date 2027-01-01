@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemInternalRoutesItemWithHasHasHeader</c> object.</summary>
 public sealed record ListProjectsResponseItemInternalRoutesItemWithHasHasHeader
     : SdkModel,
         IListProjectsResponseItemInternalRoutesItemWithHasHas
@@ -18,7 +17,6 @@ public sealed record ListProjectsResponseItemInternalRoutesItemWithHasHasHeader
     [JsonRequired]
     public string Type { get; init; } = "header";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required ListProjectsResponseItemInternalRoutesItemWithHasHasHeaderValue Value { get; init; }
 }

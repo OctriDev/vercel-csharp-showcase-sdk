@@ -12,7 +12,6 @@ public sealed record ListProjectsResponseItemCreatorUserViaIntegration
     : SdkModel,
         IListProjectsResponseItemCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required ListProjectsResponseItemCreatorUserViaIntegrationIntegration Integration { get; init; }
 

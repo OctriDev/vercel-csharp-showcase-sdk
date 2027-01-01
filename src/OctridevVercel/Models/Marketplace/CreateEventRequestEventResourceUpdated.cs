@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateEventRequestEventResourceUpdated</c> object.</summary>
 public sealed record CreateEventRequestEventResourceUpdated : SdkModel, ICreateEventRequestEvent
 {
     /// <summary>Always <c>resource.updated</c>.</summary>

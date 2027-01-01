@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectRequestDeploymentPolicyObjectGitSourceSourceGitlab</c> object.</summary>
 public sealed record UpdateProjectRequestDeploymentPolicyObjectGitSourceSourceGitlab
     : SdkModel,
         IUpdateProjectRequestDeploymentPolicyObjectGitSourceSource
@@ -12,11 +11,9 @@ public sealed record UpdateProjectRequestDeploymentPolicyObjectGitSourceSourceGi
     [JsonPropertyName("provider")]
     public string Provider { get; } = "gitlab";
 
-    /// <summary>The <c>namespace</c> field.</summary>
     [JsonPropertyName("namespace")]
     public required string Namespace { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public string? Project { get; init; }
 }

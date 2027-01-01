@@ -3,54 +3,41 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasFunctionsValue</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasFunctionsValue : SdkModel
 {
-    /// <summary>The <c>affinity</c> field.</summary>
     [JsonPropertyName("affinity")]
     public GetDeploymentResponseLambdasFunctionsValueAffinity? Affinity { get; init; }
 
-    /// <summary>The <c>architecture</c> field.</summary>
     [JsonPropertyName("architecture")]
     public GetDeploymentResponseLambdasFunctionsValueArchitecture? Architecture { get; init; }
 
-    /// <summary>The <c>excludeFiles</c> field.</summary>
     [JsonPropertyName("excludeFiles")]
     public string? ExcludeFiles { get; init; }
 
-    /// <summary>The <c>experimentalTriggers</c> field.</summary>
     [JsonPropertyName("experimentalTriggers")]
     public IReadOnlyList<IGetDeploymentResponseLambdasFunctionsValueExperimentalTrigger>? ExperimentalTriggers { get; init; }
 
-    /// <summary>The <c>functionFailoverRegions</c> field.</summary>
     [JsonPropertyName("functionFailoverRegions")]
     public IReadOnlyList<string>? FunctionFailoverRegions { get; init; }
 
-    /// <summary>The <c>includeFiles</c> field.</summary>
     [JsonPropertyName("includeFiles")]
     public string? IncludeFiles { get; init; }
 
-    /// <summary>The <c>maxConcurrency</c> field.</summary>
     [JsonPropertyName("maxConcurrency")]
     public double? MaxConcurrency { get; init; }
 
-    /// <summary>The <c>maxDuration</c> field.</summary>
     [JsonPropertyName("maxDuration")]
     public GetDeploymentResponseLambdasFunctionsValueMaxDuration? MaxDuration { get; init; }
 
-    /// <summary>The <c>memory</c> field.</summary>
     [JsonPropertyName("memory")]
     public double? Memory { get; init; }
 
-    /// <summary>The <c>regions</c> field.</summary>
     [JsonPropertyName("regions")]
     public IReadOnlyList<string>? Regions { get; init; }
 
-    /// <summary>The <c>runtime</c> field.</summary>
     [JsonPropertyName("runtime")]
     public string? Runtime { get; init; }
 
-    /// <summary>The <c>supportsCancellation</c> field.</summary>
     [JsonPropertyName("supportsCancellation")]
     public bool? SupportsCancellation { get; init; }
 }

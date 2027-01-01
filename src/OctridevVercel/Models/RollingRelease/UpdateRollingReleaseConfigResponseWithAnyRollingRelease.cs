@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateRollingReleaseConfigResponseWithAnyRollingRelease</c> object.</summary>
 public sealed record UpdateRollingReleaseConfigResponseWithAnyRollingRelease
     : SdkModel,
         IUpdateRollingReleaseConfigResponse
@@ -20,7 +19,6 @@ public sealed record UpdateRollingReleaseConfigResponseWithAnyRollingRelease
         RollingRelease = rollingRelease;
     }
 
-    /// <summary>The <c>rollingRelease</c> field.</summary>
     [JsonPropertyName("rollingRelease")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? RollingRelease { get; init; }

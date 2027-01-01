@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextProjectPrevious</c> object.</summary>
 public sealed record UserEventPayloadWithNextProjectPrevious : SdkModel
 {
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithNextProjectPreviousProject Project { get; init; }
 }

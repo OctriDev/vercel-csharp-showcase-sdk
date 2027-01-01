@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseInternalRoutesItemWithHasHasHeader</c> object.</summary>
 public sealed record UploadProjectAvatarResponseInternalRoutesItemWithHasHasHeader
     : SdkModel,
         IUploadProjectAvatarResponseInternalRoutesItemWithHasHas
@@ -18,7 +17,6 @@ public sealed record UploadProjectAvatarResponseInternalRoutesItemWithHasHasHead
     [JsonRequired]
     public string Type { get; init; } = "header";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UploadProjectAvatarResponseInternalRoutesItemWithHasHasHeaderValue Value { get; init; }
 }

@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithInstances : SdkModel
 {
-    /// <summary>The <c>instances</c> field.</summary>
     [JsonPropertyName("instances")]
     public required double Instances { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

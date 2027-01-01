@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BatchRemoveProjectEnvResponse</c> object.</summary>
 public sealed record BatchRemoveProjectEnvResponse : SdkModel
 {
-    /// <summary>The <c>deleted</c> field.</summary>
     [JsonPropertyName("deleted")]
     public required double Deleted { get; init; }
 
-    /// <summary>The <c>ids</c> field.</summary>
     [JsonPropertyName("ids")]
     public required IReadOnlyList<string> Ids { get; init; }
 }

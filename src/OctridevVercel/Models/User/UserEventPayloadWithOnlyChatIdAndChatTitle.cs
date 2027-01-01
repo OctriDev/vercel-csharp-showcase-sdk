@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyChatIdAndChatTitle : SdkModel
 {
-    /// <summary>The <c>chatId</c> field.</summary>
     [JsonPropertyName("chatId")]
     public required string ChatId { get; init; }
 
-    /// <summary>The <c>chatTitle</c> field.</summary>
     [JsonPropertyName("chatTitle")]
     public string? ChatTitle { get; init; }
 }

@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AuthUserFeatureBlocksWebAnalytics</c> object.</summary>
 public sealed record AuthUserFeatureBlocksWebAnalytics : SdkModel
 {
-    /// <summary>The <c>blockedFrom</c> field.</summary>
     [JsonPropertyName("blockedFrom")]
     public double? BlockedFrom { get; init; }
 
-    /// <summary>The <c>blockedUntil</c> field.</summary>
     [JsonPropertyName("blockedUntil")]
     public double? BlockedUntil { get; init; }
 
-    /// <summary>The <c>isCurrentlyBlocked</c> field.</summary>
     [JsonPropertyName("isCurrentlyBlocked")]
     public required bool IsCurrentlyBlocked { get; init; }
 }

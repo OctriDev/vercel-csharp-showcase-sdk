@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateSandboxesV2RequestNetworkPolicyWithAllowAllowObjectListMapValueTransform</c> object.
-/// </summary>
 public sealed record CreateSandboxesV2RequestNetworkPolicyWithAllowAllowObjectListMapValueTransform : SdkModel
 {
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public IReadOnlyDictionary<string, string>? Headers { get; init; }
 }

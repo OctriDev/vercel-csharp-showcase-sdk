@@ -12,73 +12,50 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventEntityTypeJsonConverter))]
 public readonly record struct UserEventEntityType(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static UserEventEntityType App { get; } = new("app");
 
-    /// <summary>The value <c>author</c>.</summary>
     public static UserEventEntityType Author { get; } = new("author");
 
-    /// <summary>The value <c>bitbucket_login</c>.</summary>
     public static UserEventEntityType BitbucketLogin { get; } = new("bitbucket_login");
 
-    /// <summary>The value <c>bold</c>.</summary>
     public static UserEventEntityType Bold { get; } = new("bold");
 
-    /// <summary>The value <c>deployment_host</c>.</summary>
     public static UserEventEntityType DeploymentHost { get; } = new("deployment_host");
 
-    /// <summary>The value <c>deployment_inspector</c>.</summary>
     public static UserEventEntityType DeploymentInspector { get; } = new("deployment_inspector");
 
-    /// <summary>The value <c>dns_record</c>.</summary>
     public static UserEventEntityType DnsRecord { get; } = new("dns_record");
 
-    /// <summary>The value <c>edge-config</c>.</summary>
     public static UserEventEntityType EdgeConfig { get; } = new("edge-config");
 
-    /// <summary>The value <c>env_var_name</c>.</summary>
     public static UserEventEntityType EnvVarName { get; } = new("env_var_name");
 
-    /// <summary>The value <c>flag</c>.</summary>
     public static UserEventEntityType Flag { get; } = new("flag");
 
-    /// <summary>The value <c>flags-segment</c>.</summary>
     public static UserEventEntityType FlagsSegment { get; } = new("flags-segment");
 
-    /// <summary>The value <c>flags-settings</c>.</summary>
     public static UserEventEntityType FlagsSettings { get; } = new("flags-settings");
 
-    /// <summary>The value <c>git_link</c>.</summary>
     public static UserEventEntityType GitLink { get; } = new("git_link");
 
-    /// <summary>The value <c>github_login</c>.</summary>
     public static UserEventEntityType GithubLogin { get; } = new("github_login");
 
-    /// <summary>The value <c>gitlab_login</c>.</summary>
     public static UserEventEntityType GitlabLogin { get; } = new("gitlab_login");
 
-    /// <summary>The value <c>hook_name</c>.</summary>
     public static UserEventEntityType HookName { get; } = new("hook_name");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static UserEventEntityType Integration { get; } = new("integration");
 
-    /// <summary>The value <c>link</c>.</summary>
     public static UserEventEntityType Link { get; } = new("link");
 
-    /// <summary>The value <c>project_name</c>.</summary>
     public static UserEventEntityType ProjectName { get; } = new("project_name");
 
-    /// <summary>The value <c>scaling_rules</c>.</summary>
     public static UserEventEntityType ScalingRules { get; } = new("scaling_rules");
 
-    /// <summary>The value <c>store</c>.</summary>
     public static UserEventEntityType Store { get; } = new("store");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static UserEventEntityType System { get; } = new("system");
 
-    /// <summary>The value <c>target</c>.</summary>
     public static UserEventEntityType Target { get; } = new("target");
 
     /// <summary>Converts a string to a <see cref="UserEventEntityType"/>.</summary>

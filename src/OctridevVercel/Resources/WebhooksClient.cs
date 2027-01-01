@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>webhooks</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class WebhooksClient
 {
@@ -88,7 +87,6 @@ public class WebhooksClient
     /// request. The response includes the webhook URL, subscribed events, associated project IDs, and timestamps.
     /// </summary>
     /// <remarks>Get a webhook</remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -117,7 +115,6 @@ public class WebhooksClient
     /// request. The operation returns no response body when the deletion succeeds.
     /// </summary>
     /// <remarks>Deletes a webhook</remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

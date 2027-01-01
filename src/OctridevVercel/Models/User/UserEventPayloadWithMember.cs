@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMember : SdkModel
 {
-    /// <summary>The <c>accessPolicy</c> field.</summary>
     [JsonPropertyName("accessPolicy")]
     public required UserEventPayloadWithMemberAccessPolicy AccessPolicy { get; init; }
 
-    /// <summary>The <c>member</c> field.</summary>
     [JsonPropertyName("member")]
     public required UserEventPayloadWithMemberMember Member { get; init; }
 }

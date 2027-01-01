@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="MarketplaceClient.RevokeInstallationCredentialAsync"/>.</summary>
 public sealed record RevokeInstallationCredentialRequest
 {
-    /// <summary>The <c>token</c> field.</summary>
     [JsonPropertyName("token")]
     public required string Token { get; init; }
 
-    /// <summary>The <c>client_secret</c> field.</summary>
     [JsonPropertyName("client_secret")]
     public required string ClientSecret { get; init; }
 
-    /// <summary>The <c>client_id</c> field.</summary>
     [JsonPropertyName("client_id")]
     public string? ClientId { get; init; }
 

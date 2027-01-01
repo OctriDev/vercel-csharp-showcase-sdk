@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithUserNameChangeJsonConverter))]
 public readonly record struct UserEventPayloadWithUserNameChange(string Value)
 {
-    /// <summary>The value <c>disable</c>.</summary>
     public static UserEventPayloadWithUserNameChange Disable { get; } = new("disable");
 
-    /// <summary>The value <c>enable</c>.</summary>
     public static UserEventPayloadWithUserNameChange Enable { get; } = new("enable");
 
-    /// <summary>The value <c>remove</c>.</summary>
     public static UserEventPayloadWithUserNameChange Remove { get; } = new("remove");
 
-    /// <summary>The value <c>set</c>.</summary>
     public static UserEventPayloadWithUserNameChange Set { get; } = new("set");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithUserNameChange"/>.</summary>

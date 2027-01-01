@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateKmsIssuerAlgorithmJsonConverter))]
 public readonly record struct CreateKmsIssuerAlgorithm(string Value)
 {
-    /// <summary>The value <c>RS256</c>.</summary>
     public static CreateKmsIssuerAlgorithm Rs256 { get; } = new("RS256");
 
-    /// <summary>The value <c>RS384</c>.</summary>
     public static CreateKmsIssuerAlgorithm Rs384 { get; } = new("RS384");
 
-    /// <summary>The value <c>RS512</c>.</summary>
     public static CreateKmsIssuerAlgorithm Rs512 { get; } = new("RS512");
 
-    /// <summary>The value <c>PS256</c>.</summary>
     public static CreateKmsIssuerAlgorithm Ps256 { get; } = new("PS256");
 
-    /// <summary>The value <c>PS384</c>.</summary>
     public static CreateKmsIssuerAlgorithm Ps384 { get; } = new("PS384");
 
-    /// <summary>The value <c>PS512</c>.</summary>
     public static CreateKmsIssuerAlgorithm Ps512 { get; } = new("PS512");
 
-    /// <summary>The value <c>ES256</c>.</summary>
     public static CreateKmsIssuerAlgorithm Es256 { get; } = new("ES256");
 
-    /// <summary>The value <c>ES384</c>.</summary>
     public static CreateKmsIssuerAlgorithm Es384 { get; } = new("ES384");
 
-    /// <summary>The value <c>ES512</c>.</summary>
     public static CreateKmsIssuerAlgorithm Es512 { get; } = new("ES512");
 
     /// <summary>Converts a string to a <see cref="CreateKmsIssuerAlgorithm"/>.</summary>

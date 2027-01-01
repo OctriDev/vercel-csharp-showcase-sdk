@@ -10,11 +10,9 @@ namespace OctridevVercel;
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValueCustomAllow
     : SdkModel
 {
-    /// <summary>The <c>from</c> field.</summary>
     [JsonPropertyName("from")]
     public required IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValueCustomAllowFrom From { get; init; }
 
-    /// <summary>The <c>to</c> field.</summary>
     [JsonPropertyName("to")]
     public required IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValueCustomAllowTo To { get; init; }
 }

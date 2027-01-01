@@ -15,7 +15,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrueActionMitigateLogHeadersPresetJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrueActionMitigateLogHeadersPreset(string Value)
 {
-    /// <summary>The value <c>*</c>.</summary>
     public static GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrueActionMitigateLogHeadersPreset Empty { get; } = new("*");
 
     /// <summary>

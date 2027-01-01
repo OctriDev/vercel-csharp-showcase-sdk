@@ -14,27 +14,21 @@ public sealed record UpdateProjectCheckRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>isRerequestable</c> field.</summary>
     [JsonPropertyName("isRerequestable")]
     public bool? IsRerequestable { get; init; }
 
-    /// <summary>The <c>requires</c> field.</summary>
     [JsonPropertyName("requires")]
     public UpdateProjectCheckRequires? Requires { get; init; }
 
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public IReadOnlyList<string>? Targets { get; init; }
 
-    /// <summary>The <c>blocks</c> field.</summary>
     [JsonPropertyName("blocks")]
     public UpdateProjectCheckBlocks? Blocks { get; init; }
 
-    /// <summary>The <c>timeout</c> field.</summary>
     [JsonPropertyName("timeout")]
     public double? Timeout { get; init; }
 }

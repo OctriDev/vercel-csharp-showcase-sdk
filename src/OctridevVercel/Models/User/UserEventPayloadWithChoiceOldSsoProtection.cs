@@ -21,20 +21,16 @@ public sealed record UserEventPayloadWithChoiceOldSsoProtection : SdkModel
         SsoProtection = ssoProtection;
     }
 
-    /// <summary>The <c>oldSsoProtection</c> field.</summary>
     [JsonPropertyName("oldSsoProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection? OldSsoProtection { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>ssoProtection</c> field.</summary>
     [JsonPropertyName("ssoProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithChoiceOldSsoProtectionSsoProtection? SsoProtection { get; init; }

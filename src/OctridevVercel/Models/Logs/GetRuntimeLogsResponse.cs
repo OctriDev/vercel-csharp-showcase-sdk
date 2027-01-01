@@ -3,46 +3,35 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRuntimeLogsResponse</c> object.</summary>
 public sealed record GetRuntimeLogsResponse : SdkModel
 {
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>level</c> field.</summary>
     [JsonPropertyName("level")]
     public required GetRuntimeLogsResponseLevel Level { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 
-    /// <summary>The <c>messageTruncated</c> field.</summary>
     [JsonPropertyName("messageTruncated")]
     public required bool MessageTruncated { get; init; }
 
-    /// <summary>The <c>requestMethod</c> field.</summary>
     [JsonPropertyName("requestMethod")]
     public required string RequestMethod { get; init; }
 
-    /// <summary>The <c>requestPath</c> field.</summary>
     [JsonPropertyName("requestPath")]
     public required string RequestPath { get; init; }
 
-    /// <summary>The <c>responseStatusCode</c> field.</summary>
     [JsonPropertyName("responseStatusCode")]
     public required double ResponseStatusCode { get; init; }
 
-    /// <summary>The <c>rowId</c> field.</summary>
     [JsonPropertyName("rowId")]
     public required string RowId { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required GetRuntimeLogsResponseSource Source { get; init; }
 
-    /// <summary>The <c>timestampInMs</c> field.</summary>
     [JsonPropertyName("timestampInMs")]
     public required double TimestampInMs { get; init; }
 }

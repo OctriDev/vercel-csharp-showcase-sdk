@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithSnapshotName : SdkModel
 {
-    /// <summary>The <c>driveName</c> field.</summary>
     [JsonPropertyName("driveName")]
     public required string DriveName { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>region</c> field.</summary>
     [JsonPropertyName("region")]
     public required string Region { get; init; }
 
-    /// <summary>The <c>snapshotId</c> field.</summary>
     [JsonPropertyName("snapshotId")]
     public required string SnapshotId { get; init; }
 
-    /// <summary>The <c>snapshotName</c> field.</summary>
     [JsonPropertyName("snapshotName")]
     public required string SnapshotName { get; init; }
 }

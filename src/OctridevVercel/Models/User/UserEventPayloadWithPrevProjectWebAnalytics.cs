@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPrevProjectWebAnalytics : SdkModel
 {
-    /// <summary>The <c>prevProjectWebAnalytics</c> field.</summary>
     [JsonPropertyName("prevProjectWebAnalytics")]
     public UserEventPayloadWithPrevProjectWebAnalyticsPrevProjectWebAnalytics? PrevProjectWebAnalytics { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>projectWebAnalytics</c> field.</summary>
     [JsonPropertyName("projectWebAnalytics")]
     public UserEventPayloadWithPrevProjectWebAnalyticsProjectWebAnalytics? ProjectWebAnalytics { get; init; }
 }

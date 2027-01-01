@@ -14,11 +14,9 @@ public sealed record TestDrainRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>schemas</c> field.</summary>
     [JsonPropertyName("schemas")]
     public required IReadOnlyDictionary<string, TestDrainSchemasValue> Schemas { get; init; }
 
-    /// <summary>The <c>delivery</c> field.</summary>
     [JsonPropertyName("delivery")]
     public required ITestDrainRequestDelivery Delivery { get; init; }
 }

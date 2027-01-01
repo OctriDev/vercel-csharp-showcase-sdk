@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseItemAliasEnvironmentJsonConverter))]
 public readonly record struct ListProjectsResponseItemAliasEnvironment(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsResponseItemAliasEnvironment Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ListProjectsResponseItemAliasEnvironment Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="ListProjectsResponseItemAliasEnvironment"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseTrustedSources</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseTrustedSources : SdkModel
 {
     /// <summary>
@@ -14,11 +13,9 @@ public sealed record DeleteProjectAvatarResponseTrustedSources : SdkModel
     [JsonPropertyName("enableVercelCiSameRepository")]
     public bool? EnableVercelCiSameRepository { get; init; }
 
-    /// <summary>The <c>oidcProviders</c> field.</summary>
     [JsonPropertyName("oidcProviders")]
     public IReadOnlyDictionary<string, IReadOnlyList<DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValue>>? OidcProviders { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyDictionary<string, DeleteProjectAvatarResponseTrustedSourcesProjectsValue>? Projects { get; init; }
 }

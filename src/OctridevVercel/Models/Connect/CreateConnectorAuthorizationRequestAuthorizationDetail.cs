@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConnectorAuthorizationRequestAuthorizationDetail</c> object.</summary>
 public sealed record CreateConnectorAuthorizationRequestAuthorizationDetail : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public string? Type { get; init; }
 }

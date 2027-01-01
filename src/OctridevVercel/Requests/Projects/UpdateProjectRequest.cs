@@ -14,15 +14,12 @@ public sealed record UpdateProjectRequest : IClearable
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>autoExposeSystemEnvs</c> field.</summary>
     [JsonPropertyName("autoExposeSystemEnvs")]
     public bool? AutoExposeSystemEnvs { get; init; }
 
-    /// <summary>The <c>autoAssignCustomDomains</c> field.</summary>
     [JsonPropertyName("autoAssignCustomDomains")]
     public bool? AutoAssignCustomDomains { get; init; }
 
-    /// <summary>The <c>autoAssignCustomDomainsUpdatedBy</c> field.</summary>
     [JsonPropertyName("autoAssignCustomDomainsUpdatedBy")]
     public string? AutoAssignCustomDomainsUpdatedBy { get; init; }
 
@@ -32,7 +29,6 @@ public sealed record UpdateProjectRequest : IClearable
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 
@@ -46,7 +42,6 @@ public sealed record UpdateProjectRequest : IClearable
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
-    /// <summary>The <c>directoryListing</c> field.</summary>
     [JsonPropertyName("directoryListing")]
     public bool? DirectoryListing { get; init; }
 
@@ -80,7 +75,6 @@ public sealed record UpdateProjectRequest : IClearable
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>nodeVersion</c> field.</summary>
     [JsonPropertyName("nodeVersion")]
     public UpdateProjectNodeVersion? NodeVersion { get; init; }
 
@@ -214,7 +208,6 @@ public sealed record UpdateProjectRequest : IClearable
     [JsonPropertyName("trustedSources")]
     public UpdateProjectTrustedSources? TrustedSources { get; init; }
 
-    /// <summary>The <c>deploymentPolicy</c> field.</summary>
     [JsonPropertyName("deploymentPolicy")]
     public UpdateProjectRequestDeploymentPolicy? DeploymentPolicy { get; init; }
 

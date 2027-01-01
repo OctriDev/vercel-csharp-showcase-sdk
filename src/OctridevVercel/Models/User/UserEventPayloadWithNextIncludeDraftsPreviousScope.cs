@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextIncludeDraftsPreviousScopeJsonConverter))]
 public readonly record struct UserEventPayloadWithNextIncludeDraftsPreviousScope(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithNextIncludeDraftsPreviousScope All { get; } = new("all");
 
-    /// <summary>The value <c>private</c>.</summary>
     public static UserEventPayloadWithNextIncludeDraftsPreviousScope Private { get; } = new("private");
 
-    /// <summary>The value <c>public</c>.</summary>
     public static UserEventPayloadWithNextIncludeDraftsPreviousScope Public { get; } = new("public");
 
-    /// <summary>The value <c>selected_repos</c>.</summary>
     public static UserEventPayloadWithNextIncludeDraftsPreviousScope SelectedRepos { get; } = new("selected_repos");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNextIncludeDraftsPreviousScope"/>.</summary>

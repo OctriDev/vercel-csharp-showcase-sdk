@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesProtectionModeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesProtectionMode(string Value)
 {
-    /// <summary>The value <c>additional</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesProtectionMode Additional { get; } = new("additional");
 
-    /// <summary>The value <c>exclusive</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesProtectionMode Exclusive { get; } = new("exclusive");
 
     /// <summary>

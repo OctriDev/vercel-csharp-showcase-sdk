@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithBio : SdkModel
 {
-    /// <summary>The <c>bio</c> field.</summary>
     [JsonPropertyName("bio")]
     public required string Bio { get; init; }
 }

@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSessionCommandWaitJsonConverter))]
 public readonly record struct GetSessionCommandWait(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static GetSessionCommandWait True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static GetSessionCommandWait False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="GetSessionCommandWait"/>.</summary>

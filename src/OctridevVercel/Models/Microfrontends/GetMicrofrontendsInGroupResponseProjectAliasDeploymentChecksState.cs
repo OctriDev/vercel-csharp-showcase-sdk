@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectAliasDeploymentChecksStateJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectAliasDeploymentChecksState(string Value)
 {
-    /// <summary>The value <c>completed</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasDeploymentChecksState Completed { get; } = new("completed");
 
-    /// <summary>The value <c>registered</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasDeploymentChecksState Registered { get; } = new("registered");
 
-    /// <summary>The value <c>running</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasDeploymentChecksState Running { get; } = new("running");
 
     /// <summary>

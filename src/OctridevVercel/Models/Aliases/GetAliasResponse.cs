@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetAliasResponse</c> object.</summary>
 public sealed record GetAliasResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

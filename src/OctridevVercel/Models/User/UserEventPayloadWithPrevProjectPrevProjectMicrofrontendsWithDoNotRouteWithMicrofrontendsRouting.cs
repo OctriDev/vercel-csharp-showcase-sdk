@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting</c>
-/// object.
-/// </summary>
 public sealed record UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
     : SdkModel,
         IUserEventPayloadWithPrevProjectPrevProjectMicrofrontends
@@ -46,7 +42,6 @@ public sealed record UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWit
     [JsonPropertyName("groupIds")]
     public required IReadOnlyList<string> GroupIds { get; init; }
 
-    /// <summary>The <c>isDefaultApp</c> field.</summary>
     [JsonPropertyName("isDefaultApp")]
     public bool? IsDefaultApp { get; init; }
 

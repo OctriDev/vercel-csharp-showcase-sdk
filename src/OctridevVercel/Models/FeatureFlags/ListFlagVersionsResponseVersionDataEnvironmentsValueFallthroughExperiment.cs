@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListFlagVersionsResponseVersionDataEnvironmentsValueFallthroughExperiment</c> object.
-/// </summary>
 public sealed record ListFlagVersionsResponseVersionDataEnvironmentsValueFallthroughExperiment
     : SdkModel,
         IListFlagVersionsResponseVersionDataEnvironmentsValueFallthrough

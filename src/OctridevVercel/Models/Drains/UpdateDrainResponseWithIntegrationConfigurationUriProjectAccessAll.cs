@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAll</c> object.</summary>
 public sealed record UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAll
     : SdkModel,
         IUpdateDrainResponseWithIntegrationConfigurationUriProjectAccess
@@ -13,7 +12,6 @@ public sealed record UpdateDrainResponseWithIntegrationConfigurationUriProjectAc
     [JsonRequired]
     public string Access { get; init; } = "all";
 
-    /// <summary>The <c>managedBy</c> field.</summary>
     [JsonPropertyName("managedBy")]
     public required UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy ManagedBy { get; init; }
 }

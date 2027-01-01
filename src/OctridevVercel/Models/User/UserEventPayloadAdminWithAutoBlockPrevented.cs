@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadAdminWithAutoBlockPrevented : SdkModel
 {
-    /// <summary>The <c>actorId</c> field.</summary>
     [JsonPropertyName("actorId")]
     public required string ActorId { get; init; }
 
@@ -15,15 +14,12 @@ public sealed record UserEventPayloadAdminWithAutoBlockPrevented : SdkModel
     [JsonRequired]
     public string ActorType { get; init; } = "admin";
 
-    /// <summary>The <c>autoBlockPrevented</c> field.</summary>
     [JsonPropertyName("autoBlockPrevented")]
     public required bool AutoBlockPrevented { get; init; }
 
-    /// <summary>The <c>preventUntil</c> field.</summary>
     [JsonPropertyName("preventUntil")]
     public double? PreventUntil { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 }

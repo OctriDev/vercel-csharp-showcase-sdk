@@ -16,13 +16,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasConfigResourceConfigElasticConcurrencyJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasConfigResourceConfigElasticConcurrency(string Value)
 {
-    /// <summary>The value <c>PROJECT_SETTING</c>.</summary>
     public static CreateDeploymentResponseLambdasConfigResourceConfigElasticConcurrency ProjectSetting { get; } = new("PROJECT_SETTING");
 
-    /// <summary>The value <c>SKIP_QUEUE</c>.</summary>
     public static CreateDeploymentResponseLambdasConfigResourceConfigElasticConcurrency SkipQueue { get; } = new("SKIP_QUEUE");
 
-    /// <summary>The value <c>TEAM_SETTING</c>.</summary>
     public static CreateDeploymentResponseLambdasConfigResourceConfigElasticConcurrency TeamSetting { get; } = new("TEAM_SETTING");
 
     /// <summary>

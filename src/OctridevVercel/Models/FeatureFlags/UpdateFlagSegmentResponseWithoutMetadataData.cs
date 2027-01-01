@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentResponseWithoutMetadataData</c> object.</summary>
 public sealed record UpdateFlagSegmentResponseWithoutMetadataData : SdkModel
 {
-    /// <summary>The <c>exclude</c> field.</summary>
     [JsonPropertyName("exclude")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<UpdateFlagSegmentResponseWithoutMetadataDataExcludeValueValue>>>? Exclude { get; init; }
 
-    /// <summary>The <c>include</c> field.</summary>
     [JsonPropertyName("include")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<UpdateFlagSegmentResponseWithoutMetadataDataIncludeValueValue>>>? Include { get; init; }
 
-    /// <summary>The <c>rules</c> field.</summary>
     [JsonPropertyName("rules")]
     public IReadOnlyList<UpdateFlagSegmentResponseWithoutMetadataDataRule>? Rules { get; init; }
 }

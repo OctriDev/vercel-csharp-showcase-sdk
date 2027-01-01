@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ExtendSessionTimeoutResponse</c> object.</summary>
 public sealed record ExtendSessionTimeoutResponse : SdkModel
 {
     /// <summary>

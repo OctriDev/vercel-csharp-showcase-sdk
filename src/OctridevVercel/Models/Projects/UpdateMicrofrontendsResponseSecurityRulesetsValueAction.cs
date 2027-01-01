@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseSecurityRulesetsValueActionJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseSecurityRulesetsValueAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueAction Redirect { get; } = new("redirect");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponseSecurityRulesetsValueAction"/>.</summary>

@@ -6,10 +6,8 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="IntegrationsClient.GetConfigurationsAsync"/>.</summary>
 public sealed record GetConfigurationsRequest
 {
-    /// <summary>The <c>view</c> field.</summary>
     public required GetConfigurationsView View { get; init; }
 
-    /// <summary>The <c>installationType</c> field.</summary>
     public GetConfigurationsInstallationType? InstallationType { get; init; }
 
     /// <summary>ID of the integration</summary>

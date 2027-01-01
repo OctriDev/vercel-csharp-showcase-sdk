@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDrainRequestSourceWithResourceId</c> object.</summary>
 public sealed record CreateDrainRequestSourceWithResourceId : SdkModel, ICreateDrainRequestSource
 {
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public string? Kind { get; init; }
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     public required string ResourceId { get; init; }
 }

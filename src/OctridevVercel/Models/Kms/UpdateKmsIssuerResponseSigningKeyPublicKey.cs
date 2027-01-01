@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateKmsIssuerResponseSigningKeyPublicKey</c> object.</summary>
 public sealed record UpdateKmsIssuerResponseSigningKeyPublicKey : SdkModel
 {
-    /// <summary>The <c>alg</c> field.</summary>
     [JsonPropertyName("alg")]
     public string? Alg { get; init; }
 
-    /// <summary>The <c>key_ops</c> field.</summary>
     [JsonPropertyName("key_ops")]
     public IReadOnlyList<string>? KeyOps { get; init; }
 
-    /// <summary>The <c>kid</c> field.</summary>
     [JsonPropertyName("kid")]
     public string? Kid { get; init; }
 
-    /// <summary>The <c>kty</c> field.</summary>
     [JsonPropertyName("kty")]
     public string? Kty { get; init; }
 
-    /// <summary>The <c>use</c> field.</summary>
     [JsonPropertyName("use")]
     public string? Use { get; init; }
 

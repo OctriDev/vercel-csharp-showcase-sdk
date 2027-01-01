@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsResponseOrbSubscriptionIntentOrbSubscriptionConfigurationAdjustPlanQuantityOutputEffectiveBehaviorJsonConverter))]
 public readonly record struct BuyCreditsResponseOrbSubscriptionIntentOrbSubscriptionConfigurationAdjustPlanQuantityOutputEffectiveBehavior(string Value)
 {
-    /// <summary>The value <c>end_of_term</c>.</summary>
     public static BuyCreditsResponseOrbSubscriptionIntentOrbSubscriptionConfigurationAdjustPlanQuantityOutputEffectiveBehavior EndOfTerm { get; } = new("end_of_term");
 
-    /// <summary>The value <c>immediate</c>.</summary>
     public static BuyCreditsResponseOrbSubscriptionIntentOrbSubscriptionConfigurationAdjustPlanQuantityOutputEffectiveBehavior Immediate { get; } = new("immediate");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp
     : SdkModel,
         IDeleteProjectAvatarResponseMicrofrontends

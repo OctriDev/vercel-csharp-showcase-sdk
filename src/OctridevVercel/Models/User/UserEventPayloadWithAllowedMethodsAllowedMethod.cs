@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithAllowedMethodsAllowedMethodJsonConverter))]
 public readonly record struct UserEventPayloadWithAllowedMethodsAllowedMethod(string Value)
 {
-    /// <summary>The value <c>recovery-code</c>.</summary>
     public static UserEventPayloadWithAllowedMethodsAllowedMethod RecoveryCode { get; } = new("recovery-code");
 
-    /// <summary>The value <c>totp</c>.</summary>
     public static UserEventPayloadWithAllowedMethodsAllowedMethod Totp { get; } = new("totp");
 
-    /// <summary>The value <c>webauthn</c>.</summary>
     public static UserEventPayloadWithAllowedMethodsAllowedMethod Webauthn { get; } = new("webauthn");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithAllowedMethodsAllowedMethod"/>.</summary>

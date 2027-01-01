@@ -19,7 +19,6 @@ public sealed record AdditionalContactInfoRequired
     [JsonRequired]
     public string Code { get; init; } = "additional_contact_info_required";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

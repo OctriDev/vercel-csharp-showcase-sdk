@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Map of the connected GitLab account.</summary>
 public sealed record GetTeamAccessRequestResponseGitlab : SdkModel
 {
-    /// <summary>The <c>login</c> field.</summary>
     [JsonPropertyName("login")]
     public string? Login { get; init; }
 }

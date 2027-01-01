@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateKmsIssuerResponseAlgorithmJsonConverter))]
 public readonly record struct UpdateKmsIssuerResponseAlgorithm(string Value)
 {
-    /// <summary>The value <c>ES256</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Es256 { get; } = new("ES256");
 
-    /// <summary>The value <c>ES384</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Es384 { get; } = new("ES384");
 
-    /// <summary>The value <c>ES512</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Es512 { get; } = new("ES512");
 
-    /// <summary>The value <c>PS256</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Ps256 { get; } = new("PS256");
 
-    /// <summary>The value <c>PS384</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Ps384 { get; } = new("PS384");
 
-    /// <summary>The value <c>PS512</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Ps512 { get; } = new("PS512");
 
-    /// <summary>The value <c>RS256</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Rs256 { get; } = new("RS256");
 
-    /// <summary>The value <c>RS384</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Rs384 { get; } = new("RS384");
 
-    /// <summary>The value <c>RS512</c>.</summary>
     public static UpdateKmsIssuerResponseAlgorithm Rs512 { get; } = new("RS512");
 
     /// <summary>Converts a string to a <see cref="UpdateKmsIssuerResponseAlgorithm"/>.</summary>

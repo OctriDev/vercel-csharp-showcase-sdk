@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListEnvironmentCustomResponseEnvironment</c> object.</summary>
 public sealed record ListEnvironmentCustomResponseEnvironment : SdkModel
 {
     /// <summary>Configuration for matching git branches to this environment</summary>

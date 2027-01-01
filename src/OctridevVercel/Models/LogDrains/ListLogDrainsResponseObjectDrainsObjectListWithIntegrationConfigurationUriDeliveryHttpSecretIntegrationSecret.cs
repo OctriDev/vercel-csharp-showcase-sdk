@@ -3,11 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ListLogDrainsResponseObjectDrainsObjectListWithIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret</c>
-/// object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret
     : SdkModel
 {

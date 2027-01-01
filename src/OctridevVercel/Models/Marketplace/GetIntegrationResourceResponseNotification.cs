@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The notification, if set, displayed to the user when viewing the resource in Vercel</summary>
 public sealed record GetIntegrationResourceResponseNotification : SdkModel
 {
-    /// <summary>The <c>href</c> field.</summary>
     [JsonPropertyName("href")]
     public string? Href { get; init; }
 
-    /// <summary>The <c>level</c> field.</summary>
     [JsonPropertyName("level")]
     public required GetIntegrationResourceResponseNotificationLevel Level { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public required string Title { get; init; }
 }

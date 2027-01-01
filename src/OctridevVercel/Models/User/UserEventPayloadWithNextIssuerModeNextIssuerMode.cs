@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextIssuerModeNextIssuerModeJsonConverter))]
 public readonly record struct UserEventPayloadWithNextIssuerModeNextIssuerMode(string Value)
 {
-    /// <summary>The value <c>global</c>.</summary>
     public static UserEventPayloadWithNextIssuerModeNextIssuerMode Global { get; } = new("global");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadWithNextIssuerModeNextIssuerMode Team { get; } = new("team");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNextIssuerModeNextIssuerMode"/>.</summary>

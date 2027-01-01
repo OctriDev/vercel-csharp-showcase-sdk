@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId
     : SdkModel,
         IDeleteProjectAvatarResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

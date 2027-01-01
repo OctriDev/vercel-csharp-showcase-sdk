@@ -21,12 +21,10 @@ public sealed record UserEventPayloadOrganization : SdkModel
         PreviousMode = previousMode;
     }
 
-    /// <summary>The <c>mode</c> field.</summary>
     [JsonPropertyName("mode")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadOrganizationMode? Mode { get; init; }
 
-    /// <summary>The <c>previousMode</c> field.</summary>
     [JsonPropertyName("previousMode")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadOrganizationPreviousMode? PreviousMode { get; init; }

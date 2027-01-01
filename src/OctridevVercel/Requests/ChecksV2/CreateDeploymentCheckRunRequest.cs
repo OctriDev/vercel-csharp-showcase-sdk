@@ -14,7 +14,6 @@ public sealed record CreateDeploymentCheckRunRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>checkId</c> field.</summary>
     [JsonPropertyName("checkId")]
     public required string CheckId { get; init; }
 }

@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueIdJsonConverter))]
 public readonly record struct UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId(string Value)
 {
-    /// <summary>The value <c>ai_bots</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId AiBots { get; } = new("ai_bots");
 
-    /// <summary>The value <c>bot_filter</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId BotFilter { get; } = new("bot_filter");
 
-    /// <summary>The value <c>bot_protection</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId BotProtection { get; } = new("bot_protection");
 
-    /// <summary>The value <c>traffic_sources</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId TrafficSources { get; } = new("traffic_sources");
 
-    /// <summary>The value <c>vercel_ruleset</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId VercelRuleset { get; } = new("vercel_ruleset");
 
-    /// <summary>The value <c>owasp</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId Owasp { get; } = new("owasp");
 
     /// <summary>Converts a string to a <see cref="UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueId"/>.</summary>

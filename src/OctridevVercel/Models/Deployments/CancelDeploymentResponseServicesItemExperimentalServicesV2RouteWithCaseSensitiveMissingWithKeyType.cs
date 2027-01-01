@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveMissingWithKeyTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveMissingWithKeyType(string Value)
 {
-    /// <summary>The value <c>cookie</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveMissingWithKeyType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveMissingWithKeyType Header { get; } = new("header");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveMissingWithKeyType Query { get; } = new("query");
 
     /// <summary>

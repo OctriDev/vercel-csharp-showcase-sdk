@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The data of the segment</summary>
 public sealed record CreateFlagSegmentData : SdkModel
 {
-    /// <summary>The <c>rules</c> field.</summary>
     [JsonPropertyName("rules")]
     public IReadOnlyList<CreateFlagSegmentDataRule>? Rules { get; init; }
 
-    /// <summary>The <c>include</c> field.</summary>
     [JsonPropertyName("include")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<CreateFlagSegmentDataIncludeValueValue>>>? Include { get; init; }
 
-    /// <summary>The <c>exclude</c> field.</summary>
     [JsonPropertyName("exclude")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<CreateFlagSegmentDataExcludeValueValue>>>? Exclude { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithObjectJobJob</c> object.</summary>
 public sealed record UserEventPayloadWithObjectJobJob : SdkModel
 {
-    /// <summary>The <c>deployHook</c> field.</summary>
     [JsonPropertyName("deployHook")]
     public required UserEventPayloadWithObjectJobJobDeployHook DeployHook { get; init; }
 
-    /// <summary>The <c>state</c> field.</summary>
     [JsonPropertyName("state")]
     public required string State { get; init; }
 }

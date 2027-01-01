@@ -8,11 +8,9 @@ public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigura
     : SdkModel,
         IBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration
 {
-    /// <summary>The <c>options</c> field.</summary>
     [JsonPropertyName("options")]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptions Options { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOutput Output { get; init; }
 

@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithTargetRegions : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>snapshotId</c> field.</summary>
     [JsonPropertyName("snapshotId")]
     public required string SnapshotId { get; init; }
 
-    /// <summary>The <c>targetRegions</c> field.</summary>
     [JsonPropertyName("targetRegions")]
     public required IReadOnlyList<string> TargetRegions { get; init; }
 }

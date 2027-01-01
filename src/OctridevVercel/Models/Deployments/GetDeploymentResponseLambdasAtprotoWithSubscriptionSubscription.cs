@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription : SdkModel
 {
-    /// <summary>The <c>collections</c> field.</summary>
     [JsonPropertyName("collections")]
     public required IReadOnlyList<string> Collections { get; init; }
 
-    /// <summary>The <c>dids</c> field.</summary>
     [JsonPropertyName("dids")]
     public IReadOnlyList<string>? Dids { get; init; }
 
-    /// <summary>The <c>kinds</c> field.</summary>
     [JsonPropertyName("kinds")]
     public IReadOnlyList<GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKind>? Kinds { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public required string Path { get; init; }
 }

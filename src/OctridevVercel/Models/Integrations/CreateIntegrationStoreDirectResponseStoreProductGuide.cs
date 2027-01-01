@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProductGuide</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductGuide : SdkModel
 {
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public required string Framework { get; init; }
 
-    /// <summary>The <c>steps</c> field.</summary>
     [JsonPropertyName("steps")]
     public required IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProductGuideStep> Steps { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public required string Title { get; init; }
 }

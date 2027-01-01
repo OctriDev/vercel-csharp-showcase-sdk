@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteAuthTokenLogoutSourceJsonConverter))]
 public readonly record struct DeleteAuthTokenLogoutSource(string Value)
 {
-    /// <summary>The value <c>v0</c>.</summary>
     public static DeleteAuthTokenLogoutSource V0 { get; } = new("v0");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static DeleteAuthTokenLogoutSource Vercel { get; } = new("vercel");
 
     /// <summary>Converts a string to a <see cref="DeleteAuthTokenLogoutSource"/>.</summary>

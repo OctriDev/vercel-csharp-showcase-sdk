@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetFirewallConfigResponseIpActionJsonConverter))]
 public readonly record struct GetFirewallConfigResponseIpAction(string Value)
 {
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetFirewallConfigResponseIpAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetFirewallConfigResponseIpAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetFirewallConfigResponseIpAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetFirewallConfigResponseIpAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="GetFirewallConfigResponseIpAction"/>.</summary>

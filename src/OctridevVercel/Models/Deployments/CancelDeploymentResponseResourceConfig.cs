@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseResourceConfig</c> object.</summary>
 public sealed record CancelDeploymentResponseResourceConfig : SdkModel
 {
     /// <summary>

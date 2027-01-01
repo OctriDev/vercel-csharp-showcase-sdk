@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithSharedWithTeamSlug : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>repositoryName</c> field.</summary>
     [JsonPropertyName("repositoryName")]
     public required string RepositoryName { get; init; }
 
-    /// <summary>The <c>sharedWithTeamId</c> field.</summary>
     [JsonPropertyName("sharedWithTeamId")]
     public required string SharedWithTeamId { get; init; }
 
-    /// <summary>The <c>sharedWithTeamSlug</c> field.</summary>
     [JsonPropertyName("sharedWithTeamSlug")]
     public required string SharedWithTeamSlug { get; init; }
 }

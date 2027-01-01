@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorPriceMismatchDetails</c> object.</summary>
 public sealed record GetOrderResponseErrorPriceMismatchDetails : SdkModel
 {
-    /// <summary>The <c>expectedPrice</c> field.</summary>
     [JsonPropertyName("expectedPrice")]
     public required double ExpectedPrice { get; init; }
 
-    /// <summary>The <c>actualPrice</c> field.</summary>
     [JsonPropertyName("actualPrice")]
     public double? ActualPrice { get; init; }
 }

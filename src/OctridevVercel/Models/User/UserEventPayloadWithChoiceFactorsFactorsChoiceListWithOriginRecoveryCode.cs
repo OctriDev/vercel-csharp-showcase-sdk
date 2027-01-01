@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCode</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCode
     : SdkModel,
         IUserEventPayloadWithChoiceFactorsFactorsChoiceList
 {
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public required UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCodeOrigin Origin { get; init; }
 }

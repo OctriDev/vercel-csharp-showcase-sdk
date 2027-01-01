@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorUpdateDataTypeSendblue</c> object.</summary>
 public sealed record ConnectConnectorUpdateDataTypeSendblue : SdkModel
 {
     /// <summary>Sendblue API key id (<c>sb-api-key-id</c>).</summary>

@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderTypeJsonConverter))]
 public readonly record struct BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType(string Value)
 {
-    /// <summary>The value <c>apple_in_app_purchase</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType AppleInAppPurchase { get; } = new("apple_in_app_purchase");
 
-    /// <summary>The value <c>orb_ledger</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType OrbLedger { get; } = new("orb_ledger");
 
-    /// <summary>The value <c>stripe_elements</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType StripeElements { get; } = new("stripe_elements");
 
-    /// <summary>The value <c>stripe_hosted</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType StripeHosted { get; } = new("stripe_hosted");
 
-    /// <summary>The value <c>stripe_invoice_deferred</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType StripeInvoiceDeferred { get; } = new("stripe_invoice_deferred");
 
-    /// <summary>The value <c>stripe_invoice_elements</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType StripeInvoiceElements { get; } = new("stripe_invoice_elements");
 
-    /// <summary>The value <c>stripe_invoice_immediate</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType StripeInvoiceImmediate { get; } = new("stripe_invoice_immediate");
 
-    /// <summary>The value <c>tackle_aws_marketplace</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType TackleAwsMarketplace { get; } = new("tackle_aws_marketplace");
 
     /// <summary>

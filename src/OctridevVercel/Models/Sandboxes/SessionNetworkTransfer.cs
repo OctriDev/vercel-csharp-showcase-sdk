@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record SessionNetworkTransfer : SdkModel
 {
-    /// <summary>The <c>egress</c> field.</summary>
     [JsonPropertyName("egress")]
     public required double Egress { get; init; }
 
-    /// <summary>The <c>ingress</c> field.</summary>
     [JsonPropertyName("ingress")]
     public required double Ingress { get; init; }
 }

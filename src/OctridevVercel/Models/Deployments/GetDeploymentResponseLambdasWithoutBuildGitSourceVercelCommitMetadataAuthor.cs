@@ -3,20 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetDeploymentResponseLambdasWithoutBuildGitSourceVercelCommitMetadataAuthor</c> object.
-/// </summary>
 public sealed record GetDeploymentResponseLambdasWithoutBuildGitSourceVercelCommitMetadataAuthor : SdkModel
 {
-    /// <summary>The <c>date</c> field.</summary>
     [JsonPropertyName("date")]
     public required string Date { get; init; }
 
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

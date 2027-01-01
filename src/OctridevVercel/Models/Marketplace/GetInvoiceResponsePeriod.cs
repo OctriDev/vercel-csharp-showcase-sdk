@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Subscription period for this billing cycle. ISO 8601 timestamps.</summary>
 public sealed record GetInvoiceResponsePeriod : SdkModel
 {
-    /// <summary>The <c>end</c> field.</summary>
     [JsonPropertyName("end")]
     public required string End { get; init; }
 
-    /// <summary>The <c>start</c> field.</summary>
     [JsonPropertyName("start")]
     public required string Start { get; init; }
 }

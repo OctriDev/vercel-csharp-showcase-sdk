@@ -14,226 +14,152 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFrameworkJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework(string Value)
 {
-    /// <summary>The value <c>actix-web</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework ActixWeb { get; } = new("actix-web");
 
-    /// <summary>The value <c>angular</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Angular { get; } = new("angular");
 
-    /// <summary>The value <c>ash</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Ash { get; } = new("ash");
 
-    /// <summary>The value <c>astro</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Astro { get; } = new("astro");
 
-    /// <summary>The value <c>axum</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Axum { get; } = new("axum");
 
-    /// <summary>The value <c>blitzjs</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Blitzjs { get; } = new("blitzjs");
 
-    /// <summary>The value <c>brunch</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Brunch { get; } = new("brunch");
 
-    /// <summary>The value <c>bun</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Bun { get; } = new("bun");
 
-    /// <summary>The value <c>container</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Container { get; } = new("container");
 
-    /// <summary>The value <c>create-react-app</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework CreateReactApp { get; } = new("create-react-app");
 
-    /// <summary>The value <c>django</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Django { get; } = new("django");
 
-    /// <summary>The value <c>docusaurus</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Docusaurus { get; } = new("docusaurus");
 
-    /// <summary>The value <c>docusaurus-2</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Docusaurus2 { get; } = new("docusaurus-2");
 
-    /// <summary>The value <c>dojo</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Dojo { get; } = new("dojo");
 
-    /// <summary>The value <c>eleventy</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Eleventy { get; } = new("eleventy");
 
-    /// <summary>The value <c>elysia</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Elysia { get; } = new("elysia");
 
-    /// <summary>The value <c>ember</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Ember { get; } = new("ember");
 
-    /// <summary>The value <c>eve</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Eve { get; } = new("eve");
 
-    /// <summary>The value <c>express</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Express { get; } = new("express");
 
-    /// <summary>The value <c>factory-eve</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework FactoryEve { get; } = new("factory-eve");
 
-    /// <summary>The value <c>fastapi</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Fastapi { get; } = new("fastapi");
 
-    /// <summary>The value <c>fasthtml</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Fasthtml { get; } = new("fasthtml");
 
-    /// <summary>The value <c>fastify</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Fastify { get; } = new("fastify");
 
-    /// <summary>The value <c>flask</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Flask { get; } = new("flask");
 
-    /// <summary>The value <c>gatsby</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Gatsby { get; } = new("gatsby");
 
-    /// <summary>The value <c>go</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Go { get; } = new("go");
 
-    /// <summary>The value <c>gridsome</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Gridsome { get; } = new("gridsome");
 
-    /// <summary>The value <c>h3</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework H3 { get; } = new("h3");
 
-    /// <summary>The value <c>hexo</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Hexo { get; } = new("hexo");
 
-    /// <summary>The value <c>hono</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Hono { get; } = new("hono");
 
-    /// <summary>The value <c>hugo</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Hugo { get; } = new("hugo");
 
-    /// <summary>The value <c>hydrogen</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Hydrogen { get; } = new("hydrogen");
 
-    /// <summary>The value <c>ionic-angular</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework IonicAngular { get; } = new("ionic-angular");
 
-    /// <summary>The value <c>ionic-react</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework IonicReact { get; } = new("ionic-react");
 
-    /// <summary>The value <c>jekyll</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Jekyll { get; } = new("jekyll");
 
-    /// <summary>The value <c>koa</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Koa { get; } = new("koa");
 
-    /// <summary>The value <c>mastra</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Mastra { get; } = new("mastra");
 
-    /// <summary>The value <c>middleman</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Middleman { get; } = new("middleman");
 
-    /// <summary>The value <c>nestjs</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Nestjs { get; } = new("nestjs");
 
-    /// <summary>The value <c>nextjs</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Nextjs { get; } = new("nextjs");
 
-    /// <summary>The value <c>nitro</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Nitro { get; } = new("nitro");
 
-    /// <summary>The value <c>node</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Node { get; } = new("node");
 
-    /// <summary>The value <c>nuxtjs</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Nuxtjs { get; } = new("nuxtjs");
 
-    /// <summary>The value <c>parcel</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Parcel { get; } = new("parcel");
 
-    /// <summary>The value <c>polymer</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Polymer { get; } = new("polymer");
 
-    /// <summary>The value <c>preact</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Preact { get; } = new("preact");
 
-    /// <summary>The value <c>python</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Python { get; } = new("python");
 
-    /// <summary>The value <c>react-router</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework ReactRouter { get; } = new("react-router");
 
-    /// <summary>The value <c>redwoodjs</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Redwoodjs { get; } = new("redwoodjs");
 
-    /// <summary>The value <c>remix</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Remix { get; } = new("remix");
 
-    /// <summary>The value <c>ruby</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Ruby { get; } = new("ruby");
 
-    /// <summary>The value <c>rust</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Rust { get; } = new("rust");
 
-    /// <summary>The value <c>saber</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Saber { get; } = new("saber");
 
-    /// <summary>The value <c>sanity</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Sanity { get; } = new("sanity");
 
-    /// <summary>The value <c>sanity-v2</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework SanityV2 { get; } = new("sanity-v2");
 
-    /// <summary>The value <c>sapper</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Sapper { get; } = new("sapper");
 
-    /// <summary>The value <c>scully</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Scully { get; } = new("scully");
 
-    /// <summary>The value <c>services</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Services { get; } = new("services");
 
-    /// <summary>The value <c>solidstart</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Solidstart { get; } = new("solidstart");
 
-    /// <summary>The value <c>solidstart-1</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Solidstart1 { get; } = new("solidstart-1");
 
-    /// <summary>The value <c>stencil</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Stencil { get; } = new("stencil");
 
-    /// <summary>The value <c>storybook</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Storybook { get; } = new("storybook");
 
-    /// <summary>The value <c>svelte</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Svelte { get; } = new("svelte");
 
-    /// <summary>The value <c>sveltekit</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Sveltekit { get; } = new("sveltekit");
 
-    /// <summary>The value <c>sveltekit-1</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Sveltekit1 { get; } = new("sveltekit-1");
 
-    /// <summary>The value <c>tanstack-start</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework TanstackStart { get; } = new("tanstack-start");
 
-    /// <summary>The value <c>tanstack-start-lovable</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework TanstackStartLovable { get; } = new("tanstack-start-lovable");
 
-    /// <summary>The value <c>umijs</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Umijs { get; } = new("umijs");
 
-    /// <summary>The value <c>vite</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Vite { get; } = new("vite");
 
-    /// <summary>The value <c>vitepress</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Vitepress { get; } = new("vitepress");
 
-    /// <summary>The value <c>vue</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Vue { get; } = new("vue");
 
-    /// <summary>The value <c>vuepress</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Vuepress { get; } = new("vuepress");
 
-    /// <summary>The value <c>xmcp</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Xmcp { get; } = new("xmcp");
 
-    /// <summary>The value <c>zola</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework Zola { get; } = new("zola");
 
     /// <summary>

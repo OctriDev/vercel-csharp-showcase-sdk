@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadLogoutScopeJsonConverter))]
 public readonly record struct UserEventPayloadLogoutScope(string Value)
 {
-    /// <summary>The value <c>project</c>.</summary>
     public static UserEventPayloadLogoutScope Project { get; } = new("project");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadLogoutScope Team { get; } = new("team");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UserEventPayloadLogoutScope User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadLogoutScope"/>.</summary>

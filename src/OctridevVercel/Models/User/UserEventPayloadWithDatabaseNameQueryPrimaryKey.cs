@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithDatabaseNameQueryPrimaryKey</c> object.</summary>
 public sealed record UserEventPayloadWithDatabaseNameQueryPrimaryKey : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,12 +18,10 @@ public sealed record UserEventPayloadWithDatabaseNameQueryPrimaryKey : SdkModel
         Column = null!;
     }
 
-    /// <summary>The <c>column</c> field.</summary>
     [JsonPropertyName("column")]
     [JsonRequired]
     public required string Column { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Value { get; init; }

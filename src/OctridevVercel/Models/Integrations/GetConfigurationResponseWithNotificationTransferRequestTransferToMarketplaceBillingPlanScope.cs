@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScopeJsonConverter))]
 public readonly record struct GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope(string Value)
 {
-    /// <summary>The value <c>installation</c>.</summary>
     public static GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope Installation { get; } = new("installation");
 
-    /// <summary>The value <c>resource</c>.</summary>
     public static GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope Resource { get; } = new("resource");
 
     /// <summary>

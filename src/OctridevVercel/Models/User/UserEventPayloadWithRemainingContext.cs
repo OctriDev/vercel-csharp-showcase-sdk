@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithRemainingContextJsonConverter))]
 public readonly record struct UserEventPayloadWithRemainingContext(string Value)
 {
-    /// <summary>The value <c>login</c>.</summary>
     public static UserEventPayloadWithRemainingContext Login { get; } = new("login");
 
-    /// <summary>The value <c>sudo</c>.</summary>
     public static UserEventPayloadWithRemainingContext Sudo { get; } = new("sudo");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithRemainingContext"/>.</summary>

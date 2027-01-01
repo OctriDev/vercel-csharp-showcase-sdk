@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SubmitInvoiceDiscount</c> object.</summary>
 public sealed record SubmitInvoiceDiscount : SdkModel
 {
     /// <summary>Partner's resource ID.</summary>
@@ -22,11 +21,9 @@ public sealed record SubmitInvoiceDiscount : SdkModel
     [JsonPropertyName("end")]
     public DateTimeOffset? End { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public string? Details { get; init; }
 

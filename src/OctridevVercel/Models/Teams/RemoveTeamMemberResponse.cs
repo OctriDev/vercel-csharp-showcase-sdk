@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RemoveTeamMemberResponse</c> object.</summary>
 public sealed record RemoveTeamMemberResponse : SdkModel
 {
     /// <summary>ID of the team.</summary>

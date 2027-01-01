@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>VercelForbiddenError</c> object.</summary>
 public sealed record VercelForbiddenError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required VercelForbiddenErrorError Error { get; init; }
 }

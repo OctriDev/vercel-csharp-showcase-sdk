@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithProductionDeploymentsFastLane : SdkModel
 {
-    /// <summary>The <c>productionDeploymentsFastLane</c> field.</summary>
     [JsonPropertyName("productionDeploymentsFastLane")]
     public required bool ProductionDeploymentsFastLane { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

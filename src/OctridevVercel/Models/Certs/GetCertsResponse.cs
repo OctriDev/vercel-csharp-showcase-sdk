@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetCertsResponse</c> object.</summary>
 public sealed record GetCertsResponse : SdkModel
 {
-    /// <summary>The <c>certs</c> field.</summary>
     [JsonPropertyName("certs")]
     public required IReadOnlyList<GetCertsResponseCert> Certs { get; init; }
 

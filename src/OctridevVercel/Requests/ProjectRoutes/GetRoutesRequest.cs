@@ -6,16 +6,12 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="ProjectRoutesClient.GetRoutesAsync"/>.</summary>
 public sealed record GetRoutesRequest
 {
-    /// <summary>The <c>versionId</c> field.</summary>
     public string? VersionId { get; init; }
 
-    /// <summary>The <c>q</c> field.</summary>
     public string? Q { get; init; }
 
-    /// <summary>The <c>filter</c> field.</summary>
     public GetRoutesFilter? Filter { get; init; }
 
-    /// <summary>The <c>diff</c> field.</summary>
     public GetRoutesDiff? Diff { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

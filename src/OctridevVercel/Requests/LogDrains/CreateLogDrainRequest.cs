@@ -18,7 +18,6 @@ public sealed record CreateLogDrainRequest
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public IReadOnlyList<string>? ProjectIds { get; init; }
 
@@ -37,7 +36,6 @@ public sealed record CreateLogDrainRequest
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public IReadOnlyList<CreateLogDrainSource>? Sources { get; init; }
 
@@ -45,7 +43,6 @@ public sealed record CreateLogDrainRequest
     [JsonPropertyName("headers")]
     public IReadOnlyDictionary<string, string>? Headers { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public IReadOnlyList<CreateLogDrainEnvironment>? Environments { get; init; }
 

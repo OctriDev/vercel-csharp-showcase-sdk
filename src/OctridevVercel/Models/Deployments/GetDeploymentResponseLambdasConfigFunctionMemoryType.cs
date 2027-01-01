@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasConfigFunctionMemoryTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasConfigFunctionMemoryType(string Value)
 {
-    /// <summary>The value <c>performance</c>.</summary>
     public static GetDeploymentResponseLambdasConfigFunctionMemoryType Performance { get; } = new("performance");
 
-    /// <summary>The value <c>performance_xl</c>.</summary>
     public static GetDeploymentResponseLambdasConfigFunctionMemoryType PerformanceXl { get; } = new("performance_xl");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static GetDeploymentResponseLambdasConfigFunctionMemoryType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>standard_legacy</c>.</summary>
     public static GetDeploymentResponseLambdasConfigFunctionMemoryType StandardLegacy { get; } = new("standard_legacy");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasConfigFunctionMemoryType"/>.</summary>

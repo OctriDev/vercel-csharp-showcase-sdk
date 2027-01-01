@@ -19,21 +19,17 @@ public sealed record UserEventPayloadWithNullableDestinationAccountName : SdkMod
         ProjectName = null!;
     }
 
-    /// <summary>The <c>destinationAccountName</c> field.</summary>
     [JsonPropertyName("destinationAccountName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DestinationAccountName { get; init; }
 
-    /// <summary>The <c>previousProjectId</c> field.</summary>
     [JsonPropertyName("previousProjectId")]
     public string? PreviousProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     [JsonRequired]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>transferId</c> field.</summary>
     [JsonPropertyName("transferId")]
     public string? TransferId { get; init; }
 }

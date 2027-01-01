@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>A list of projects and spaces across teams that a user has marked as a favorite.</summary>
 public sealed record AuthUserFavoriteProjectsAndSpace : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 }

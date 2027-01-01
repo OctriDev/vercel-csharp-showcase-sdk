@@ -8,11 +8,9 @@ public sealed record AiGatewayEvaluationFallbackConditionWithProbabilityBetween
     : SdkModel,
         IAiGatewayEvaluationFallbackCondition
 {
-    /// <summary>The <c>probabilityBetween</c> field.</summary>
     [JsonPropertyName("probabilityBetween")]
     public required IReadOnlyList<double> ProbabilityBetween { get; init; }
 
-    /// <summary>The <c>question</c> field.</summary>
     [JsonPropertyName("question")]
     public string? Question { get; init; }
 }

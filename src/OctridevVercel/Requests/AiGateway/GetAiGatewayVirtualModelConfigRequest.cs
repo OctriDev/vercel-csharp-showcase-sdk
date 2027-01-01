@@ -6,16 +6,12 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="AiGatewayClient.GetVirtualModelConfigAsync"/>.</summary>
 public sealed record GetAiGatewayVirtualModelConfigRequest
 {
-    /// <summary>The <c>ownerId</c> field.</summary>
     public string? OwnerId { get; init; }
 
-    /// <summary>The <c>virtualModelSlug</c> field.</summary>
     public string? VirtualModelSlug { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public long? Limit { get; init; }
 
-    /// <summary>The <c>cursor</c> field.</summary>
     public string? Cursor { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

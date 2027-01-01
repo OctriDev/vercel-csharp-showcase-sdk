@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsItemCategoryJsonConverter))]
 public readonly record struct CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsItemCategory(string Value)
 {
-    /// <summary>The value <c>experiment</c>.</summary>
     public static CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsItemCategory Experiment { get; } = new("experiment");
 
-    /// <summary>The value <c>flag</c>.</summary>
     public static CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsItemCategory Flag { get; } = new("flag");
 
     /// <summary>

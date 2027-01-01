@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyAccessPolicy : SdkModel
 {
-    /// <summary>The <c>accessPolicy</c> field.</summary>
     [JsonPropertyName("accessPolicy")]
     public required UserEventPayloadWithOnlyAccessPolicyAccessPolicy AccessPolicy { get; init; }
 }

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListDrivesSortOrderJsonConverter))]
 public readonly record struct ListDrivesSortOrder(string Value)
 {
-    /// <summary>The value <c>asc</c>.</summary>
     public static ListDrivesSortOrder Asc { get; } = new("asc");
 
-    /// <summary>The value <c>desc</c>.</summary>
     public static ListDrivesSortOrder Desc { get; } = new("desc");
 
     /// <summary>Converts a string to a <see cref="ListDrivesSortOrder"/>.</summary>

@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainResponseWithoutIntegrationConfigurationUriSamplingEnvJsonConverter))]
 public readonly record struct CreateDrainResponseWithoutIntegrationConfigurationUriSamplingEnv(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriSamplingEnv Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriSamplingEnv Production { get; } = new("production");
 
     /// <summary>

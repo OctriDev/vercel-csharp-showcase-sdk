@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Map of the connected Bitbucket account.</summary>
 public sealed record GetTeamAccessRequestResponseBitbucket : SdkModel
 {
-    /// <summary>The <c>login</c> field.</summary>
     [JsonPropertyName("login")]
     public string? Login { get; init; }
 }

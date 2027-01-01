@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListAliasesResponseAliasProtectionBypassValueUserAccessJsonConverter))]
 public readonly record struct ListAliasesResponseAliasProtectionBypassValueUserAccess(string Value)
 {
-    /// <summary>The value <c>granted</c>.</summary>
     public static ListAliasesResponseAliasProtectionBypassValueUserAccess Granted { get; } = new("granted");
 
-    /// <summary>The value <c>requested</c>.</summary>
     public static ListAliasesResponseAliasProtectionBypassValueUserAccess Requested { get; } = new("requested");
 
     /// <summary>Converts a string to a <see cref="ListAliasesResponseAliasProtectionBypassValueUserAccess"/>.</summary>

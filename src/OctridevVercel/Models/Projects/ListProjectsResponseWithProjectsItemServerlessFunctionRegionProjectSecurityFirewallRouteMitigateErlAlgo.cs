@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMitigateErlAlgoJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMitigateErlAlgo(string Value)
 {
-    /// <summary>The value <c>fixed_window</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMitigateErlAlgo FixedWindow { get; } = new("fixed_window");
 
-    /// <summary>The value <c>token_bucket</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMitigateErlAlgo TokenBucket { get; } = new("token_bucket");
 
     /// <summary>

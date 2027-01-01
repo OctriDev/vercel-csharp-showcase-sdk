@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainRequestFilterObjectFilterWithProject</c> object.</summary>
 public sealed record UpdateDrainRequestFilterObjectFilterWithProject : SdkModel, IUpdateDrainRequestFilterObjectFilter
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public UpdateDrainRequestFilterObjectFilterWithProjectProject? Project { get; init; }
 
-    /// <summary>The <c>log</c> field.</summary>
     [JsonPropertyName("log")]
     public UpdateDrainRequestFilterObjectFilterWithProjectLog? Log { get; init; }
 
-    /// <summary>The <c>deployment</c> field.</summary>
     [JsonPropertyName("deployment")]
     public UpdateDrainRequestFilterObjectFilterWithProjectDeployment? Deployment { get; init; }
 }

@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithOptionalCreatedAtStatusJsonConverter))]
 public readonly record struct GetConfigurationResponseWithOptionalCreatedAtStatus(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>resumed</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtStatus Resumed { get; } = new("resumed");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtStatus Uninstalled { get; } = new("uninstalled");
 
     /// <summary>Converts a string to a <see cref="GetConfigurationResponseWithOptionalCreatedAtStatus"/>.</summary>

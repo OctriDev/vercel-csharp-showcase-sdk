@@ -12,40 +12,28 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationProductsResponseProductPrimaryProtocolJsonConverter))]
 public readonly record struct GetConfigurationProductsResponseProductPrimaryProtocol(string Value)
 {
-    /// <summary>The value <c>ai</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Ai { get; } = new("ai");
 
-    /// <summary>The value <c>authentication</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Authentication { get; } = new("authentication");
 
-    /// <summary>The value <c>checks</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Checks { get; } = new("checks");
 
-    /// <summary>The value <c>experimentation</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Experimentation { get; } = new("experimentation");
 
-    /// <summary>The value <c>logDrain</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol LogDrain { get; } = new("logDrain");
 
-    /// <summary>The value <c>messaging</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Messaging { get; } = new("messaging");
 
-    /// <summary>The value <c>observability</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Observability { get; } = new("observability");
 
-    /// <summary>The value <c>other</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Other { get; } = new("other");
 
-    /// <summary>The value <c>storage</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Storage { get; } = new("storage");
 
-    /// <summary>The value <c>traceDrain</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol TraceDrain { get; } = new("traceDrain");
 
-    /// <summary>The value <c>video</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Video { get; } = new("video");
 
-    /// <summary>The value <c>workflow</c>.</summary>
     public static GetConfigurationProductsResponseProductPrimaryProtocol Workflow { get; } = new("workflow");
 
     /// <summary>Converts a string to a <see cref="GetConfigurationProductsResponseProductPrimaryProtocol"/>.</summary>

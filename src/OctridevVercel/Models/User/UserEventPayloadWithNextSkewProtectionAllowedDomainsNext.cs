@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextSkewProtectionAllowedDomainsNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextSkewProtectionAllowedDomainsNext : SdkModel
 {
-    /// <summary>The <c>skewProtectionAllowedDomains</c> field.</summary>
     [JsonPropertyName("skewProtectionAllowedDomains")]
     public required IReadOnlyList<string> SkewProtectionAllowedDomains { get; init; }
 }

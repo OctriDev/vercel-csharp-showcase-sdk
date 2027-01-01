@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConnectorTokenResponse</c> object.</summary>
 public sealed record GetConnectorTokenResponse : SdkModel
 {
     /// <summary>Stable id correlating all tokens (including refreshes) back to the original authorization.</summary>
@@ -17,19 +16,15 @@ public sealed record GetConnectorTokenResponse : SdkModel
     [JsonPropertyName("claims")]
     public IReadOnlyDictionary<string, JsonNode?>? Claims { get; init; }
 
-    /// <summary>The <c>connector</c> field.</summary>
     [JsonPropertyName("connector")]
     public required GetConnectorTokenResponseConnector Connector { get; init; }
 
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required double ExpiresAt { get; init; }
 
-    /// <summary>The <c>externalSubject</c> field.</summary>
     [JsonPropertyName("externalSubject")]
     public string? ExternalSubject { get; init; }
 
-    /// <summary>The <c>installationId</c> field.</summary>
     [JsonPropertyName("installationId")]
     public string? InstallationId { get; init; }
 
@@ -37,15 +32,12 @@ public sealed record GetConnectorTokenResponse : SdkModel
     [JsonPropertyName("metadata")]
     public IReadOnlyDictionary<string, JsonNode?>? Metadata { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>tenantId</c> field.</summary>
     [JsonPropertyName("tenantId")]
     public string? TenantId { get; init; }
 
-    /// <summary>The <c>token</c> field.</summary>
     [JsonPropertyName("token")]
     public required string Token { get; init; }
 
@@ -53,7 +45,6 @@ public sealed record GetConnectorTokenResponse : SdkModel
     [JsonPropertyName("tokenGroupId")]
     public string? TokenGroupId { get; init; }
 
-    /// <summary>The <c>tokenId</c> field.</summary>
     [JsonPropertyName("tokenId")]
     public required string TokenId { get; init; }
 }

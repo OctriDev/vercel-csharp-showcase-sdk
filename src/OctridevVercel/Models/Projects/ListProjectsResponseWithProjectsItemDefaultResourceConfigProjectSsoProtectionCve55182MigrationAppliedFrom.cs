@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSsoProtectionCve55182MigrationAppliedFromJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSsoProtectionCve55182MigrationAppliedFrom(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSsoProtectionCve55182MigrationAppliedFrom All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSsoProtectionCve55182MigrationAppliedFrom AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSsoProtectionCve55182MigrationAppliedFrom Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSsoProtectionCve55182MigrationAppliedFrom ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>

@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithDatabaseNameQueryTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithDatabaseNameQueryType(string Value)
 {
-    /// <summary>The value <c>data-edit</c>.</summary>
     public static UserEventPayloadWithDatabaseNameQueryType DataEdit { get; } = new("data-edit");
 
-    /// <summary>The value <c>data-view</c>.</summary>
     public static UserEventPayloadWithDatabaseNameQueryType DataView { get; } = new("data-view");
 
-    /// <summary>The value <c>schema</c>.</summary>
     public static UserEventPayloadWithDatabaseNameQueryType Schema { get; } = new("schema");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UserEventPayloadWithDatabaseNameQueryType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithDatabaseNameQueryType"/>.</summary>

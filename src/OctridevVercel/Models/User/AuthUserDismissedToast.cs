@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>A record of when, under a certain scopeId, a toast was dismissed</summary>
 public sealed record AuthUserDismissedToast : SdkModel
 {
-    /// <summary>The <c>dismissals</c> field.</summary>
     [JsonPropertyName("dismissals")]
     public required IReadOnlyList<AuthUserDismissedToastDismissal> Dismissals { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

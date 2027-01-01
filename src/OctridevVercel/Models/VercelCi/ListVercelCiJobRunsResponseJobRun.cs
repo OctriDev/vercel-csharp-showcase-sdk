@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiJobRunsResponseJobRun</c> object.</summary>
 public sealed record ListVercelCiJobRunsResponseJobRun : SdkModel
 {
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>invocationAttempt</c> field.</summary>
     [JsonPropertyName("invocationAttempt")]
     public required double InvocationAttempt { get; init; }
 
-    /// <summary>The <c>jobDefinitionId</c> field.</summary>
     [JsonPropertyName("jobDefinitionId")]
     public required string JobDefinitionId { get; init; }
 
-    /// <summary>The <c>attempt</c> field.</summary>
     [JsonPropertyName("attempt")]
     public required double Attempt { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>started</c> field.</summary>
     [JsonPropertyName("started")]
     public ListVercelCiJobRunsResponseJobRunStarted? Started { get; init; }
 
-    /// <summary>The <c>completed</c> field.</summary>
     [JsonPropertyName("completed")]
     public ListVercelCiJobRunsResponseJobRunCompleted? Completed { get; init; }
 }

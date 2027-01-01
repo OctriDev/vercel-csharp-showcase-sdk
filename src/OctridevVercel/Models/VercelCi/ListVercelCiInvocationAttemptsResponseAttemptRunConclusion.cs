@@ -10,7 +10,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record ListVercelCiInvocationAttemptsResponseAttemptRunConclusion : SdkModel
 {
-    /// <summary>The <c>result</c> field.</summary>
     [JsonPropertyName("result")]
     public required string Result { get; init; }
 }

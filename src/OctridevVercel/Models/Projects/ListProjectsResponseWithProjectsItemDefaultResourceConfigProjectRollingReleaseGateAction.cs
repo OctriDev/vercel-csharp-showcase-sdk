@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectRollingReleaseGateActionJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectRollingReleaseGateAction(string Value)
 {
-    /// <summary>The value <c>pause</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectRollingReleaseGateAction Pause { get; } = new("pause");
 
-    /// <summary>The value <c>rollback</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectRollingReleaseGateAction Rollback { get; } = new("rollback");
 
     /// <summary>

@@ -14,11 +14,9 @@ public sealed record UpdateFlagSettingsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; init; }
 
-    /// <summary>The <c>entities</c> field.</summary>
     [JsonPropertyName("entities")]
     public IReadOnlyList<UpdateFlagSettingsEntity>? Entities { get; init; }
 

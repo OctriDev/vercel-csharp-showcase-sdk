@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseAliasConfiguredByJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseAliasConfiguredBy(string Value)
 {
-    /// <summary>The value <c>A</c>.</summary>
     public static UploadProjectAvatarResponseAliasConfiguredBy A { get; } = new("A");
 
-    /// <summary>The value <c>CNAME</c>.</summary>
     public static UploadProjectAvatarResponseAliasConfiguredBy Cname { get; } = new("CNAME");
 
-    /// <summary>The value <c>dns-01</c>.</summary>
     public static UploadProjectAvatarResponseAliasConfiguredBy Dns01 { get; } = new("dns-01");
 
-    /// <summary>The value <c>http</c>.</summary>
     public static UploadProjectAvatarResponseAliasConfiguredBy Http { get; } = new("http");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseAliasConfiguredBy"/>.</summary>

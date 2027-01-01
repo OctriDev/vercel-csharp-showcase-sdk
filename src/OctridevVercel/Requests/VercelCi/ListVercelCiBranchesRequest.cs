@@ -6,10 +6,8 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="VercelCiClient.ListBranchesAsync"/>.</summary>
 public sealed record ListVercelCiBranchesRequest
 {
-    /// <summary>The <c>query</c> field.</summary>
     public string? Query { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public double? Limit { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

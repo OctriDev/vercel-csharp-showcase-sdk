@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConditionalBypassResponseWithPagination</c> object.</summary>
 public sealed record GetConditionalBypassResponseWithPagination : SdkModel, IGetConditionalBypassResponse
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required GetConditionalBypassResponseWithPaginationPagination Pagination { get; init; }
 
-    /// <summary>The <c>result</c> field.</summary>
     [JsonPropertyName("result")]
     public required IReadOnlyList<GetConditionalBypassResponseWithPaginationResult> Result { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>A paginated list of images for a repository.</summary>
 public sealed record VcrImageList : SdkModel
 {
-    /// <summary>The <c>images</c> field.</summary>
     [JsonPropertyName("images")]
     public required IReadOnlyList<VcrImageListItem> Images { get; init; }
 

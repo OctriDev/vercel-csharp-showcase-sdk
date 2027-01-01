@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyFirewallEnabledValueActionMitigate</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyFirewallEnabledValueActionMitigate : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateFirewallConfigBodyFirewallEnabledValueActionMitigateAction Action { get; init; }
 }

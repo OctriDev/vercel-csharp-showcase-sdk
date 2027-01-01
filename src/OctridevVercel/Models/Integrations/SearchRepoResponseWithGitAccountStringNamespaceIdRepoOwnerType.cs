@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SearchRepoResponseWithGitAccountStringNamespaceIdRepoOwnerTypeJsonConverter))]
 public readonly record struct SearchRepoResponseWithGitAccountStringNamespaceIdRepoOwnerType(string Value)
 {
-    /// <summary>The value <c>team</c>.</summary>
     public static SearchRepoResponseWithGitAccountStringNamespaceIdRepoOwnerType Team { get; } = new("team");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static SearchRepoResponseWithGitAccountStringNamespaceIdRepoOwnerType User { get; } = new("user");
 
     /// <summary>

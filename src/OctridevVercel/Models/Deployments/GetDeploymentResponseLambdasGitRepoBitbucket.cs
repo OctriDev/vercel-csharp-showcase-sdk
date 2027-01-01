@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasGitRepoBitbucket</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasGitRepoBitbucket : SdkModel, IGetDeploymentResponseLambdasGitRepo
 {
-    /// <summary>The <c>defaultBranch</c> field.</summary>
     [JsonPropertyName("defaultBranch")]
     public required string DefaultBranch { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>ownerType</c> field.</summary>
     [JsonPropertyName("ownerType")]
     public required GetDeploymentResponseLambdasGitRepoBitbucketOwnerType OwnerType { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public required string Path { get; init; }
 
-    /// <summary>The <c>private</c> field.</summary>
     [JsonPropertyName("private")]
     public required bool Private { get; init; }
 
-    /// <summary>The <c>repoUuid</c> field.</summary>
     [JsonPropertyName("repoUuid")]
     public required string RepoUuid { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
@@ -43,7 +34,6 @@ public sealed record GetDeploymentResponseLambdasGitRepoBitbucket : SdkModel, IG
     [JsonRequired]
     public string Type { get; init; } = "bitbucket";
 
-    /// <summary>The <c>workspaceUuid</c> field.</summary>
     [JsonPropertyName("workspaceUuid")]
     public required string WorkspaceUuid { get; init; }
 }

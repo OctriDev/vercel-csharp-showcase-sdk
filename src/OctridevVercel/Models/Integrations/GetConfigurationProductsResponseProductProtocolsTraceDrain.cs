@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationProductsResponseProductProtocolsTraceDrain</c> object.</summary>
 public sealed record GetConfigurationProductsResponseProductProtocolsTraceDrain : SdkModel
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetConfigurationProductsResponseProductProtocolsTraceDrainStatus Status { get; init; }
 
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required string Endpoint { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public IReadOnlyDictionary<string, string>? Headers { get; init; }
 
-    /// <summary>The <c>format</c> field.</summary>
     [JsonPropertyName("format")]
     public required GetConfigurationProductsResponseProductProtocolsTraceDrainFormat Format { get; init; }
 }

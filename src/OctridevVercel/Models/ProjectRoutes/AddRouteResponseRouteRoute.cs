@@ -6,47 +6,36 @@ namespace OctridevVercel;
 /// <summary>The route definition from @vercel/routing-utils.</summary>
 public sealed record AddRouteResponseRouteRoute : SdkModel
 {
-    /// <summary>The <c>caseSensitive</c> field.</summary>
     [JsonPropertyName("caseSensitive")]
     public bool? CaseSensitive { get; init; }
 
-    /// <summary>The <c>check</c> field.</summary>
     [JsonPropertyName("check")]
     public bool? Check { get; init; }
 
-    /// <summary>The <c>continue</c> field.</summary>
     [JsonPropertyName("continue")]
     public bool? Continue { get; init; }
 
-    /// <summary>The <c>dest</c> field.</summary>
     [JsonPropertyName("dest")]
     public string? Dest { get; init; }
 
-    /// <summary>The <c>destination</c> field.</summary>
     [JsonPropertyName("destination")]
     public AddRouteResponseRouteRouteDestination? Destination { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public IReadOnlyList<IAddRouteResponseRouteRouteHasItem>? Has { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public IReadOnlyDictionary<string, string>? Headers { get; init; }
 
-    /// <summary>The <c>important</c> field.</summary>
     [JsonPropertyName("important")]
     public bool? Important { get; init; }
 
-    /// <summary>The <c>locale</c> field.</summary>
     [JsonPropertyName("locale")]
     public AddRouteResponseRouteRouteLocale? Locale { get; init; }
 
-    /// <summary>The <c>methods</c> field.</summary>
     [JsonPropertyName("methods")]
     public IReadOnlyList<string>? Methods { get; init; }
 
@@ -65,19 +54,15 @@ public sealed record AddRouteResponseRouteRoute : SdkModel
     [JsonPropertyName("middlewareRawSrc")]
     public IReadOnlyList<string>? MiddlewareRawSrc { get; init; }
 
-    /// <summary>The <c>missing</c> field.</summary>
     [JsonPropertyName("missing")]
     public IReadOnlyList<IAddRouteResponseRouteRouteMissingItem>? Missing { get; init; }
 
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public AddRouteResponseRouteRouteMitigate? Mitigate { get; init; }
 
-    /// <summary>The <c>override</c> field.</summary>
     [JsonPropertyName("override")]
     public bool? Override { get; init; }
 
-    /// <summary>The <c>respectOriginCacheControl</c> field.</summary>
     [JsonPropertyName("respectOriginCacheControl")]
     public bool? RespectOriginCacheControl { get; init; }
 
@@ -92,19 +77,15 @@ public sealed record AddRouteResponseRouteRoute : SdkModel
     [JsonPropertyName("source")]
     public string? Source { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public required string Src { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public double? Status { get; init; }
 
-    /// <summary>The <c>statusCode</c> field.</summary>
     [JsonPropertyName("statusCode")]
     public double? StatusCode { get; init; }
 
-    /// <summary>The <c>transforms</c> field.</summary>
     [JsonPropertyName("transforms")]
     public IReadOnlyList<IAddRouteResponseRouteRouteTransformsItem>? Transforms { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPreviousNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPreviousNext : SdkModel
 {
-    /// <summary>The <c>deploymentSources</c> field.</summary>
     [JsonPropertyName("deploymentSources")]
     public IReadOnlyList<JsonNode?>? DeploymentSources { get; init; }
 
-    /// <summary>The <c>gitSources</c> field.</summary>
     [JsonPropertyName("gitSources")]
     public IReadOnlyList<JsonNode?>? GitSources { get; init; }
 }

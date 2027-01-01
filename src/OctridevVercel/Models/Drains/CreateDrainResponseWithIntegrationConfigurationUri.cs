@@ -3,90 +3,68 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDrainResponseWithIntegrationConfigurationUri</c> object.</summary>
 public sealed record CreateDrainResponseWithIntegrationConfigurationUri : SdkModel, ICreateDrainResponse
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>delivery</c> field.</summary>
     [JsonPropertyName("delivery")]
     public required ICreateDrainResponseWithIntegrationConfigurationUriDelivery Delivery { get; init; }
 
-    /// <summary>The <c>disabledAt</c> field.</summary>
     [JsonPropertyName("disabledAt")]
     public double? DisabledAt { get; init; }
 
-    /// <summary>The <c>disabledBy</c> field.</summary>
     [JsonPropertyName("disabledBy")]
     public string? DisabledBy { get; init; }
 
-    /// <summary>The <c>disabledReason</c> field.</summary>
     [JsonPropertyName("disabledReason")]
     public CreateDrainResponseWithIntegrationConfigurationUriDisabledReason? DisabledReason { get; init; }
 
-    /// <summary>The <c>firstErrorTimestamp</c> field.</summary>
     [JsonPropertyName("firstErrorTimestamp")]
     public double? FirstErrorTimestamp { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public IReadOnlyList<string>? ProjectIds { get; init; }
 
-    /// <summary>The <c>sampling</c> field.</summary>
     [JsonPropertyName("sampling")]
     public IReadOnlyList<CreateDrainResponseWithIntegrationConfigurationUriSampling>? Sampling { get; init; }
 
-    /// <summary>The <c>schemas</c> field.</summary>
     [JsonPropertyName("schemas")]
     public required CreateDrainResponseWithIntegrationConfigurationUriSchemas Schemas { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required ICreateDrainResponseWithIntegrationConfigurationUriSource Source { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public CreateDrainResponseWithIntegrationConfigurationUriStatus? Status { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 
-    /// <summary>The <c>filterV2</c> field.</summary>
     [JsonPropertyName("filterV2")]
     public CreateDrainResponseWithIntegrationConfigurationUriFilterV2? FilterV2 { get; init; }
 
-    /// <summary>The <c>integrationConfigurationUri</c> field.</summary>
     [JsonPropertyName("integrationConfigurationUri")]
     public string? IntegrationConfigurationUri { get; init; }
 
-    /// <summary>The <c>integrationIcon</c> field.</summary>
     [JsonPropertyName("integrationIcon")]
     public string? IntegrationIcon { get; init; }
 
-    /// <summary>The <c>integrationWebsite</c> field.</summary>
     [JsonPropertyName("integrationWebsite")]
     public string? IntegrationWebsite { get; init; }
 
-    /// <summary>The <c>projectAccess</c> field.</summary>
     [JsonPropertyName("projectAccess")]
     public ICreateDrainResponseWithIntegrationConfigurationUriProjectAccess? ProjectAccess { get; init; }
 }

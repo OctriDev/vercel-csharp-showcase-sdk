@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TeamResourceConfigBuildEntitlements</c> object.</summary>
 public sealed record TeamResourceConfigBuildEntitlements : SdkModel
 {
-    /// <summary>The <c>enhancedBuilds</c> field.</summary>
     [JsonPropertyName("enhancedBuilds")]
     public bool? EnhancedBuilds { get; init; }
 }

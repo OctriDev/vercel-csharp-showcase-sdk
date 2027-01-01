@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorClaimsRequiredDetails</c> object.</summary>
 public sealed record GetOrderResponseErrorClaimsRequiredDetails : SdkModel
 {
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 
-    /// <summary>The <c>domainNames</c> field.</summary>
     [JsonPropertyName("domainNames")]
     public required IReadOnlyList<string> DomainNames { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError

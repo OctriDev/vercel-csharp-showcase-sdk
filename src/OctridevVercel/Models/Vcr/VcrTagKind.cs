@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(VcrTagKindJsonConverter))]
 public readonly record struct VcrTagKind(string Value)
 {
-    /// <summary>The value <c>attestation</c>.</summary>
     public static VcrTagKind Attestation { get; } = new("attestation");
 
-    /// <summary>The value <c>index</c>.</summary>
     public static VcrTagKind Index { get; } = new("index");
 
-    /// <summary>The value <c>manifest</c>.</summary>
     public static VcrTagKind Manifest { get; } = new("manifest");
 
     /// <summary>Converts a string to a <see cref="VcrTagKind"/>.</summary>

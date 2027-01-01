@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriDeliveryS3</c> object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriDeliveryS3
     : SdkModel,
         IListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriDelivery
@@ -15,11 +12,9 @@ public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemInteg
     [JsonRequired]
     public string Compression { get; init; } = "none";
 
-    /// <summary>The <c>encoding</c> field.</summary>
     [JsonPropertyName("encoding")]
     public required ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriDeliveryS3Encoding Encoding { get; init; }
 
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required string Endpoint { get; init; }
 
@@ -28,19 +23,15 @@ public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemInteg
     [JsonRequired]
     public string FileStructure { get; init; } = "hive";
 
-    /// <summary>The <c>objectAcl</c> field.</summary>
     [JsonPropertyName("objectAcl")]
     public ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriDeliveryS3ObjectAcl? ObjectAcl { get; init; }
 
-    /// <summary>The <c>region</c> field.</summary>
     [JsonPropertyName("region")]
     public required string Region { get; init; }
 
-    /// <summary>The <c>roleArn</c> field.</summary>
     [JsonPropertyName("roleArn")]
     public required string RoleArn { get; init; }
 
-    /// <summary>The <c>serverSideEncryption</c> field.</summary>
     [JsonPropertyName("serverSideEncryption")]
     public ListLogDrainsResponseObjectDrainsObjectListWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption? ServerSideEncryption { get; init; }
 

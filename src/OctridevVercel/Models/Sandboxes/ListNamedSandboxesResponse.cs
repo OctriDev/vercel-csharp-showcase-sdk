@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListNamedSandboxesResponse</c> object.</summary>
 public sealed record ListNamedSandboxesResponse : SdkModel
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListNamedSandboxesResponsePagination Pagination { get; init; }
 
-    /// <summary>The <c>sandboxes</c> field.</summary>
     [JsonPropertyName("sandboxes")]
     public required IReadOnlyList<NamedSandbox> Sandboxes { get; init; }
 }

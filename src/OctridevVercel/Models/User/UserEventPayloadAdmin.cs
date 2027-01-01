@@ -22,7 +22,6 @@ public sealed record UserEventPayloadAdmin : SdkModel
     [JsonPropertyName("stripeOrganisation")]
     public string? StripeOrganisation { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
@@ -30,7 +29,6 @@ public sealed record UserEventPayloadAdmin : SdkModel
     [JsonPropertyName("actorId")]
     public required string ActorId { get; init; }
 
-    /// <summary>The <c>actorName</c> field.</summary>
     [JsonPropertyName("actorName")]
     public string? ActorName { get; init; }
 

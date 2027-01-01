@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagResponseEnvironmentsValueRuleOutcomeRolloutBase</c> object.</summary>
 public sealed record UpdateFlagResponseEnvironmentsValueRuleOutcomeRolloutBase : SdkModel
 {
-    /// <summary>The <c>attribute</c> field.</summary>
     [JsonPropertyName("attribute")]
     public required string Attribute { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 

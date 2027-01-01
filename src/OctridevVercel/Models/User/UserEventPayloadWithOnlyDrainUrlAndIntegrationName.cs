@@ -18,12 +18,10 @@ public sealed record UserEventPayloadWithOnlyDrainUrlAndIntegrationName : SdkMod
         DrainUrl = drainUrl;
     }
 
-    /// <summary>The <c>drainUrl</c> field.</summary>
     [JsonPropertyName("drainUrl")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DrainUrl { get; init; }
 
-    /// <summary>The <c>integrationName</c> field.</summary>
     [JsonPropertyName("integrationName")]
     public string? IntegrationName { get; init; }
 }

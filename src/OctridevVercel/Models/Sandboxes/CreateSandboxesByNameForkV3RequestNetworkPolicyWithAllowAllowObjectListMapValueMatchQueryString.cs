@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateSandboxesByNameForkV3RequestNetworkPolicyWithAllowAllowObjectListMapValueMatchQueryString</c>
-/// object.
-/// </summary>
 public sealed record CreateSandboxesByNameForkV3RequestNetworkPolicyWithAllowAllowObjectListMapValueMatchQueryString
     : SdkModel
 {

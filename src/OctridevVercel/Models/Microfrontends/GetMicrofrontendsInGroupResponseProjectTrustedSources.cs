@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectTrustedSources</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectTrustedSources : SdkModel
 {
     /// <summary>
@@ -14,11 +13,9 @@ public sealed record GetMicrofrontendsInGroupResponseProjectTrustedSources : Sdk
     [JsonPropertyName("enableVercelCiSameRepository")]
     public bool? EnableVercelCiSameRepository { get; init; }
 
-    /// <summary>The <c>oidcProviders</c> field.</summary>
     [JsonPropertyName("oidcProviders")]
     public IReadOnlyDictionary<string, IReadOnlyList<GetMicrofrontendsInGroupResponseProjectTrustedSourcesOidcProvidersValue>>? OidcProviders { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyDictionary<string, GetMicrofrontendsInGroupResponseProjectTrustedSourcesProjectsValue>? Projects { get; init; }
 }

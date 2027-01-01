@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectMembersResponseObjectMember</c> object.</summary>
 public sealed record GetProjectMembersResponseObjectMember : SdkModel
 {
     /// <summary>ID of the file for the Avatar of this member.</summary>

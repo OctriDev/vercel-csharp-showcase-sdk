@@ -10,7 +10,6 @@ public sealed record ConnectConnectorAppTokens : SdkModel
     [JsonPropertyName("crossInstallation")]
     public required bool CrossInstallation { get; init; }
 
-    /// <summary>The <c>isStaticCredential</c> field.</summary>
     [JsonPropertyName("isStaticCredential")]
     public required bool IsStaticCredential { get; init; }
 

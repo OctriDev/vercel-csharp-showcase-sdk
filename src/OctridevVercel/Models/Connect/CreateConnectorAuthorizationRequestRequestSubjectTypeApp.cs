@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConnectorAuthorizationRequestRequestSubjectTypeApp</c> object.</summary>
 public sealed record CreateConnectorAuthorizationRequestRequestSubjectTypeApp
     : SdkModel,
         ICreateConnectorAuthorizationRequestRequestSubject

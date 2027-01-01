@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="BulkRedirectsClient.GetVersionsAsync"/>.</summary>
 public sealed record GetVersionsRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

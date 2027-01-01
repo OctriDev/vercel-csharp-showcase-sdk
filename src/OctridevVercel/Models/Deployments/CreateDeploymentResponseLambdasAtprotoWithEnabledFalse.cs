@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasAtprotoWithEnabledFalse</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasAtprotoWithEnabledFalse
     : SdkModel,
         ICreateDeploymentResponseLambdasAtproto

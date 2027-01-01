@@ -14,14 +14,29 @@ internal static class EventStream
         params string[] path) =>
         (response, cancellationToken) => DecodeLinesAsync(response, typeInfo, path, cancellationToken);
 
+    /// <summary>
+    /// The same for an API whose events have no <c>error</c> field: an object in one is the error that ended the
+    /// stream.
+    /// </summary>
+    public static Func<HttpResponseMessage, CancellationToken, IAsyncEnumerable<T>> LinesOrError<T>(
+        JsonTypeInfo<T> typeInfo,
+        params string[] path) =>
+        (response, cancellationToken) => DecodeLinesAsync(response, typeInfo, path, cancellationToken, true);
+
     private static async IAsyncEnumerable<T> DecodeLinesAsync<T>(
         HttpResponseMessage response,
         JsonTypeInfo<T> typeInfo,
         string[] path,
-        [EnumeratorCancellation] CancellationToken cancellationToken)
+        [EnumeratorCancellation] CancellationToken cancellationToken,
+        bool errorFrames = false)
     {
         await foreach (var text in LinesAsync(response, cancellationToken).ConfigureAwait(false))
         {
+            if (errorFrames)
+            {
+                ResponseReader.ThrowIfError(text, response);
+            }
+
             yield return ResponseReader.DecodeEvent(text, typeInfo, path, response);
         }
     }

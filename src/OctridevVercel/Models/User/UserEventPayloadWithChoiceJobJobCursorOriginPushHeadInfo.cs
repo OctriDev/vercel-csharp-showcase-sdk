@@ -14,7 +14,6 @@ public sealed record UserEventPayloadWithChoiceJobJobCursorOriginPushHeadInfo : 
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
@@ -26,7 +25,6 @@ public sealed record UserEventPayloadWithChoiceJobJobCursorOriginPushHeadInfo : 
     [JsonPropertyName("repoId")]
     public required string RepoId { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 }

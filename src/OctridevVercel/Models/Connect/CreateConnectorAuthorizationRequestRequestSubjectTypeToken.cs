@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConnectorAuthorizationRequestRequestSubjectTypeToken</c> object.</summary>
 public sealed record CreateConnectorAuthorizationRequestRequestSubjectTypeToken
     : SdkModel,
         ICreateConnectorAuthorizationRequestRequestSubject
@@ -12,7 +11,6 @@ public sealed record CreateConnectorAuthorizationRequestRequestSubjectTypeToken
     [JsonPropertyName("type")]
     public string Type { get; } = "token";
 
-    /// <summary>The <c>token</c> field.</summary>
     [JsonPropertyName("token")]
     public required string Token { get; init; }
 }

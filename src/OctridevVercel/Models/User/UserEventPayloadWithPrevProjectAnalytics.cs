@@ -22,22 +22,18 @@ public sealed record UserEventPayloadWithPrevProjectAnalytics : SdkModel
         ProjectId = null!;
     }
 
-    /// <summary>The <c>prevProjectAnalytics</c> field.</summary>
     [JsonPropertyName("prevProjectAnalytics")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics? PrevProjectAnalytics { get; init; }
 
-    /// <summary>The <c>projectAnalytics</c> field.</summary>
     [JsonPropertyName("projectAnalytics")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics? ProjectAnalytics { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 }

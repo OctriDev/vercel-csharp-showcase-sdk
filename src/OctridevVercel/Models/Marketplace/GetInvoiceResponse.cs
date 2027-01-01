@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetInvoiceResponse</c> object.</summary>
 public sealed record GetInvoiceResponse : SdkModel
 {
     /// <summary>System creation date. ISO 8601 timestamp.</summary>

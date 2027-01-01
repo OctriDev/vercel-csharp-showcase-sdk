@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationsResponseInvocationSandboxNamed</c> object.</summary>
 public sealed record ListVercelCiInvocationsResponseInvocationSandboxNamed : SdkModel
 {
-    /// <summary>The <c>sandboxName</c> field.</summary>
     [JsonPropertyName("sandboxName")]
     public required string SandboxName { get; init; }
 
-    /// <summary>The <c>workingDirectory</c> field.</summary>
     [JsonPropertyName("workingDirectory")]
     public required string WorkingDirectory { get; init; }
 
-    /// <summary>The <c>readyAt</c> field.</summary>
     [JsonPropertyName("readyAt")]
     public double? ReadyAt { get; init; }
 }

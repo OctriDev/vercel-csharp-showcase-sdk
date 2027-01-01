@@ -35,7 +35,6 @@ public sealed record UploadArtifactRequest
     /// </summary>
     public string? XArtifactDirtyHash { get; init; }
 
-    /// <summary>The <c>body</c> field.</summary>
     public required FileUpload Body { get; init; }
 
     internal void Validate()

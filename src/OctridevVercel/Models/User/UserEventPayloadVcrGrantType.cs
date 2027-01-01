@@ -12,14 +12,11 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadVcrGrantTypeJsonConverter))]
 public readonly record struct UserEventPayloadVcrGrantType(string Value)
 {
-    /// <summary>The value <c>authorization_code</c>.</summary>
     public static UserEventPayloadVcrGrantType AuthorizationCode { get; } = new("authorization_code");
 
-    /// <summary>The value <c>urn:ietf:params:oauth:grant-type:device_code</c>.</summary>
     public static UserEventPayloadVcrGrantType UrnIetfParamsOauthGrantTypeDeviceCode { get; } = new(
         "urn:ietf:params:oauth:grant-type:device_code");
 
-    /// <summary>The value <c>urn:ietf:params:oauth:grant-type:token-exchange</c>.</summary>
     public static UserEventPayloadVcrGrantType UrnIetfParamsOauthGrantTypeTokenExchange { get; } = new(
         "urn:ietf:params:oauth:grant-type:token-exchange");
 

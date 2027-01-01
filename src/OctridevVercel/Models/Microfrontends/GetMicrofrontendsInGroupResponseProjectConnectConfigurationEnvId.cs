@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvIdJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectConnectConfigurationEnvId Production { get; } = new("production");
 
     /// <summary>

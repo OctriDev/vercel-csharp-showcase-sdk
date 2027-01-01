@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseFlagsObjectDefinitionsValue</c> object.</summary>
 public sealed record CancelDeploymentResponseFlagsObjectDefinitionsValue : SdkModel
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>options</c> field.</summary>
     [JsonPropertyName("options")]
     public IReadOnlyList<CancelDeploymentResponseFlagsObjectDefinitionsValueOption>? Options { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public string? Url { get; init; }
 }

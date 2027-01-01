@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchRepoResponseWithErrorError</c> object.</summary>
 public sealed record SearchRepoResponseWithErrorError : SdkModel
 {
     /// <summary>Always <c>installation_not_found</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record SearchRepoResponseWithErrorError : SdkModel
     [JsonRequired]
     public string Code { get; init; } = "installation_not_found";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

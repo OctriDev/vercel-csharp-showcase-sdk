@@ -14,7 +14,6 @@ public sealed record CreateVercelCiTaskConfigurationPullRequestRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>tasks</c> field.</summary>
     [JsonPropertyName("tasks")]
     public required IReadOnlyList<CreateVercelCiTaskConfigurationPullRequestTask> Tasks { get; init; }
 

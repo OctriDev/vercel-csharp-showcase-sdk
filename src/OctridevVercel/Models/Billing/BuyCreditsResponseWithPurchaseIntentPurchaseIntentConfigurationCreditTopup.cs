@@ -26,7 +26,6 @@ public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigura
     [JsonRequired]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptions Options { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Output { get; init; }

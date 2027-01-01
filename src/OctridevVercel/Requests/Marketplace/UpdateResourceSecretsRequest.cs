@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="MarketplaceClient.UpdateResourceSecretsAsync"/>.</summary>
 public sealed record UpdateResourceSecretsRequest
 {
-    /// <summary>The <c>secrets</c> field.</summary>
     [JsonPropertyName("secrets")]
     public required IReadOnlyList<UpdateResourceSecretsSecret> Secrets { get; init; }
 

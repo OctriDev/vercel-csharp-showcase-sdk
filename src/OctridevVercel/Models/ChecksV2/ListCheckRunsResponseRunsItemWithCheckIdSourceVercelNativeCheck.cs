@@ -8,11 +8,9 @@ public sealed record ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeC
     : SdkModel,
         IListCheckRunsResponseRunsItemWithCheckIdSource
 {
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin? Origin { get; init; }
 
-    /// <summary>The <c>subKind</c> field.</summary>
     [JsonPropertyName("subKind")]
     public ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind? SubKind { get; init; }
 }

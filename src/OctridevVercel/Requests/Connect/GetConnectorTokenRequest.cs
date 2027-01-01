@@ -6,31 +6,24 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="ConnectClient.GetConnectorTokenAsync"/>.</summary>
 public sealed record GetConnectorTokenRequest
 {
-    /// <summary>The <c>subject</c> field.</summary>
     [JsonPropertyName("subject")]
     public IGetConnectorTokenRequestSubject? Subject { get; init; }
 
-    /// <summary>The <c>installationId</c> field.</summary>
     [JsonPropertyName("installationId")]
     public string? InstallationId { get; init; }
 
-    /// <summary>The <c>audience</c> field.</summary>
     [JsonPropertyName("audience")]
     public IReadOnlyList<string>? Audience { get; init; }
 
-    /// <summary>The <c>scopes</c> field.</summary>
     [JsonPropertyName("scopes")]
     public IReadOnlyList<string>? Scopes { get; init; }
 
-    /// <summary>The <c>resources</c> field.</summary>
     [JsonPropertyName("resources")]
     public IReadOnlyList<string>? Resources { get; init; }
 
-    /// <summary>The <c>authorizationDetails</c> field.</summary>
     [JsonPropertyName("authorizationDetails")]
     public IReadOnlyList<GetConnectorTokenAuthorizationDetail>? AuthorizationDetails { get; init; }
 
-    /// <summary>The <c>validityBufferMs</c> field.</summary>
     [JsonPropertyName("validityBufferMs")]
     public double? ValidityBufferMs { get; init; }
 }

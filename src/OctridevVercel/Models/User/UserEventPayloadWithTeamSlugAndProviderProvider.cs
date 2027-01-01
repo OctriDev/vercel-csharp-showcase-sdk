@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithTeamSlugAndProviderProviderJsonConverter))]
 public readonly record struct UserEventPayloadWithTeamSlugAndProviderProvider(string Value)
 {
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadWithTeamSlugAndProviderProvider Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>stripe</c>.</summary>
     public static UserEventPayloadWithTeamSlugAndProviderProvider Stripe { get; } = new("stripe");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithTeamSlugAndProviderProvider"/>.</summary>

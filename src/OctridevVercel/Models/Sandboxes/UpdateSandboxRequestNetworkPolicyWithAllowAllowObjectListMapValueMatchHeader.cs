@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateSandboxRequestNetworkPolicyWithAllowAllowObjectListMapValueMatchHeader</c> object.
-/// </summary>
 public sealed record UpdateSandboxRequestNetworkPolicyWithAllowAllowObjectListMapValueMatchHeader : SdkModel
 {
     /// <summary>Matcher for the entry key (header name or query key).</summary>

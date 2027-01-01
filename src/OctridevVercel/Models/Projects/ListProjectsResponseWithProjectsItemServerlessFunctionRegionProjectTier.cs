@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectTierJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectTier(string Value)
 {
-    /// <summary>The value <c>priority</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectTier Priority { get; } = new("priority");
 
     /// <summary>

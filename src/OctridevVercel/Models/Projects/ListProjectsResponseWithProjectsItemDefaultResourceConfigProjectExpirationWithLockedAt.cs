@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectExpirationWithLockedAt</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectExpirationWithLockedAt
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectExpiration

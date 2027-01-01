@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>set of dashboard view preferences (cards or list) per scopeId</summary>
 public sealed record AuthUserActiveDashboardView : SdkModel
 {
-    /// <summary>The <c>favoritesViewPreference</c> field.</summary>
     [JsonPropertyName("favoritesViewPreference")]
     public AuthUserActiveDashboardViewFavoritesViewPreference? FavoritesViewPreference { get; init; }
 
-    /// <summary>The <c>recentsViewPreference</c> field.</summary>
     [JsonPropertyName("recentsViewPreference")]
     public AuthUserActiveDashboardViewRecentsViewPreference? RecentsViewPreference { get; init; }
 
-    /// <summary>The <c>scopeId</c> field.</summary>
     [JsonPropertyName("scopeId")]
     public required string ScopeId { get; init; }
 
-    /// <summary>The <c>viewPreference</c> field.</summary>
     [JsonPropertyName("viewPreference")]
     public AuthUserActiveDashboardViewViewPreference? ViewPreference { get; init; }
 }

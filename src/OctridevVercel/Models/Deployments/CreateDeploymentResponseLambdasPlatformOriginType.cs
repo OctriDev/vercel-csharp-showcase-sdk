@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasPlatformOriginTypeJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasPlatformOriginType(string Value)
 {
-    /// <summary>The value <c>id</c>.</summary>
     public static CreateDeploymentResponseLambdasPlatformOriginType Id { get; } = new("id");
 
-    /// <summary>The value <c>url</c>.</summary>
     public static CreateDeploymentResponseLambdasPlatformOriginType Url { get; } = new("url");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasPlatformOriginType"/>.</summary>

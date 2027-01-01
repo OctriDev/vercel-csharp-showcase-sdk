@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithApprovalScope : SdkModel
 {
-    /// <summary>The <c>approvalScope</c> field.</summary>
     [JsonPropertyName("approvalScope")]
     public UserEventPayloadWithApprovalScopeApprovalScope? ApprovalScope { get; init; }
 
-    /// <summary>The <c>justification</c> field.</summary>
     [JsonPropertyName("justification")]
     public required string Justification { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public UserEventPayloadWithApprovalScopeKind? Kind { get; init; }
 
-    /// <summary>The <c>previousStatus</c> field.</summary>
     [JsonPropertyName("previousStatus")]
     public required string PreviousStatus { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

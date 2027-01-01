@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadFileResponseObject</c> object.</summary>
 public sealed record UploadFileResponseObject : SdkModel
 {
     /// <summary>Array of URLs where the file was updated</summary>

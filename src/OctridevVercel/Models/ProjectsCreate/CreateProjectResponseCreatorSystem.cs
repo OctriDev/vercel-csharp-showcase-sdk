@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseCreatorSystem</c> object.</summary>
 public sealed record CreateProjectResponseCreatorSystem : SdkModel, ICreateProjectResponseCreator
 {
     /// <summary>Always <c>system</c>.</summary>

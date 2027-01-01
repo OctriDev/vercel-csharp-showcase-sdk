@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDrainsResponseDrainsItemSourceModelSelfServedDefaultForJsonConverter))]
 public readonly record struct GetDrainsResponseDrainsItemSourceModelSelfServedDefaultFor(string Value)
 {
-    /// <summary>The value <c>eve-tracing</c>.</summary>
     public static GetDrainsResponseDrainsItemSourceModelSelfServedDefaultFor EveTracing { get; } = new("eve-tracing");
 
     /// <summary>

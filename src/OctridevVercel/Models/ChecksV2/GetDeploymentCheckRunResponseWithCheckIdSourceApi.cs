@@ -13,7 +13,6 @@ public sealed record GetDeploymentCheckRunResponseWithCheckIdSourceApi
     [JsonRequired]
     public string Origin { get; init; } = "api";
 
-    /// <summary>The <c>selection</c> field.</summary>
     [JsonPropertyName("selection")]
     public required IGetDeploymentCheckRunResponseWithCheckIdSourceApiSelection Selection { get; init; }
 

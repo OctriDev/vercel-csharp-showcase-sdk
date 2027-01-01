@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteDeploymentResponse</c> object.</summary>
 public sealed record DeleteDeploymentResponse : SdkModel
 {
     /// <summary>A constant with the final state of the deployment.</summary>

@@ -13,7 +13,6 @@ public sealed record BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionI
     [JsonRequired]
     public string Mode { get; init; } = "async";
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus Status { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentDataRulesItemConditionsItemRhsRegex</c> object.</summary>
 public sealed record SegmentDataRulesItemConditionsItemRhsRegex : SdkModel
 {
-    /// <summary>The <c>flags</c> field.</summary>
     [JsonPropertyName("flags")]
     public required string Flags { get; init; }
 
-    /// <summary>The <c>pattern</c> field.</summary>
     [JsonPropertyName("pattern")]
     public required string Pattern { get; init; }
 

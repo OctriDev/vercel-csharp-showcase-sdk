@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequestsMemoryJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory(string Value)
 {
-    /// <summary>The value <c>1Gi</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value1Gi { get; } = new("1Gi");
 
-    /// <summary>The value <c>2Gi</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value2Gi { get; } = new("2Gi");
 
-    /// <summary>The value <c>4Gi</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value4Gi { get; } = new("4Gi");
 
-    /// <summary>The value <c>8Gi</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Value8Gi { get; } = new("8Gi");
 
     /// <summary>

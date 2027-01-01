@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateSharedEnvVariableUpdatesValueTypeJsonConverter))]
 public readonly record struct UpdateSharedEnvVariableUpdatesValueType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static UpdateSharedEnvVariableUpdatesValueType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static UpdateSharedEnvVariableUpdatesValueType Sensitive { get; } = new("sensitive");
 
     /// <summary>Converts a string to a <see cref="UpdateSharedEnvVariableUpdatesValueType"/>.</summary>

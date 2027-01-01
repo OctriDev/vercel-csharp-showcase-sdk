@@ -3,98 +3,74 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProject</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProject : SdkModel
 {
-    /// <summary>The <c>accountId</c> field.</summary>
     [JsonPropertyName("accountId")]
     public required string AccountId { get; init; }
 
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public required IReadOnlyList<GetMicrofrontendsInGroupResponseProjectAlias> Alias { get; init; }
 
-    /// <summary>The <c>analytics</c> field.</summary>
     [JsonPropertyName("analytics")]
     public GetMicrofrontendsInGroupResponseProjectAnalytics? Analytics { get; init; }
 
-    /// <summary>The <c>appliedCve55182Migration</c> field.</summary>
     [JsonPropertyName("appliedCve55182Migration")]
     public bool? AppliedCve55182Migration { get; init; }
 
-    /// <summary>The <c>autoAssignCustomDomains</c> field.</summary>
     [JsonPropertyName("autoAssignCustomDomains")]
     public bool? AutoAssignCustomDomains { get; init; }
 
-    /// <summary>The <c>autoAssignCustomDomainsUpdatedBy</c> field.</summary>
     [JsonPropertyName("autoAssignCustomDomainsUpdatedBy")]
     public string? AutoAssignCustomDomainsUpdatedBy { get; init; }
 
-    /// <summary>The <c>autoExposeSystemEnvs</c> field.</summary>
     [JsonPropertyName("autoExposeSystemEnvs")]
     public bool? AutoExposeSystemEnvs { get; init; }
 
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     public string? Avatar { get; init; }
 
-    /// <summary>The <c>avatarDarkMode</c> field.</summary>
     [JsonPropertyName("avatarDarkMode")]
     public string? AvatarDarkMode { get; init; }
 
-    /// <summary>The <c>blobs</c> field.</summary>
     [JsonPropertyName("blobs")]
     public GetMicrofrontendsInGroupResponseProjectBlobs? Blobs { get; init; }
 
-    /// <summary>The <c>buildCommand</c> field.</summary>
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 
-    /// <summary>The <c>concurrencyBucketName</c> field.</summary>
     [JsonPropertyName("concurrencyBucketName")]
     public string? ConcurrencyBucketName { get; init; }
 
-    /// <summary>The <c>connectBuildsEnabled</c> field.</summary>
     [JsonPropertyName("connectBuildsEnabled")]
     public bool? ConnectBuildsEnabled { get; init; }
 
-    /// <summary>The <c>connectConfigurationId</c> field.</summary>
     [JsonPropertyName("connectConfigurationId")]
     public string? ConnectConfigurationId { get; init; }
 
-    /// <summary>The <c>connectConfigurations</c> field.</summary>
     [JsonPropertyName("connectConfigurations")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectConnectConfiguration>? ConnectConfigurations { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>creator</c> field.</summary>
     [JsonPropertyName("creator")]
     public IGetMicrofrontendsInGroupResponseProjectsItemCreator? Creator { get; init; }
 
-    /// <summary>The <c>crons</c> field.</summary>
     [JsonPropertyName("crons")]
     public GetMicrofrontendsInGroupResponseProjectCrons? Crons { get; init; }
 
-    /// <summary>The <c>customEnvironments</c> field.</summary>
     [JsonPropertyName("customEnvironments")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectCustomEnvironment>? CustomEnvironments { get; init; }
 
-    /// <summary>The <c>customerSupportCodeVisibility</c> field.</summary>
     [JsonPropertyName("customerSupportCodeVisibility")]
     public bool? CustomerSupportCodeVisibility { get; init; }
 
-    /// <summary>The <c>dataCache</c> field.</summary>
     [JsonPropertyName("dataCache")]
     public GetMicrofrontendsInGroupResponseProjectDataCache? DataCache { get; init; }
 
-    /// <summary>The <c>defaultResourceConfig</c> field.</summary>
     [JsonPropertyName("defaultResourceConfig")]
     public required GetMicrofrontendsInGroupResponseProjectDefaultResourceConfig DefaultResourceConfig { get; init; }
 
@@ -114,143 +90,108 @@ public sealed record GetMicrofrontendsInGroupResponseProject : SdkModel
     [JsonPropertyName("deploymentPolicy")]
     public GetMicrofrontendsInGroupResponseProjectDeploymentPolicy? DeploymentPolicy { get; init; }
 
-    /// <summary>The <c>devCommand</c> field.</summary>
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
-    /// <summary>The <c>directoryListing</c> field.</summary>
     [JsonPropertyName("directoryListing")]
     public required bool DirectoryListing { get; init; }
 
-    /// <summary>The <c>dismissedToasts</c> field.</summary>
     [JsonPropertyName("dismissedToasts")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectDismissedToast>? DismissedToasts { get; init; }
 
-    /// <summary>The <c>enableAffectedProjectsDeployments</c> field.</summary>
     [JsonPropertyName("enableAffectedProjectsDeployments")]
     public bool? EnableAffectedProjectsDeployments { get; init; }
 
-    /// <summary>The <c>enableExternalRewriteCaching</c> field.</summary>
     [JsonPropertyName("enableExternalRewriteCaching")]
     public bool? EnableExternalRewriteCaching { get; init; }
 
-    /// <summary>The <c>enablePreviewFeedback</c> field.</summary>
     [JsonPropertyName("enablePreviewFeedback")]
     public bool? EnablePreviewFeedback { get; init; }
 
-    /// <summary>The <c>enableProductionFeedback</c> field.</summary>
     [JsonPropertyName("enableProductionFeedback")]
     public bool? EnableProductionFeedback { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectEnv>? Env { get; init; }
 
-    /// <summary>The <c>expiration</c> field.</summary>
     [JsonPropertyName("expiration")]
     public IGetMicrofrontendsInGroupResponseProjectsItemExpiration? Expiration { get; init; }
 
-    /// <summary>The <c>features</c> field.</summary>
     [JsonPropertyName("features")]
     public GetMicrofrontendsInGroupResponseProjectFeatures? Features { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public GetMicrofrontendsInGroupResponseProjectFramework? Framework { get; init; }
 
-    /// <summary>The <c>gitComments</c> field.</summary>
     [JsonPropertyName("gitComments")]
     public GetMicrofrontendsInGroupResponseProjectGitComments? GitComments { get; init; }
 
-    /// <summary>The <c>gitForkProtection</c> field.</summary>
     [JsonPropertyName("gitForkProtection")]
     public bool? GitForkProtection { get; init; }
 
-    /// <summary>The <c>gitLFS</c> field.</summary>
     [JsonPropertyName("gitLFS")]
     public bool? GitLfs { get; init; }
 
-    /// <summary>The <c>gitProviderOptions</c> field.</summary>
     [JsonPropertyName("gitProviderOptions")]
     public GetMicrofrontendsInGroupResponseProjectGitProviderOptions? GitProviderOptions { get; init; }
 
-    /// <summary>The <c>hasActiveBranches</c> field.</summary>
     [JsonPropertyName("hasActiveBranches")]
     public bool? HasActiveBranches { get; init; }
 
-    /// <summary>The <c>hasDeployments</c> field.</summary>
     [JsonPropertyName("hasDeployments")]
     public bool? HasDeployments { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>installCommand</c> field.</summary>
     [JsonPropertyName("installCommand")]
     public string? InstallCommand { get; init; }
 
-    /// <summary>The <c>internalRoutes</c> field.</summary>
     [JsonPropertyName("internalRoutes")]
     public IReadOnlyList<IGetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>? InternalRoutes { get; init; }
 
-    /// <summary>The <c>ipBuckets</c> field.</summary>
     [JsonPropertyName("ipBuckets")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectIpBucket>? IpBuckets { get; init; }
 
-    /// <summary>The <c>jobs</c> field.</summary>
     [JsonPropertyName("jobs")]
     public GetMicrofrontendsInGroupResponseProjectJobs? Jobs { get; init; }
 
-    /// <summary>The <c>lastAliasRequest</c> field.</summary>
     [JsonPropertyName("lastAliasRequest")]
     public GetMicrofrontendsInGroupResponseProjectLastAliasRequest? LastAliasRequest { get; init; }
 
-    /// <summary>The <c>lastRollbackTarget</c> field.</summary>
     [JsonPropertyName("lastRollbackTarget")]
     public IReadOnlyDictionary<string, JsonNode?>? LastRollbackTarget { get; init; }
 
-    /// <summary>The <c>latestDeployments</c> field.</summary>
     [JsonPropertyName("latestDeployments")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectLatestDeployment>? LatestDeployments { get; init; }
 
-    /// <summary>The <c>link</c> field.</summary>
     [JsonPropertyName("link")]
     public IGetMicrofrontendsInGroupResponseProjectsItemLink? Link { get; init; }
 
-    /// <summary>The <c>live</c> field.</summary>
     [JsonPropertyName("live")]
     public bool? Live { get; init; }
 
-    /// <summary>The <c>microfrontends</c> field.</summary>
     [JsonPropertyName("microfrontends")]
     public IGetMicrofrontendsInGroupResponseProjectsItemMicrofrontends? Microfrontends { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>nodeVersion</c> field.</summary>
     [JsonPropertyName("nodeVersion")]
     public required GetMicrofrontendsInGroupResponseProjectNodeVersion NodeVersion { get; init; }
 
-    /// <summary>The <c>oidcTokenConfig</c> field.</summary>
     [JsonPropertyName("oidcTokenConfig")]
     public GetMicrofrontendsInGroupResponseProjectOidcTokenConfig? OidcTokenConfig { get; init; }
 
-    /// <summary>The <c>optionsAllowlist</c> field.</summary>
     [JsonPropertyName("optionsAllowlist")]
     public GetMicrofrontendsInGroupResponseProjectOptionsAllowlist? OptionsAllowlist { get; init; }
 
-    /// <summary>The <c>outputDirectory</c> field.</summary>
     [JsonPropertyName("outputDirectory")]
     public string? OutputDirectory { get; init; }
 
-    /// <summary>The <c>passiveConnectConfigurationId</c> field.</summary>
     [JsonPropertyName("passiveConnectConfigurationId")]
     public string? PassiveConnectConfigurationId { get; init; }
 
-    /// <summary>The <c>passport</c> field.</summary>
     [JsonPropertyName("passport")]
     public GetMicrofrontendsInGroupResponseProjectPassport? Passport { get; init; }
 
@@ -258,7 +199,6 @@ public sealed record GetMicrofrontendsInGroupResponseProject : SdkModel
     [JsonPropertyName("passwordProtection")]
     public GetMicrofrontendsInGroupResponseProjectPasswordProtection? PasswordProtection { get; init; }
 
-    /// <summary>The <c>paused</c> field.</summary>
     [JsonPropertyName("paused")]
     public bool? Paused { get; init; }
 
@@ -269,23 +209,18 @@ public sealed record GetMicrofrontendsInGroupResponseProject : SdkModel
     [JsonPropertyName("permissions")]
     public GetMicrofrontendsInGroupResponseProjectPermissions? Permissions { get; init; }
 
-    /// <summary>The <c>productionDeploymentsFastLane</c> field.</summary>
     [JsonPropertyName("productionDeploymentsFastLane")]
     public bool? ProductionDeploymentsFastLane { get; init; }
 
-    /// <summary>The <c>protectedSourcemaps</c> field.</summary>
     [JsonPropertyName("protectedSourcemaps")]
     public bool? ProtectedSourcemaps { get; init; }
 
-    /// <summary>The <c>protectionBypass</c> field.</summary>
     [JsonPropertyName("protectionBypass")]
     public IReadOnlyDictionary<string, IGetMicrofrontendsInGroupResponseProjectProtectionBypassValue>? ProtectionBypass { get; init; }
 
-    /// <summary>The <c>protectionConfig</c> field.</summary>
     [JsonPropertyName("protectionConfig")]
     public GetMicrofrontendsInGroupResponseProjectProtectionConfig? ProtectionConfig { get; init; }
 
-    /// <summary>The <c>resourceConfig</c> field.</summary>
     [JsonPropertyName("resourceConfig")]
     public required GetMicrofrontendsInGroupResponseProjectResourceConfig ResourceConfig { get; init; }
 
@@ -302,111 +237,84 @@ public sealed record GetMicrofrontendsInGroupResponseProject : SdkModel
     [JsonPropertyName("rollingRelease")]
     public GetMicrofrontendsInGroupResponseProjectRollingRelease? RollingRelease { get; init; }
 
-    /// <summary>The <c>rootDirectory</c> field.</summary>
     [JsonPropertyName("rootDirectory")]
     public string? RootDirectory { get; init; }
 
-    /// <summary>The <c>sandbox</c> field.</summary>
     [JsonPropertyName("sandbox")]
     public GetMicrofrontendsInGroupResponseProjectSandbox? Sandbox { get; init; }
 
-    /// <summary>The <c>security</c> field.</summary>
     [JsonPropertyName("security")]
     public GetMicrofrontendsInGroupResponseProjectSecurity? Security { get; init; }
 
-    /// <summary>The <c>serverlessFunctionZeroConfigFailover</c> field.</summary>
     [JsonPropertyName("serverlessFunctionZeroConfigFailover")]
     public bool? ServerlessFunctionZeroConfigFailover { get; init; }
 
-    /// <summary>The <c>services</c> field.</summary>
     [JsonPropertyName("services")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectService>? Services { get; init; }
 
-    /// <summary>The <c>skewProtectionAllowedDomains</c> field.</summary>
     [JsonPropertyName("skewProtectionAllowedDomains")]
     public IReadOnlyList<string>? SkewProtectionAllowedDomains { get; init; }
 
-    /// <summary>The <c>skewProtectionBoundaryAt</c> field.</summary>
     [JsonPropertyName("skewProtectionBoundaryAt")]
     public double? SkewProtectionBoundaryAt { get; init; }
 
-    /// <summary>The <c>skewProtectionMaxAge</c> field.</summary>
     [JsonPropertyName("skewProtectionMaxAge")]
     public double? SkewProtectionMaxAge { get; init; }
 
-    /// <summary>The <c>skipGitConnectDuringLink</c> field.</summary>
     [JsonPropertyName("skipGitConnectDuringLink")]
     public bool? SkipGitConnectDuringLink { get; init; }
 
-    /// <summary>The <c>sourceFilesOutsideRootDirectory</c> field.</summary>
     [JsonPropertyName("sourceFilesOutsideRootDirectory")]
     public bool? SourceFilesOutsideRootDirectory { get; init; }
 
-    /// <summary>The <c>speedInsights</c> field.</summary>
     [JsonPropertyName("speedInsights")]
     public GetMicrofrontendsInGroupResponseProjectSpeedInsights? SpeedInsights { get; init; }
 
-    /// <summary>The <c>ssoProtection</c> field.</summary>
     [JsonPropertyName("ssoProtection")]
     public GetMicrofrontendsInGroupResponseProjectSsoProtection? SsoProtection { get; init; }
 
-    /// <summary>The <c>staticIps</c> field.</summary>
     [JsonPropertyName("staticIps")]
     public GetMicrofrontendsInGroupResponseProjectStaticIps? StaticIps { get; init; }
 
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public IReadOnlyDictionary<string, GetMicrofrontendsInGroupResponseProjectTargetsValue?>? Targets { get; init; }
 
-    /// <summary>The <c>tier</c> field.</summary>
     [JsonPropertyName("tier")]
     public GetMicrofrontendsInGroupResponseProjectTier? Tier { get; init; }
 
-    /// <summary>The <c>tracing</c> field.</summary>
     [JsonPropertyName("tracing")]
     public GetMicrofrontendsInGroupResponseProjectTracing? Tracing { get; init; }
 
-    /// <summary>The <c>transferCompletedAt</c> field.</summary>
     [JsonPropertyName("transferCompletedAt")]
     public double? TransferCompletedAt { get; init; }
 
-    /// <summary>The <c>transferredFromAccountId</c> field.</summary>
     [JsonPropertyName("transferredFromAccountId")]
     public string? TransferredFromAccountId { get; init; }
 
-    /// <summary>The <c>transferStartedAt</c> field.</summary>
     [JsonPropertyName("transferStartedAt")]
     public double? TransferStartedAt { get; init; }
 
-    /// <summary>The <c>transferToAccountId</c> field.</summary>
     [JsonPropertyName("transferToAccountId")]
     public string? TransferToAccountId { get; init; }
 
-    /// <summary>The <c>trustedIps</c> field.</summary>
     [JsonPropertyName("trustedIps")]
     public IGetMicrofrontendsInGroupResponseProjectsItemTrustedIps? TrustedIps { get; init; }
 
-    /// <summary>The <c>trustedSources</c> field.</summary>
     [JsonPropertyName("trustedSources")]
     public GetMicrofrontendsInGroupResponseProjectTrustedSources? TrustedSources { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 
-    /// <summary>The <c>usageStatus</c> field.</summary>
     [JsonPropertyName("usageStatus")]
     public GetMicrofrontendsInGroupResponseProjectUsageStatus? UsageStatus { get; init; }
 
-    /// <summary>The <c>v0</c> field.</summary>
     [JsonPropertyName("v0")]
     public bool? V0 { get; init; }
 
-    /// <summary>The <c>v0Created</c> field.</summary>
     [JsonPropertyName("v0Created")]
     public bool? V0Created { get; init; }
 
-    /// <summary>The <c>webAnalytics</c> field.</summary>
     [JsonPropertyName("webAnalytics")]
     public GetMicrofrontendsInGroupResponseProjectWebAnalytics? WebAnalytics { get; init; }
 }

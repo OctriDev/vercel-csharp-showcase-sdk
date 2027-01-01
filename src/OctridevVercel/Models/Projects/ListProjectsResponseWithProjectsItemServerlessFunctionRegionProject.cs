@@ -3,54 +3,41 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProject</c> object.</summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProject : SdkModel
 {
-    /// <summary>The <c>accountId</c> field.</summary>
     [JsonPropertyName("accountId")]
     public required string AccountId { get; init; }
 
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public required IReadOnlyList<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAlias> Alias { get; init; }
 
-    /// <summary>The <c>analytics</c> field.</summary>
     [JsonPropertyName("analytics")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAnalytics? Analytics { get; init; }
 
-    /// <summary>The <c>appliedCve55182Migration</c> field.</summary>
     [JsonPropertyName("appliedCve55182Migration")]
     public bool? AppliedCve55182Migration { get; init; }
 
-    /// <summary>The <c>autoAssignCustomDomains</c> field.</summary>
     [JsonPropertyName("autoAssignCustomDomains")]
     public bool? AutoAssignCustomDomains { get; init; }
 
-    /// <summary>The <c>autoAssignCustomDomainsUpdatedBy</c> field.</summary>
     [JsonPropertyName("autoAssignCustomDomainsUpdatedBy")]
     public string? AutoAssignCustomDomainsUpdatedBy { get; init; }
 
-    /// <summary>The <c>autoExposeSystemEnvs</c> field.</summary>
     [JsonPropertyName("autoExposeSystemEnvs")]
     public bool? AutoExposeSystemEnvs { get; init; }
 
-    /// <summary>The <c>buildCommand</c> field.</summary>
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>creator</c> field.</summary>
     [JsonPropertyName("creator")]
     public IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreator? Creator { get; init; }
 
-    /// <summary>The <c>customerSupportCodeVisibility</c> field.</summary>
     [JsonPropertyName("customerSupportCodeVisibility")]
     public bool? CustomerSupportCodeVisibility { get; init; }
 
@@ -61,95 +48,72 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     [JsonPropertyName("deploymentExpiration")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectDeploymentExpiration DeploymentExpiration { get; init; }
 
-    /// <summary>The <c>devCommand</c> field.</summary>
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
-    /// <summary>The <c>directoryListing</c> field.</summary>
     [JsonPropertyName("directoryListing")]
     public required bool DirectoryListing { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnv>? Env { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectFramework? Framework { get; init; }
 
-    /// <summary>The <c>gitComments</c> field.</summary>
     [JsonPropertyName("gitComments")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectGitComments? GitComments { get; init; }
 
-    /// <summary>The <c>gitForkProtection</c> field.</summary>
     [JsonPropertyName("gitForkProtection")]
     public bool? GitForkProtection { get; init; }
 
-    /// <summary>The <c>gitProviderOptions</c> field.</summary>
     [JsonPropertyName("gitProviderOptions")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectGitProviderOptions? GitProviderOptions { get; init; }
 
-    /// <summary>The <c>hasActiveBranches</c> field.</summary>
     [JsonPropertyName("hasActiveBranches")]
     public bool? HasActiveBranches { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>installCommand</c> field.</summary>
     [JsonPropertyName("installCommand")]
     public string? InstallCommand { get; init; }
 
-    /// <summary>The <c>internalRoutes</c> field.</summary>
     [JsonPropertyName("internalRoutes")]
     public IReadOnlyList<IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectInternalRoute>? InternalRoutes { get; init; }
 
-    /// <summary>The <c>ipBuckets</c> field.</summary>
     [JsonPropertyName("ipBuckets")]
     public IReadOnlyList<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectIpBucket>? IpBuckets { get; init; }
 
-    /// <summary>The <c>latestDeployments</c> field.</summary>
     [JsonPropertyName("latestDeployments")]
     public IReadOnlyList<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeployment>? LatestDeployments { get; init; }
 
-    /// <summary>The <c>link</c> field.</summary>
     [JsonPropertyName("link")]
     public IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLink? Link { get; init; }
 
-    /// <summary>The <c>live</c> field.</summary>
     [JsonPropertyName("live")]
     public bool? Live { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>nodeVersion</c> field.</summary>
     [JsonPropertyName("nodeVersion")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectNodeVersion NodeVersion { get; init; }
 
-    /// <summary>The <c>oidcTokenConfig</c> field.</summary>
     [JsonPropertyName("oidcTokenConfig")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectOidcTokenConfig? OidcTokenConfig { get; init; }
 
-    /// <summary>The <c>outputDirectory</c> field.</summary>
     [JsonPropertyName("outputDirectory")]
     public string? OutputDirectory { get; init; }
 
-    /// <summary>The <c>passport</c> field.</summary>
     [JsonPropertyName("passport")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectPassport? Passport { get; init; }
 
-    /// <summary>The <c>passwordProtection</c> field.</summary>
     [JsonPropertyName("passwordProtection")]
     public IReadOnlyDictionary<string, JsonNode?>? PasswordProtection { get; init; }
 
-    /// <summary>The <c>paused</c> field.</summary>
     [JsonPropertyName("paused")]
     public bool? Paused { get; init; }
 
-    /// <summary>The <c>resourceConfig</c> field.</summary>
     [JsonPropertyName("resourceConfig")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfig ResourceConfig { get; init; }
 
@@ -159,71 +123,54 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     [JsonPropertyName("rollingRelease")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectRollingRelease? RollingRelease { get; init; }
 
-    /// <summary>The <c>rootDirectory</c> field.</summary>
     [JsonPropertyName("rootDirectory")]
     public string? RootDirectory { get; init; }
 
-    /// <summary>The <c>security</c> field.</summary>
     [JsonPropertyName("security")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurity? Security { get; init; }
 
-    /// <summary>The <c>serverlessFunctionRegion</c> field.</summary>
     [JsonPropertyName("serverlessFunctionRegion")]
     public required string ServerlessFunctionRegion { get; init; }
 
-    /// <summary>The <c>serverlessFunctionZeroConfigFailover</c> field.</summary>
     [JsonPropertyName("serverlessFunctionZeroConfigFailover")]
     public bool? ServerlessFunctionZeroConfigFailover { get; init; }
 
-    /// <summary>The <c>skipGitConnectDuringLink</c> field.</summary>
     [JsonPropertyName("skipGitConnectDuringLink")]
     public bool? SkipGitConnectDuringLink { get; init; }
 
-    /// <summary>The <c>sourceFilesOutsideRootDirectory</c> field.</summary>
     [JsonPropertyName("sourceFilesOutsideRootDirectory")]
     public bool? SourceFilesOutsideRootDirectory { get; init; }
 
-    /// <summary>The <c>speedInsights</c> field.</summary>
     [JsonPropertyName("speedInsights")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSpeedInsights? SpeedInsights { get; init; }
 
-    /// <summary>The <c>ssoProtection</c> field.</summary>
     [JsonPropertyName("ssoProtection")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSsoProtection? SsoProtection { get; init; }
 
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public IReadOnlyDictionary<string, ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectTargetsValue?>? Targets { get; init; }
 
-    /// <summary>The <c>tier</c> field.</summary>
     [JsonPropertyName("tier")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectTier? Tier { get; init; }
 
-    /// <summary>The <c>transferCompletedAt</c> field.</summary>
     [JsonPropertyName("transferCompletedAt")]
     public double? TransferCompletedAt { get; init; }
 
-    /// <summary>The <c>transferredFromAccountId</c> field.</summary>
     [JsonPropertyName("transferredFromAccountId")]
     public string? TransferredFromAccountId { get; init; }
 
-    /// <summary>The <c>transferStartedAt</c> field.</summary>
     [JsonPropertyName("transferStartedAt")]
     public double? TransferStartedAt { get; init; }
 
-    /// <summary>The <c>transferToAccountId</c> field.</summary>
     [JsonPropertyName("transferToAccountId")]
     public string? TransferToAccountId { get; init; }
 
-    /// <summary>The <c>trustedSources</c> field.</summary>
     [JsonPropertyName("trustedSources")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectTrustedSources? TrustedSources { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 
-    /// <summary>The <c>webAnalytics</c> field.</summary>
     [JsonPropertyName("webAnalytics")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectWebAnalytics? WebAnalytics { get; init; }
 }

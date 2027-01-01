@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(NamedSandboxFailoverRegionJsonConverter))]
 public readonly record struct NamedSandboxFailoverRegion(string Value)
 {
-    /// <summary>The value <c>arn1</c>.</summary>
     public static NamedSandboxFailoverRegion Arn1 { get; } = new("arn1");
 
-    /// <summary>The value <c>bom1</c>.</summary>
     public static NamedSandboxFailoverRegion Bom1 { get; } = new("bom1");
 
-    /// <summary>The value <c>cdg1</c>.</summary>
     public static NamedSandboxFailoverRegion Cdg1 { get; } = new("cdg1");
 
-    /// <summary>The value <c>cle1</c>.</summary>
     public static NamedSandboxFailoverRegion Cle1 { get; } = new("cle1");
 
-    /// <summary>The value <c>cpt1</c>.</summary>
     public static NamedSandboxFailoverRegion Cpt1 { get; } = new("cpt1");
 
-    /// <summary>The value <c>dub1</c>.</summary>
     public static NamedSandboxFailoverRegion Dub1 { get; } = new("dub1");
 
-    /// <summary>The value <c>fra1</c>.</summary>
     public static NamedSandboxFailoverRegion Fra1 { get; } = new("fra1");
 
-    /// <summary>The value <c>gru1</c>.</summary>
     public static NamedSandboxFailoverRegion Gru1 { get; } = new("gru1");
 
-    /// <summary>The value <c>hkg1</c>.</summary>
     public static NamedSandboxFailoverRegion Hkg1 { get; } = new("hkg1");
 
-    /// <summary>The value <c>hnd1</c>.</summary>
     public static NamedSandboxFailoverRegion Hnd1 { get; } = new("hnd1");
 
-    /// <summary>The value <c>iad1</c>.</summary>
     public static NamedSandboxFailoverRegion Iad1 { get; } = new("iad1");
 
-    /// <summary>The value <c>icn1</c>.</summary>
     public static NamedSandboxFailoverRegion Icn1 { get; } = new("icn1");
 
-    /// <summary>The value <c>kix1</c>.</summary>
     public static NamedSandboxFailoverRegion Kix1 { get; } = new("kix1");
 
-    /// <summary>The value <c>lhr1</c>.</summary>
     public static NamedSandboxFailoverRegion Lhr1 { get; } = new("lhr1");
 
-    /// <summary>The value <c>pdx1</c>.</summary>
     public static NamedSandboxFailoverRegion Pdx1 { get; } = new("pdx1");
 
-    /// <summary>The value <c>sfo1</c>.</summary>
     public static NamedSandboxFailoverRegion Sfo1 { get; } = new("sfo1");
 
-    /// <summary>The value <c>sin1</c>.</summary>
     public static NamedSandboxFailoverRegion Sin1 { get; } = new("sin1");
 
-    /// <summary>The value <c>syd1</c>.</summary>
     public static NamedSandboxFailoverRegion Syd1 { get; } = new("syd1");
 
-    /// <summary>The value <c>yul1</c>.</summary>
     public static NamedSandboxFailoverRegion Yul1 { get; } = new("yul1");
 
     /// <summary>Converts a string to a <see cref="NamedSandboxFailoverRegion"/>.</summary>

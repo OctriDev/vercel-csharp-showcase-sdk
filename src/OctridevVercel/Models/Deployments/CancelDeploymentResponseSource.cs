@@ -15,34 +15,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseSourceJsonConverter))]
 public readonly record struct CancelDeploymentResponseSource(string Value)
 {
-    /// <summary>The value <c>api-trigger-git-deploy</c>.</summary>
     public static CancelDeploymentResponseSource ApiTriggerGitDeploy { get; } = new("api-trigger-git-deploy");
 
-    /// <summary>The value <c>cli</c>.</summary>
     public static CancelDeploymentResponseSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>clone/repo</c>.</summary>
     public static CancelDeploymentResponseSource CloneRepo { get; } = new("clone/repo");
 
-    /// <summary>The value <c>drop</c>.</summary>
     public static CancelDeploymentResponseSource Drop { get; } = new("drop");
 
-    /// <summary>The value <c>git</c>.</summary>
     public static CancelDeploymentResponseSource Git { get; } = new("git");
 
-    /// <summary>The value <c>git-deploy-hook</c>.</summary>
     public static CancelDeploymentResponseSource GitDeployHook { get; } = new("git-deploy-hook");
 
-    /// <summary>The value <c>import</c>.</summary>
     public static CancelDeploymentResponseSource Import { get; } = new("import");
 
-    /// <summary>The value <c>import/repo</c>.</summary>
     public static CancelDeploymentResponseSource ImportRepo { get; } = new("import/repo");
 
-    /// <summary>The value <c>redeploy</c>.</summary>
     public static CancelDeploymentResponseSource Redeploy { get; } = new("redeploy");
 
-    /// <summary>The value <c>v0-web</c>.</summary>
     public static CancelDeploymentResponseSource V0Web { get; } = new("v0-web");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseSource"/>.</summary>

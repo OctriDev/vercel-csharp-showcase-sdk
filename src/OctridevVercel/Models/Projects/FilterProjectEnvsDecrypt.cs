@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FilterProjectEnvsDecryptJsonConverter))]
 public readonly record struct FilterProjectEnvsDecrypt(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static FilterProjectEnvsDecrypt True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static FilterProjectEnvsDecrypt False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="FilterProjectEnvsDecrypt"/>.</summary>

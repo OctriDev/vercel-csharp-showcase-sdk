@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GitNamespacesResponseViewer</c> object.</summary>
 public sealed record GitNamespacesResponseViewer : SdkModel
 {
-    /// <summary>The <c>canCreateApp</c> field.</summary>
     [JsonPropertyName("canCreateApp")]
     public bool? CanCreateApp { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public GitNamespacesResponseViewerRole? Role { get; init; }
 }

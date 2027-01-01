@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>InternalServerError</c> object.</summary>
 public sealed record InternalServerError : SdkModel
 {
     /// <summary>Always <c>500</c>.</summary>
@@ -16,7 +15,6 @@ public sealed record InternalServerError : SdkModel
     [JsonRequired]
     public string Code { get; init; } = "internal_server_error";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

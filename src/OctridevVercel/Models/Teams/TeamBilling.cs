@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The team's billing plan.</summary>
 public sealed record TeamBilling : SdkModel
 {
-    /// <summary>The <c>plan</c> field.</summary>
     [JsonPropertyName("plan")]
     public required TeamBillingPlan Plan { get; init; }
 }

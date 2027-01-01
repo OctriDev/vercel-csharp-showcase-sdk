@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetActiveAttackStatusResponseObjectAnomaly</c> object.</summary>
 public sealed record GetActiveAttackStatusResponseObjectAnomaly : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -21,37 +20,30 @@ public sealed record GetActiveAttackStatusResponseObjectAnomaly : SdkModel
         ProjectId = null!;
     }
 
-    /// <summary>The <c>affectedHostMap</c> field.</summary>
     [JsonPropertyName("affectedHostMap")]
     [JsonRequired]
     public required IReadOnlyDictionary<string, GetActiveAttackStatusResponseObjectAnomalyAffectedHostMapValue> AffectedHostMap { get; init; }
 
-    /// <summary>The <c>atMinute</c> field.</summary>
     [JsonPropertyName("atMinute")]
     [JsonRequired]
     public required double AtMinute { get; init; }
 
-    /// <summary>The <c>endTime</c> field.</summary>
     [JsonPropertyName("endTime")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? EndTime { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     [JsonRequired]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>startTime</c> field.</summary>
     [JsonPropertyName("startTime")]
     [JsonRequired]
     public required double StartTime { get; init; }
 
-    /// <summary>The <c>state</c> field.</summary>
     [JsonPropertyName("state")]
     public string? State { get; init; }
 }

@@ -20,12 +20,10 @@ public sealed record UserEventPayloadWithNullableProjectMembership : SdkModel
         Project = null!;
     }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     [JsonRequired]
     public required UserEventPayloadWithNullableProjectMembershipProject Project { get; init; }
 
-    /// <summary>The <c>projectMembership</c> field.</summary>
     [JsonPropertyName("projectMembership")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNullableProjectMembershipProjectMembership? ProjectMembership { get; init; }

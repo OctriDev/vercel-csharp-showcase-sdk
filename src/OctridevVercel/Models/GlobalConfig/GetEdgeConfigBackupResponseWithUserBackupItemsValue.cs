@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetEdgeConfigBackupResponseWithUserBackupItemsValue</c> object.</summary>
 public sealed record GetEdgeConfigBackupResponseWithUserBackupItemsValue : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,21 +17,17 @@ public sealed record GetEdgeConfigBackupResponseWithUserBackupItemsValue : SdkMo
         Value = value;
     }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     [JsonRequired]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     [JsonRequired]
     public required double UpdatedAt { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GlobalConfigItemValue? Value { get; init; }

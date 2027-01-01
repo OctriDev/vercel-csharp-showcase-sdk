@@ -13,7 +13,6 @@ public sealed record ListTeamsResponse : SdkModel
     [JsonPropertyName("pagination")]
     public required Pagination Pagination { get; init; }
 
-    /// <summary>The <c>teams</c> field.</summary>
     [JsonPropertyName("teams")]
     public required IReadOnlyList<IListTeamsResponseTeamsItem> Teams { get; init; }
 }

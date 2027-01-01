@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListVercelCiInvocationsProviderJsonConverter))]
 public readonly record struct ListVercelCiInvocationsProvider(string Value)
 {
-    /// <summary>The value <c>github</c>.</summary>
     public static ListVercelCiInvocationsProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static ListVercelCiInvocationsProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static ListVercelCiInvocationsProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static ListVercelCiInvocationsProvider Vercel { get; } = new("vercel");
 
     /// <summary>Converts a string to a <see cref="ListVercelCiInvocationsProvider"/>.</summary>

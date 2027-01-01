@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayBudgetSourceJsonConverter))]
 public readonly record struct AiGatewayBudgetSource(string Value)
 {
-    /// <summary>The value <c>default</c>.</summary>
     public static AiGatewayBudgetSource Default { get; } = new("default");
 
     /// <summary>Converts a string to a <see cref="AiGatewayBudgetSource"/>.</summary>

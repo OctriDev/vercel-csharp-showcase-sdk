@@ -10,7 +10,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetProjectsResponseCreatorUserViaIntegration : SdkModel, IGetProjectsResponseCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required GetProjectsResponseCreatorUserViaIntegrationIntegration Integration { get; init; }
 

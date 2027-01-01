@@ -14,7 +14,6 @@ public sealed record UserEventPrincipalApp : SdkModel, IUserEventPrincipal
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 

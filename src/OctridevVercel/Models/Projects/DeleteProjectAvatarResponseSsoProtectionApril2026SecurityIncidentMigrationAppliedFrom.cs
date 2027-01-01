@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseSsoProtectionApril2026SecurityIncidentMigrationAppliedFromJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static DeleteProjectAvatarResponseSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static DeleteProjectAvatarResponseSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static DeleteProjectAvatarResponseSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static DeleteProjectAvatarResponseSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>

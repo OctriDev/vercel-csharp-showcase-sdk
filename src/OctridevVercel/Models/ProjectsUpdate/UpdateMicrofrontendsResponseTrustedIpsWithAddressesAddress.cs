@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddress</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddress : SdkModel
 {
-    /// <summary>The <c>note</c> field.</summary>
     [JsonPropertyName("note")]
     public string? Note { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

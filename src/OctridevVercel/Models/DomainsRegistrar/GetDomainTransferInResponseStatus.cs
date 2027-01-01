@@ -12,43 +12,30 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDomainTransferInResponseStatusJsonConverter))]
 public readonly record struct GetDomainTransferInResponseStatus(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static GetDomainTransferInResponseStatus Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>canceled_pending_refund</c>.</summary>
     public static GetDomainTransferInResponseStatus CanceledPendingRefund { get; } = new("canceled_pending_refund");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static GetDomainTransferInResponseStatus Completed { get; } = new("completed");
 
-    /// <summary>The value <c>created</c>.</summary>
     public static GetDomainTransferInResponseStatus Created { get; } = new("created");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static GetDomainTransferInResponseStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static GetDomainTransferInResponseStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>pending_insert</c>.</summary>
     public static GetDomainTransferInResponseStatus PendingInsert { get; } = new("pending_insert");
 
-    /// <summary>The value <c>pending_new_auth_code</c>.</summary>
     public static GetDomainTransferInResponseStatus PendingNewAuthCode { get; } = new("pending_new_auth_code");
 
-    /// <summary>The value <c>pending_transfer</c>.</summary>
     public static GetDomainTransferInResponseStatus PendingTransfer { get; } = new("pending_transfer");
 
-    /// <summary>The value <c>pending_unlock</c>.</summary>
     public static GetDomainTransferInResponseStatus PendingUnlock { get; } = new("pending_unlock");
 
-    /// <summary>The value <c>pending_registry_unlock</c>.</summary>
     public static GetDomainTransferInResponseStatus PendingRegistryUnlock { get; } = new("pending_registry_unlock");
 
-    /// <summary>The value <c>rejected</c>.</summary>
     public static GetDomainTransferInResponseStatus Rejected { get; } = new("rejected");
 
-    /// <summary>The value <c>submitting_transfer</c>.</summary>
     public static GetDomainTransferInResponseStatus SubmittingTransfer { get; } = new("submitting_transfer");
 
     /// <summary>Converts a string to a <see cref="GetDomainTransferInResponseStatus"/>.</summary>

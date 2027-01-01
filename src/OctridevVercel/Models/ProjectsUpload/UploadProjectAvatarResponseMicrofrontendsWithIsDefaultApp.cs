@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseMicrofrontendsWithIsDefaultApp</c> object.</summary>
 public sealed record UploadProjectAvatarResponseMicrofrontendsWithIsDefaultApp
     : SdkModel,
         IUploadProjectAvatarResponseMicrofrontends

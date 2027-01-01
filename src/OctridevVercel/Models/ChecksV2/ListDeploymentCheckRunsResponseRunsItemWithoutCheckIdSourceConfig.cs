@@ -8,15 +8,12 @@ public sealed record ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource
     : SdkModel,
         IListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource
 {
-    /// <summary>The <c>invocationAttempt</c> field.</summary>
     [JsonPropertyName("invocationAttempt")]
     public double? InvocationAttempt { get; init; }
 
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>jobDefinitionId</c> field.</summary>
     [JsonPropertyName("jobDefinitionId")]
     public required string JobDefinitionId { get; init; }
 

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithLimit</c> object.</summary>
 public sealed record GetRoutesResponseWithLimit : SdkModel
 {
-    /// <summary>The <c>limit</c> field.</summary>
     [JsonPropertyName("limit")]
     public required GetRoutesResponseWithLimitLimit Limit { get; init; }
 
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     public required IReadOnlyList<GetRoutesResponseWithLimitRoute> Routes { get; init; }
 

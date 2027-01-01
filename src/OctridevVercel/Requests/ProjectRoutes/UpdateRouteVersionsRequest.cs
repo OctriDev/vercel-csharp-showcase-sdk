@@ -14,11 +14,9 @@ public sealed record UpdateRouteVersionsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateRouteVersionsAction Action { get; init; }
 }

@@ -14,15 +14,12 @@ public sealed record CreateSdkKeyRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>sdkKeyType</c> field.</summary>
     [JsonPropertyName("sdkKeyType")]
     public required CreateSdkKeySdkKeyType SdkKeyType { get; init; }
 
-    /// <summary>The <c>environment</c> field.</summary>
     [JsonPropertyName("environment")]
     public required string Environment { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 }

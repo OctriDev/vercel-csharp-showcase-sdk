@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponsePasswordProtectionDeploymentTypeJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponsePasswordProtectionDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static DeleteProjectAvatarResponsePasswordProtectionDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static DeleteProjectAvatarResponsePasswordProtectionDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static DeleteProjectAvatarResponsePasswordProtectionDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static DeleteProjectAvatarResponsePasswordProtectionDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>

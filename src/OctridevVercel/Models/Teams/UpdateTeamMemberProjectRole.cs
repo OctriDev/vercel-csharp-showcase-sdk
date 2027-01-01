@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamMemberProjectRoleJsonConverter))]
 public readonly record struct UpdateTeamMemberProjectRole(string Value)
 {
-    /// <summary>The value <c>ADMIN</c>.</summary>
     public static UpdateTeamMemberProjectRole Admin { get; } = new("ADMIN");
 
-    /// <summary>The value <c>PROJECT_VIEWER</c>.</summary>
     public static UpdateTeamMemberProjectRole ProjectViewer { get; } = new("PROJECT_VIEWER");
 
-    /// <summary>The value <c>PROJECT_DEVELOPER</c>.</summary>
     public static UpdateTeamMemberProjectRole ProjectDeveloper { get; } = new("PROJECT_DEVELOPER");
 
     /// <summary>Converts a string to a <see cref="UpdateTeamMemberProjectRole"/>.</summary>

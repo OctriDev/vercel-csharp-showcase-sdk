@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectTargetsValueReadyStateJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTargetsValueReadyState Ready { get; } = new("READY");
 
     /// <summary>

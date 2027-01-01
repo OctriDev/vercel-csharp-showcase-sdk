@@ -12,2251 +12,1526 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListEventTypeReplacedByJsonConverter))]
 public readonly record struct ListEventTypeReplacedBy(string Value)
 {
-    /// <summary>The value <c>access-group-created</c>.</summary>
     public static ListEventTypeReplacedBy AccessGroupCreated { get; } = new("access-group-created");
 
-    /// <summary>The value <c>access-group-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AccessGroupDeleted { get; } = new("access-group-deleted");
 
-    /// <summary>The value <c>access-group-project-updated</c>.</summary>
     public static ListEventTypeReplacedBy AccessGroupProjectUpdated { get; } = new("access-group-project-updated");
 
-    /// <summary>The value <c>access-group-updated</c>.</summary>
     public static ListEventTypeReplacedBy AccessGroupUpdated { get; } = new("access-group-updated");
 
-    /// <summary>The value <c>access-group-user-added</c>.</summary>
     public static ListEventTypeReplacedBy AccessGroupUserAdded { get; } = new("access-group-user-added");
 
-    /// <summary>The value <c>access-group-user-removed</c>.</summary>
     public static ListEventTypeReplacedBy AccessGroupUserRemoved { get; } = new("access-group-user-removed");
 
-    /// <summary>The value <c>admin-agentic-provisioning-account-unlinked</c>.</summary>
     public static ListEventTypeReplacedBy AdminAgenticProvisioningAccountUnlinked { get; } = new(
         "admin-agentic-provisioning-account-unlinked");
 
-    /// <summary>The value <c>admin-plan-updated</c>.</summary>
     public static ListEventTypeReplacedBy AdminPlanUpdated { get; } = new("admin-plan-updated");
 
-    /// <summary>The value <c>admin-preview-deployment-suffix-clear</c>.</summary>
     public static ListEventTypeReplacedBy AdminPreviewDeploymentSuffixClear { get; } = new("admin-preview-deployment-suffix-clear");
 
-    /// <summary>The value <c>admin-saml-idp-material-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AdminSamlIdpMaterialDeleted { get; } = new("admin-saml-idp-material-deleted");
 
-    /// <summary>The value <c>admin-saml-idp-material-set</c>.</summary>
     public static ListEventTypeReplacedBy AdminSamlIdpMaterialSet { get; } = new("admin-saml-idp-material-set");
 
-    /// <summary>The value <c>admin-saml-sp-signing-key-created</c>.</summary>
     public static ListEventTypeReplacedBy AdminSamlSpSigningKeyCreated { get; } = new("admin-saml-sp-signing-key-created");
 
-    /// <summary>The value <c>admin-saml-sp-signing-key-updated</c>.</summary>
     public static ListEventTypeReplacedBy AdminSamlSpSigningKeyUpdated { get; } = new("admin-saml-sp-signing-key-updated");
 
-    /// <summary>The value <c>admin-secondary-email-added</c>.</summary>
     public static ListEventTypeReplacedBy AdminSecondaryEmailAdded { get; } = new("admin-secondary-email-added");
 
-    /// <summary>The value <c>admin-secondary-email-removed</c>.</summary>
     public static ListEventTypeReplacedBy AdminSecondaryEmailRemoved { get; } = new("admin-secondary-email-removed");
 
-    /// <summary>The value <c>admin-team-name-update</c>.</summary>
     public static ListEventTypeReplacedBy AdminTeamNameUpdate { get; } = new("admin-team-name-update");
 
-    /// <summary>The value <c>admin-team-slug-update</c>.</summary>
     public static ListEventTypeReplacedBy AdminTeamSlugUpdate { get; } = new("admin-team-slug-update");
 
-    /// <summary>The value <c>admin-user-delete</c>.</summary>
     public static ListEventTypeReplacedBy AdminUserDelete { get; } = new("admin-user-delete");
 
-    /// <summary>The value <c>admin-user-primary-email-updated</c>.</summary>
     public static ListEventTypeReplacedBy AdminUserPrimaryEmailUpdated { get; } = new("admin-user-primary-email-updated");
 
-    /// <summary>The value <c>admin-username-updated</c>.</summary>
     public static ListEventTypeReplacedBy AdminUsernameUpdated { get; } = new("admin-username-updated");
 
-    /// <summary>The value <c>agentic-provisioning-account-blocked</c>.</summary>
     public static ListEventTypeReplacedBy AgenticProvisioningAccountBlocked { get; } = new("agentic-provisioning-account-blocked");
 
-    /// <summary>The value <c>agentic-provisioning-account-linked</c>.</summary>
     public static ListEventTypeReplacedBy AgenticProvisioningAccountLinked { get; } = new("agentic-provisioning-account-linked");
 
-    /// <summary>The value <c>agentic-provisioning-account-relinked</c>.</summary>
     public static ListEventTypeReplacedBy AgenticProvisioningAccountRelinked { get; } = new("agentic-provisioning-account-relinked");
 
-    /// <summary>The value <c>agentic-provisioning-account-unlinked</c>.</summary>
     public static ListEventTypeReplacedBy AgenticProvisioningAccountUnlinked { get; } = new("agentic-provisioning-account-unlinked");
 
-    /// <summary>The value <c>agentic-provisioning-credentials-rotated</c>.</summary>
     public static ListEventTypeReplacedBy AgenticProvisioningCredentialsRotated { get; } = new(
         "agentic-provisioning-credentials-rotated");
 
-    /// <summary>The value <c>agentic-provisioning-plan-changed</c>.</summary>
     public static ListEventTypeReplacedBy AgenticProvisioningPlanChanged { get; } = new("agentic-provisioning-plan-changed");
 
-    /// <summary>The value <c>agentic-provisioning-team-created</c>.</summary>
     public static ListEventTypeReplacedBy AgenticProvisioningTeamCreated { get; } = new("agentic-provisioning-team-created");
 
-    /// <summary>The value <c>ai-alert-investigation</c>.</summary>
     public static ListEventTypeReplacedBy AiAlertInvestigation { get; } = new("ai-alert-investigation");
 
-    /// <summary>The value <c>ai-code-review</c>.</summary>
     public static ListEventTypeReplacedBy AiCodeReview { get; } = new("ai-code-review");
 
-    /// <summary>The value <c>ai-gateway-access-policy-created</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayAccessPolicyCreated { get; } = new("ai-gateway-access-policy-created");
 
-    /// <summary>The value <c>ai-gateway-access-policy-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayAccessPolicyDeleted { get; } = new("ai-gateway-access-policy-deleted");
 
-    /// <summary>The value <c>ai-gateway-access-policy-member-added</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayAccessPolicyMemberAdded { get; } = new("ai-gateway-access-policy-member-added");
 
-    /// <summary>The value <c>ai-gateway-access-policy-member-removed</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayAccessPolicyMemberRemoved { get; } = new(
         "ai-gateway-access-policy-member-removed");
 
-    /// <summary>The value <c>ai-gateway-access-policy-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayAccessPolicyUpdated { get; } = new("ai-gateway-access-policy-updated");
 
-    /// <summary>The value <c>ai-gateway-api-key-created</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayApiKeyCreated { get; } = new("ai-gateway-api-key-created");
 
-    /// <summary>The value <c>ai-gateway-api-key-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayApiKeyDeleted { get; } = new("ai-gateway-api-key-deleted");
 
-    /// <summary>The value <c>ai-gateway-api-key-quota-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayApiKeyQuotaUpdated { get; } = new("ai-gateway-api-key-quota-updated");
 
-    /// <summary>The value <c>ai-gateway-auto-reload-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayAutoReloadUpdated { get; } = new("ai-gateway-auto-reload-updated");
 
-    /// <summary>The value <c>ai-gateway-budget-default-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayBudgetDefaultUpdated { get; } = new("ai-gateway-budget-default-updated");
 
-    /// <summary>The value <c>ai-gateway-byok-credential-created</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayByokCredentialCreated { get; } = new("ai-gateway-byok-credential-created");
 
-    /// <summary>The value <c>ai-gateway-byok-credential-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayByokCredentialDeleted { get; } = new("ai-gateway-byok-credential-deleted");
 
-    /// <summary>The value <c>ai-gateway-byok-credential-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayByokCredentialUpdated { get; } = new("ai-gateway-byok-credential-updated");
 
-    /// <summary>The value <c>ai-gateway-byok-model-mappings-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayByokModelMappingsUpdated { get; } = new(
         "ai-gateway-byok-model-mappings-updated");
 
-    /// <summary>The value <c>ai-gateway-credits-purchased</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayCreditsPurchased { get; } = new("ai-gateway-credits-purchased");
 
-    /// <summary>The value <c>ai-gateway-guardrails-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayGuardrailsUpdated { get; } = new("ai-gateway-guardrails-updated");
 
-    /// <summary>The value <c>ai-gateway-hipaa-compliance-toggled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayHipaaComplianceToggled { get; } = new("ai-gateway-hipaa-compliance-toggled");
 
-    /// <summary>The value <c>ai-gateway-inference-regions-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayInferenceRegionsUpdated { get; } = new("ai-gateway-inference-regions-updated");
 
-    /// <summary>The value <c>ai-gateway-model-allowlist-models-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayModelAllowlistModelsUpdated { get; } = new(
         "ai-gateway-model-allowlist-models-updated");
 
-    /// <summary>The value <c>ai-gateway-model-allowlist-toggled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayModelAllowlistToggled { get; } = new("ai-gateway-model-allowlist-toggled");
 
-    /// <summary>The value <c>ai-gateway-model-catalog-alert-settings-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayModelCatalogAlertSettingsUpdated { get; } = new(
         "ai-gateway-model-catalog-alert-settings-updated");
 
-    /// <summary>The value <c>ai-gateway-private-model-created</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayPrivateModelCreated { get; } = new("ai-gateway-private-model-created");
 
-    /// <summary>The value <c>ai-gateway-private-model-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayPrivateModelDeleted { get; } = new("ai-gateway-private-model-deleted");
 
-    /// <summary>The value <c>ai-gateway-private-model-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayPrivateModelUpdated { get; } = new("ai-gateway-private-model-updated");
 
-    /// <summary>The value <c>ai-gateway-private-provider-created</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayPrivateProviderCreated { get; } = new("ai-gateway-private-provider-created");
 
-    /// <summary>The value <c>ai-gateway-private-provider-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayPrivateProviderDeleted { get; } = new("ai-gateway-private-provider-deleted");
 
-    /// <summary>The value <c>ai-gateway-private-provider-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayPrivateProviderUpdated { get; } = new("ai-gateway-private-provider-updated");
 
-    /// <summary>The value <c>ai-gateway-prompt-training-opt-out-toggled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayPromptTrainingOptOutToggled { get; } = new(
         "ai-gateway-prompt-training-opt-out-toggled");
 
-    /// <summary>The value <c>ai-gateway-provider-allowlist-providers-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayProviderAllowlistProvidersUpdated { get; } = new(
         "ai-gateway-provider-allowlist-providers-updated");
 
-    /// <summary>The value <c>ai-gateway-provider-allowlist-toggled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayProviderAllowlistToggled { get; } = new("ai-gateway-provider-allowlist-toggled");
 
-    /// <summary>The value <c>ai-gateway-rule-created</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayRuleCreated { get; } = new("ai-gateway-rule-created");
 
-    /// <summary>The value <c>ai-gateway-rule-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayRuleDeleted { get; } = new("ai-gateway-rule-deleted");
 
-    /// <summary>The value <c>ai-gateway-rule-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayRuleUpdated { get; } = new("ai-gateway-rule-updated");
 
-    /// <summary>The value <c>ai-gateway-scope-budget-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayScopeBudgetUpdated { get; } = new("ai-gateway-scope-budget-updated");
 
-    /// <summary>The value <c>ai-gateway-transcripts-default-disabled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayTranscriptsDefaultDisabled { get; } = new(
         "ai-gateway-transcripts-default-disabled");
 
-    /// <summary>The value <c>ai-gateway-transcripts-default-enabled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayTranscriptsDefaultEnabled { get; } = new(
         "ai-gateway-transcripts-default-enabled");
 
-    /// <summary>The value <c>ai-gateway-transcripts-disabled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayTranscriptsDisabled { get; } = new("ai-gateway-transcripts-disabled");
 
-    /// <summary>The value <c>ai-gateway-transcripts-enabled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayTranscriptsEnabled { get; } = new("ai-gateway-transcripts-enabled");
 
-    /// <summary>The value <c>ai-gateway-transcripts-retention-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayTranscriptsRetentionUpdated { get; } = new(
         "ai-gateway-transcripts-retention-updated");
 
-    /// <summary>The value <c>ai-gateway-virtual-model-config-archived</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayVirtualModelConfigArchived { get; } = new(
         "ai-gateway-virtual-model-config-archived");
 
-    /// <summary>The value <c>ai-gateway-virtual-model-config-created</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayVirtualModelConfigCreated { get; } = new(
         "ai-gateway-virtual-model-config-created");
 
-    /// <summary>The value <c>ai-gateway-virtual-model-config-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayVirtualModelConfigDeleted { get; } = new(
         "ai-gateway-virtual-model-config-deleted");
 
-    /// <summary>The value <c>ai-gateway-virtual-model-config-restored</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayVirtualModelConfigRestored { get; } = new(
         "ai-gateway-virtual-model-config-restored");
 
-    /// <summary>The value <c>ai-gateway-virtual-model-config-updated</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayVirtualModelConfigUpdated { get; } = new(
         "ai-gateway-virtual-model-config-updated");
 
-    /// <summary>The value <c>ai-gateway-zero-data-retention-toggled</c>.</summary>
     public static ListEventTypeReplacedBy AiGatewayZeroDataRetentionToggled { get; } = new(
         "ai-gateway-zero-data-retention-toggled");
 
-    /// <summary>The value <c>ai-omniagent</c>.</summary>
     public static ListEventTypeReplacedBy AiOmniagent { get; } = new("ai-omniagent");
 
-    /// <summary>The value <c>alert-investigation-project-allowlist-updated</c>.</summary>
     public static ListEventTypeReplacedBy AlertInvestigationProjectAllowlistUpdated { get; } = new(
         "alert-investigation-project-allowlist-updated");
 
-    /// <summary>The value <c>alert-rule-created</c>.</summary>
     public static ListEventTypeReplacedBy AlertRuleCreated { get; } = new("alert-rule-created");
 
-    /// <summary>The value <c>alert-rule-deleted</c>.</summary>
     public static ListEventTypeReplacedBy AlertRuleDeleted { get; } = new("alert-rule-deleted");
 
-    /// <summary>The value <c>alert-rule-updated</c>.</summary>
     public static ListEventTypeReplacedBy AlertRuleUpdated { get; } = new("alert-rule-updated");
 
-    /// <summary>The value <c>alias</c>.</summary>
     public static ListEventTypeReplacedBy Alias { get; } = new("alias");
 
-    /// <summary>The value <c>alias-chown</c>.</summary>
     public static ListEventTypeReplacedBy AliasChown { get; } = new("alias-chown");
 
-    /// <summary>The value <c>alias-delete</c>.</summary>
     public static ListEventTypeReplacedBy AliasDelete { get; } = new("alias-delete");
 
-    /// <summary>The value <c>alias-invite-created</c>.</summary>
     public static ListEventTypeReplacedBy AliasInviteCreated { get; } = new("alias-invite-created");
 
-    /// <summary>The value <c>alias-invite-joined</c>.</summary>
     public static ListEventTypeReplacedBy AliasInviteJoined { get; } = new("alias-invite-joined");
 
-    /// <summary>The value <c>alias-invite-revoked</c>.</summary>
     public static ListEventTypeReplacedBy AliasInviteRevoked { get; } = new("alias-invite-revoked");
 
-    /// <summary>The value <c>alias-protection-bypass-created</c>.</summary>
     public static ListEventTypeReplacedBy AliasProtectionBypassCreated { get; } = new("alias-protection-bypass-created");
 
-    /// <summary>The value <c>alias-protection-bypass-exception</c>.</summary>
     public static ListEventTypeReplacedBy AliasProtectionBypassException { get; } = new("alias-protection-bypass-exception");
 
-    /// <summary>The value <c>alias-protection-bypass-regenerated</c>.</summary>
     public static ListEventTypeReplacedBy AliasProtectionBypassRegenerated { get; } = new("alias-protection-bypass-regenerated");
 
-    /// <summary>The value <c>alias-protection-bypass-revoked</c>.</summary>
     public static ListEventTypeReplacedBy AliasProtectionBypassRevoked { get; } = new("alias-protection-bypass-revoked");
 
-    /// <summary>The value <c>alias-system</c>.</summary>
     public static ListEventTypeReplacedBy AliasSystem { get; } = new("alias-system");
 
-    /// <summary>The value <c>alias-user-scoped-access-denied</c>.</summary>
     public static ListEventTypeReplacedBy AliasUserScopedAccessDenied { get; } = new("alias-user-scoped-access-denied");
 
-    /// <summary>The value <c>alias-user-scoped-access-granted</c>.</summary>
     public static ListEventTypeReplacedBy AliasUserScopedAccessGranted { get; } = new("alias-user-scoped-access-granted");
 
-    /// <summary>The value <c>alias-user-scoped-access-requested</c>.</summary>
     public static ListEventTypeReplacedBy AliasUserScopedAccessRequested { get; } = new("alias-user-scoped-access-requested");
 
-    /// <summary>The value <c>alias-user-scoped-access-revoked</c>.</summary>
     public static ListEventTypeReplacedBy AliasUserScopedAccessRevoked { get; } = new("alias-user-scoped-access-revoked");
 
-    /// <summary>The value <c>aliases-assigned</c>.</summary>
     public static ListEventTypeReplacedBy AliasesAssigned { get; } = new("aliases-assigned");
 
-    /// <summary>The value <c>attack-mode-disabled</c>.</summary>
     public static ListEventTypeReplacedBy AttackModeDisabled { get; } = new("attack-mode-disabled");
 
-    /// <summary>The value <c>attack-mode-enabled</c>.</summary>
     public static ListEventTypeReplacedBy AttackModeEnabled { get; } = new("attack-mode-enabled");
 
-    /// <summary>The value <c>audit-log-export-downloaded</c>.</summary>
     public static ListEventTypeReplacedBy AuditLogExportDownloaded { get; } = new("audit-log-export-downloaded");
 
-    /// <summary>The value <c>audit-log-export-requested</c>.</summary>
     public static ListEventTypeReplacedBy AuditLogExportRequested { get; } = new("audit-log-export-requested");
 
-    /// <summary>The value <c>authorize-git-deployment</c>.</summary>
     public static ListEventTypeReplacedBy AuthorizeGitDeployment { get; } = new("authorize-git-deployment");
 
-    /// <summary>The value <c>auto-expose-system-envs</c>.</summary>
     public static ListEventTypeReplacedBy AutoExposeSystemEnvs { get; } = new("auto-expose-system-envs");
 
-    /// <summary>The value <c>avatar</c>.</summary>
     public static ListEventTypeReplacedBy Avatar { get; } = new("avatar");
 
-    /// <summary>The value <c>billing-settings-updated</c>.</summary>
     public static ListEventTypeReplacedBy BillingSettingsUpdated { get; } = new("billing-settings-updated");
 
-    /// <summary>The value <c>bulk-redirects-settings-updated</c>.</summary>
     public static ListEventTypeReplacedBy BulkRedirectsSettingsUpdated { get; } = new("bulk-redirects-settings-updated");
 
-    /// <summary>The value <c>bulk-redirects-version-promoted</c>.</summary>
     public static ListEventTypeReplacedBy BulkRedirectsVersionPromoted { get; } = new("bulk-redirects-version-promoted");
 
-    /// <summary>The value <c>bulk-redirects-version-restored</c>.</summary>
     public static ListEventTypeReplacedBy BulkRedirectsVersionRestored { get; } = new("bulk-redirects-version-restored");
 
-    /// <summary>The value <c>cert</c>.</summary>
     public static ListEventTypeReplacedBy Cert { get; } = new("cert");
 
-    /// <summary>The value <c>cert-autorenew</c>.</summary>
     public static ListEventTypeReplacedBy CertAutorenew { get; } = new("cert-autorenew");
 
-    /// <summary>The value <c>cert-chown</c>.</summary>
     public static ListEventTypeReplacedBy CertChown { get; } = new("cert-chown");
 
-    /// <summary>The value <c>cert-clone</c>.</summary>
     public static ListEventTypeReplacedBy CertClone { get; } = new("cert-clone");
 
-    /// <summary>The value <c>cert-delete</c>.</summary>
     public static ListEventTypeReplacedBy CertDelete { get; } = new("cert-delete");
 
-    /// <summary>The value <c>cert-renew</c>.</summary>
     public static ListEventTypeReplacedBy CertRenew { get; } = new("cert-renew");
 
-    /// <summary>The value <c>cert-replace</c>.</summary>
     public static ListEventTypeReplacedBy CertReplace { get; } = new("cert-replace");
 
-    /// <summary>The value <c>cert-system-create</c>.</summary>
     public static ListEventTypeReplacedBy CertSystemCreate { get; } = new("cert-system-create");
 
-    /// <summary>The value <c>code-owners-config-updated</c>.</summary>
     public static ListEventTypeReplacedBy CodeOwnersConfigUpdated { get; } = new("code-owners-config-updated");
 
-    /// <summary>The value <c>compliance-document-downloaded</c>.</summary>
     public static ListEventTypeReplacedBy ComplianceDocumentDownloaded { get; } = new("compliance-document-downloaded");
 
-    /// <summary>The value <c>compliance-document-previewed</c>.</summary>
     public static ListEventTypeReplacedBy ComplianceDocumentPreviewed { get; } = new("compliance-document-previewed");
 
-    /// <summary>The value <c>compliance-documents-bulk-downloaded</c>.</summary>
     public static ListEventTypeReplacedBy ComplianceDocumentsBulkDownloaded { get; } = new("compliance-documents-bulk-downloaded");
 
-    /// <summary>The value <c>concurrent-builds-update</c>.</summary>
     public static ListEventTypeReplacedBy ConcurrentBuildsUpdate { get; } = new("concurrent-builds-update");
 
-    /// <summary>The value <c>connect-attach-project</c>.</summary>
     public static ListEventTypeReplacedBy ConnectAttachProject { get; } = new("connect-attach-project");
 
-    /// <summary>The value <c>connect-bitbucket</c>.</summary>
     public static ListEventTypeReplacedBy ConnectBitbucket { get; } = new("connect-bitbucket");
 
-    /// <summary>The value <c>connect-bitbucket-app</c>.</summary>
     public static ListEventTypeReplacedBy ConnectBitbucketApp { get; } = new("connect-bitbucket-app");
 
-    /// <summary>The value <c>connect-configuration-created</c>.</summary>
     public static ListEventTypeReplacedBy ConnectConfigurationCreated { get; } = new("connect-configuration-created");
 
-    /// <summary>The value <c>connect-configuration-deleted</c>.</summary>
     public static ListEventTypeReplacedBy ConnectConfigurationDeleted { get; } = new("connect-configuration-deleted");
 
-    /// <summary>The value <c>connect-configuration-link-updated</c>.</summary>
     public static ListEventTypeReplacedBy ConnectConfigurationLinkUpdated { get; } = new("connect-configuration-link-updated");
 
-    /// <summary>The value <c>connect-configuration-linked</c>.</summary>
     public static ListEventTypeReplacedBy ConnectConfigurationLinked { get; } = new("connect-configuration-linked");
 
-    /// <summary>The value <c>connect-configuration-unlinked</c>.</summary>
     public static ListEventTypeReplacedBy ConnectConfigurationUnlinked { get; } = new("connect-configuration-unlinked");
 
-    /// <summary>The value <c>connect-configuration-updated</c>.</summary>
     public static ListEventTypeReplacedBy ConnectConfigurationUpdated { get; } = new("connect-configuration-updated");
 
-    /// <summary>The value <c>connect-create-connector</c>.</summary>
     public static ListEventTypeReplacedBy ConnectCreateConnector { get; } = new("connect-create-connector");
 
-    /// <summary>The value <c>connect-delete-connector</c>.</summary>
     public static ListEventTypeReplacedBy ConnectDeleteConnector { get; } = new("connect-delete-connector");
 
-    /// <summary>The value <c>connect-delete-installation</c>.</summary>
     public static ListEventTypeReplacedBy ConnectDeleteInstallation { get; } = new("connect-delete-installation");
 
-    /// <summary>The value <c>connect-detach-project</c>.</summary>
     public static ListEventTypeReplacedBy ConnectDetachProject { get; } = new("connect-detach-project");
 
-    /// <summary>The value <c>connect-github</c>.</summary>
     public static ListEventTypeReplacedBy ConnectGithub { get; } = new("connect-github");
 
-    /// <summary>The value <c>connect-github-custom-host</c>.</summary>
     public static ListEventTypeReplacedBy ConnectGithubCustomHost { get; } = new("connect-github-custom-host");
 
-    /// <summary>The value <c>connect-github-limited</c>.</summary>
     public static ListEventTypeReplacedBy ConnectGithubLimited { get; } = new("connect-github-limited");
 
-    /// <summary>The value <c>connect-gitlab</c>.</summary>
     public static ListEventTypeReplacedBy ConnectGitlab { get; } = new("connect-gitlab");
 
-    /// <summary>The value <c>connect-gitlab-app</c>.</summary>
     public static ListEventTypeReplacedBy ConnectGitlabApp { get; } = new("connect-gitlab-app");
 
-    /// <summary>The value <c>connect-import-tokens</c>.</summary>
     public static ListEventTypeReplacedBy ConnectImportTokens { get; } = new("connect-import-tokens");
 
-    /// <summary>The value <c>connect-revoke-all-tokens</c>.</summary>
     public static ListEventTypeReplacedBy ConnectRevokeAllTokens { get; } = new("connect-revoke-all-tokens");
 
-    /// <summary>The value <c>connect-update-connector</c>.</summary>
     public static ListEventTypeReplacedBy ConnectUpdateConnector { get; } = new("connect-update-connector");
 
-    /// <summary>The value <c>connect-update-trigger-destinations</c>.</summary>
     public static ListEventTypeReplacedBy ConnectUpdateTriggerDestinations { get; } = new("connect-update-trigger-destinations");
 
-    /// <summary>The value <c>connect-upsert-installation</c>.</summary>
     public static ListEventTypeReplacedBy ConnectUpsertInstallation { get; } = new("connect-upsert-installation");
 
-    /// <summary>The value <c>custom-alert-created</c>.</summary>
     public static ListEventTypeReplacedBy CustomAlertCreated { get; } = new("custom-alert-created");
 
-    /// <summary>The value <c>custom-alert-deleted</c>.</summary>
     public static ListEventTypeReplacedBy CustomAlertDeleted { get; } = new("custom-alert-deleted");
 
-    /// <summary>The value <c>custom-alert-updated</c>.</summary>
     public static ListEventTypeReplacedBy CustomAlertUpdated { get; } = new("custom-alert-updated");
 
-    /// <summary>The value <c>custom-environments-settings-updated</c>.</summary>
     public static ListEventTypeReplacedBy CustomEnvironmentsSettingsUpdated { get; } = new("custom-environments-settings-updated");
 
-    /// <summary>The value <c>custom-metric-metadata-deleted</c>.</summary>
     public static ListEventTypeReplacedBy CustomMetricMetadataDeleted { get; } = new("custom-metric-metadata-deleted");
 
-    /// <summary>The value <c>custom-metric-metadata-updated</c>.</summary>
     public static ListEventTypeReplacedBy CustomMetricMetadataUpdated { get; } = new("custom-metric-metadata-updated");
 
-    /// <summary>The value <c>custom-suffix-clear</c>.</summary>
     public static ListEventTypeReplacedBy CustomSuffixClear { get; } = new("custom-suffix-clear");
 
-    /// <summary>The value <c>custom-suffix-disable</c>.</summary>
     public static ListEventTypeReplacedBy CustomSuffixDisable { get; } = new("custom-suffix-disable");
 
-    /// <summary>The value <c>custom-suffix-enable</c>.</summary>
     public static ListEventTypeReplacedBy CustomSuffixEnable { get; } = new("custom-suffix-enable");
 
-    /// <summary>The value <c>custom-suffix-pending</c>.</summary>
     public static ListEventTypeReplacedBy CustomSuffixPending { get; } = new("custom-suffix-pending");
 
-    /// <summary>The value <c>custom-suffix-ready</c>.</summary>
     public static ListEventTypeReplacedBy CustomSuffixReady { get; } = new("custom-suffix-ready");
 
-    /// <summary>The value <c>default-password-protection</c>.</summary>
     public static ListEventTypeReplacedBy DefaultPasswordProtection { get; } = new("default-password-protection");
 
-    /// <summary>The value <c>default-sso-protection</c>.</summary>
     public static ListEventTypeReplacedBy DefaultSsoProtection { get; } = new("default-sso-protection");
 
-    /// <summary>The value <c>deploy-hook-created</c>.</summary>
     public static ListEventTypeReplacedBy DeployHookCreated { get; } = new("deploy-hook-created");
 
-    /// <summary>The value <c>deploy-hook-deduped</c>.</summary>
     public static ListEventTypeReplacedBy DeployHookDeduped { get; } = new("deploy-hook-deduped");
 
-    /// <summary>The value <c>deploy-hook-deleted</c>.</summary>
     public static ListEventTypeReplacedBy DeployHookDeleted { get; } = new("deploy-hook-deleted");
 
-    /// <summary>The value <c>deploy-hook-processed</c>.</summary>
     public static ListEventTypeReplacedBy DeployHookProcessed { get; } = new("deploy-hook-processed");
 
-    /// <summary>The value <c>deployment</c>.</summary>
     public static ListEventTypeReplacedBy Deployment { get; } = new("deployment");
 
-    /// <summary>The value <c>deployment-check-created</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentCheckCreated { get; } = new("deployment-check-created");
 
-    /// <summary>The value <c>deployment-check-deleted</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentCheckDeleted { get; } = new("deployment-check-deleted");
 
-    /// <summary>The value <c>deployment-check-updated</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentCheckUpdated { get; } = new("deployment-check-updated");
 
-    /// <summary>The value <c>deployment-chown</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentChown { get; } = new("deployment-chown");
 
-    /// <summary>The value <c>deployment-creation-blocked</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentCreationBlocked { get; } = new("deployment-creation-blocked");
 
-    /// <summary>The value <c>deployment-delete</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentDelete { get; } = new("deployment-delete");
 
-    /// <summary>The value <c>deployment-policy-blocked</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentPolicyBlocked { get; } = new("deployment-policy-blocked");
 
-    /// <summary>The value <c>deployment-protection-access-requests</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentProtectionAccessRequests { get; } = new("deployment-protection-access-requests");
 
-    /// <summary>The value <c>deployment-undeleted</c>.</summary>
     public static ListEventTypeReplacedBy DeploymentUndeleted { get; } = new("deployment-undeleted");
 
-    /// <summary>The value <c>disabled-integration-installation-removed</c>.</summary>
     public static ListEventTypeReplacedBy DisabledIntegrationInstallationRemoved { get; } = new(
         "disabled-integration-installation-removed");
 
-    /// <summary>The value <c>disconnect-bitbucket-app</c>.</summary>
     public static ListEventTypeReplacedBy DisconnectBitbucketApp { get; } = new("disconnect-bitbucket-app");
 
-    /// <summary>The value <c>disconnect-github</c>.</summary>
     public static ListEventTypeReplacedBy DisconnectGithub { get; } = new("disconnect-github");
 
-    /// <summary>The value <c>disconnect-github-custom-host</c>.</summary>
     public static ListEventTypeReplacedBy DisconnectGithubCustomHost { get; } = new("disconnect-github-custom-host");
 
-    /// <summary>The value <c>disconnect-github-limited</c>.</summary>
     public static ListEventTypeReplacedBy DisconnectGithubLimited { get; } = new("disconnect-github-limited");
 
-    /// <summary>The value <c>disconnect-gitlab-app</c>.</summary>
     public static ListEventTypeReplacedBy DisconnectGitlabApp { get; } = new("disconnect-gitlab-app");
 
-    /// <summary>The value <c>dns-add</c>.</summary>
     public static ListEventTypeReplacedBy DnsAdd { get; } = new("dns-add");
 
-    /// <summary>The value <c>dns-delete</c>.</summary>
     public static ListEventTypeReplacedBy DnsDelete { get; } = new("dns-delete");
 
-    /// <summary>The value <c>dns-record-internal</c>.</summary>
     public static ListEventTypeReplacedBy DnsRecordInternal { get; } = new("dns-record-internal");
 
-    /// <summary>The value <c>dns-update</c>.</summary>
     public static ListEventTypeReplacedBy DnsUpdate { get; } = new("dns-update");
 
-    /// <summary>The value <c>dns-zonefile-import</c>.</summary>
     public static ListEventTypeReplacedBy DnsZonefileImport { get; } = new("dns-zonefile-import");
 
-    /// <summary>The value <c>domain</c>.</summary>
     public static ListEventTypeReplacedBy Domain { get; } = new("domain");
 
-    /// <summary>The value <c>domain-buy</c>.</summary>
     public static ListEventTypeReplacedBy DomainBuy { get; } = new("domain-buy");
 
-    /// <summary>The value <c>domain-cdn</c>.</summary>
     public static ListEventTypeReplacedBy DomainCdn { get; } = new("domain-cdn");
 
-    /// <summary>The value <c>domain-chown</c>.</summary>
     public static ListEventTypeReplacedBy DomainChown { get; } = new("domain-chown");
 
-    /// <summary>The value <c>domain-custom-ns-change</c>.</summary>
     public static ListEventTypeReplacedBy DomainCustomNsChange { get; } = new("domain-custom-ns-change");
 
-    /// <summary>The value <c>domain-delegated</c>.</summary>
     public static ListEventTypeReplacedBy DomainDelegated { get; } = new("domain-delegated");
 
-    /// <summary>The value <c>domain-delete</c>.</summary>
     public static ListEventTypeReplacedBy DomainDelete { get; } = new("domain-delete");
 
-    /// <summary>The value <c>domain-ech-change</c>.</summary>
     public static ListEventTypeReplacedBy DomainEchChange { get; } = new("domain-ech-change");
 
-    /// <summary>The value <c>domain-move-in</c>.</summary>
     public static ListEventTypeReplacedBy DomainMoveIn { get; } = new("domain-move-in");
 
-    /// <summary>The value <c>domain-move-out</c>.</summary>
     public static ListEventTypeReplacedBy DomainMoveOut { get; } = new("domain-move-out");
 
-    /// <summary>The value <c>domain-move-out-request-sent</c>.</summary>
     public static ListEventTypeReplacedBy DomainMoveOutRequestSent { get; } = new("domain-move-out-request-sent");
 
-    /// <summary>The value <c>domain-renew-change</c>.</summary>
     public static ListEventTypeReplacedBy DomainRenewChange { get; } = new("domain-renew-change");
 
-    /// <summary>The value <c>domain-service-type-updated</c>.</summary>
     public static ListEventTypeReplacedBy DomainServiceTypeUpdated { get; } = new("domain-service-type-updated");
 
-    /// <summary>The value <c>domain-transfer-in</c>.</summary>
     public static ListEventTypeReplacedBy DomainTransferIn { get; } = new("domain-transfer-in");
 
-    /// <summary>The value <c>domain-transfer-in-canceled</c>.</summary>
     public static ListEventTypeReplacedBy DomainTransferInCanceled { get; } = new("domain-transfer-in-canceled");
 
-    /// <summary>The value <c>domain-transfer-in-completed</c>.</summary>
     public static ListEventTypeReplacedBy DomainTransferInCompleted { get; } = new("domain-transfer-in-completed");
 
-    /// <summary>The value <c>domain-zone-change</c>.</summary>
     public static ListEventTypeReplacedBy DomainZoneChange { get; } = new("domain-zone-change");
 
-    /// <summary>The value <c>domain-zone-change-internal</c>.</summary>
     public static ListEventTypeReplacedBy DomainZoneChangeInternal { get; } = new("domain-zone-change-internal");
 
-    /// <summary>The value <c>drain-created</c>.</summary>
     public static ListEventTypeReplacedBy DrainCreated { get; } = new("drain-created");
 
-    /// <summary>The value <c>drain-deleted</c>.</summary>
     public static ListEventTypeReplacedBy DrainDeleted { get; } = new("drain-deleted");
 
-    /// <summary>The value <c>drain-disabled</c>.</summary>
     public static ListEventTypeReplacedBy DrainDisabled { get; } = new("drain-disabled");
 
-    /// <summary>The value <c>drain-enabled</c>.</summary>
     public static ListEventTypeReplacedBy DrainEnabled { get; } = new("drain-enabled");
 
-    /// <summary>The value <c>drain-updated</c>.</summary>
     public static ListEventTypeReplacedBy DrainUpdated { get; } = new("drain-updated");
 
-    /// <summary>The value <c>edge-cache-dangerously-delete-by-src-images</c>.</summary>
     public static ListEventTypeReplacedBy EdgeCacheDangerouslyDeleteBySrcImages { get; } = new(
         "edge-cache-dangerously-delete-by-src-images");
 
-    /// <summary>The value <c>edge-cache-dangerously-delete-by-tags</c>.</summary>
     public static ListEventTypeReplacedBy EdgeCacheDangerouslyDeleteByTags { get; } = new("edge-cache-dangerously-delete-by-tags");
 
-    /// <summary>The value <c>edge-cache-dangerously-delete-immutable-static</c>.</summary>
     public static ListEventTypeReplacedBy EdgeCacheDangerouslyDeleteImmutableStatic { get; } = new(
         "edge-cache-dangerously-delete-immutable-static");
 
-    /// <summary>The value <c>edge-cache-invalidate-by-src-images</c>.</summary>
     public static ListEventTypeReplacedBy EdgeCacheInvalidateBySrcImages { get; } = new("edge-cache-invalidate-by-src-images");
 
-    /// <summary>The value <c>edge-cache-invalidate-by-tags</c>.</summary>
     public static ListEventTypeReplacedBy EdgeCacheInvalidateByTags { get; } = new("edge-cache-invalidate-by-tags");
 
-    /// <summary>The value <c>edge-cache-purge-all</c>.</summary>
     public static ListEventTypeReplacedBy EdgeCachePurgeAll { get; } = new("edge-cache-purge-all");
 
-    /// <summary>The value <c>edge-cache-rollback-purge</c>.</summary>
     public static ListEventTypeReplacedBy EdgeCacheRollbackPurge { get; } = new("edge-cache-rollback-purge");
 
-    /// <summary>The value <c>edge-config-backup-restored</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigBackupRestored { get; } = new("edge-config-backup-restored");
 
-    /// <summary>The value <c>edge-config-created</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigCreated { get; } = new("edge-config-created");
 
-    /// <summary>The value <c>edge-config-deleted</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigDeleted { get; } = new("edge-config-deleted");
 
-    /// <summary>The value <c>edge-config-items-updated</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigItemsUpdated { get; } = new("edge-config-items-updated");
 
-    /// <summary>The value <c>edge-config-schema-deleted</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigSchemaDeleted { get; } = new("edge-config-schema-deleted");
 
-    /// <summary>The value <c>edge-config-schema-updated</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigSchemaUpdated { get; } = new("edge-config-schema-updated");
 
-    /// <summary>The value <c>edge-config-token-created</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigTokenCreated { get; } = new("edge-config-token-created");
 
-    /// <summary>The value <c>edge-config-token-deleted</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigTokenDeleted { get; } = new("edge-config-token-deleted");
 
-    /// <summary>The value <c>edge-config-transfer-in</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigTransferIn { get; } = new("edge-config-transfer-in");
 
-    /// <summary>The value <c>edge-config-transfer-out</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigTransferOut { get; } = new("edge-config-transfer-out");
 
-    /// <summary>The value <c>edge-config-updated</c>.</summary>
     public static ListEventTypeReplacedBy EdgeConfigUpdated { get; } = new("edge-config-updated");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static ListEventTypeReplacedBy Email { get; } = new("email");
 
-    /// <summary>The value <c>email-notification-rule-removed</c>.</summary>
     public static ListEventTypeReplacedBy EmailNotificationRuleRemoved { get; } = new("email-notification-rule-removed");
 
-    /// <summary>The value <c>email-notification-rule-updated</c>.</summary>
     public static ListEventTypeReplacedBy EmailNotificationRuleUpdated { get; } = new("email-notification-rule-updated");
 
-    /// <summary>The value <c>emu-member-removed-unverified-domain</c>.</summary>
     public static ListEventTypeReplacedBy EmuMemberRemovedUnverifiedDomain { get; } = new("emu-member-removed-unverified-domain");
 
-    /// <summary>The value <c>enforce-disjunctive-production-secrets</c>.</summary>
     public static ListEventTypeReplacedBy EnforceDisjunctiveProductionSecrets { get; } = new(
         "enforce-disjunctive-production-secrets");
 
-    /// <summary>The value <c>enforce-sensitive-environment-variables</c>.</summary>
     public static ListEventTypeReplacedBy EnforceSensitiveEnvironmentVariables { get; } = new(
         "enforce-sensitive-environment-variables");
 
-    /// <summary>The value <c>env-variable-add</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableAdd { get; } = new("env-variable-add");
 
-    /// <summary>The value <c>env-variable-delete</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableDelete { get; } = new("env-variable-delete");
 
-    /// <summary>The value <c>env-variable-edit</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableEdit { get; } = new("env-variable-edit");
 
-    /// <summary>The value <c>env-variable-masked</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableMasked { get; } = new("env-variable-masked");
 
-    /// <summary>The value <c>env-variable-read</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableRead { get; } = new("env-variable-read");
 
-    /// <summary>The value <c>env-variable-read:cli:dev</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadCliDev { get; } = new("env-variable-read:cli:dev");
 
-    /// <summary>The value <c>env-variable-read:cli:env:add</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadCliEnvAdd { get; } = new("env-variable-read:cli:env:add");
 
-    /// <summary>The value <c>env-variable-read:cli:env:ls</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadCliEnvLs { get; } = new("env-variable-read:cli:env:ls");
 
-    /// <summary>The value <c>env-variable-read:cli:env:pull</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadCliEnvPull { get; } = new("env-variable-read:cli:env:pull");
 
-    /// <summary>The value <c>env-variable-read:cli:env:rm</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadCliEnvRm { get; } = new("env-variable-read:cli:env:rm");
 
-    /// <summary>The value <c>env-variable-read:cli:pull</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadCliPull { get; } = new("env-variable-read:cli:pull");
 
-    /// <summary>The value <c>env-variable-read:unknown-source</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadUnknownSource { get; } = new("env-variable-read:unknown-source");
 
-    /// <summary>The value <c>env-variable-read:v0:env:pull</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableReadV0EnvPull { get; } = new("env-variable-read:v0:env:pull");
 
-    /// <summary>The value <c>env-variable-rotated</c>.</summary>
     public static ListEventTypeReplacedBy EnvVariableRotated { get; } = new("env-variable-rotated");
 
-    /// <summary>The value <c>experiment-created</c>.</summary>
     public static ListEventTypeReplacedBy ExperimentCreated { get; } = new("experiment-created");
 
-    /// <summary>The value <c>experiment-deleted</c>.</summary>
     public static ListEventTypeReplacedBy ExperimentDeleted { get; } = new("experiment-deleted");
 
-    /// <summary>The value <c>experiment-transitioned</c>.</summary>
     public static ListEventTypeReplacedBy ExperimentTransitioned { get; } = new("experiment-transitioned");
 
-    /// <summary>The value <c>experiment-updated</c>.</summary>
     public static ListEventTypeReplacedBy ExperimentUpdated { get; } = new("experiment-updated");
 
-    /// <summary>The value <c>firewall-bypass-created</c>.</summary>
     public static ListEventTypeReplacedBy FirewallBypassCreated { get; } = new("firewall-bypass-created");
 
-    /// <summary>The value <c>firewall-bypass-deleted</c>.</summary>
     public static ListEventTypeReplacedBy FirewallBypassDeleted { get; } = new("firewall-bypass-deleted");
 
-    /// <summary>The value <c>firewall-conditional-bypass-created</c>.</summary>
     public static ListEventTypeReplacedBy FirewallConditionalBypassCreated { get; } = new("firewall-conditional-bypass-created");
 
-    /// <summary>The value <c>firewall-conditional-bypass-deleted</c>.</summary>
     public static ListEventTypeReplacedBy FirewallConditionalBypassDeleted { get; } = new("firewall-conditional-bypass-deleted");
 
-    /// <summary>The value <c>firewall-config-modified</c>.</summary>
     public static ListEventTypeReplacedBy FirewallConfigModified { get; } = new("firewall-config-modified");
 
-    /// <summary>The value <c>firewall-config-promoted</c>.</summary>
     public static ListEventTypeReplacedBy FirewallConfigPromoted { get; } = new("firewall-config-promoted");
 
-    /// <summary>The value <c>firewall-config-removed</c>.</summary>
     public static ListEventTypeReplacedBy FirewallConfigRemoved { get; } = new("firewall-config-removed");
 
-    /// <summary>The value <c>firewall-managed-rulegroup-updated</c>.</summary>
     public static ListEventTypeReplacedBy FirewallManagedRulegroupUpdated { get; } = new("firewall-managed-rulegroup-updated");
 
-    /// <summary>The value <c>firewall-managed-ruleset-updated</c>.</summary>
     public static ListEventTypeReplacedBy FirewallManagedRulesetUpdated { get; } = new("firewall-managed-ruleset-updated");
 
-    /// <summary>The value <c>flag</c>.</summary>
     public static ListEventTypeReplacedBy Flag { get; } = new("flag");
 
-    /// <summary>The value <c>flag-archived</c>.</summary>
     public static ListEventTypeReplacedBy FlagArchived { get; } = new("flag-archived");
 
-    /// <summary>The value <c>flag-created</c>.</summary>
     public static ListEventTypeReplacedBy FlagCreated { get; } = new("flag-created");
 
-    /// <summary>The value <c>flag-deleted</c>.</summary>
     public static ListEventTypeReplacedBy FlagDeleted { get; } = new("flag-deleted");
 
-    /// <summary>The value <c>flag-unarchived</c>.</summary>
     public static ListEventTypeReplacedBy FlagUnarchived { get; } = new("flag-unarchived");
 
-    /// <summary>The value <c>flag-updated</c>.</summary>
     public static ListEventTypeReplacedBy FlagUpdated { get; } = new("flag-updated");
 
-    /// <summary>The value <c>flags-connection-created</c>.</summary>
     public static ListEventTypeReplacedBy FlagsConnectionCreated { get; } = new("flags-connection-created");
 
-    /// <summary>The value <c>flags-connection-deleted</c>.</summary>
     public static ListEventTypeReplacedBy FlagsConnectionDeleted { get; } = new("flags-connection-deleted");
 
-    /// <summary>The value <c>flags-explorer-subscription</c>.</summary>
     public static ListEventTypeReplacedBy FlagsExplorerSubscription { get; } = new("flags-explorer-subscription");
 
-    /// <summary>The value <c>flags-sdk-key</c>.</summary>
     public static ListEventTypeReplacedBy FlagsSdkKey { get; } = new("flags-sdk-key");
 
-    /// <summary>The value <c>flags-sdk-key-added</c>.</summary>
     public static ListEventTypeReplacedBy FlagsSdkKeyAdded { get; } = new("flags-sdk-key-added");
 
-    /// <summary>The value <c>flags-sdk-key-deleted</c>.</summary>
     public static ListEventTypeReplacedBy FlagsSdkKeyDeleted { get; } = new("flags-sdk-key-deleted");
 
-    /// <summary>The value <c>flags-sdk-key-read</c>.</summary>
     public static ListEventTypeReplacedBy FlagsSdkKeyRead { get; } = new("flags-sdk-key-read");
 
-    /// <summary>The value <c>flags-segment</c>.</summary>
     public static ListEventTypeReplacedBy FlagsSegment { get; } = new("flags-segment");
 
-    /// <summary>The value <c>flags-settings</c>.</summary>
     public static ListEventTypeReplacedBy FlagsSettings { get; } = new("flags-settings");
 
-    /// <summary>The value <c>flags-transferred</c>.</summary>
     public static ListEventTypeReplacedBy FlagsTransferred { get; } = new("flags-transferred");
 
-    /// <summary>The value <c>flat-rate-cdn-auto-upgrade-consent</c>.</summary>
     public static ListEventTypeReplacedBy FlatRateCdnAutoUpgradeConsent { get; } = new("flat-rate-cdn-auto-upgrade-consent");
 
-    /// <summary>The value <c>git-integration-repo-push</c>.</summary>
     public static ListEventTypeReplacedBy GitIntegrationRepoPush { get; } = new("git-integration-repo-push");
 
-    /// <summary>The value <c>git_account_integration_link_added</c>.</summary>
     public static ListEventTypeReplacedBy GitAccountIntegrationLinkAdded { get; } = new("git_account_integration_link_added");
 
-    /// <summary>The value <c>global-config-backup-restored</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigBackupRestored { get; } = new("global-config-backup-restored");
 
-    /// <summary>The value <c>global-config-created</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigCreated { get; } = new("global-config-created");
 
-    /// <summary>The value <c>global-config-deleted</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigDeleted { get; } = new("global-config-deleted");
 
-    /// <summary>The value <c>global-config-items-updated</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigItemsUpdated { get; } = new("global-config-items-updated");
 
-    /// <summary>The value <c>global-config-schema-deleted</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigSchemaDeleted { get; } = new("global-config-schema-deleted");
 
-    /// <summary>The value <c>global-config-schema-updated</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigSchemaUpdated { get; } = new("global-config-schema-updated");
 
-    /// <summary>The value <c>global-config-token-created</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigTokenCreated { get; } = new("global-config-token-created");
 
-    /// <summary>The value <c>global-config-token-deleted</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigTokenDeleted { get; } = new("global-config-token-deleted");
 
-    /// <summary>The value <c>global-config-transfer-in</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigTransferIn { get; } = new("global-config-transfer-in");
 
-    /// <summary>The value <c>global-config-transfer-out</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigTransferOut { get; } = new("global-config-transfer-out");
 
-    /// <summary>The value <c>global-config-updated</c>.</summary>
     public static ListEventTypeReplacedBy GlobalConfigUpdated { get; } = new("global-config-updated");
 
-    /// <summary>The value <c>instant-rollback-created</c>.</summary>
     public static ListEventTypeReplacedBy InstantRollbackCreated { get; } = new("instant-rollback-created");
 
-    /// <summary>The value <c>integration-configuration-credential-revoked</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationConfigurationCredentialRevoked { get; } = new(
         "integration-configuration-credential-revoked");
 
-    /// <summary>The value <c>integration-configuration-credential-rotated</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationConfigurationCredentialRotated { get; } = new(
         "integration-configuration-credential-rotated");
 
-    /// <summary>The value <c>integration-configuration-owner-changed</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationConfigurationOwnerChanged { get; } = new(
         "integration-configuration-owner-changed");
 
-    /// <summary>The value <c>integration-configuration-scope-change-confirmed</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationConfigurationScopeChangeConfirmed { get; } = new(
         "integration-configuration-scope-change-confirmed");
 
-    /// <summary>The value <c>integration-configuration-transfer-in-success</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationConfigurationTransferInSuccess { get; } = new(
         "integration-configuration-transfer-in-success");
 
-    /// <summary>The value <c>integration-configuration-transfer-out-success</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationConfigurationTransferOutSuccess { get; } = new(
         "integration-configuration-transfer-out-success");
 
-    /// <summary>The value <c>integration-configurations-disabled</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationConfigurationsDisabled { get; } = new("integration-configurations-disabled");
 
-    /// <summary>The value <c>integration-installation-billing-plan-updated</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationInstallationBillingPlanUpdated { get; } = new(
         "integration-installation-billing-plan-updated");
 
-    /// <summary>The value <c>integration-installation-completed</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationInstallationCompleted { get; } = new("integration-installation-completed");
 
-    /// <summary>The value <c>integration-installation-permission-updated</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationInstallationPermissionUpdated { get; } = new(
         "integration-installation-permission-updated");
 
-    /// <summary>The value <c>integration-installation-removed</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationInstallationRemoved { get; } = new("integration-installation-removed");
 
-    /// <summary>The value <c>integration-resource-redis-command-executed</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationResourceRedisCommandExecuted { get; } = new(
         "integration-resource-redis-command-executed");
 
-    /// <summary>The value <c>integration-resource-sql-query-executed</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationResourceSqlQueryExecuted { get; } = new(
         "integration-resource-sql-query-executed");
 
-    /// <summary>The value <c>integration-scope-changed</c>.</summary>
     public static ListEventTypeReplacedBy IntegrationScopeChanged { get; } = new("integration-scope-changed");
 
-    /// <summary>The value <c>invoice-modified</c>.</summary>
     public static ListEventTypeReplacedBy InvoiceModified { get; } = new("invoice-modified");
 
-    /// <summary>The value <c>invoice-refunded</c>.</summary>
     public static ListEventTypeReplacedBy InvoiceRefunded { get; } = new("invoice-refunded");
 
-    /// <summary>The value <c>kms-issuer-created</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerCreated { get; } = new("kms-issuer-created");
 
-    /// <summary>The value <c>kms-issuer-deleted</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerDeleted { get; } = new("kms-issuer-deleted");
 
-    /// <summary>The value <c>kms-issuer-key-activated</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerKeyActivated { get; } = new("kms-issuer-key-activated");
 
-    /// <summary>The value <c>kms-issuer-key-created</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerKeyCreated { get; } = new("kms-issuer-key-created");
 
-    /// <summary>The value <c>kms-issuer-key-revoked</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerKeyRevoked { get; } = new("kms-issuer-key-revoked");
 
-    /// <summary>The value <c>kms-issuer-key-rotated</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerKeyRotated { get; } = new("kms-issuer-key-rotated");
 
-    /// <summary>The value <c>kms-issuer-policy-created</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerPolicyCreated { get; } = new("kms-issuer-policy-created");
 
-    /// <summary>The value <c>kms-issuer-policy-deleted</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerPolicyDeleted { get; } = new("kms-issuer-policy-deleted");
 
-    /// <summary>The value <c>kms-issuer-policy-updated</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerPolicyUpdated { get; } = new("kms-issuer-policy-updated");
 
-    /// <summary>The value <c>kms-issuer-updated</c>.</summary>
     public static ListEventTypeReplacedBy KmsIssuerUpdated { get; } = new("kms-issuer-updated");
 
-    /// <summary>The value <c>log-drain-created</c>.</summary>
     public static ListEventTypeReplacedBy LogDrainCreated { get; } = new("log-drain-created");
 
-    /// <summary>The value <c>log-drain-deleted</c>.</summary>
     public static ListEventTypeReplacedBy LogDrainDeleted { get; } = new("log-drain-deleted");
 
-    /// <summary>The value <c>log-drain-disabled</c>.</summary>
     public static ListEventTypeReplacedBy LogDrainDisabled { get; } = new("log-drain-disabled");
 
-    /// <summary>The value <c>log-drain-enabled</c>.</summary>
     public static ListEventTypeReplacedBy LogDrainEnabled { get; } = new("log-drain-enabled");
 
-    /// <summary>The value <c>login</c>.</summary>
     public static ListEventTypeReplacedBy Login { get; } = new("login");
 
-    /// <summary>The value <c>login-connection-linked</c>.</summary>
     public static ListEventTypeReplacedBy LoginConnectionLinked { get; } = new("login-connection-linked");
 
-    /// <summary>The value <c>login-connection-unlinked</c>.</summary>
     public static ListEventTypeReplacedBy LoginConnectionUnlinked { get; } = new("login-connection-unlinked");
 
-    /// <summary>The value <c>manual-deployment-promotion-created</c>.</summary>
     public static ListEventTypeReplacedBy ManualDeploymentPromotionCreated { get; } = new("manual-deployment-promotion-created");
 
-    /// <summary>The value <c>marketplace-auto-card-collection-updated</c>.</summary>
     public static ListEventTypeReplacedBy MarketplaceAutoCardCollectionUpdated { get; } = new(
         "marketplace-auto-card-collection-updated");
 
-    /// <summary>The value <c>marketplace-billing-collection-updated</c>.</summary>
     public static ListEventTypeReplacedBy MarketplaceBillingCollectionUpdated { get; } = new(
         "marketplace-billing-collection-updated");
 
-    /// <summary>The value <c>marketplace-flex-commit-opt-in</c>.</summary>
     public static ListEventTypeReplacedBy MarketplaceFlexCommitOptIn { get; } = new("marketplace-flex-commit-opt-in");
 
-    /// <summary>The value <c>marketplace-integration-allowlist-updated</c>.</summary>
     public static ListEventTypeReplacedBy MarketplaceIntegrationAllowlistUpdated { get; } = new(
         "marketplace-integration-allowlist-updated");
 
-    /// <summary>The value <c>messageboard-created</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardCreated { get; } = new("messageboard-created");
 
-    /// <summary>The value <c>messageboard-private-created</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardPrivateCreated { get; } = new("messageboard-private-created");
 
-    /// <summary>The value <c>messageboard-private-space-created</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardPrivateSpaceCreated { get; } = new("messageboard-private-space-created");
 
-    /// <summary>The value <c>messageboard-private-space-updated</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardPrivateSpaceUpdated { get; } = new("messageboard-private-space-updated");
 
-    /// <summary>The value <c>messageboard-schema-registered</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardSchemaRegistered { get; } = new("messageboard-schema-registered");
 
-    /// <summary>The value <c>messageboard-space-created</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardSpaceCreated { get; } = new("messageboard-space-created");
 
-    /// <summary>The value <c>messageboard-space-updated</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardSpaceUpdated { get; } = new("messageboard-space-updated");
 
-    /// <summary>The value <c>messageboard-visibility-updated</c>.</summary>
     public static ListEventTypeReplacedBy MessageboardVisibilityUpdated { get; } = new("messageboard-visibility-updated");
 
-    /// <summary>The value <c>microfrontend-group-added</c>.</summary>
     public static ListEventTypeReplacedBy MicrofrontendGroupAdded { get; } = new("microfrontend-group-added");
 
-    /// <summary>The value <c>microfrontend-group-deleted</c>.</summary>
     public static ListEventTypeReplacedBy MicrofrontendGroupDeleted { get; } = new("microfrontend-group-deleted");
 
-    /// <summary>The value <c>microfrontend-group-updated</c>.</summary>
     public static ListEventTypeReplacedBy MicrofrontendGroupUpdated { get; } = new("microfrontend-group-updated");
 
-    /// <summary>The value <c>microfrontend-project-added-to-group</c>.</summary>
     public static ListEventTypeReplacedBy MicrofrontendProjectAddedToGroup { get; } = new("microfrontend-project-added-to-group");
 
-    /// <summary>The value <c>microfrontend-project-removed-from-group</c>.</summary>
     public static ListEventTypeReplacedBy MicrofrontendProjectRemovedFromGroup { get; } = new(
         "microfrontend-project-removed-from-group");
 
-    /// <summary>The value <c>microfrontend-project-updated</c>.</summary>
     public static ListEventTypeReplacedBy MicrofrontendProjectUpdated { get; } = new("microfrontend-project-updated");
 
-    /// <summary>The value <c>monitoring-alert-updated</c>.</summary>
     public static ListEventTypeReplacedBy MonitoringAlertUpdated { get; } = new("monitoring-alert-updated");
 
-    /// <summary>The value <c>monitoring-disabled</c>.</summary>
     public static ListEventTypeReplacedBy MonitoringDisabled { get; } = new("monitoring-disabled");
 
-    /// <summary>The value <c>monitoring-enabled</c>.</summary>
     public static ListEventTypeReplacedBy MonitoringEnabled { get; } = new("monitoring-enabled");
 
-    /// <summary>The value <c>oauth-app-connection-created</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppConnectionCreated { get; } = new("oauth-app-connection-created");
 
-    /// <summary>The value <c>oauth-app-connection-removed</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppConnectionRemoved { get; } = new("oauth-app-connection-removed");
 
-    /// <summary>The value <c>oauth-app-connection-updated</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppConnectionUpdated { get; } = new("oauth-app-connection-updated");
 
-    /// <summary>The value <c>oauth-app-created</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppCreated { get; } = new("oauth-app-created");
 
-    /// <summary>The value <c>oauth-app-deleted</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppDeleted { get; } = new("oauth-app-deleted");
 
-    /// <summary>The value <c>oauth-app-secret-deleted</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppSecretDeleted { get; } = new("oauth-app-secret-deleted");
 
-    /// <summary>The value <c>oauth-app-secret-generated</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppSecretGenerated { get; } = new("oauth-app-secret-generated");
 
-    /// <summary>The value <c>oauth-app-token-created</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppTokenCreated { get; } = new("oauth-app-token-created");
 
-    /// <summary>The value <c>oauth-app-updated</c>.</summary>
     public static ListEventTypeReplacedBy OauthAppUpdated { get; } = new("oauth-app-updated");
 
-    /// <summary>The value <c>observability-disabled</c>.</summary>
     public static ListEventTypeReplacedBy ObservabilityDisabled { get; } = new("observability-disabled");
 
-    /// <summary>The value <c>observability-enabled</c>.</summary>
     public static ListEventTypeReplacedBy ObservabilityEnabled { get; } = new("observability-enabled");
 
-    /// <summary>The value <c>observability-plus-project-disabled</c>.</summary>
     public static ListEventTypeReplacedBy ObservabilityPlusProjectDisabled { get; } = new("observability-plus-project-disabled");
 
-    /// <summary>The value <c>observability-plus-project-enabled</c>.</summary>
     public static ListEventTypeReplacedBy ObservabilityPlusProjectEnabled { get; } = new("observability-plus-project-enabled");
 
-    /// <summary>The value <c>oidc-policy-created</c>.</summary>
     public static ListEventTypeReplacedBy OidcPolicyCreated { get; } = new("oidc-policy-created");
 
-    /// <summary>The value <c>oidc-policy-deleted</c>.</summary>
     public static ListEventTypeReplacedBy OidcPolicyDeleted { get; } = new("oidc-policy-deleted");
 
-    /// <summary>The value <c>oidc-policy-updated</c>.</summary>
     public static ListEventTypeReplacedBy OidcPolicyUpdated { get; } = new("oidc-policy-updated");
 
-    /// <summary>The value <c>oidc-policy-used-to-obtain-app-token</c>.</summary>
     public static ListEventTypeReplacedBy OidcPolicyUsedToObtainAppToken { get; } = new("oidc-policy-used-to-obtain-app-token");
 
-    /// <summary>The value <c>organization-avatar-update</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationAvatarUpdate { get; } = new("organization-avatar-update");
 
-    /// <summary>The value <c>organization-create</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationCreate { get; } = new("organization-create");
 
-    /// <summary>The value <c>organization-delete</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationDelete { get; } = new("organization-delete");
 
-    /// <summary>The value <c>organization-dsync-delete</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationDsyncDelete { get; } = new("organization-dsync-delete");
 
-    /// <summary>The value <c>organization-dsync-group-delete</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationDsyncGroupDelete { get; } = new("organization-dsync-group-delete");
 
-    /// <summary>The value <c>organization-dsync-group-upsert</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationDsyncGroupUpsert { get; } = new("organization-dsync-group-upsert");
 
-    /// <summary>The value <c>organization-dsync-sync-start</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationDsyncSyncStart { get; } = new("organization-dsync-sync-start");
 
-    /// <summary>The value <c>organization-emu-domains-merged</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationEmuDomainsMerged { get; } = new("organization-emu-domains-merged");
 
-    /// <summary>The value <c>organization-emu-team-updated</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationEmuTeamUpdated { get; } = new("organization-emu-team-updated");
 
-    /// <summary>The value <c>organization-emu-updated</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationEmuUpdated { get; } = new("organization-emu-updated");
 
-    /// <summary>The value <c>organization-slug-update</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationSlugUpdate { get; } = new("organization-slug-update");
 
-    /// <summary>The value <c>organization-sso-enforced</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationSsoEnforced { get; } = new("organization-sso-enforced");
 
-    /// <summary>The value <c>organization-team-add</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationTeamAdd { get; } = new("organization-team-add");
 
-    /// <summary>The value <c>organization-team-create</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationTeamCreate { get; } = new("organization-team-create");
 
-    /// <summary>The value <c>organization-team-delete</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationTeamDelete { get; } = new("organization-team-delete");
 
-    /// <summary>The value <c>organization-team-sso-update</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationTeamSsoUpdate { get; } = new("organization-team-sso-update");
 
-    /// <summary>The value <c>organization-update-account-flow-dismissed</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationUpdateAccountFlowDismissed { get; } = new(
         "organization-update-account-flow-dismissed");
 
-    /// <summary>The value <c>organization-update-account-flow-triggered</c>.</summary>
     public static ListEventTypeReplacedBy OrganizationUpdateAccountFlowTriggered { get; } = new(
         "organization-update-account-flow-triggered");
 
-    /// <summary>The value <c>owner-blocked</c>.</summary>
     public static ListEventTypeReplacedBy OwnerBlocked { get; } = new("owner-blocked");
 
-    /// <summary>The value <c>owner-soft-blocked</c>.</summary>
     public static ListEventTypeReplacedBy OwnerSoftBlocked { get; } = new("owner-soft-blocked");
 
-    /// <summary>The value <c>owner-soft-unblocked</c>.</summary>
     public static ListEventTypeReplacedBy OwnerSoftUnblocked { get; } = new("owner-soft-unblocked");
 
-    /// <summary>The value <c>owner-unblocked</c>.</summary>
     public static ListEventTypeReplacedBy OwnerUnblocked { get; } = new("owner-unblocked");
 
-    /// <summary>The value <c>page-integrity-config-updated</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityConfigUpdated { get; } = new("page-integrity-config-updated");
 
-    /// <summary>The value <c>page-integrity-header-approved</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityHeaderApproved { get; } = new("page-integrity-header-approved");
 
-    /// <summary>The value <c>page-integrity-header-rejected</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityHeaderRejected { get; } = new("page-integrity-header-rejected");
 
-    /// <summary>The value <c>page-integrity-inventory-cleared</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityInventoryCleared { get; } = new("page-integrity-inventory-cleared");
 
-    /// <summary>The value <c>page-integrity-resource-approved</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityResourceApproved { get; } = new("page-integrity-resource-approved");
 
-    /// <summary>The value <c>page-integrity-resource-deleted</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityResourceDeleted { get; } = new("page-integrity-resource-deleted");
 
-    /// <summary>The value <c>page-integrity-resource-rejected</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityResourceRejected { get; } = new("page-integrity-resource-rejected");
 
-    /// <summary>The value <c>page-integrity-script-approval-rule-created</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityScriptApprovalRuleCreated { get; } = new(
         "page-integrity-script-approval-rule-created");
 
-    /// <summary>The value <c>page-integrity-script-approval-rule-deleted</c>.</summary>
     public static ListEventTypeReplacedBy PageIntegrityScriptApprovalRuleDeleted { get; } = new(
         "page-integrity-script-approval-rule-deleted");
 
-    /// <summary>The value <c>passkey-created</c>.</summary>
     public static ListEventTypeReplacedBy PasskeyCreated { get; } = new("passkey-created");
 
-    /// <summary>The value <c>passkey-deleted</c>.</summary>
     public static ListEventTypeReplacedBy PasskeyDeleted { get; } = new("passkey-deleted");
 
-    /// <summary>The value <c>passkey-updated</c>.</summary>
     public static ListEventTypeReplacedBy PasskeyUpdated { get; } = new("passkey-updated");
 
-    /// <summary>The value <c>passport-access-granted</c>.</summary>
     public static ListEventTypeReplacedBy PassportAccessGranted { get; } = new("passport-access-granted");
 
-    /// <summary>The value <c>password-protection-disabled</c>.</summary>
     public static ListEventTypeReplacedBy PasswordProtectionDisabled { get; } = new("password-protection-disabled");
 
-    /// <summary>The value <c>password-protection-enabled</c>.</summary>
     public static ListEventTypeReplacedBy PasswordProtectionEnabled { get; } = new("password-protection-enabled");
 
-    /// <summary>The value <c>payment-method-added</c>.</summary>
     public static ListEventTypeReplacedBy PaymentMethodAdded { get; } = new("payment-method-added");
 
-    /// <summary>The value <c>payment-method-default-updated</c>.</summary>
     public static ListEventTypeReplacedBy PaymentMethodDefaultUpdated { get; } = new("payment-method-default-updated");
 
-    /// <summary>The value <c>payment-method-removed</c>.</summary>
     public static ListEventTypeReplacedBy PaymentMethodRemoved { get; } = new("payment-method-removed");
 
-    /// <summary>The value <c>plan</c>.</summary>
     public static ListEventTypeReplacedBy Plan { get; } = new("plan");
 
-    /// <summary>The value <c>preview-deployment-suffix-disabled</c>.</summary>
     public static ListEventTypeReplacedBy PreviewDeploymentSuffixDisabled { get; } = new("preview-deployment-suffix-disabled");
 
-    /// <summary>The value <c>preview-deployment-suffix-enabled</c>.</summary>
     public static ListEventTypeReplacedBy PreviewDeploymentSuffixEnabled { get; } = new("preview-deployment-suffix-enabled");
 
-    /// <summary>The value <c>preview-deployment-suffix-update</c>.</summary>
     public static ListEventTypeReplacedBy PreviewDeploymentSuffixUpdate { get; } = new("preview-deployment-suffix-update");
 
-    /// <summary>The value <c>privatelink-endpoint-created</c>.</summary>
     public static ListEventTypeReplacedBy PrivatelinkEndpointCreated { get; } = new("privatelink-endpoint-created");
 
-    /// <summary>The value <c>privatelink-endpoint-deleted</c>.</summary>
     public static ListEventTypeReplacedBy PrivatelinkEndpointDeleted { get; } = new("privatelink-endpoint-deleted");
 
-    /// <summary>The value <c>privatelink-endpoint-updated</c>.</summary>
     public static ListEventTypeReplacedBy PrivatelinkEndpointUpdated { get; } = new("privatelink-endpoint-updated");
 
-    /// <summary>The value <c>production-branch-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProductionBranchUpdated { get; } = new("production-branch-updated");
 
-    /// <summary>The value <c>project-add-alias</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAddAlias { get; } = new("project-add-alias");
 
-    /// <summary>The value <c>project-add-redirect</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAddRedirect { get; } = new("project-add-redirect");
 
-    /// <summary>The value <c>project-affected-projects-deployments-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAffectedProjectsDeploymentsUpdated { get; } = new(
         "project-affected-projects-deployments-updated");
 
-    /// <summary>The value <c>project-alias-configured-change</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAliasConfiguredChange { get; } = new("project-alias-configured-change");
 
-    /// <summary>The value <c>project-analytics-disabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAnalyticsDisabled { get; } = new("project-analytics-disabled");
 
-    /// <summary>The value <c>project-analytics-enabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAnalyticsEnabled { get; } = new("project-analytics-enabled");
 
-    /// <summary>The value <c>project-auto-assign-custom-production-domains-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAutoAssignCustomProductionDomainsUpdated { get; } = new(
         "project-auto-assign-custom-production-domains-updated");
 
-    /// <summary>The value <c>project-automation-bypass</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAutomationBypass { get; } = new("project-automation-bypass");
 
-    /// <summary>The value <c>project-avatar-dark-mode-update</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAvatarDarkModeUpdate { get; } = new("project-avatar-dark-mode-update");
 
-    /// <summary>The value <c>project-avatar-update</c>.</summary>
     public static ListEventTypeReplacedBy ProjectAvatarUpdate { get; } = new("project-avatar-update");
 
-    /// <summary>The value <c>project-build-command-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectBuildCommandUpdated { get; } = new("project-build-command-updated");
 
-    /// <summary>The value <c>project-build-logs-and-source-protection-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectBuildLogsAndSourceProtectionUpdated { get; } = new(
         "project-build-logs-and-source-protection-updated");
 
-    /// <summary>The value <c>project-build-machine-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectBuildMachineUpdated { get; } = new("project-build-machine-updated");
 
-    /// <summary>The value <c>project-card-widget-preference-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCardWidgetPreferenceUpdated { get; } = new(
         "project-card-widget-preference-updated");
 
-    /// <summary>The value <c>project-client-cert-delete</c>.</summary>
     public static ListEventTypeReplacedBy ProjectClientCertDelete { get; } = new("project-client-cert-delete");
 
-    /// <summary>The value <c>project-client-cert-upload</c>.</summary>
     public static ListEventTypeReplacedBy ProjectClientCertUpload { get; } = new("project-client-cert-upload");
 
-    /// <summary>The value <c>project-connect-configurations</c>.</summary>
     public static ListEventTypeReplacedBy ProjectConnectConfigurations { get; } = new("project-connect-configurations");
 
-    /// <summary>The value <c>project-consolidated-git-commit-status-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectConsolidatedGitCommitStatusUpdated { get; } = new(
         "project-consolidated-git-commit-status-updated");
 
-    /// <summary>The value <c>project-created</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCreated { get; } = new("project-created");
 
-    /// <summary>The value <c>project-cron-jobs-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCronJobsToggled { get; } = new("project-cron-jobs-toggled");
 
-    /// <summary>The value <c>project-custom-environment-created</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCustomEnvironmentCreated { get; } = new("project-custom-environment-created");
 
-    /// <summary>The value <c>project-custom-environment-deleted</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCustomEnvironmentDeleted { get; } = new("project-custom-environment-deleted");
 
-    /// <summary>The value <c>project-custom-environment-schedules-default-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCustomEnvironmentSchedulesDefaultUpdated { get; } = new(
         "project-custom-environment-schedules-default-updated");
 
-    /// <summary>The value <c>project-custom-environment-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCustomEnvironmentUpdated { get; } = new("project-custom-environment-updated");
 
-    /// <summary>The value <c>project-customer-success-code-visibility-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectCustomerSuccessCodeVisibilityUpdated { get; } = new(
         "project-customer-success-code-visibility-updated");
 
-    /// <summary>The value <c>project-delete</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDelete { get; } = new("project-delete");
 
-    /// <summary>The value <c>project-deployment-policy-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDeploymentPolicyUpdated { get; } = new("project-deployment-policy-updated");
 
-    /// <summary>The value <c>project-deployment-retention-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDeploymentRetentionUpdated { get; } = new("project-deployment-retention-updated");
 
-    /// <summary>The value <c>project-directory-listing</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDirectoryListing { get; } = new("project-directory-listing");
 
-    /// <summary>The value <c>project-domain-deleted</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDomainDeleted { get; } = new("project-domain-deleted");
 
-    /// <summary>The value <c>project-domain-moved</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDomainMoved { get; } = new("project-domain-moved");
 
-    /// <summary>The value <c>project-domain-unverified</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDomainUnverified { get; } = new("project-domain-unverified");
 
-    /// <summary>The value <c>project-domain-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDomainUpdated { get; } = new("project-domain-updated");
 
-    /// <summary>The value <c>project-domain-verified</c>.</summary>
     public static ListEventTypeReplacedBy ProjectDomainVerified { get; } = new("project-domain-verified");
 
-    /// <summary>The value <c>project-elastic-concurrency-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectElasticConcurrencyUpdated { get; } = new("project-elastic-concurrency-updated");
 
-    /// <summary>The value <c>project-expiration-locked</c>.</summary>
     public static ListEventTypeReplacedBy ProjectExpirationLocked { get; } = new("project-expiration-locked");
 
-    /// <summary>The value <c>project-expiration-reached</c>.</summary>
     public static ListEventTypeReplacedBy ProjectExpirationReached { get; } = new("project-expiration-reached");
 
-    /// <summary>The value <c>project-expiration-scheduled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectExpirationScheduled { get; } = new("project-expiration-scheduled");
 
-    /// <summary>The value <c>project-expiration-unlocked</c>.</summary>
     public static ListEventTypeReplacedBy ProjectExpirationUnlocked { get; } = new("project-expiration-unlocked");
 
-    /// <summary>The value <c>project-external-rewrite-caching-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectExternalRewriteCachingUpdated { get; } = new(
         "project-external-rewrite-caching-updated");
 
-    /// <summary>The value <c>project-framework-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFrameworkUpdated { get; } = new("project-framework-updated");
 
-    /// <summary>The value <c>project-function-cpu-memory</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFunctionCpuMemory { get; } = new("project-function-cpu-memory");
 
-    /// <summary>The value <c>project-function-failover</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFunctionFailover { get; } = new("project-function-failover");
 
-    /// <summary>The value <c>project-function-max-duration</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFunctionMaxDuration { get; } = new("project-function-max-duration");
 
-    /// <summary>The value <c>project-function-regions</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFunctionRegions { get; } = new("project-function-regions");
 
-    /// <summary>The value <c>project-functions-beta-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFunctionsBetaUpdated { get; } = new("project-functions-beta-updated");
 
-    /// <summary>The value <c>project-functions-fluid-disabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFunctionsFluidDisabled { get; } = new("project-functions-fluid-disabled");
 
-    /// <summary>The value <c>project-functions-fluid-enabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectFunctionsFluidEnabled { get; } = new("project-functions-fluid-enabled");
 
-    /// <summary>The value <c>project-git-commit-comments-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCommitCommentsToggled { get; } = new("project-git-commit-comments-toggled");
 
-    /// <summary>The value <c>project-git-commit-status-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCommitStatusToggled { get; } = new("project-git-commit-status-toggled");
 
-    /// <summary>The value <c>project-git-create-deployments-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCreateDeploymentsToggled { get; } = new(
         "project-git-create-deployments-toggled");
 
-    /// <summary>The value <c>project-git-credential-bound-created</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCredentialBoundCreated { get; } = new("project-git-credential-bound-created");
 
-    /// <summary>The value <c>project-git-credential-bound-deleted</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCredentialBoundDeleted { get; } = new("project-git-credential-bound-deleted");
 
-    /// <summary>The value <c>project-git-credential-bound-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCredentialBoundUpdated { get; } = new("project-git-credential-bound-updated");
 
-    /// <summary>The value <c>project-git-credential-grant-created</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCredentialGrantCreated { get; } = new("project-git-credential-grant-created");
 
-    /// <summary>The value <c>project-git-credential-grant-deleted</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCredentialGrantDeleted { get; } = new("project-git-credential-grant-deleted");
 
-    /// <summary>The value <c>project-git-credential-grant-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitCredentialGrantUpdated { get; } = new("project-git-credential-grant-updated");
 
-    /// <summary>The value <c>project-git-fork-protection-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitForkProtectionUpdated { get; } = new("project-git-fork-protection-updated");
 
-    /// <summary>The value <c>project-git-lfs-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitLfsToggled { get; } = new("project-git-lfs-toggled");
 
-    /// <summary>The value <c>project-git-pr-comments-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitPrCommentsToggled { get; } = new("project-git-pr-comments-toggled");
 
-    /// <summary>The value <c>project-git-repository-connected</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitRepositoryConnected { get; } = new("project-git-repository-connected");
 
-    /// <summary>The value <c>project-git-repository-disconnected</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitRepositoryDisconnected { get; } = new("project-git-repository-disconnected");
 
-    /// <summary>The value <c>project-git-repository-dispatch-events-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitRepositoryDispatchEventsToggled { get; } = new(
         "project-git-repository-dispatch-events-toggled");
 
-    /// <summary>The value <c>project-git-require-verified-commits-toggled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectGitRequireVerifiedCommitsToggled { get; } = new(
         "project-git-require-verified-commits-toggled");
 
-    /// <summary>The value <c>project-ignored-build-step-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectIgnoredBuildStepUpdated { get; } = new("project-ignored-build-step-updated");
 
-    /// <summary>The value <c>project-install-command-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectInstallCommandUpdated { get; } = new("project-install-command-updated");
 
-    /// <summary>The value <c>project-member-added</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMemberAdded { get; } = new("project-member-added");
 
-    /// <summary>The value <c>project-member-invited</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMemberInvited { get; } = new("project-member-invited");
 
-    /// <summary>The value <c>project-member-removed</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMemberRemoved { get; } = new("project-member-removed");
 
-    /// <summary>The value <c>project-member-removed-batch</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMemberRemovedBatch { get; } = new("project-member-removed-batch");
 
-    /// <summary>The value <c>project-member-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMemberUpdated { get; } = new("project-member-updated");
 
-    /// <summary>The value <c>project-move-in-success</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMoveInSuccess { get; } = new("project-move-in-success");
 
-    /// <summary>The value <c>project-move-out-failed</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMoveOutFailed { get; } = new("project-move-out-failed");
 
-    /// <summary>The value <c>project-move-out-started</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMoveOutStarted { get; } = new("project-move-out-started");
 
-    /// <summary>The value <c>project-move-out-success</c>.</summary>
     public static ListEventTypeReplacedBy ProjectMoveOutSuccess { get; } = new("project-move-out-success");
 
-    /// <summary>The value <c>project-name</c>.</summary>
     public static ListEventTypeReplacedBy ProjectName { get; } = new("project-name");
 
-    /// <summary>The value <c>project-node-version-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectNodeVersionUpdated { get; } = new("project-node-version-updated");
 
-    /// <summary>The value <c>project-oidc-issuer-mode-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectOidcIssuerModeUpdated { get; } = new("project-oidc-issuer-mode-updated");
 
-    /// <summary>The value <c>project-oidc-token-created</c>.</summary>
     public static ListEventTypeReplacedBy ProjectOidcTokenCreated { get; } = new("project-oidc-token-created");
 
-    /// <summary>The value <c>project-options-allowlist</c>.</summary>
     public static ListEventTypeReplacedBy ProjectOptionsAllowlist { get; } = new("project-options-allowlist");
 
-    /// <summary>The value <c>project-output-directory-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectOutputDirectoryUpdated { get; } = new("project-output-directory-updated");
 
-    /// <summary>The value <c>project-passport-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectPassportUpdated { get; } = new("project-passport-updated");
 
-    /// <summary>The value <c>project-password-protection</c>.</summary>
     public static ListEventTypeReplacedBy ProjectPasswordProtection { get; } = new("project-password-protection");
 
-    /// <summary>The value <c>project-paused</c>.</summary>
     public static ListEventTypeReplacedBy ProjectPaused { get; } = new("project-paused");
 
-    /// <summary>The value <c>project-preview-deployment-suffix</c>.</summary>
     public static ListEventTypeReplacedBy ProjectPreviewDeploymentSuffix { get; } = new("project-preview-deployment-suffix");
 
-    /// <summary>The value <c>project-preview-environment-branch-tracking-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectPreviewEnvironmentBranchTrackingUpdated { get; } = new(
         "project-preview-environment-branch-tracking-updated");
 
-    /// <summary>The value <c>project-prioritize-production-builds-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectPrioritizeProductionBuildsUpdated { get; } = new(
         "project-prioritize-production-builds-updated");
 
-    /// <summary>The value <c>project-program-enrollment-changed</c>.</summary>
     public static ListEventTypeReplacedBy ProjectProgramEnrollmentChanged { get; } = new("project-program-enrollment-changed");
 
-    /// <summary>The value <c>project-protected-sourcemaps-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectProtectedSourcemapsUpdated { get; } = new("project-protected-sourcemaps-updated");
 
-    /// <summary>The value <c>project-rollback-description-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollbackDescriptionUpdated { get; } = new("project-rollback-description-updated");
 
-    /// <summary>The value <c>project-rolling-release-aborted</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseAborted { get; } = new("project-rolling-release-aborted");
 
-    /// <summary>The value <c>project-rolling-release-approved</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseApproved { get; } = new("project-rolling-release-approved");
 
-    /// <summary>The value <c>project-rolling-release-completed</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseCompleted { get; } = new("project-rolling-release-completed");
 
-    /// <summary>The value <c>project-rolling-release-configured</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseConfigured { get; } = new("project-rolling-release-configured");
 
-    /// <summary>The value <c>project-rolling-release-continued</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseContinued { get; } = new("project-rolling-release-continued");
 
-    /// <summary>The value <c>project-rolling-release-disabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseDisabled { get; } = new("project-rolling-release-disabled");
 
-    /// <summary>The value <c>project-rolling-release-enabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseEnabled { get; } = new("project-rolling-release-enabled");
 
-    /// <summary>The value <c>project-rolling-release-paused</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleasePaused { get; } = new("project-rolling-release-paused");
 
-    /// <summary>The value <c>project-rolling-release-started</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseStarted { get; } = new("project-rolling-release-started");
 
-    /// <summary>The value <c>project-rolling-release-suggested-actions-generated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseSuggestedActionsGenerated { get; } = new(
         "project-rolling-release-suggested-actions-generated");
 
-    /// <summary>The value <c>project-rolling-release-timer</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRollingReleaseTimer { get; } = new("project-rolling-release-timer");
 
-    /// <summary>The value <c>project-root-directory-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRootDirectoryUpdated { get; } = new("project-root-directory-updated");
 
-    /// <summary>The value <c>project-routes-version-promoted</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRoutesVersionPromoted { get; } = new("project-routes-version-promoted");
 
-    /// <summary>The value <c>project-routes-version-restored</c>.</summary>
     public static ListEventTypeReplacedBy ProjectRoutesVersionRestored { get; } = new("project-routes-version-restored");
 
-    /// <summary>The value <c>project-sandbox-config-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSandboxConfigUpdated { get; } = new("project-sandbox-config-updated");
 
-    /// <summary>The value <c>project-sandbox-url-protection-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSandboxUrlProtectionUpdated { get; } = new(
         "project-sandbox-url-protection-updated");
 
-    /// <summary>The value <c>project-skew-protection-allowed-domains-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSkewProtectionAllowedDomainsUpdated { get; } = new(
         "project-skew-protection-allowed-domains-updated");
 
-    /// <summary>The value <c>project-skew-protection-max-age-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSkewProtectionMaxAgeUpdated { get; } = new(
         "project-skew-protection-max-age-updated");
 
-    /// <summary>The value <c>project-skew-protection-threshold-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSkewProtectionThresholdUpdated { get; } = new(
         "project-skew-protection-threshold-updated");
 
-    /// <summary>The value <c>project-source-files-outside-root-directory-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSourceFilesOutsideRootDirectoryUpdated { get; } = new(
         "project-source-files-outside-root-directory-updated");
 
-    /// <summary>The value <c>project-speed-insights-disabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSpeedInsightsDisabled { get; } = new("project-speed-insights-disabled");
 
-    /// <summary>The value <c>project-speed-insights-enabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSpeedInsightsEnabled { get; } = new("project-speed-insights-enabled");
 
-    /// <summary>The value <c>project-speed-insights-free-data-started</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSpeedInsightsFreeDataStarted { get; } = new(
         "project-speed-insights-free-data-started");
 
-    /// <summary>The value <c>project-sso-protection</c>.</summary>
     public static ListEventTypeReplacedBy ProjectSsoProtection { get; } = new("project-sso-protection");
 
-    /// <summary>The value <c>project-static-ips-updated</c>.</summary>
     public static ListEventTypeReplacedBy ProjectStaticIpsUpdated { get; } = new("project-static-ips-updated");
 
-    /// <summary>The value <c>project-trusted-ips</c>.</summary>
     public static ListEventTypeReplacedBy ProjectTrustedIps { get; } = new("project-trusted-ips");
 
-    /// <summary>The value <c>project-trusted-sources</c>.</summary>
     public static ListEventTypeReplacedBy ProjectTrustedSources { get; } = new("project-trusted-sources");
 
-    /// <summary>The value <c>project-unpaused</c>.</summary>
     public static ListEventTypeReplacedBy ProjectUnpaused { get; } = new("project-unpaused");
 
-    /// <summary>The value <c>project-web-analytics-disabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectWebAnalyticsDisabled { get; } = new("project-web-analytics-disabled");
 
-    /// <summary>The value <c>project-web-analytics-enabled</c>.</summary>
     public static ListEventTypeReplacedBy ProjectWebAnalyticsEnabled { get; } = new("project-web-analytics-enabled");
 
-    /// <summary>The value <c>protected-git-scope-added</c>.</summary>
     public static ListEventTypeReplacedBy ProtectedGitScopeAdded { get; } = new("protected-git-scope-added");
 
-    /// <summary>The value <c>protected-git-scope-removed</c>.</summary>
     public static ListEventTypeReplacedBy ProtectedGitScopeRemoved { get; } = new("protected-git-scope-removed");
 
-    /// <summary>The value <c>repository-ci-env-variable-create</c>.</summary>
     public static ListEventTypeReplacedBy RepositoryCiEnvVariableCreate { get; } = new("repository-ci-env-variable-create");
 
-    /// <summary>The value <c>repository-ci-env-variable-delete</c>.</summary>
     public static ListEventTypeReplacedBy RepositoryCiEnvVariableDelete { get; } = new("repository-ci-env-variable-delete");
 
-    /// <summary>The value <c>repository-ci-env-variable-update</c>.</summary>
     public static ListEventTypeReplacedBy RepositoryCiEnvVariableUpdate { get; } = new("repository-ci-env-variable-update");
 
-    /// <summary>The value <c>runtime-cache-purge-all</c>.</summary>
     public static ListEventTypeReplacedBy RuntimeCachePurgeAll { get; } = new("runtime-cache-purge-all");
 
-    /// <summary>The value <c>saml-connection-created</c>.</summary>
     public static ListEventTypeReplacedBy SamlConnectionCreated { get; } = new("saml-connection-created");
 
-    /// <summary>The value <c>saml-connection-deleted</c>.</summary>
     public static ListEventTypeReplacedBy SamlConnectionDeleted { get; } = new("saml-connection-deleted");
 
-    /// <summary>The value <c>sandbox-alias-assigned</c>.</summary>
     public static ListEventTypeReplacedBy SandboxAliasAssigned { get; } = new("sandbox-alias-assigned");
 
-    /// <summary>The value <c>sandbox-alias-delete</c>.</summary>
     public static ListEventTypeReplacedBy SandboxAliasDelete { get; } = new("sandbox-alias-delete");
 
-    /// <summary>The value <c>sandbox-drive-created</c>.</summary>
     public static ListEventTypeReplacedBy SandboxDriveCreated { get; } = new("sandbox-drive-created");
 
-    /// <summary>The value <c>sandbox-drive-deleted</c>.</summary>
     public static ListEventTypeReplacedBy SandboxDriveDeleted { get; } = new("sandbox-drive-deleted");
 
-    /// <summary>The value <c>sandbox-drive-snapshot-created</c>.</summary>
     public static ListEventTypeReplacedBy SandboxDriveSnapshotCreated { get; } = new("sandbox-drive-snapshot-created");
 
-    /// <summary>The value <c>sandbox-drive-snapshot-deleted</c>.</summary>
     public static ListEventTypeReplacedBy SandboxDriveSnapshotDeleted { get; } = new("sandbox-drive-snapshot-deleted");
 
-    /// <summary>The value <c>sandbox-signed-commit-identity-configured</c>.</summary>
     public static ListEventTypeReplacedBy SandboxSignedCommitIdentityConfigured { get; } = new(
         "sandbox-signed-commit-identity-configured");
 
-    /// <summary>The value <c>sandbox-snapshot-regions-updated</c>.</summary>
     public static ListEventTypeReplacedBy SandboxSnapshotRegionsUpdated { get; } = new("sandbox-snapshot-regions-updated");
 
-    /// <summary>The value <c>scale</c>.</summary>
     public static ListEventTypeReplacedBy Scale { get; } = new("scale");
 
-    /// <summary>The value <c>scale-auto</c>.</summary>
     public static ListEventTypeReplacedBy ScaleAuto { get; } = new("scale-auto");
 
-    /// <summary>The value <c>secondary-email-added</c>.</summary>
     public static ListEventTypeReplacedBy SecondaryEmailAdded { get; } = new("secondary-email-added");
 
-    /// <summary>The value <c>secondary-email-removed</c>.</summary>
     public static ListEventTypeReplacedBy SecondaryEmailRemoved { get; } = new("secondary-email-removed");
 
-    /// <summary>The value <c>secondary-email-verified</c>.</summary>
     public static ListEventTypeReplacedBy SecondaryEmailVerified { get; } = new("secondary-email-verified");
 
-    /// <summary>The value <c>secret-add</c>.</summary>
     public static ListEventTypeReplacedBy SecretAdd { get; } = new("secret-add");
 
-    /// <summary>The value <c>secret-delete</c>.</summary>
     public static ListEventTypeReplacedBy SecretDelete { get; } = new("secret-delete");
 
-    /// <summary>The value <c>secret-rename</c>.</summary>
     public static ListEventTypeReplacedBy SecretRename { get; } = new("secret-rename");
 
-    /// <summary>The value <c>security-list-created</c>.</summary>
     public static ListEventTypeReplacedBy SecurityListCreated { get; } = new("security-list-created");
 
-    /// <summary>The value <c>security-list-deleted</c>.</summary>
     public static ListEventTypeReplacedBy SecurityListDeleted { get; } = new("security-list-deleted");
 
-    /// <summary>The value <c>security-list-updated</c>.</summary>
     public static ListEventTypeReplacedBy SecurityListUpdated { get; } = new("security-list-updated");
 
-    /// <summary>The value <c>security-plus-updated</c>.</summary>
     public static ListEventTypeReplacedBy SecurityPlusUpdated { get; } = new("security-plus-updated");
 
-    /// <summary>The value <c>set-bio</c>.</summary>
     public static ListEventTypeReplacedBy SetBio { get; } = new("set-bio");
 
-    /// <summary>The value <c>set-name</c>.</summary>
     public static ListEventTypeReplacedBy SetName { get; } = new("set-name");
 
-    /// <summary>The value <c>set-profiles</c>.</summary>
     public static ListEventTypeReplacedBy SetProfiles { get; } = new("set-profiles");
 
-    /// <summary>The value <c>set-scale</c>.</summary>
     public static ListEventTypeReplacedBy SetScale { get; } = new("set-scale");
 
-    /// <summary>The value <c>shared-env-variable-create</c>.</summary>
     public static ListEventTypeReplacedBy SharedEnvVariableCreate { get; } = new("shared-env-variable-create");
 
-    /// <summary>The value <c>shared-env-variable-delete</c>.</summary>
     public static ListEventTypeReplacedBy SharedEnvVariableDelete { get; } = new("shared-env-variable-delete");
 
-    /// <summary>The value <c>shared-env-variable-read</c>.</summary>
     public static ListEventTypeReplacedBy SharedEnvVariableRead { get; } = new("shared-env-variable-read");
 
-    /// <summary>The value <c>shared-env-variable-repo-link</c>.</summary>
     public static ListEventTypeReplacedBy SharedEnvVariableRepoLink { get; } = new("shared-env-variable-repo-link");
 
-    /// <summary>The value <c>shared-env-variable-repo-unlink</c>.</summary>
     public static ListEventTypeReplacedBy SharedEnvVariableRepoUnlink { get; } = new("shared-env-variable-repo-unlink");
 
-    /// <summary>The value <c>shared-env-variable-update</c>.</summary>
     public static ListEventTypeReplacedBy SharedEnvVariableUpdate { get; } = new("shared-env-variable-update");
 
-    /// <summary>The value <c>show-ip-addresses</c>.</summary>
     public static ListEventTypeReplacedBy ShowIpAddresses { get; } = new("show-ip-addresses");
 
-    /// <summary>The value <c>signup</c>.</summary>
     public static ListEventTypeReplacedBy Signup { get; } = new("signup");
 
-    /// <summary>The value <c>signup-via-bitbucket</c>.</summary>
     public static ListEventTypeReplacedBy SignupViaBitbucket { get; } = new("signup-via-bitbucket");
 
-    /// <summary>The value <c>signup-via-github</c>.</summary>
     public static ListEventTypeReplacedBy SignupViaGithub { get; } = new("signup-via-github");
 
-    /// <summary>The value <c>signup-via-gitlab</c>.</summary>
     public static ListEventTypeReplacedBy SignupViaGitlab { get; } = new("signup-via-gitlab");
 
-    /// <summary>The value <c>speed-insights-settings-updated</c>.</summary>
     public static ListEventTypeReplacedBy SpeedInsightsSettingsUpdated { get; } = new("speed-insights-settings-updated");
 
-    /// <summary>The value <c>spend-created</c>.</summary>
     public static ListEventTypeReplacedBy SpendCreated { get; } = new("spend-created");
 
-    /// <summary>The value <c>spend-deleted</c>.</summary>
     public static ListEventTypeReplacedBy SpendDeleted { get; } = new("spend-deleted");
 
-    /// <summary>The value <c>spend-updated</c>.</summary>
     public static ListEventTypeReplacedBy SpendUpdated { get; } = new("spend-updated");
 
-    /// <summary>The value <c>sso-login</c>.</summary>
     public static ListEventTypeReplacedBy SsoLogin { get; } = new("sso-login");
 
-    /// <summary>The value <c>storage-accept-tos</c>.</summary>
     public static ListEventTypeReplacedBy StorageAcceptTos { get; } = new("storage-accept-tos");
 
-    /// <summary>The value <c>storage-access-token-set</c>.</summary>
     public static ListEventTypeReplacedBy StorageAccessTokenSet { get; } = new("storage-access-token-set");
 
-    /// <summary>The value <c>storage-accessed-data-browser</c>.</summary>
     public static ListEventTypeReplacedBy StorageAccessedDataBrowser { get; } = new("storage-accessed-data-browser");
 
-    /// <summary>The value <c>storage-connect-project</c>.</summary>
     public static ListEventTypeReplacedBy StorageConnectProject { get; } = new("storage-connect-project");
 
-    /// <summary>The value <c>storage-create</c>.</summary>
     public static ListEventTypeReplacedBy StorageCreate { get; } = new("storage-create");
 
-    /// <summary>The value <c>storage-delete</c>.</summary>
     public static ListEventTypeReplacedBy StorageDelete { get; } = new("storage-delete");
 
-    /// <summary>The value <c>storage-disconnect-project</c>.</summary>
     public static ListEventTypeReplacedBy StorageDisconnectProject { get; } = new("storage-disconnect-project");
 
-    /// <summary>The value <c>storage-disconnect-projects</c>.</summary>
     public static ListEventTypeReplacedBy StorageDisconnectProjects { get; } = new("storage-disconnect-projects");
 
-    /// <summary>The value <c>storage-inactive-store-deleted</c>.</summary>
     public static ListEventTypeReplacedBy StorageInactiveStoreDeleted { get; } = new("storage-inactive-store-deleted");
 
-    /// <summary>The value <c>storage-reset-credentials</c>.</summary>
     public static ListEventTypeReplacedBy StorageResetCredentials { get; } = new("storage-reset-credentials");
 
-    /// <summary>The value <c>storage-resource-repl-command</c>.</summary>
     public static ListEventTypeReplacedBy StorageResourceReplCommand { get; } = new("storage-resource-repl-command");
 
-    /// <summary>The value <c>storage-set-locked</c>.</summary>
     public static ListEventTypeReplacedBy StorageSetLocked { get; } = new("storage-set-locked");
 
-    /// <summary>The value <c>storage-transfer-in-success</c>.</summary>
     public static ListEventTypeReplacedBy StorageTransferInSuccess { get; } = new("storage-transfer-in-success");
 
-    /// <summary>The value <c>storage-transfer-out-success</c>.</summary>
     public static ListEventTypeReplacedBy StorageTransferOutSuccess { get; } = new("storage-transfer-out-success");
 
-    /// <summary>The value <c>storage-transfer-request-created</c>.</summary>
     public static ListEventTypeReplacedBy StorageTransferRequestCreated { get; } = new("storage-transfer-request-created");
 
-    /// <summary>The value <c>storage-update</c>.</summary>
     public static ListEventTypeReplacedBy StorageUpdate { get; } = new("storage-update");
 
-    /// <summary>The value <c>storage-update-project-connection</c>.</summary>
     public static ListEventTypeReplacedBy StorageUpdateProjectConnection { get; } = new("storage-update-project-connection");
 
-    /// <summary>The value <c>storage-upgrade-project-connection-to-oidc</c>.</summary>
     public static ListEventTypeReplacedBy StorageUpgradeProjectConnectionToOidc { get; } = new(
         "storage-upgrade-project-connection-to-oidc");
 
-    /// <summary>The value <c>storage-view-secret</c>.</summary>
     public static ListEventTypeReplacedBy StorageViewSecret { get; } = new("storage-view-secret");
 
-    /// <summary>The value <c>strict-connectors</c>.</summary>
     public static ListEventTypeReplacedBy StrictConnectors { get; } = new("strict-connectors");
 
-    /// <summary>The value <c>strict-deployment-protection-settings</c>.</summary>
     public static ListEventTypeReplacedBy StrictDeploymentProtectionSettings { get; } = new("strict-deployment-protection-settings");
 
-    /// <summary>The value <c>strict-password-protection-settings</c>.</summary>
     public static ListEventTypeReplacedBy StrictPasswordProtectionSettings { get; } = new("strict-password-protection-settings");
 
-    /// <summary>The value <c>strict-shareable-links</c>.</summary>
     public static ListEventTypeReplacedBy StrictShareableLinks { get; } = new("strict-shareable-links");
 
-    /// <summary>The value <c>subscription-created</c>.</summary>
     public static ListEventTypeReplacedBy SubscriptionCreated { get; } = new("subscription-created");
 
-    /// <summary>The value <c>subscription-product-added</c>.</summary>
     public static ListEventTypeReplacedBy SubscriptionProductAdded { get; } = new("subscription-product-added");
 
-    /// <summary>The value <c>subscription-product-removed</c>.</summary>
     public static ListEventTypeReplacedBy SubscriptionProductRemoved { get; } = new("subscription-product-removed");
 
-    /// <summary>The value <c>subscription-updated</c>.</summary>
     public static ListEventTypeReplacedBy SubscriptionUpdated { get; } = new("subscription-updated");
 
-    /// <summary>The value <c>support-session-created</c>.</summary>
     public static ListEventTypeReplacedBy SupportSessionCreated { get; } = new("support-session-created");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static ListEventTypeReplacedBy Team { get; } = new("team");
 
-    /// <summary>The value <c>team-agent-billing-migration-decision-changed</c>.</summary>
     public static ListEventTypeReplacedBy TeamAgentBillingMigrationDecisionChanged { get; } = new(
         "team-agent-billing-migration-decision-changed");
 
-    /// <summary>The value <c>team-avatar-update</c>.</summary>
     public static ListEventTypeReplacedBy TeamAvatarUpdate { get; } = new("team-avatar-update");
 
-    /// <summary>The value <c>team-collaboration-settings-updated</c>.</summary>
     public static ListEventTypeReplacedBy TeamCollaborationSettingsUpdated { get; } = new("team-collaboration-settings-updated");
 
-    /// <summary>The value <c>team-default-build-machine-updated</c>.</summary>
     public static ListEventTypeReplacedBy TeamDefaultBuildMachineUpdated { get; } = new("team-default-build-machine-updated");
 
-    /// <summary>The value <c>team-default-passport-updated</c>.</summary>
     public static ListEventTypeReplacedBy TeamDefaultPassportUpdated { get; } = new("team-default-passport-updated");
 
-    /// <summary>The value <c>team-delete</c>.</summary>
     public static ListEventTypeReplacedBy TeamDelete { get; } = new("team-delete");
 
-    /// <summary>The value <c>team-deployment-policy-updated</c>.</summary>
     public static ListEventTypeReplacedBy TeamDeploymentPolicyUpdated { get; } = new("team-deployment-policy-updated");
 
-    /// <summary>The value <c>team-deployment-storage-high-retention-opt-in</c>.</summary>
     public static ListEventTypeReplacedBy TeamDeploymentStorageHighRetentionOptIn { get; } = new(
         "team-deployment-storage-high-retention-opt-in");
 
-    /// <summary>The value <c>team-deployment-storage-retention-opt-out</c>.</summary>
     public static ListEventTypeReplacedBy TeamDeploymentStorageRetentionOptOut { get; } = new(
         "team-deployment-storage-retention-opt-out");
 
-    /// <summary>The value <c>team-domain-verification-created</c>.</summary>
     public static ListEventTypeReplacedBy TeamDomainVerificationCreated { get; } = new("team-domain-verification-created");
 
-    /// <summary>The value <c>team-domain-verification-deleted</c>.</summary>
     public static ListEventTypeReplacedBy TeamDomainVerificationDeleted { get; } = new("team-domain-verification-deleted");
 
-    /// <summary>The value <c>team-domain-verification-verified</c>.</summary>
     public static ListEventTypeReplacedBy TeamDomainVerificationVerified { get; } = new("team-domain-verification-verified");
 
-    /// <summary>The value <c>team-email-domain-update</c>.</summary>
     public static ListEventTypeReplacedBy TeamEmailDomainUpdate { get; } = new("team-email-domain-update");
 
-    /// <summary>The value <c>team-emu-updated</c>.</summary>
     public static ListEventTypeReplacedBy TeamEmuUpdated { get; } = new("team-emu-updated");
 
-    /// <summary>The value <c>team-ended-trial</c>.</summary>
     public static ListEventTypeReplacedBy TeamEndedTrial { get; } = new("team-ended-trial");
 
-    /// <summary>The value <c>team-firewall-config-modified</c>.</summary>
     public static ListEventTypeReplacedBy TeamFirewallConfigModified { get; } = new("team-firewall-config-modified");
 
-    /// <summary>The value <c>team-firewall-config-promoted</c>.</summary>
     public static ListEventTypeReplacedBy TeamFirewallConfigPromoted { get; } = new("team-firewall-config-promoted");
 
-    /// <summary>The value <c>team-git-repository-dispatch-events-toggled</c>.</summary>
     public static ListEventTypeReplacedBy TeamGitRepositoryDispatchEventsToggled { get; } = new(
         "team-git-repository-dispatch-events-toggled");
 
-    /// <summary>The value <c>team-git-require-verified-commits-toggled</c>.</summary>
     public static ListEventTypeReplacedBy TeamGitRequireVerifiedCommitsToggled { get; } = new(
         "team-git-require-verified-commits-toggled");
 
-    /// <summary>The value <c>team-invite-bulk-delete</c>.</summary>
     public static ListEventTypeReplacedBy TeamInviteBulkDelete { get; } = new("team-invite-bulk-delete");
 
-    /// <summary>The value <c>team-invite-code-reset</c>.</summary>
     public static ListEventTypeReplacedBy TeamInviteCodeReset { get; } = new("team-invite-code-reset");
 
-    /// <summary>The value <c>team-invite-link-created</c>.</summary>
     public static ListEventTypeReplacedBy TeamInviteLinkCreated { get; } = new("team-invite-link-created");
 
-    /// <summary>The value <c>team-invite-link-deleted</c>.</summary>
     public static ListEventTypeReplacedBy TeamInviteLinkDeleted { get; } = new("team-invite-link-deleted");
 
-    /// <summary>The value <c>team-ip-blocking-rules-created</c>.</summary>
     public static ListEventTypeReplacedBy TeamIpBlockingRulesCreated { get; } = new("team-ip-blocking-rules-created");
 
-    /// <summary>The value <c>team-ip-blocking-rules-removed</c>.</summary>
     public static ListEventTypeReplacedBy TeamIpBlockingRulesRemoved { get; } = new("team-ip-blocking-rules-removed");
 
-    /// <summary>The value <c>team-member-add</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberAdd { get; } = new("team-member-add");
 
-    /// <summary>The value <c>team-member-confirm-request</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberConfirmRequest { get; } = new("team-member-confirm-request");
 
-    /// <summary>The value <c>team-member-decline-request</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberDeclineRequest { get; } = new("team-member-decline-request");
 
-    /// <summary>The value <c>team-member-delete</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberDelete { get; } = new("team-member-delete");
 
-    /// <summary>The value <c>team-member-entitlement-added</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberEntitlementAdded { get; } = new("team-member-entitlement-added");
 
-    /// <summary>The value <c>team-member-entitlement-canceled</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberEntitlementCanceled { get; } = new("team-member-entitlement-canceled");
 
-    /// <summary>The value <c>team-member-entitlement-reactivated</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberEntitlementReactivated { get; } = new("team-member-entitlement-reactivated");
 
-    /// <summary>The value <c>team-member-entitlement-removed</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberEntitlementRemoved { get; } = new("team-member-entitlement-removed");
 
-    /// <summary>The value <c>team-member-join</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberJoin { get; } = new("team-member-join");
 
-    /// <summary>The value <c>team-member-leave</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberLeave { get; } = new("team-member-leave");
 
-    /// <summary>The value <c>team-member-request-access</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberRequestAccess { get; } = new("team-member-request-access");
 
-    /// <summary>The value <c>team-member-role-update</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberRoleUpdate { get; } = new("team-member-role-update");
 
-    /// <summary>The value <c>team-member-sso-authorization-attempt</c>.</summary>
     public static ListEventTypeReplacedBy TeamMemberSsoAuthorizationAttempt { get; } = new("team-member-sso-authorization-attempt");
 
-    /// <summary>The value <c>team-mfa-enforcement-updated</c>.</summary>
     public static ListEventTypeReplacedBy TeamMfaEnforcementUpdated { get; } = new("team-mfa-enforcement-updated");
 
-    /// <summary>The value <c>team-name-update</c>.</summary>
     public static ListEventTypeReplacedBy TeamNameUpdate { get; } = new("team-name-update");
 
-    /// <summary>The value <c>team-paid-invoice</c>.</summary>
     public static ListEventTypeReplacedBy TeamPaidInvoice { get; } = new("team-paid-invoice");
 
-    /// <summary>The value <c>team-program-enrollment-changed</c>.</summary>
     public static ListEventTypeReplacedBy TeamProgramEnrollmentChanged { get; } = new("team-program-enrollment-changed");
 
-    /// <summary>The value <c>team-remote-caching-purge</c>.</summary>
     public static ListEventTypeReplacedBy TeamRemoteCachingPurge { get; } = new("team-remote-caching-purge");
 
-    /// <summary>The value <c>team-remote-caching-update</c>.</summary>
     public static ListEventTypeReplacedBy TeamRemoteCachingUpdate { get; } = new("team-remote-caching-update");
 
-    /// <summary>The value <c>team-saml-enforced</c>.</summary>
     public static ListEventTypeReplacedBy TeamSamlEnforced { get; } = new("team-saml-enforced");
 
-    /// <summary>The value <c>team-saml-roles</c>.</summary>
     public static ListEventTypeReplacedBy TeamSamlRoles { get; } = new("team-saml-roles");
 
-    /// <summary>The value <c>team-slug-update</c>.</summary>
     public static ListEventTypeReplacedBy TeamSlugUpdate { get; } = new("team-slug-update");
 
-    /// <summary>The value <c>team-tokens-invalidated</c>.</summary>
     public static ListEventTypeReplacedBy TeamTokensInvalidated { get; } = new("team-tokens-invalidated");
 
-    /// <summary>The value <c>tracing-configured</c>.</summary>
     public static ListEventTypeReplacedBy TracingConfigured { get; } = new("tracing-configured");
 
-    /// <summary>The value <c>tracing-disabled</c>.</summary>
     public static ListEventTypeReplacedBy TracingDisabled { get; } = new("tracing-disabled");
 
-    /// <summary>The value <c>tracing-paused</c>.</summary>
     public static ListEventTypeReplacedBy TracingPaused { get; } = new("tracing-paused");
 
-    /// <summary>The value <c>tracing-resumed</c>.</summary>
     public static ListEventTypeReplacedBy TracingResumed { get; } = new("tracing-resumed");
 
-    /// <summary>The value <c>unlink-login-connection</c>.</summary>
     public static ListEventTypeReplacedBy UnlinkLoginConnection { get; } = new("unlink-login-connection");
 
-    /// <summary>The value <c>update-account-flow-dismissed</c>.</summary>
     public static ListEventTypeReplacedBy UpdateAccountFlowDismissed { get; } = new("update-account-flow-dismissed");
 
-    /// <summary>The value <c>update-account-flow-triggered</c>.</summary>
     public static ListEventTypeReplacedBy UpdateAccountFlowTriggered { get; } = new("update-account-flow-triggered");
 
-    /// <summary>The value <c>user-auto-block-configured</c>.</summary>
     public static ListEventTypeReplacedBy UserAutoBlockConfigured { get; } = new("user-auto-block-configured");
 
-    /// <summary>The value <c>user-blocked</c>.</summary>
     public static ListEventTypeReplacedBy UserBlocked { get; } = new("user-blocked");
 
-    /// <summary>The value <c>user-delete</c>.</summary>
     public static ListEventTypeReplacedBy UserDelete { get; } = new("user-delete");
 
-    /// <summary>The value <c>user-delete-requested</c>.</summary>
     public static ListEventTypeReplacedBy UserDeleteRequested { get; } = new("user-delete-requested");
 
-    /// <summary>The value <c>user-emu-account-archived</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuAccountArchived { get; } = new("user-emu-account-archived");
 
-    /// <summary>The value <c>user-emu-account-deleted</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuAccountDeleted { get; } = new("user-emu-account-deleted");
 
-    /// <summary>The value <c>user-emu-account-recovered</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuAccountRecovered { get; } = new("user-emu-account-recovered");
 
-    /// <summary>The value <c>user-emu-account-update-opted-in</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuAccountUpdateOptedIn { get; } = new("user-emu-account-update-opted-in");
 
-    /// <summary>The value <c>user-emu-account-update-opted-out</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuAccountUpdateOptedOut { get; } = new("user-emu-account-update-opted-out");
 
-    /// <summary>The value <c>user-emu-recovery-email-sent</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuRecoveryEmailSent { get; } = new("user-emu-recovery-email-sent");
 
-    /// <summary>The value <c>user-emu-recovery-initiated</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuRecoveryInitiated { get; } = new("user-emu-recovery-initiated");
 
-    /// <summary>The value <c>user-emu-toggled</c>.</summary>
     public static ListEventTypeReplacedBy UserEmuToggled { get; } = new("user-emu-toggled");
 
-    /// <summary>The value <c>user-mfa-challenge-failed</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaChallengeFailed { get; } = new("user-mfa-challenge-failed");
 
-    /// <summary>The value <c>user-mfa-challenge-initiated</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaChallengeInitiated { get; } = new("user-mfa-challenge-initiated");
 
-    /// <summary>The value <c>user-mfa-challenge-verified</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaChallengeVerified { get; } = new("user-mfa-challenge-verified");
 
-    /// <summary>The value <c>user-mfa-change-failed</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaChangeFailed { get; } = new("user-mfa-change-failed");
 
-    /// <summary>The value <c>user-mfa-configuration-updated</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaConfigurationUpdated { get; } = new("user-mfa-configuration-updated");
 
-    /// <summary>The value <c>user-mfa-recovery-code-used</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaRecoveryCodeUsed { get; } = new("user-mfa-recovery-code-used");
 
-    /// <summary>The value <c>user-mfa-recovery-codes-regenerated</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaRecoveryCodesRegenerated { get; } = new("user-mfa-recovery-codes-regenerated");
 
-    /// <summary>The value <c>user-mfa-removed</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaRemoved { get; } = new("user-mfa-removed");
 
-    /// <summary>The value <c>user-mfa-setup-skipped</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaSetupSkipped { get; } = new("user-mfa-setup-skipped");
 
-    /// <summary>The value <c>user-mfa-totp-verification-started</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaTotpVerificationStarted { get; } = new("user-mfa-totp-verification-started");
 
-    /// <summary>The value <c>user-mfa-totp-verified</c>.</summary>
     public static ListEventTypeReplacedBy UserMfaTotpVerified { get; } = new("user-mfa-totp-verified");
 
-    /// <summary>The value <c>user-phone-removed</c>.</summary>
     public static ListEventTypeReplacedBy UserPhoneRemoved { get; } = new("user-phone-removed");
 
-    /// <summary>The value <c>user-phone-updated</c>.</summary>
     public static ListEventTypeReplacedBy UserPhoneUpdated { get; } = new("user-phone-updated");
 
-    /// <summary>The value <c>user-primary-email-updated</c>.</summary>
     public static ListEventTypeReplacedBy UserPrimaryEmailUpdated { get; } = new("user-primary-email-updated");
 
-    /// <summary>The value <c>user-provider-email-claim-evaluated</c>.</summary>
     public static ListEventTypeReplacedBy UserProviderEmailClaimEvaluated { get; } = new("user-provider-email-claim-evaluated");
 
-    /// <summary>The value <c>user-sudo-mode-removed</c>.</summary>
     public static ListEventTypeReplacedBy UserSudoModeRemoved { get; } = new("user-sudo-mode-removed");
 
-    /// <summary>The value <c>user-token-created</c>.</summary>
     public static ListEventTypeReplacedBy UserTokenCreated { get; } = new("user-token-created");
 
-    /// <summary>The value <c>user-token-deleted</c>.</summary>
     public static ListEventTypeReplacedBy UserTokenDeleted { get; } = new("user-token-deleted");
 
-    /// <summary>The value <c>user-tokens-deleted</c>.</summary>
     public static ListEventTypeReplacedBy UserTokensDeleted { get; } = new("user-tokens-deleted");
 
-    /// <summary>The value <c>user-unblocked</c>.</summary>
     public static ListEventTypeReplacedBy UserUnblocked { get; } = new("user-unblocked");
 
-    /// <summary>The value <c>username</c>.</summary>
     public static ListEventTypeReplacedBy Username { get; } = new("username");
 
-    /// <summary>The value <c>v0-chat-ai-usage</c>.</summary>
     public static ListEventTypeReplacedBy V0ChatAiUsage { get; } = new("v0-chat-ai-usage");
 
-    /// <summary>The value <c>v0-chat-created</c>.</summary>
     public static ListEventTypeReplacedBy V0ChatCreated { get; } = new("v0-chat-created");
 
-    /// <summary>The value <c>v0-chat-message-sent</c>.</summary>
     public static ListEventTypeReplacedBy V0ChatMessageSent { get; } = new("v0-chat-message-sent");
 
-    /// <summary>The value <c>v0-migration-payment-confirmed</c>.</summary>
     public static ListEventTypeReplacedBy V0MigrationPaymentConfirmed { get; } = new("v0-migration-payment-confirmed");
 
-    /// <summary>The value <c>v0-migration-subscription-completed</c>.</summary>
     public static ListEventTypeReplacedBy V0MigrationSubscriptionCompleted { get; } = new("v0-migration-subscription-completed");
 
-    /// <summary>The value <c>vcr-image-deleted</c>.</summary>
     public static ListEventTypeReplacedBy VcrImageDeleted { get; } = new("vcr-image-deleted");
 
-    /// <summary>The value <c>vcr-image-pushed</c>.</summary>
     public static ListEventTypeReplacedBy VcrImagePushed { get; } = new("vcr-image-pushed");
 
-    /// <summary>The value <c>vcr-repository-created</c>.</summary>
     public static ListEventTypeReplacedBy VcrRepositoryCreated { get; } = new("vcr-repository-created");
 
-    /// <summary>The value <c>vcr-repository-deleted</c>.</summary>
     public static ListEventTypeReplacedBy VcrRepositoryDeleted { get; } = new("vcr-repository-deleted");
 
-    /// <summary>The value <c>vcr-repository-permission-added</c>.</summary>
     public static ListEventTypeReplacedBy VcrRepositoryPermissionAdded { get; } = new("vcr-repository-permission-added");
 
-    /// <summary>The value <c>vcr-repository-permission-removed</c>.</summary>
     public static ListEventTypeReplacedBy VcrRepositoryPermissionRemoved { get; } = new("vcr-repository-permission-removed");
 
-    /// <summary>The value <c>vcr-repository-permissions-cleared</c>.</summary>
     public static ListEventTypeReplacedBy VcrRepositoryPermissionsCleared { get; } = new("vcr-repository-permissions-cleared");
 
-    /// <summary>The value <c>vcr-repository-visibility-changed</c>.</summary>
     public static ListEventTypeReplacedBy VcrRepositoryVisibilityChanged { get; } = new("vcr-repository-visibility-changed");
 
-    /// <summary>The value <c>vercel-agent-elevated-permissions-approved</c>.</summary>
     public static ListEventTypeReplacedBy VercelAgentElevatedPermissionsApproved { get; } = new(
         "vercel-agent-elevated-permissions-approved");
 
-    /// <summary>The value <c>vercel-agent-elevated-permissions-requested</c>.</summary>
     public static ListEventTypeReplacedBy VercelAgentElevatedPermissionsRequested { get; } = new(
         "vercel-agent-elevated-permissions-requested");
 
-    /// <summary>The value <c>vercel-agent-session-created</c>.</summary>
     public static ListEventTypeReplacedBy VercelAgentSessionCreated { get; } = new("vercel-agent-session-created");
 
-    /// <summary>The value <c>vercel-agent-team-trial-credits-applied</c>.</summary>
     public static ListEventTypeReplacedBy VercelAgentTeamTrialCreditsApplied { get; } = new(
         "vercel-agent-team-trial-credits-applied");
 
-    /// <summary>The value <c>vercel-app-installation-request-dismissed</c>.</summary>
     public static ListEventTypeReplacedBy VercelAppInstallationRequestDismissed { get; } = new(
         "vercel-app-installation-request-dismissed");
 
-    /// <summary>The value <c>vercel-app-installation-requested</c>.</summary>
     public static ListEventTypeReplacedBy VercelAppInstallationRequested { get; } = new("vercel-app-installation-requested");
 
-    /// <summary>The value <c>vercel-app-installation-updated</c>.</summary>
     public static ListEventTypeReplacedBy VercelAppInstallationUpdated { get; } = new("vercel-app-installation-updated");
 
-    /// <summary>The value <c>vercel-app-installed</c>.</summary>
     public static ListEventTypeReplacedBy VercelAppInstalled { get; } = new("vercel-app-installed");
 
-    /// <summary>The value <c>vercel-app-tokens-revoked</c>.</summary>
     public static ListEventTypeReplacedBy VercelAppTokensRevoked { get; } = new("vercel-app-tokens-revoked");
 
-    /// <summary>The value <c>vercel-app-uninstalled</c>.</summary>
     public static ListEventTypeReplacedBy VercelAppUninstalled { get; } = new("vercel-app-uninstalled");
 
-    /// <summary>The value <c>vercel-ci-repository-settings-updated</c>.</summary>
     public static ListEventTypeReplacedBy VercelCiRepositorySettingsUpdated { get; } = new("vercel-ci-repository-settings-updated");
 
-    /// <summary>The value <c>vercel-toolbar</c>.</summary>
     public static ListEventTypeReplacedBy VercelToolbar { get; } = new("vercel-toolbar");
 
-    /// <summary>The value <c>vpc-peering-connection-accepted</c>.</summary>
     public static ListEventTypeReplacedBy VpcPeeringConnectionAccepted { get; } = new("vpc-peering-connection-accepted");
 
-    /// <summary>The value <c>vpc-peering-connection-deleted</c>.</summary>
     public static ListEventTypeReplacedBy VpcPeeringConnectionDeleted { get; } = new("vpc-peering-connection-deleted");
 
-    /// <summary>The value <c>vpc-peering-connection-rejected</c>.</summary>
     public static ListEventTypeReplacedBy VpcPeeringConnectionRejected { get; } = new("vpc-peering-connection-rejected");
 
-    /// <summary>The value <c>vpc-peering-connection-updated</c>.</summary>
     public static ListEventTypeReplacedBy VpcPeeringConnectionUpdated { get; } = new("vpc-peering-connection-updated");
 
-    /// <summary>The value <c>vulnerability-banner-dismissed</c>.</summary>
     public static ListEventTypeReplacedBy VulnerabilityBannerDismissed { get; } = new("vulnerability-banner-dismissed");
 
-    /// <summary>The value <c>web-analytics-tier-updated</c>.</summary>
     public static ListEventTypeReplacedBy WebAnalyticsTierUpdated { get; } = new("web-analytics-tier-updated");
 
-    /// <summary>The value <c>webhook-created</c>.</summary>
     public static ListEventTypeReplacedBy WebhookCreated { get; } = new("webhook-created");
 
-    /// <summary>The value <c>webhook-deleted</c>.</summary>
     public static ListEventTypeReplacedBy WebhookDeleted { get; } = new("webhook-deleted");
 
-    /// <summary>The value <c>webhook-updated</c>.</summary>
     public static ListEventTypeReplacedBy WebhookUpdated { get; } = new("webhook-updated");
 
-    /// <summary>The value <c>workflow-deployment-key-accessed</c>.</summary>
     public static ListEventTypeReplacedBy WorkflowDeploymentKeyAccessed { get; } = new("workflow-deployment-key-accessed");
 
     /// <summary>Converts a string to a <see cref="ListEventTypeReplacedBy"/>.</summary>

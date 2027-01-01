@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithConsentAndProjectNameConsentJsonConverter))]
 public readonly record struct UserEventPayloadWithConsentAndProjectNameConsent(string Value)
 {
-    /// <summary>The value <c>granted</c>.</summary>
     public static UserEventPayloadWithConsentAndProjectNameConsent Granted { get; } = new("granted");
 
-    /// <summary>The value <c>refused</c>.</summary>
     public static UserEventPayloadWithConsentAndProjectNameConsent Refused { get; } = new("refused");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithConsentAndProjectNameConsent"/>.</summary>

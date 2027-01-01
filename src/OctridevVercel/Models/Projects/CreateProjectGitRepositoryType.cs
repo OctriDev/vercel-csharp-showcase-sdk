@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectGitRepositoryTypeJsonConverter))]
 public readonly record struct CreateProjectGitRepositoryType(string Value)
 {
-    /// <summary>The value <c>github</c>.</summary>
     public static CreateProjectGitRepositoryType Github { get; } = new("github");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static CreateProjectGitRepositoryType GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static CreateProjectGitRepositoryType Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static CreateProjectGitRepositoryType Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static CreateProjectGitRepositoryType Vercel { get; } = new("vercel");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static CreateProjectGitRepositoryType CursorOrigin { get; } = new("cursor-origin");
 
     /// <summary>Converts a string to a <see cref="CreateProjectGitRepositoryType"/>.</summary>

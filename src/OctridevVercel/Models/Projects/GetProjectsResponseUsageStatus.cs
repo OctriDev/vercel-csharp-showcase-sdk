@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseUsageStatus</c> object.</summary>
 public sealed record GetProjectsResponseUsageStatus : SdkModel
 {
     /// <summary>Timestamp until which throttling is bypassed (project pays list rates for overage).</summary>

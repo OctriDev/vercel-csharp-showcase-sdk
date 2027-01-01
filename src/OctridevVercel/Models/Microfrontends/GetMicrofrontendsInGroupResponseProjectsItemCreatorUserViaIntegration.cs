@@ -12,7 +12,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaI
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration Integration { get; init; }
 

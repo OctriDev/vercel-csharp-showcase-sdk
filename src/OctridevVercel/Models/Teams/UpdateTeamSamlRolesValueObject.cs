@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateTeamSamlRolesValueObject</c> object.</summary>
 public sealed record UpdateTeamSamlRolesValueObject : SdkModel
 {
-    /// <summary>The <c>accessGroupId</c> field.</summary>
     [JsonPropertyName("accessGroupId")]
     public required string AccessGroupId { get; init; }
 }

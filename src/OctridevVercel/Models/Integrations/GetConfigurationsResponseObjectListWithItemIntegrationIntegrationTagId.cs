@@ -14,88 +14,60 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagIdJsonConverter))]
 public readonly record struct GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId(string Value)
 {
-    /// <summary>The value <c>tag_agents</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagAgents { get; } = new("tag_agents");
 
-    /// <summary>The value <c>tag_ai</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagAi { get; } = new("tag_ai");
 
-    /// <summary>The value <c>tag_analytics</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagAnalytics { get; } = new("tag_analytics");
 
-    /// <summary>The value <c>tag_authentication</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagAuthentication { get; } = new("tag_authentication");
 
-    /// <summary>The value <c>tag_cms</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagCms { get; } = new("tag_cms");
 
-    /// <summary>The value <c>tag_code_repository</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagCodeRepository { get; } = new("tag_code_repository");
 
-    /// <summary>The value <c>tag_code_review</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagCodeReview { get; } = new("tag_code_review");
 
-    /// <summary>The value <c>tag_code_security</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagCodeSecurity { get; } = new("tag_code_security");
 
-    /// <summary>The value <c>tag_code_testing</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagCodeTesting { get; } = new("tag_code_testing");
 
-    /// <summary>The value <c>tag_commerce</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagCommerce { get; } = new("tag_commerce");
 
-    /// <summary>The value <c>tag_databases</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagDatabases { get; } = new("tag_databases");
 
-    /// <summary>The value <c>tag_dev_tools</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagDevTools { get; } = new("tag_dev_tools");
 
-    /// <summary>The value <c>tag_experimentation</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagExperimentation { get; } = new("tag_experimentation");
 
-    /// <summary>The value <c>tag_flags</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagFlags { get; } = new("tag_flags");
 
-    /// <summary>The value <c>tag_logging</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagLogging { get; } = new("tag_logging");
 
-    /// <summary>The value <c>tag_messaging</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagMessaging { get; } = new("tag_messaging");
 
-    /// <summary>The value <c>tag_monitoring</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagMonitoring { get; } = new("tag_monitoring");
 
-    /// <summary>The value <c>tag_observability</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagObservability { get; } = new("tag_observability");
 
-    /// <summary>The value <c>tag_payments</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagPayments { get; } = new("tag_payments");
 
-    /// <summary>The value <c>tag_performance</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagPerformance { get; } = new("tag_performance");
 
-    /// <summary>The value <c>tag_productivity</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagProductivity { get; } = new("tag_productivity");
 
-    /// <summary>The value <c>tag_searching</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagSearching { get; } = new("tag_searching");
 
-    /// <summary>The value <c>tag_security</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagSecurity { get; } = new("tag_security");
 
-    /// <summary>The value <c>tag_support_agent</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagSupportAgent { get; } = new("tag_support_agent");
 
-    /// <summary>The value <c>tag_testing</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagTesting { get; } = new("tag_testing");
 
-    /// <summary>The value <c>tag_video</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagVideo { get; } = new("tag_video");
 
-    /// <summary>The value <c>tag_web_automation</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagWebAutomation { get; } = new("tag_web_automation");
 
-    /// <summary>The value <c>tag_workflow</c>.</summary>
     public static GetConfigurationsResponseObjectListWithItemIntegrationIntegrationTagId TagWorkflow { get; } = new("tag_workflow");
 
     /// <summary>

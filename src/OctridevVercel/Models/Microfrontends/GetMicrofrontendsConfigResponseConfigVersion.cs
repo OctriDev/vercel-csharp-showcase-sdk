@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsConfigResponseConfigVersionJsonConverter))]
 public readonly record struct GetMicrofrontendsConfigResponseConfigVersion(string Value)
 {
-    /// <summary>The value <c>1</c>.</summary>
     public static GetMicrofrontendsConfigResponseConfigVersion Value1 { get; } = new("1");
 
     /// <summary>Converts a string to a <see cref="GetMicrofrontendsConfigResponseConfigVersion"/>.</summary>

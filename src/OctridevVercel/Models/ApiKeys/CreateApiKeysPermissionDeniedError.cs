@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateApiKeysPermissionDeniedError</c> object.</summary>
 public sealed record CreateApiKeysPermissionDeniedError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required CreateApiKeysPermissionDeniedErrorError Error { get; init; }
 }

@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseIntegrations</c> object.</summary>
 public sealed record CancelDeploymentResponseIntegrations : SdkModel
 {
-    /// <summary>The <c>claimedAt</c> field.</summary>
     [JsonPropertyName("claimedAt")]
     public double? ClaimedAt { get; init; }
 
-    /// <summary>The <c>completedAt</c> field.</summary>
     [JsonPropertyName("completedAt")]
     public double? CompletedAt { get; init; }
 
-    /// <summary>The <c>skippedAt</c> field.</summary>
     [JsonPropertyName("skippedAt")]
     public double? SkippedAt { get; init; }
 
-    /// <summary>The <c>skippedBy</c> field.</summary>
     [JsonPropertyName("skippedBy")]
     public string? SkippedBy { get; init; }
 
-    /// <summary>The <c>startedAt</c> field.</summary>
     [JsonPropertyName("startedAt")]
     public required double StartedAt { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required CancelDeploymentResponseIntegrationsStatus Status { get; init; }
 }

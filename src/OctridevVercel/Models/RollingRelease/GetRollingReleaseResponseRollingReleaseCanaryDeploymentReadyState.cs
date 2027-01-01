@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyStateJsonConverter))]
 public readonly record struct GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState Ready { get; } = new("READY");
 
     /// <summary>

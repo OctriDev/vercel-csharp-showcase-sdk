@@ -23,7 +23,6 @@ public sealed record DomainTooShort
     [JsonRequired]
     public string Code { get; init; } = "domain_too_short";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

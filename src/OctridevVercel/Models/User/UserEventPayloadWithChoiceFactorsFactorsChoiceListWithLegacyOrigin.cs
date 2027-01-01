@@ -14,46 +14,32 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOriginJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin(string Value)
 {
-    /// <summary>The value <c>apple</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Apple { get; } = new("apple");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Email { get; } = new("email");
 
-    /// <summary>The value <c>emu-recovery</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin EmuRecovery { get; } = new("emu-recovery");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>google</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Google { get; } = new("google");
 
-    /// <summary>The value <c>invite</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Invite { get; } = new("invite");
 
-    /// <summary>The value <c>magic-link</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin MagicLink { get; } = new("magic-link");
 
-    /// <summary>The value <c>otp</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Otp { get; } = new("otp");
 
-    /// <summary>The value <c>otp-link</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin OtpLink { get; } = new("otp-link");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Saml { get; } = new("saml");
 
-    /// <summary>The value <c>webauthn</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithLegacyOrigin Webauthn { get; } = new("webauthn");
 
     /// <summary>

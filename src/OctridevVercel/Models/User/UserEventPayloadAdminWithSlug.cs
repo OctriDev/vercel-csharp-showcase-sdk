@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadAdminWithSlug : SdkModel
 {
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public string? Slug { get; init; }
 
@@ -14,7 +13,6 @@ public sealed record UserEventPayloadAdminWithSlug : SdkModel
     [JsonPropertyName("actorId")]
     public required string ActorId { get; init; }
 
-    /// <summary>The <c>actorName</c> field.</summary>
     [JsonPropertyName("actorName")]
     public string? ActorName { get; init; }
 

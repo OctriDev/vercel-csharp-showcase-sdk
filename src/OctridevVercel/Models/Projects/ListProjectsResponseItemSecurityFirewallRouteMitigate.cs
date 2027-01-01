@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemSecurityFirewallRouteMitigate</c> object.</summary>
 public sealed record ListProjectsResponseItemSecurityFirewallRouteMitigate : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required ListProjectsResponseItemSecurityFirewallRouteMitigateAction Action { get; init; }
 
-    /// <summary>The <c>erl</c> field.</summary>
     [JsonPropertyName("erl")]
     public ListProjectsResponseItemSecurityFirewallRouteMitigateErl? Erl { get; init; }
 
-    /// <summary>The <c>log_headers</c> field.</summary>
     [JsonPropertyName("log_headers")]
     public ListProjectsResponseItemSecurityFirewallRouteMitigateLogHeaders? LogHeaders { get; init; }
 
-    /// <summary>The <c>rule_id</c> field.</summary>
     [JsonPropertyName("rule_id")]
     public required string RuleId { get; init; }
 
-    /// <summary>The <c>ttl</c> field.</summary>
     [JsonPropertyName("ttl")]
     public double? Ttl { get; init; }
 }

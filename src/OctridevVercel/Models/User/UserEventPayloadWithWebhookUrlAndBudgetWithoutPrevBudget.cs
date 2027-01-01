@@ -14,11 +14,9 @@ public sealed record UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget : 
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>webhookUrl</c> field.</summary>
     [JsonPropertyName("webhookUrl")]
     public string? WebhookUrl { get; init; }
 }

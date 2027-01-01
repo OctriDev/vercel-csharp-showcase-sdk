@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationTreeResponseInvocationSourceVercelCi</c> object.</summary>
 public sealed record GetVercelCiInvocationTreeResponseInvocationSourceVercelCi
     : SdkModel,
         IGetVercelCiInvocationTreeResponseInvocationSource

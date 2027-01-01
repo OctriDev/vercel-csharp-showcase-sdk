@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The custom environment used for this deployment, if any</summary>
 public sealed record GetDeploymentsResponseDeploymentCustomEnvironment : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public string? Slug { get; init; }
 }

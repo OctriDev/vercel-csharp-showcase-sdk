@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The access scopes granted to the token.</summary>
 public sealed record AuthTokenScopesItemTeam : SdkModel, IAuthTokenScopesItem
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public double? ExpiresAt { get; init; }
 
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public AuthTokenScopesItemTeamOrigin? Origin { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 

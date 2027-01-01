@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState</c> object.</summary>
 public sealed record CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState
     : SdkModel,
         ICancelDeploymentResponseMicrofrontends

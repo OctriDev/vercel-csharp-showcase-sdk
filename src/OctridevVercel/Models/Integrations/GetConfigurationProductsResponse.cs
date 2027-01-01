@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationProductsResponse</c> object.</summary>
 public sealed record GetConfigurationProductsResponse : SdkModel
 {
-    /// <summary>The <c>configuration</c> field.</summary>
     [JsonPropertyName("configuration")]
     public required GetConfigurationProductsResponseConfiguration Configuration { get; init; }
 
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required GetConfigurationProductsResponseIntegration Integration { get; init; }
 
-    /// <summary>The <c>products</c> field.</summary>
     [JsonPropertyName("products")]
     public required IReadOnlyList<GetConfigurationProductsResponseProduct> Products { get; init; }
 }

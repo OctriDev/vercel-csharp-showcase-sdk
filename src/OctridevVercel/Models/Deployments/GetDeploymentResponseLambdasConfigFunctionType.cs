@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasConfigFunctionTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasConfigFunctionType(string Value)
 {
-    /// <summary>The value <c>fluid</c>.</summary>
     public static GetDeploymentResponseLambdasConfigFunctionType Fluid { get; } = new("fluid");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static GetDeploymentResponseLambdasConfigFunctionType Standard { get; } = new("standard");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasConfigFunctionType"/>.</summary>

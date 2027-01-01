@@ -11,15 +11,12 @@ public sealed record CreateSharedEnvVariableResponseCreatedItemLastEditedByPrinc
     : SdkModel,
         ICreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal
 {
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     public string? Avatar { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
@@ -28,7 +25,6 @@ public sealed record CreateSharedEnvVariableResponseCreatedItemLastEditedByPrinc
     [JsonRequired]
     public string Type { get; init; } = "user";
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public required string Username { get; init; }
 }

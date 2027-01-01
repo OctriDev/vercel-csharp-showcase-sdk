@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>StopSessionResponseWithSandbox</c> object.</summary>
 public sealed record StopSessionResponseWithSandbox : SdkModel, IStopSessionResponse
 {
     /// <summary>This object contains information related to a Vercel NamedSandbox.</summary>

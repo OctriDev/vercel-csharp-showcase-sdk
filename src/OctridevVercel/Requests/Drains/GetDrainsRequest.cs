@@ -6,10 +6,8 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DrainsClient.GetAsync"/>.</summary>
 public sealed record GetDrainsRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>includeMetadata</c> field.</summary>
     public bool? IncludeMetadata { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateRouteCurrentRoutePathCondition</c> object.</summary>
 public sealed record GenerateRouteCurrentRoutePathCondition : SdkModel
 {
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 
-    /// <summary>The <c>syntax</c> field.</summary>
     [JsonPropertyName("syntax")]
     public string? Syntax { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>StatusResponseWithStatusDisabledAndOnlyStatus</c> object.</summary>
 public sealed record StatusResponseWithStatusDisabledAndOnlyStatus : SdkModel, IStatusResponse
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required StatusResponseWithStatusDisabledAndOnlyStatusStatus Status { get; init; }
 }

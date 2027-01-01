@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithProjects : SdkModel
 {
-    /// <summary>The <c>directoryType</c> field.</summary>
     [JsonPropertyName("directoryType")]
     public string? DirectoryType { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public required IReadOnlyList<UserEventPayloadWithProjectsProject> Projects { get; init; }
 
-    /// <summary>The <c>teamMembership</c> field.</summary>
     [JsonPropertyName("teamMembership")]
     public UserEventPayloadWithProjectsTeamMembership? TeamMembership { get; init; }
 }

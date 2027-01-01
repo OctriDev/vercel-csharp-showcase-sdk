@@ -14,7 +14,6 @@ public sealed record AddRouteRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>route</c> field.</summary>
     [JsonPropertyName("route")]
     public required AddRouteRoute Route { get; init; }
 

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithRuleProvenanceRuleProvenanceJsonConverter))]
 public readonly record struct UserEventPayloadWithRuleProvenanceRuleProvenance(string Value)
 {
-    /// <summary>The value <c>default</c>.</summary>
     public static UserEventPayloadWithRuleProvenanceRuleProvenance Default { get; } = new("default");
 
-    /// <summary>The value <c>project</c>.</summary>
     public static UserEventPayloadWithRuleProvenanceRuleProvenance Project { get; } = new("project");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadWithRuleProvenanceRuleProvenance Team { get; } = new("team");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithRuleProvenanceRuleProvenance"/>.</summary>

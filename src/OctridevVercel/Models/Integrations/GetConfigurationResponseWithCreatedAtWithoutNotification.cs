@@ -46,7 +46,6 @@ public sealed record GetConfigurationResponseWithCreatedAtWithoutNotification : 
     [JsonPropertyName("disabledAt")]
     public double? DisabledAt { get; init; }
 
-    /// <summary>The <c>disabledReason</c> field.</summary>
     [JsonPropertyName("disabledReason")]
     public GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason? DisabledReason { get; init; }
 

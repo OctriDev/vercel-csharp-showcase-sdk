@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListEventTypesResponseCategory</c> object.</summary>
 public sealed record ListEventTypesResponseCategory : SdkModel
 {
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public required string Label { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required ListEventTypesResponseCategoryName Name { get; init; }
 }

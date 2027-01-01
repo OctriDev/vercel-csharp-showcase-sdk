@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProtocolSettingsAuthentication</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProtocolSettingsAuthentication : SdkModel
 {
-    /// <summary>The <c>appUrls</c> field.</summary>
     [JsonPropertyName("appUrls")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProtocolSettingsAuthenticationAppUrl>? AppUrls { get; init; }
 }

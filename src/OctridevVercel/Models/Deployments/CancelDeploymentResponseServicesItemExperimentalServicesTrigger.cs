@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseServicesItemExperimentalServicesTriggerJsonConverter))]
 public readonly record struct CancelDeploymentResponseServicesItemExperimentalServicesTrigger(string Value)
 {
-    /// <summary>The value <c>queue</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesTrigger Queue { get; } = new("queue");
 
-    /// <summary>The value <c>schedule</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesTrigger Schedule { get; } = new("schedule");
 
-    /// <summary>The value <c>workflow</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesTrigger Workflow { get; } = new("workflow");
 
     /// <summary>

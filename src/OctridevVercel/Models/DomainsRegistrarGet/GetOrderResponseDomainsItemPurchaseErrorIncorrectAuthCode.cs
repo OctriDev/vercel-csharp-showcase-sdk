@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCode</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCode
     : SdkModel,
         IGetOrderResponseDomainsItemPurchaseError

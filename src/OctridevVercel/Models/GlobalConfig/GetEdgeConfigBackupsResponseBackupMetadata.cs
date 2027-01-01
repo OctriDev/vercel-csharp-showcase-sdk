@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetEdgeConfigBackupsResponseBackupMetadata</c> object.</summary>
 public sealed record GetEdgeConfigBackupsResponseBackupMetadata : SdkModel
 {
-    /// <summary>The <c>itemsBytes</c> field.</summary>
     [JsonPropertyName("itemsBytes")]
     public double? ItemsBytes { get; init; }
 
-    /// <summary>The <c>itemsCount</c> field.</summary>
     [JsonPropertyName("itemsCount")]
     public double? ItemsCount { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public string? UpdatedAt { get; init; }
 
-    /// <summary>The <c>updatedBy</c> field.</summary>
     [JsonPropertyName("updatedBy")]
     public string? UpdatedBy { get; init; }
 }

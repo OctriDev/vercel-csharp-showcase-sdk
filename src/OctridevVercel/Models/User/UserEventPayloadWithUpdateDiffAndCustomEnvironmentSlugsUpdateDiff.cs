@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff</c> object.</summary>
 public sealed record UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff : SdkModel
 {
-    /// <summary>The <c>changedComment</c> field.</summary>
     [JsonPropertyName("changedComment")]
     public bool? ChangedComment { get; init; }
 
-    /// <summary>The <c>changedGitBranch</c> field.</summary>
     [JsonPropertyName("changedGitBranch")]
     public bool? ChangedGitBranch { get; init; }
 
@@ -18,35 +15,27 @@ public sealed record UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpda
     [JsonPropertyName("changedValue")]
     public required bool ChangedValue { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>newCustomEnvironmentIds</c> field.</summary>
     [JsonPropertyName("newCustomEnvironmentIds")]
     public IReadOnlyList<string>? NewCustomEnvironmentIds { get; init; }
 
-    /// <summary>The <c>newKey</c> field.</summary>
     [JsonPropertyName("newKey")]
     public string? NewKey { get; init; }
 
-    /// <summary>The <c>newTarget</c> field.</summary>
     [JsonPropertyName("newTarget")]
     public IReadOnlyList<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTarget>? NewTarget { get; init; }
 
-    /// <summary>The <c>newType</c> field.</summary>
     [JsonPropertyName("newType")]
     public string? NewType { get; init; }
 
-    /// <summary>The <c>oldCustomEnvironmentIds</c> field.</summary>
     [JsonPropertyName("oldCustomEnvironmentIds")]
     public IReadOnlyList<string>? OldCustomEnvironmentIds { get; init; }
 
-    /// <summary>The <c>oldTarget</c> field.</summary>
     [JsonPropertyName("oldTarget")]
     public IReadOnlyList<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTarget>? OldTarget { get; init; }
 
-    /// <summary>The <c>oldType</c> field.</summary>
     [JsonPropertyName("oldType")]
     public string? OldType { get; init; }
 }

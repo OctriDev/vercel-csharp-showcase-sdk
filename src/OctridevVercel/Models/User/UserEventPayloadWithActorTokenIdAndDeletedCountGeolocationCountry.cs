@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry</c> object.</summary>
 public sealed record UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry : SdkModel
 {
-    /// <summary>The <c>names</c> field.</summary>
     [JsonPropertyName("names")]
     public required UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames Names { get; init; }
 }

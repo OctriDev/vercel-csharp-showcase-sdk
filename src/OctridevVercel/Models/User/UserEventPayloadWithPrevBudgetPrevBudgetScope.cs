@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithPrevBudgetPrevBudgetScopeJsonConverter))]
 public readonly record struct UserEventPayloadWithPrevBudgetPrevBudgetScope(string Value)
 {
-    /// <summary>The value <c>organization</c>.</summary>
     public static UserEventPayloadWithPrevBudgetPrevBudgetScope Organization { get; } = new("organization");
 
-    /// <summary>The value <c>project</c>.</summary>
     public static UserEventPayloadWithPrevBudgetPrevBudgetScope Project { get; } = new("project");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadWithPrevBudgetPrevBudgetScope Team { get; } = new("team");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithPrevBudgetPrevBudgetScope"/>.</summary>

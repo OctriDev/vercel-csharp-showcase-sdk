@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemSecurityFirewallRouteTransform</c> object.</summary>
 public sealed record ListProjectsResponseItemSecurityFirewallRouteTransform : SdkModel
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public required string Args { get; init; }
 
@@ -15,7 +13,6 @@ public sealed record ListProjectsResponseItemSecurityFirewallRouteTransform : Sd
     [JsonRequired]
     public string Op { get; init; } = "append";
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required ListProjectsResponseItemSecurityFirewallRouteTransformTarget Target { get; init; }
 

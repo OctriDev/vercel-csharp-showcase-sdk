@@ -10,11 +10,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record TeamSamlRolesValueWithTeamRoles : SdkModel
 {
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<TeamSamlRolesValueWithTeamRolesTeamPermission>? TeamPermissions { get; init; }
 
-    /// <summary>The <c>teamRoles</c> field.</summary>
     [JsonPropertyName("teamRoles")]
     public required IReadOnlyList<TeamSamlRolesValueWithTeamRolesTeamRole> TeamRoles { get; init; }
 }

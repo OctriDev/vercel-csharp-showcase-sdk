@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseTracingSamplingRule</c> object.</summary>
 public sealed record GetProjectsResponseTracingSamplingRule : SdkModel
 {
     /// <summary>
@@ -14,15 +13,12 @@ public sealed record GetProjectsResponseTracingSamplingRule : SdkModel
     [JsonPropertyName("destination")]
     public GetProjectsResponseTracingSamplingRuleDestination? Destination { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public GetProjectsResponseTracingSamplingRuleEnv? Env { get; init; }
 
-    /// <summary>The <c>rate</c> field.</summary>
     [JsonPropertyName("rate")]
     public required double Rate { get; init; }
 
-    /// <summary>The <c>requestPath</c> field.</summary>
     [JsonPropertyName("requestPath")]
     public string? RequestPath { get; init; }
 }

@@ -3,35 +3,25 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect</c>
-/// object.
-/// </summary>
 public sealed record GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect
     : SdkModel,
         IGetConfigurationProductsResponseProductMetadataSchemaPropertiesValue
 {
-    /// <summary>The <c>default</c> field.</summary>
     [JsonPropertyName("default")]
     public IReadOnlyList<string>? Default { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>example</c> field.</summary>
     [JsonPropertyName("example")]
     public IReadOnlyList<string>? Example { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectItems Items { get; init; }
 
-    /// <summary>The <c>maxItems</c> field.</summary>
     [JsonPropertyName("maxItems")]
     public double? MaxItems { get; init; }
 
-    /// <summary>The <c>minItems</c> field.</summary>
     [JsonPropertyName("minItems")]
     public double? MinItems { get; init; }
 
@@ -45,39 +35,30 @@ public sealed record GetConfigurationProductsResponseProductMetadataSchemaProper
     [JsonRequired]
     public string UiControl { get; init; } = "multi-select";
 
-    /// <summary>The <c>ui:description</c> field.</summary>
     [JsonPropertyName("ui:description")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiDescription? UiDescription { get; init; }
 
-    /// <summary>The <c>ui:disabled</c> field.</summary>
     [JsonPropertyName("ui:disabled")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiDisabled? UiDisabled { get; init; }
 
-    /// <summary>The <c>ui:formatted-value</c> field.</summary>
     [JsonPropertyName("ui:formatted-value")]
     public GetConfigurationProductsResponseProductMetadataSchemaValueArrayWithUiControlMultiSelectUiFormattedValue? UiFormattedValue { get; init; }
 
-    /// <summary>The <c>ui:hidden</c> field.</summary>
     [JsonPropertyName("ui:hidden")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiHidden? UiHidden { get; init; }
 
-    /// <summary>The <c>ui:label</c> field.</summary>
     [JsonPropertyName("ui:label")]
     public string? UiLabel { get; init; }
 
-    /// <summary>The <c>ui:options</c> field.</summary>
     [JsonPropertyName("ui:options")]
     public required IReadOnlyList<GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOption> UiOptions { get; init; }
 
-    /// <summary>The <c>ui:paid-only</c> field.</summary>
     [JsonPropertyName("ui:paid-only")]
     public bool? UiPaidOnly { get; init; }
 
-    /// <summary>The <c>ui:placeholder</c> field.</summary>
     [JsonPropertyName("ui:placeholder")]
     public string? UiPlaceholder { get; init; }
 
-    /// <summary>The <c>ui:read-only</c> field.</summary>
     [JsonPropertyName("ui:read-only")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiReadOnly? UiReadOnly { get; init; }
 }

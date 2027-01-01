@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ReplaceInstallationsByIntegrationConfigurationIdResourcesResourceIdExperimentationGlobalConfigResponsePurposeJsonConverter))]
 public readonly record struct ReplaceInstallationsByIntegrationConfigurationIdResourcesResourceIdExperimentationGlobalConfigResponsePurpose(string Value)
 {
-    /// <summary>The value <c>experimentation</c>.</summary>
     public static ReplaceInstallationsByIntegrationConfigurationIdResourcesResourceIdExperimentationGlobalConfigResponsePurpose Experimentation { get; } = new("experimentation");
 
-    /// <summary>The value <c>flags</c>.</summary>
     public static ReplaceInstallationsByIntegrationConfigurationIdResourcesResourceIdExperimentationGlobalConfigResponsePurpose Flags { get; } = new("flags");
 
     /// <summary>

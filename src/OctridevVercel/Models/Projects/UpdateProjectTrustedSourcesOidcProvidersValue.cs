@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectTrustedSourcesOidcProvidersValue</c> object.</summary>
 public sealed record UpdateProjectTrustedSourcesOidcProvidersValue : SdkModel
 {
     /// <summary>The label or description of the trusted source</summary>
@@ -17,7 +16,6 @@ public sealed record UpdateProjectTrustedSourcesOidcProvidersValue : SdkModel
     [JsonPropertyName("to")]
     public required UpdateProjectTrustedSourcesOidcProvidersValueTo To { get; init; }
 
-    /// <summary>The <c>claims</c> field.</summary>
     [JsonPropertyName("claims")]
     public required IReadOnlyDictionary<string, IReadOnlyList<string>> Claims { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType</c> object.</summary>
 public sealed record CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType
     : SdkModel,
         ICreateFlagSegmentRequestDataRulesItemOutcome
@@ -20,7 +19,6 @@ public sealed record CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType
         Type = type;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }

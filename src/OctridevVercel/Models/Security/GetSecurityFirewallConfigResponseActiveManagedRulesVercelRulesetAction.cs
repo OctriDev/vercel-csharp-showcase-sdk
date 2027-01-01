@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActionJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction Log { get; } = new("log");
 
     /// <summary>

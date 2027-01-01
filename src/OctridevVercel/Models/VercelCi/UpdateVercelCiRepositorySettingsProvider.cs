@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateVercelCiRepositorySettingsProviderJsonConverter))]
 public readonly record struct UpdateVercelCiRepositorySettingsProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UpdateVercelCiRepositorySettingsProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static UpdateVercelCiRepositorySettingsProvider CursorOrigin { get; } = new("cursor-origin");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UpdateVercelCiRepositorySettingsProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UpdateVercelCiRepositorySettingsProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static UpdateVercelCiRepositorySettingsProvider Vercel { get; } = new("vercel");
 
     /// <summary>Converts a string to a <see cref="UpdateVercelCiRepositorySettingsProvider"/>.</summary>

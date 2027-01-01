@@ -6,10 +6,8 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.GetBypassIpAsync"/>.</summary>
 public sealed record GetBypassIpRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public double? Limit { get; init; }
 
     /// <summary>Filter by source IP</summary>

@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectRequestDeploymentPolicyObjectGitSourceSourceWithOrg</c> object.</summary>
 public sealed record UpdateProjectRequestDeploymentPolicyObjectGitSourceSourceWithOrg
     : SdkModel,
         IUpdateProjectRequestDeploymentPolicyObjectGitSourceSource
 {
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required UpdateProjectRequestDeploymentPolicyObjectGitSourceSourceWithOrgProvider Provider { get; init; }
 
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     public required string Org { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public string? Repo { get; init; }
 }

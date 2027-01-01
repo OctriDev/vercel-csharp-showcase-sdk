@@ -14,11 +14,9 @@ public sealed record CreateVercelCiTaskAnalysisRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public required string Repo { get; init; }
 

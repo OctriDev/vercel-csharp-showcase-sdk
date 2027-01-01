@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>data cache settings</summary>
 public sealed record AuthUserDataCache : SdkModel
 {
-    /// <summary>The <c>excessBillingEnabled</c> field.</summary>
     [JsonPropertyName("excessBillingEnabled")]
     public bool? ExcessBillingEnabled { get; init; }
 }

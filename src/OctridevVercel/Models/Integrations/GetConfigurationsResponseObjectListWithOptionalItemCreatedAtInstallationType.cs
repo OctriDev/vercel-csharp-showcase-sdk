@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationsResponseObjectListWithOptionalItemCreatedAtInstallationTypeJsonConverter))]
 public readonly record struct GetConfigurationsResponseObjectListWithOptionalItemCreatedAtInstallationType(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtInstallationType External { get; } = new("external");
 
-    /// <summary>The value <c>marketplace</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtInstallationType Marketplace { get; } = new("marketplace");
 
     /// <summary>

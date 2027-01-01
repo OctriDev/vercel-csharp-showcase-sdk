@@ -12,55 +12,38 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadLogoutOriginJsonConverter))]
 public readonly record struct UserEventPayloadLogoutOrigin(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static UserEventPayloadLogoutOrigin App { get; } = new("app");
 
-    /// <summary>The value <c>apple</c>.</summary>
     public static UserEventPayloadLogoutOrigin Apple { get; } = new("apple");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadLogoutOrigin Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadLogoutOrigin Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static UserEventPayloadLogoutOrigin Email { get; } = new("email");
 
-    /// <summary>The value <c>emu</c>.</summary>
     public static UserEventPayloadLogoutOrigin Emu { get; } = new("emu");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadLogoutOrigin Github { get; } = new("github");
 
-    /// <summary>The value <c>github-webhook</c>.</summary>
     public static UserEventPayloadLogoutOrigin GithubWebhook { get; } = new("github-webhook");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadLogoutOrigin Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>google</c>.</summary>
     public static UserEventPayloadLogoutOrigin Google { get; } = new("google");
 
-    /// <summary>The value <c>invite</c>.</summary>
     public static UserEventPayloadLogoutOrigin Invite { get; } = new("invite");
 
-    /// <summary>The value <c>manual</c>.</summary>
     public static UserEventPayloadLogoutOrigin Manual { get; } = new("manual");
 
-    /// <summary>The value <c>otp</c>.</summary>
     public static UserEventPayloadLogoutOrigin Otp { get; } = new("otp");
 
-    /// <summary>The value <c>passkey</c>.</summary>
     public static UserEventPayloadLogoutOrigin Passkey { get; } = new("passkey");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static UserEventPayloadLogoutOrigin Saml { get; } = new("saml");
 
-    /// <summary>The value <c>sms</c>.</summary>
     public static UserEventPayloadLogoutOrigin Sms { get; } = new("sms");
 
-    /// <summary>The value <c>token-exchange-oidc</c>.</summary>
     public static UserEventPayloadLogoutOrigin TokenExchangeOidc { get; } = new("token-exchange-oidc");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadLogoutOrigin"/>.</summary>

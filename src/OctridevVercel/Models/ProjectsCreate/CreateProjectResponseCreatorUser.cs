@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseCreatorUser</c> object.</summary>
 public sealed record CreateProjectResponseCreatorUser : SdkModel, ICreateProjectResponseCreator
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -24,12 +23,10 @@ public sealed record CreateProjectResponseCreatorUser : SdkModel, ICreateProject
     [JsonRequired]
     public string Type { get; init; } = "user";
 
-    /// <summary>The <c>via</c> field.</summary>
     [JsonPropertyName("via")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required ICreateProjectResponseCreatorUserVia? Via { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     [JsonRequired]
     public required CreateProjectResponseCreatorUserUser User { get; init; }

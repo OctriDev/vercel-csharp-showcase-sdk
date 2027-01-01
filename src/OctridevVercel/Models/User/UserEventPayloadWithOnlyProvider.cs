@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyProvider : SdkModel
 {
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required UserEventPayloadWithOnlyProviderProvider Provider { get; init; }
 }

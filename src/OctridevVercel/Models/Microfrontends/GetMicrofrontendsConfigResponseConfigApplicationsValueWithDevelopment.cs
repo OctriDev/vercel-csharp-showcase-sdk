@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsConfigResponseConfigApplicationsValueWithDevelopment</c> object.</summary>
 public sealed record GetMicrofrontendsConfigResponseConfigApplicationsValueWithDevelopment
     : SdkModel,
         IGetMicrofrontendsConfigResponseConfigApplicationsValue
@@ -21,7 +20,6 @@ public sealed record GetMicrofrontendsConfigResponseConfigApplicationsValueWithD
     [JsonPropertyName("packageName")]
     public string? PackageName { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 }

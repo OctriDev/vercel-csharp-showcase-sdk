@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEdgeConfig : SdkModel
 {
-    /// <summary>The <c>edgeConfig</c> field.</summary>
     [JsonPropertyName("edgeConfig")]
     public required UserEventPayloadWithEdgeConfigEdgeConfig EdgeConfig { get; init; }
 
-    /// <summary>The <c>fromAccount</c> field.</summary>
     [JsonPropertyName("fromAccount")]
     public required UserEventPayloadWithEdgeConfigFromAccount FromAccount { get; init; }
 
-    /// <summary>The <c>toAccount</c> field.</summary>
     [JsonPropertyName("toAccount")]
     public required UserEventPayloadWithEdgeConfigToAccount ToAccount { get; init; }
 }

@@ -6,19 +6,14 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="AiGatewayClient.DeleteVirtualModelConfigAsync"/>.</summary>
 public sealed record DeleteAiGatewayVirtualModelConfigRequest
 {
-    /// <summary>The <c>ownerId</c> field.</summary>
     public string? OwnerId { get; init; }
 
-    /// <summary>The <c>virtualModelSlug</c> field.</summary>
     public required string VirtualModelSlug { get; init; }
 
-    /// <summary>The <c>updatedBy</c> field.</summary>
     public string? UpdatedBy { get; init; }
 
-    /// <summary>The <c>actingIp</c> field.</summary>
     public string? ActingIp { get; init; }
 
-    /// <summary>The <c>actingUserAgent</c> field.</summary>
     public string? ActingUserAgent { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

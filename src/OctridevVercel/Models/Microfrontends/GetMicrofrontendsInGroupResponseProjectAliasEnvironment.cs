@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectAliasEnvironmentJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectAliasEnvironment(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasEnvironment Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasEnvironment Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="GetMicrofrontendsInGroupResponseProjectAliasEnvironment"/>.</summary>

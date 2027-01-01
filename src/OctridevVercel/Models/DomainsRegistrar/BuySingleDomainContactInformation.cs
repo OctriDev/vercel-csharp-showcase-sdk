@@ -58,7 +58,6 @@ public sealed record BuySingleDomainContactInformation : SdkModel
     [JsonPropertyName("fax")]
     public string? Fax { get; init; }
 
-    /// <summary>The <c>additional</c> field.</summary>
     [JsonPropertyName("additional")]
     public IReadOnlyDictionary<string, JsonNode?>? Additional { get; init; }
 }

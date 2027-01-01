@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestType(string Value)
 {
-    /// <summary>The value <c>promote</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestType Promote { get; } = new("promote");
 
-    /// <summary>The value <c>rollback</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestType Rollback { get; } = new("rollback");
 
     /// <summary>

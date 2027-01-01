@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRedirectsResponseWithVersion</c> object.</summary>
 public sealed record GetRedirectsResponseWithVersion : SdkModel
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required GetRedirectsResponseWithVersionPagination Pagination { get; init; }
 
-    /// <summary>The <c>redirects</c> field.</summary>
     [JsonPropertyName("redirects")]
     public required IReadOnlyList<GetRedirectsResponseWithVersionRedirect> Redirects { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required GetRedirectsResponseWithVersionVersion Version { get; init; }
 }

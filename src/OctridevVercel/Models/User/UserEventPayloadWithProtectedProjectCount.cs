@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithProtectedProjectCount : SdkModel
 {
-    /// <summary>The <c>protectedProjectCount</c> field.</summary>
     [JsonPropertyName("protectedProjectCount")]
     public required double ProtectedProjectCount { get; init; }
 
-    /// <summary>The <c>protectionEnabled</c> field.</summary>
     [JsonPropertyName("protectionEnabled")]
     public required bool ProtectionEnabled { get; init; }
 
-    /// <summary>The <c>vulnerabilities</c> field.</summary>
     [JsonPropertyName("vulnerabilities")]
     public required IReadOnlyList<string> Vulnerabilities { get; init; }
 }

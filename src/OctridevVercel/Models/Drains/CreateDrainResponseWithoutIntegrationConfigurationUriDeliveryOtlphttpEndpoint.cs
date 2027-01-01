@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint</c> object.
-/// </summary>
 public sealed record CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint : SdkModel
 {
-    /// <summary>The <c>traces</c> field.</summary>
     [JsonPropertyName("traces")]
     public required string Traces { get; init; }
 }

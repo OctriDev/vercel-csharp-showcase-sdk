@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectEnvResponseWithoutValueContentHintPostgresPassword</c> object.</summary>
 public sealed record GetProjectEnvResponseWithoutValueContentHintPostgresPassword
     : SdkModel,
         IGetProjectEnvResponseWithoutValueContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

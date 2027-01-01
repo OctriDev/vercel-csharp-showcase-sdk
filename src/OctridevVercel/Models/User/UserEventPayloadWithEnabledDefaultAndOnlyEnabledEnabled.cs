@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabledJsonConverter))]
 public readonly record struct UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled(string Value)
 {
-    /// <summary>The value <c>default</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled Default { get; } = new("default");
 
-    /// <summary>The value <c>off</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled Off { get; } = new("off");
 
-    /// <summary>The value <c>on</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled On { get; } = new("on");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled"/>.</summary>

@@ -14,19 +14,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReasonJsonConverter))]
 public readonly record struct CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason(string Value)
 {
-    /// <summary>The value <c>account-plan-downgrade</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason AccountPlanDowngrade { get; } = new("account-plan-downgrade");
 
-    /// <summary>The value <c>disabled-by-admin</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason DisabledByAdmin { get; } = new("disabled-by-admin");
 
-    /// <summary>The value <c>disabled-by-owner</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason DisabledByOwner { get; } = new("disabled-by-owner");
 
-    /// <summary>The value <c>feature-not-available</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason FeatureNotAvailable { get; } = new("feature-not-available");
 
-    /// <summary>The value <c>limits-exceeded</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason LimitsExceeded { get; } = new("limits-exceeded");
 
     /// <summary>

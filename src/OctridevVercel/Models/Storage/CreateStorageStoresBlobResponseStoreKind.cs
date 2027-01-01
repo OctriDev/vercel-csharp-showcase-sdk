@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateStorageStoresBlobResponseStoreKindJsonConverter))]
 public readonly record struct CreateStorageStoresBlobResponseStoreKind(string Value)
 {
-    /// <summary>The value <c>project-default</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreKind ProjectDefault { get; } = new("project-default");
 
-    /// <summary>The value <c>user-created</c>.</summary>
     public static CreateStorageStoresBlobResponseStoreKind UserCreated { get; } = new("user-created");
 
     /// <summary>Converts a string to a <see cref="CreateStorageStoresBlobResponseStoreKind"/>.</summary>

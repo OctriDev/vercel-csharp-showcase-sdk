@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseCronsDefinition</c> object.</summary>
 public sealed record GetProjectsResponseCronsDefinition : SdkModel
 {
     /// <summary>A human-readable description of what this cron job does.</summary>

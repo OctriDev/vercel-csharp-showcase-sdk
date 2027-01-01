@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>GitLab</summary>
 public sealed record UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo : SdkModel
 {
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject Project { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 }

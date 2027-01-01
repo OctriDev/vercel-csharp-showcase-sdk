@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPresetJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>

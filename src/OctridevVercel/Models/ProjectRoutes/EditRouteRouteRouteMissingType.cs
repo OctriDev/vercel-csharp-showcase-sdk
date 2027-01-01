@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(EditRouteRouteRouteMissingTypeJsonConverter))]
 public readonly record struct EditRouteRouteRouteMissingType(string Value)
 {
-    /// <summary>The value <c>host</c>.</summary>
     public static EditRouteRouteRouteMissingType Host { get; } = new("host");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static EditRouteRouteRouteMissingType Header { get; } = new("header");
 
-    /// <summary>The value <c>cookie</c>.</summary>
     public static EditRouteRouteRouteMissingType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static EditRouteRouteRouteMissingType Query { get; } = new("query");
 
     /// <summary>Converts a string to a <see cref="EditRouteRouteRouteMissingType"/>.</summary>

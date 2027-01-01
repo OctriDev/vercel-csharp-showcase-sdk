@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseLatestDeploymentChecksConclusionJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseLatestDeploymentChecksConclusion(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static DeleteProjectAvatarResponseLatestDeploymentChecksConclusion Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static DeleteProjectAvatarResponseLatestDeploymentChecksConclusion Failed { get; } = new("failed");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static DeleteProjectAvatarResponseLatestDeploymentChecksConclusion Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static DeleteProjectAvatarResponseLatestDeploymentChecksConclusion Succeeded { get; } = new("succeeded");
 
     /// <summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsGroupResponse</c> object.</summary>
 public sealed record UpdateMicrofrontendsGroupResponse : SdkModel
 {
-    /// <summary>The <c>updatedMicrofrontendsGroup</c> field.</summary>
     [JsonPropertyName("updatedMicrofrontendsGroup")]
     public required UpdateMicrofrontendsGroupResponseUpdatedMicrofrontendsGroup UpdatedMicrofrontendsGroup { get; init; }
 }

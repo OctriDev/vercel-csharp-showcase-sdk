@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PutFirewallConfigRulesetsObjectMapValueActionJsonConverter))]
 public readonly record struct PutFirewallConfigRulesetsObjectMapValueAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static PutFirewallConfigRulesetsObjectMapValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static PutFirewallConfigRulesetsObjectMapValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static PutFirewallConfigRulesetsObjectMapValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>allow</c>.</summary>
     public static PutFirewallConfigRulesetsObjectMapValueAction Allow { get; } = new("allow");
 
     /// <summary>Converts a string to a <see cref="PutFirewallConfigRulesetsObjectMapValueAction"/>.</summary>

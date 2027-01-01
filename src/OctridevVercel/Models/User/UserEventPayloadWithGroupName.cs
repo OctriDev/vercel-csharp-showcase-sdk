@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithGroupName : SdkModel
 {
-    /// <summary>The <c>directoryGroupId</c> field.</summary>
     [JsonPropertyName("directoryGroupId")]
     public required string DirectoryGroupId { get; init; }
 
-    /// <summary>The <c>directoryId</c> field.</summary>
     [JsonPropertyName("directoryId")]
     public required string DirectoryId { get; init; }
 
-    /// <summary>The <c>groupName</c> field.</summary>
     [JsonPropertyName("groupName")]
     public required string GroupName { get; init; }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     public required UserEventPayloadWithGroupNameNext Next { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonPropertyName("organizationId")]
     public required string OrganizationId { get; init; }
 }

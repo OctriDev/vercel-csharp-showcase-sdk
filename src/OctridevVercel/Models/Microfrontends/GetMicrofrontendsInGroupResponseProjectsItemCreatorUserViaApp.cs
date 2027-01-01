@@ -12,7 +12,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaA
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia
 {
-    /// <summary>The <c>app</c> field.</summary>
     [JsonPropertyName("app")]
     public required GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp App { get; init; }
 

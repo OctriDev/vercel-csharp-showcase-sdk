@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagEnvironmentsValueRuleOutcomeWithWeights</c> object.</summary>
 public sealed record CreateFlagEnvironmentsValueRuleOutcomeWithWeights
     : SdkModel,
         ICreateFlagEnvironmentsValueRuleOutcome
@@ -23,12 +22,10 @@ public sealed record CreateFlagEnvironmentsValueRuleOutcomeWithWeights
         DefaultVariantId = null!;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }
 
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     [JsonRequired]
     public required CreateFlagEnvironmentsValueRuleOutcomeWithWeightsBase Base { get; init; }

@@ -14,79 +14,54 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldJsonConverter))]
 public readonly record struct UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField(string Value)
 {
-    /// <summary>The value <c>allowFallbackFromFast</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField AllowFallbackFromFast { get; } = new("allowFallbackFromFast");
 
-    /// <summary>The value <c>baseUrl</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField BaseUrl { get; } = new("baseUrl");
 
-    /// <summary>The value <c>byokCredentialIds</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ByokCredentialIds { get; } = new("byokCredentialIds");
 
-    /// <summary>The value <c>caching</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Caching { get; } = new("caching");
 
-    /// <summary>The value <c>description</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Description { get; } = new("description");
 
-    /// <summary>The value <c>disallowPromptTraining</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField DisallowPromptTraining { get; } = new("disallowPromptTraining");
 
-    /// <summary>The value <c>displayName</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField DisplayName { get; } = new("displayName");
 
-    /// <summary>The value <c>has</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Has { get; } = new("has");
 
-    /// <summary>The value <c>hipaaCompliant</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField HipaaCompliant { get; } = new("hipaaCompliant");
 
-    /// <summary>The value <c>inferenceRegion</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField InferenceRegion { get; } = new("inferenceRegion");
 
-    /// <summary>The value <c>modelSlug</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ModelSlug { get; } = new("modelSlug");
 
-    /// <summary>The value <c>models</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Models { get; } = new("models");
 
-    /// <summary>The value <c>observabilityTags</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ObservabilityTags { get; } = new("observabilityTags");
 
-    /// <summary>The value <c>providerOnly</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ProviderOnly { get; } = new("providerOnly");
 
-    /// <summary>The value <c>providerOptions</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ProviderOptions { get; } = new("providerOptions");
 
-    /// <summary>The value <c>providerOrder</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ProviderOrder { get; } = new("providerOrder");
 
-    /// <summary>The value <c>providerTimeouts</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ProviderTimeouts { get; } = new("providerTimeouts");
 
-    /// <summary>The value <c>selector</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Selector { get; } = new("selector");
 
-    /// <summary>The value <c>selectorOptions</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField SelectorOptions { get; } = new("selectorOptions");
 
-    /// <summary>The value <c>serviceTier</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ServiceTier { get; } = new("serviceTier");
 
-    /// <summary>The value <c>sort</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Sort { get; } = new("sort");
 
-    /// <summary>The value <c>speed</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Speed { get; } = new("speed");
 
-    /// <summary>The value <c>status</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Status { get; } = new("status");
 
-    /// <summary>The value <c>visibility</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField Visibility { get; } = new("visibility");
 
-    /// <summary>The value <c>zeroDataRetention</c>.</summary>
     public static UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField ZeroDataRetention { get; } = new("zeroDataRetention");
 
     /// <summary>

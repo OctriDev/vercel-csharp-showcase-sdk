@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithGitProviderGroupDescriptor : SdkModel
 {
-    /// <summary>The <c>gitProvider</c> field.</summary>
     [JsonPropertyName("gitProvider")]
     public required string GitProvider { get; init; }
 
-    /// <summary>The <c>gitProviderGroupDescriptor</c> field.</summary>
     [JsonPropertyName("gitProviderGroupDescriptor")]
     public required string GitProviderGroupDescriptor { get; init; }
 
-    /// <summary>The <c>gitScope</c> field.</summary>
     [JsonPropertyName("gitScope")]
     public required string GitScope { get; init; }
 }

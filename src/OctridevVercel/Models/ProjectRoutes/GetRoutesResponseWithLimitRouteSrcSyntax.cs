@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesResponseWithLimitRouteSrcSyntaxJsonConverter))]
 public readonly record struct GetRoutesResponseWithLimitRouteSrcSyntax(string Value)
 {
-    /// <summary>The value <c>equals</c>.</summary>
     public static GetRoutesResponseWithLimitRouteSrcSyntax EqualsOption { get; } = new("equals");
 
-    /// <summary>The value <c>path-to-regexp</c>.</summary>
     public static GetRoutesResponseWithLimitRouteSrcSyntax PathToRegexp { get; } = new("path-to-regexp");
 
-    /// <summary>The value <c>regex</c>.</summary>
     public static GetRoutesResponseWithLimitRouteSrcSyntax Regex { get; } = new("regex");
 
     /// <summary>Converts a string to a <see cref="GetRoutesResponseWithLimitRouteSrcSyntax"/>.</summary>

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadCancelPlanData</c> object.</summary>
 public sealed record UserEventPayloadCancelPlanData : SdkModel
 {
-    /// <summary>The <c>planSlug</c> field.</summary>
     [JsonPropertyName("planSlug")]
     public required UserEventPayloadCancelPlanDataPlanSlug PlanSlug { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public UserEventPayloadCancelPlanDataReason? Reason { get; init; }
 }

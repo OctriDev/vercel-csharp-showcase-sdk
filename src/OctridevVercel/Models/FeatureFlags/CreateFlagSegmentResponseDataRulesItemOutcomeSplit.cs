@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagSegmentResponseDataRulesItemOutcomeSplit</c> object.</summary>
 public sealed record CreateFlagSegmentResponseDataRulesItemOutcomeSplit
     : SdkModel,
         ICreateFlagSegmentResponseDataRulesItemOutcome
 {
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     public required CreateFlagSegmentResponseDataRulesItemOutcomeSplitBase Base { get; init; }
 
-    /// <summary>The <c>passPromille</c> field.</summary>
     [JsonPropertyName("passPromille")]
     public required double PassPromille { get; init; }
 

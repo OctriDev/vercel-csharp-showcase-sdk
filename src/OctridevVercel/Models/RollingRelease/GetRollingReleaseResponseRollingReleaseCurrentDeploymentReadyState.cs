@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyStateJsonConverter))]
 public readonly record struct GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState Ready { get; } = new("READY");
 
     /// <summary>

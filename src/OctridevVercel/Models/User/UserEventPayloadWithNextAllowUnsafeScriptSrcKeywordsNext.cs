@@ -3,54 +3,41 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext : SdkModel
 {
-    /// <summary>The <c>allowUnsafeScriptSrcKeywords</c> field.</summary>
     [JsonPropertyName("allowUnsafeScriptSrcKeywords")]
     public required bool AllowUnsafeScriptSrcKeywords { get; init; }
 
-    /// <summary>The <c>computedConnectSrc</c> field.</summary>
     [JsonPropertyName("computedConnectSrc")]
     public string? ComputedConnectSrc { get; init; }
 
-    /// <summary>The <c>computedConnectSrcPreview</c> field.</summary>
     [JsonPropertyName("computedConnectSrcPreview")]
     public string? ComputedConnectSrcPreview { get; init; }
 
-    /// <summary>The <c>computedScriptSrc</c> field.</summary>
     [JsonPropertyName("computedScriptSrc")]
     public string? ComputedScriptSrc { get; init; }
 
-    /// <summary>The <c>computedScriptSrcPreview</c> field.</summary>
     [JsonPropertyName("computedScriptSrcPreview")]
     public string? ComputedScriptSrcPreview { get; init; }
 
-    /// <summary>The <c>connectSrcNotificationsEnabled</c> field.</summary>
     [JsonPropertyName("connectSrcNotificationsEnabled")]
     public bool? ConnectSrcNotificationsEnabled { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>enforcementScope</c> field.</summary>
     [JsonPropertyName("enforcementScope")]
     public UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope? EnforcementScope { get; init; }
 
-    /// <summary>The <c>enforcePercentage</c> field.</summary>
     [JsonPropertyName("enforcePercentage")]
     public required double EnforcePercentage { get; init; }
 
-    /// <summary>The <c>mode</c> field.</summary>
     [JsonPropertyName("mode")]
     public required string Mode { get; init; }
 
-    /// <summary>The <c>newResourceBlockingPolicy</c> field.</summary>
     [JsonPropertyName("newResourceBlockingPolicy")]
     public required UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy NewResourceBlockingPolicy { get; init; }
 
-    /// <summary>The <c>omitScriptNonce</c> field.</summary>
     [JsonPropertyName("omitScriptNonce")]
     public bool? OmitScriptNonce { get; init; }
 }

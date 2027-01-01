@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDrainRequestDeliveryWithCompressionGzip</c> object.</summary>
 public sealed record CreateDrainRequestDeliveryWithCompressionGzip : SdkModel, ICreateDrainRequestDelivery
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required string Endpoint { get; init; }
 
-    /// <summary>The <c>compression</c> field.</summary>
     [JsonPropertyName("compression")]
     public CreateDrainRequestDeliveryWithCompressionGzipCompression? Compression { get; init; }
 
-    /// <summary>The <c>encoding</c> field.</summary>
     [JsonPropertyName("encoding")]
     public required CreateDrainRequestDeliveryWithCompressionGzipEncoding Encoding { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public required IReadOnlyDictionary<string, string> Headers { get; init; }
 
-    /// <summary>The <c>secret</c> field.</summary>
     [JsonPropertyName("secret")]
     public string? Secret { get; init; }
 }

@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOptionalHost : SdkModel
 {
-    /// <summary>The <c>githubLogin</c> field.</summary>
     [JsonPropertyName("githubLogin")]
     public required string GithubLogin { get; init; }
 
-    /// <summary>The <c>host</c> field.</summary>
     [JsonPropertyName("host")]
     public string? Host { get; init; }
 }

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainSamplingEnvJsonConverter))]
 public readonly record struct CreateDrainSamplingEnv(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static CreateDrainSamplingEnv Production { get; } = new("production");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static CreateDrainSamplingEnv Preview { get; } = new("preview");
 
     /// <summary>Converts a string to a <see cref="CreateDrainSamplingEnv"/>.</summary>

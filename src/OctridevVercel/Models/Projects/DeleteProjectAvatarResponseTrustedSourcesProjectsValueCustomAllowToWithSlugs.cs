@@ -8,7 +8,6 @@ public sealed record DeleteProjectAvatarResponseTrustedSourcesProjectsValueCusto
     : SdkModel,
         IDeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowToWithSlugsPreset? Preset { get; init; }
 

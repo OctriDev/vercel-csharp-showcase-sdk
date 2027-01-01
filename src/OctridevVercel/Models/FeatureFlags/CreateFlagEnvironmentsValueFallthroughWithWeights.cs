@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagEnvironmentsValueFallthroughWithWeights</c> object.</summary>
 public sealed record CreateFlagEnvironmentsValueFallthroughWithWeights
     : SdkModel,
         ICreateFlagEnvironmentsValueFallthrough
@@ -23,12 +22,10 @@ public sealed record CreateFlagEnvironmentsValueFallthroughWithWeights
         DefaultVariantId = null!;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }
 
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     [JsonRequired]
     public required CreateFlagEnvironmentsValueFallthroughWithWeightsBase Base { get; init; }

@@ -10,35 +10,27 @@ public sealed record UserEventPayloadWithNewPlan : SdkModel
     [JsonPropertyName("automated")]
     public bool? Automated { get; init; }
 
-    /// <summary>The <c>bitbucketUsername</c> field.</summary>
     [JsonPropertyName("bitbucketUsername")]
     public string? BitbucketUsername { get; init; }
 
-    /// <summary>The <c>deletedUid</c> field.</summary>
     [JsonPropertyName("deletedUid")]
     public string? DeletedUid { get; init; }
 
-    /// <summary>The <c>deletedUser</c> field.</summary>
     [JsonPropertyName("deletedUser")]
     public UserEventPayloadWithNewPlanDeletedUser? DeletedUser { get; init; }
 
-    /// <summary>The <c>directoryType</c> field.</summary>
     [JsonPropertyName("directoryType")]
     public string? DirectoryType { get; init; }
 
-    /// <summary>The <c>githubUsername</c> field.</summary>
     [JsonPropertyName("githubUsername")]
     public string? GithubUsername { get; init; }
 
-    /// <summary>The <c>gitlabUsername</c> field.</summary>
     [JsonPropertyName("gitlabUsername")]
     public string? GitlabUsername { get; init; }
 
-    /// <summary>The <c>newPlan</c> field.</summary>
     [JsonPropertyName("newPlan")]
     public UserEventPayloadWithNewPlanNewPlan? NewPlan { get; init; }
 
-    /// <summary>The <c>previousPlan</c> field.</summary>
     [JsonPropertyName("previousPlan")]
     public UserEventPayloadWithNewPlanPreviousPlan? PreviousPlan { get; init; }
 
@@ -49,7 +41,6 @@ public sealed record UserEventPayloadWithNewPlan : SdkModel
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public UserEventPayloadWithNewPlanRole? Role { get; init; }
 }

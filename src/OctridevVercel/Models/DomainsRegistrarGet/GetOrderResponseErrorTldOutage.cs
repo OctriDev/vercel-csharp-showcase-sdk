@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorTldOutage</c> object.</summary>
 public sealed record GetOrderResponseErrorTldOutage : SdkModel, IGetOrderResponseError
 {
     /// <summary>Always <c>tld-outage</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record GetOrderResponseErrorTldOutage : SdkModel, IGetOrderRespons
     [JsonRequired]
     public string Code { get; init; } = "tld-outage";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseErrorTldOutageDetails Details { get; init; }
 }

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListCheckRunsResponseRunsItemWithoutCheckIdRequiresJsonConverter))]
 public readonly record struct ListCheckRunsResponseRunsItemWithoutCheckIdRequires(string Value)
 {
-    /// <summary>The value <c>build-ready</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdRequires BuildReady { get; } = new("build-ready");
 
-    /// <summary>The value <c>deployment-url</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdRequires DeploymentUrl { get; } = new("deployment-url");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdRequires None { get; } = new("none");
 
     /// <summary>Converts a string to a <see cref="ListCheckRunsResponseRunsItemWithoutCheckIdRequires"/>.</summary>

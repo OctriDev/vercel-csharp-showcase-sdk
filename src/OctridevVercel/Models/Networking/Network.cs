@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>Network</c> object.</summary>
 public sealed record Network : SdkModel
 {
     /// <summary>The ID of the AWS Account in which the network exists.</summary>
@@ -28,7 +27,6 @@ public sealed record Network : SdkModel
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>egressIpAddresses</c> field.</summary>
     [JsonPropertyName("egressIpAddresses")]
     public IReadOnlyList<string>? EgressIpAddresses { get; init; }
 

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SubmitBillingDataBillingObject</c> object.</summary>
 public sealed record SubmitBillingDataBillingObject : SdkModel
 {
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyList<SubmitBillingDataBillingObjectItem> Items { get; init; }
 
-    /// <summary>The <c>discounts</c> field.</summary>
     [JsonPropertyName("discounts")]
     public IReadOnlyList<SubmitBillingDataBillingObjectDiscount>? Discounts { get; init; }
 }

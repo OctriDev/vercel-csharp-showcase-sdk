@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagVariant</c> object.</summary>
 public sealed record CreateFlagVariant : SdkModel
 {
     /// <summary>The id of the variant</summary>
@@ -18,7 +17,6 @@ public sealed record CreateFlagVariant : SdkModel
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required CreateFlagVariantValue Value { get; init; }
 }

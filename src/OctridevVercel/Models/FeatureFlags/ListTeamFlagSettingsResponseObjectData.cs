@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListTeamFlagSettingsResponseObjectData</c> object.</summary>
 public sealed record ListTeamFlagSettingsResponseObjectData : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>entities</c> field.</summary>
     [JsonPropertyName("entities")]
     public required IReadOnlyList<ListTeamFlagSettingsResponseObjectDataEntity> Entities { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public required IReadOnlyList<string> Environments { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     [JsonPropertyName("metadata")]
     public required ListTeamFlagSettingsResponseObjectDataMetadata Metadata { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public string? OwnerId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
@@ -39,7 +31,6 @@ public sealed record ListTeamFlagSettingsResponseObjectData : SdkModel
     [JsonRequired]
     public string TypeName { get; init; } = "settings";
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 }

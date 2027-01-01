@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadAdminWithKeyIdWithoutSigningEnabled : SdkModel
 {
-    /// <summary>The <c>connectionId</c> field.</summary>
     [JsonPropertyName("connectionId")]
     public required string ConnectionId { get; init; }
 
-    /// <summary>The <c>actorName</c> field.</summary>
     [JsonPropertyName("actorName")]
     public string? ActorName { get; init; }
 
@@ -19,7 +17,6 @@ public sealed record UserEventPayloadAdminWithKeyIdWithoutSigningEnabled : SdkMo
     [JsonRequired]
     public string ActorType { get; init; } = "admin";
 
-    /// <summary>The <c>keyId</c> field.</summary>
     [JsonPropertyName("keyId")]
     public required string KeyId { get; init; }
 }

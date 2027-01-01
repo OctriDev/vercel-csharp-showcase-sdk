@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithRequestedTeamNameSourceJsonConverter))]
 public readonly record struct UserEventPayloadWithRequestedTeamNameSource(string Value)
 {
-    /// <summary>The value <c>account-update</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource AccountUpdate { get; } = new("account-update");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>dsync</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Dsync { get; } = new("dsync");
 
-    /// <summary>The value <c>feedback</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Feedback { get; } = new("feedback");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>import</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Import { get; } = new("import");
 
-    /// <summary>The value <c>link</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Link { get; } = new("link");
 
-    /// <summary>The value <c>mail</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Mail { get; } = new("mail");
 
-    /// <summary>The value <c>nsnb-auto-approve</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource NsnbAutoApprove { get; } = new("nsnb-auto-approve");
 
-    /// <summary>The value <c>nsnb-hobby-upgrade</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource NsnbHobbyUpgrade { get; } = new("nsnb-hobby-upgrade");
 
-    /// <summary>The value <c>nsnb-invite</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource NsnbInvite { get; } = new("nsnb-invite");
 
-    /// <summary>The value <c>nsnb-redeploy</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource NsnbRedeploy { get; } = new("nsnb-redeploy");
 
-    /// <summary>The value <c>nsnb-redeploy-attribution-card</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource NsnbRedeployAttributionCard { get; } = new("nsnb-redeploy-attribution-card");
 
-    /// <summary>The value <c>nsnb-request-access</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource NsnbRequestAccess { get; } = new("nsnb-request-access");
 
-    /// <summary>The value <c>nsnb-viewer-upgrade</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource NsnbViewerUpgrade { get; } = new("nsnb-viewer-upgrade");
 
-    /// <summary>The value <c>organization-teams</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource OrganizationTeams { get; } = new("organization-teams");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Saml { get; } = new("saml");
 
-    /// <summary>The value <c>teams</c>.</summary>
     public static UserEventPayloadWithRequestedTeamNameSource Teams { get; } = new("teams");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithRequestedTeamNameSource"/>.</summary>

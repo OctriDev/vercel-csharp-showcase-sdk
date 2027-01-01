@@ -14,7 +14,6 @@ public sealed record AiGatewayVirtualModelConfigModelsItemWithSlug : SdkModel
     [JsonPropertyName("intelligence")]
     public double? Intelligence { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

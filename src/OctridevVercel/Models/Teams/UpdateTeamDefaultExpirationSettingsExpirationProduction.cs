@@ -12,37 +12,26 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamDefaultExpirationSettingsExpirationProductionJsonConverter))]
 public readonly record struct UpdateTeamDefaultExpirationSettingsExpirationProduction(string Value)
 {
-    /// <summary>The value <c>3y</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value3y { get; } = new("3y");
 
-    /// <summary>The value <c>2y</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value2y { get; } = new("2y");
 
-    /// <summary>The value <c>1y</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value1y { get; } = new("1y");
 
-    /// <summary>The value <c>6m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value6m { get; } = new("6m");
 
-    /// <summary>The value <c>3m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value3m { get; } = new("3m");
 
-    /// <summary>The value <c>2m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value2m { get; } = new("2m");
 
-    /// <summary>The value <c>1m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value1m { get; } = new("1m");
 
-    /// <summary>The value <c>2w</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value2w { get; } = new("2w");
 
-    /// <summary>The value <c>1w</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value1w { get; } = new("1w");
 
-    /// <summary>The value <c>1d</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Value1d { get; } = new("1d");
 
-    /// <summary>The value <c>unlimited</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationProduction Unlimited { get; } = new("unlimited");
 
     /// <summary>Converts a string to a <see cref="UpdateTeamDefaultExpirationSettingsExpirationProduction"/>.</summary>

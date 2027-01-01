@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Remote File Inclusion Attack - Prohibit unauthorized upload or execution of remote files.</summary>
 public sealed record PutFirewallConfigResponseActiveCrsRfi : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required PutFirewallConfigResponseActiveCrsRfiAction Action { get; init; }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 }

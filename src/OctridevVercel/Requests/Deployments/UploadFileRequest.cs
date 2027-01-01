@@ -23,7 +23,6 @@ public sealed record UploadFileRequest
     [Obsolete("The API has deprecated this.")]
     public double? XNowSize { get; init; }
 
-    /// <summary>The <c>body</c> field.</summary>
     public FileUpload? Body { get; init; }
 
     internal void Validate()

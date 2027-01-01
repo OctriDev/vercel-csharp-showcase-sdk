@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SearchRepoResponseWithGitAccountProviderBitbucketRepoOwnerTypeJsonConverter))]
 public readonly record struct SearchRepoResponseWithGitAccountProviderBitbucketRepoOwnerType(string Value)
 {
-    /// <summary>The value <c>team</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoOwnerType Team { get; } = new("team");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketRepoOwnerType User { get; } = new("user");
 
     /// <summary>

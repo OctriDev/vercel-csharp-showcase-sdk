@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasServiceExperimentalServicesTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasServiceExperimentalServicesType(string Value)
 {
-    /// <summary>The value <c>cron</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesType Cron { get; } = new("cron");
 
-    /// <summary>The value <c>job</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesType Job { get; } = new("job");
 
-    /// <summary>The value <c>web</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesType Web { get; } = new("web");
 
-    /// <summary>The value <c>worker</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesType Worker { get; } = new("worker");
 
     /// <summary>

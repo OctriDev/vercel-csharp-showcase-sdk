@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamDefaultContinuousUsageKindJsonConverter))]
 public readonly record struct TeamDefaultContinuousUsageKind(string Value)
 {
-    /// <summary>The value <c>metered</c>.</summary>
     public static TeamDefaultContinuousUsageKind Metered { get; } = new("metered");
 
-    /// <summary>The value <c>unmetered</c>.</summary>
     public static TeamDefaultContinuousUsageKind Unmetered { get; } = new("unmetered");
 
     /// <summary>Converts a string to a <see cref="TeamDefaultContinuousUsageKind"/>.</summary>

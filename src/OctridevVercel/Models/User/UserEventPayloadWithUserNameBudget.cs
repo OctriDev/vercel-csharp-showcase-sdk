@@ -11,7 +11,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UserEventPayloadWithUserNameBudget : SdkModel
 {
-    /// <summary>The <c>alertThresholds</c> field.</summary>
     [JsonPropertyName("alertThresholds")]
     public IReadOnlyList<double>? AlertThresholds { get; init; }
 
@@ -19,7 +18,6 @@ public sealed record UserEventPayloadWithUserNameBudget : SdkModel
     [JsonPropertyName("limitAmount")]
     public required double LimitAmount { get; init; }
 
-    /// <summary>The <c>refreshPeriod</c> field.</summary>
     [JsonPropertyName("refreshPeriod")]
     public required UserEventPayloadWithUserNameBudgetRefreshPeriod RefreshPeriod { get; init; }
 }

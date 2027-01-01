@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetInvoiceResponseStateJsonConverter))]
 public readonly record struct GetInvoiceResponseState(string Value)
 {
-    /// <summary>The value <c>draft</c>.</summary>
     public static GetInvoiceResponseState Draft { get; } = new("draft");
 
-    /// <summary>The value <c>invoiced</c>.</summary>
     public static GetInvoiceResponseState Invoiced { get; } = new("invoiced");
 
-    /// <summary>The value <c>notpaid</c>.</summary>
     public static GetInvoiceResponseState Notpaid { get; } = new("notpaid");
 
-    /// <summary>The value <c>overdue</c>.</summary>
     public static GetInvoiceResponseState Overdue { get; } = new("overdue");
 
-    /// <summary>The value <c>paid</c>.</summary>
     public static GetInvoiceResponseState Paid { get; } = new("paid");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static GetInvoiceResponseState Pending { get; } = new("pending");
 
-    /// <summary>The value <c>refund_requested</c>.</summary>
     public static GetInvoiceResponseState RefundRequested { get; } = new("refund_requested");
 
-    /// <summary>The value <c>refunded</c>.</summary>
     public static GetInvoiceResponseState Refunded { get; } = new("refunded");
 
-    /// <summary>The value <c>scheduled</c>.</summary>
     public static GetInvoiceResponseState Scheduled { get; } = new("scheduled");
 
     /// <summary>Converts a string to a <see cref="GetInvoiceResponseState"/>.</summary>

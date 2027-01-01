@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithRetention : SdkModel
 {
-    /// <summary>The <c>retention</c> field.</summary>
     [JsonPropertyName("retention")]
     public required UserEventPayloadWithRetentionRetention Retention { get; init; }
 }

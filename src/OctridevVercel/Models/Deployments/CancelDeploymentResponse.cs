@@ -49,7 +49,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonRequired]
     public required bool AliasAssigned { get; init; }
 
-    /// <summary>The <c>aliasAssignedAt</c> field.</summary>
     [JsonPropertyName("aliasAssignedAt")]
     public CancelDeploymentResponseAliasAssignedAt? AliasAssignedAt { get; init; }
 
@@ -60,19 +59,15 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("aliasError")]
     public CancelDeploymentResponseAliasError? AliasError { get; init; }
 
-    /// <summary>The <c>aliasFinal</c> field.</summary>
     [JsonPropertyName("aliasFinal")]
     public string? AliasFinal { get; init; }
 
-    /// <summary>The <c>aliasWarning</c> field.</summary>
     [JsonPropertyName("aliasWarning")]
     public CancelDeploymentResponseAliasWarning? AliasWarning { get; init; }
 
-    /// <summary>The <c>alwaysRefuseToBuild</c> field.</summary>
     [JsonPropertyName("alwaysRefuseToBuild")]
     public bool? AlwaysRefuseToBuild { get; init; }
 
-    /// <summary>The <c>atproto</c> field.</summary>
     [JsonPropertyName("atproto")]
     public ICancelDeploymentResponseAtproto? Atproto { get; init; }
 
@@ -87,21 +82,17 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("autoAssignCustomDomains")]
     public bool? AutoAssignCustomDomains { get; init; }
 
-    /// <summary>The <c>automaticAliases</c> field.</summary>
     [JsonPropertyName("automaticAliases")]
     public IReadOnlyList<string>? AutomaticAliases { get; init; }
 
-    /// <summary>The <c>bootedAt</c> field.</summary>
     [JsonPropertyName("bootedAt")]
     [JsonRequired]
     public required double BootedAt { get; init; }
 
-    /// <summary>The <c>build</c> field.</summary>
     [JsonPropertyName("build")]
     [JsonRequired]
     public required CancelDeploymentResponseBuild Build { get; init; }
 
-    /// <summary>The <c>buildArtifactUrls</c> field.</summary>
     [JsonPropertyName("buildArtifactUrls")]
     public IReadOnlyList<string>? BuildArtifactUrls { get; init; }
 
@@ -109,37 +100,29 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("buildContainerFinishedAt")]
     public double? BuildContainerFinishedAt { get; init; }
 
-    /// <summary>The <c>buildErrorAt</c> field.</summary>
     [JsonPropertyName("buildErrorAt")]
     public double? BuildErrorAt { get; init; }
 
-    /// <summary>The <c>buildingAt</c> field.</summary>
     [JsonPropertyName("buildingAt")]
     [JsonRequired]
     public required double BuildingAt { get; init; }
 
-    /// <summary>The <c>builds</c> field.</summary>
     [JsonPropertyName("builds")]
     public IReadOnlyList<CancelDeploymentResponseBuildModel>? Builds { get; init; }
 
-    /// <summary>The <c>buildSkipped</c> field.</summary>
     [JsonPropertyName("buildSkipped")]
     [JsonRequired]
     public required bool BuildSkipped { get; init; }
 
-    /// <summary>The <c>canceledAt</c> field.</summary>
     [JsonPropertyName("canceledAt")]
     public double? CanceledAt { get; init; }
 
-    /// <summary>The <c>checks</c> field.</summary>
     [JsonPropertyName("checks")]
     public CancelDeploymentResponseChecks? Checks { get; init; }
 
-    /// <summary>The <c>checksConclusion</c> field.</summary>
     [JsonPropertyName("checksConclusion")]
     public CancelDeploymentResponseChecksConclusion? ChecksConclusion { get; init; }
 
-    /// <summary>The <c>checksState</c> field.</summary>
     [JsonPropertyName("checksState")]
     public CancelDeploymentResponseChecksState? ChecksState { get; init; }
 
@@ -151,11 +134,9 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("config")]
     public CancelDeploymentResponseConfig? Config { get; init; }
 
-    /// <summary>The <c>connectBuildsEnabled</c> field.</summary>
     [JsonPropertyName("connectBuildsEnabled")]
     public bool? ConnectBuildsEnabled { get; init; }
 
-    /// <summary>The <c>connectConfigurationId</c> field.</summary>
     [JsonPropertyName("connectConfigurationId")]
     public string? ConnectConfigurationId { get; init; }
 
@@ -164,7 +145,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonRequired]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdIn</c> field.</summary>
     [JsonPropertyName("createdIn")]
     [JsonRequired]
     public required string CreatedIn { get; init; }
@@ -174,11 +154,9 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonRequired]
     public required CancelDeploymentResponseCreator Creator { get; init; }
 
-    /// <summary>The <c>crons</c> field.</summary>
     [JsonPropertyName("crons")]
     public IReadOnlyList<CancelDeploymentResponseCron>? Crons { get; init; }
 
-    /// <summary>The <c>customEnvironment</c> field.</summary>
     [JsonPropertyName("customEnvironment")]
     public ICancelDeploymentResponseCustomEnvironment? CustomEnvironment { get; init; }
 
@@ -190,45 +168,35 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("deletedAt")]
     public double? DeletedAt { get; init; }
 
-    /// <summary>The <c>duration</c> field.</summary>
     [JsonPropertyName("duration")]
     [JsonRequired]
     public required CancelDeploymentResponseDuration Duration { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     [JsonRequired]
     public required IReadOnlyList<string> Env { get; init; }
 
-    /// <summary>The <c>errorCode</c> field.</summary>
     [JsonPropertyName("errorCode")]
     public string? ErrorCode { get; init; }
 
-    /// <summary>The <c>errorLink</c> field.</summary>
     [JsonPropertyName("errorLink")]
     public string? ErrorLink { get; init; }
 
-    /// <summary>The <c>errorMessage</c> field.</summary>
     [JsonPropertyName("errorMessage")]
     public string? ErrorMessage { get; init; }
 
-    /// <summary>The <c>errorStep</c> field.</summary>
     [JsonPropertyName("errorStep")]
     public string? ErrorStep { get; init; }
 
-    /// <summary>The <c>flags</c> field.</summary>
     [JsonPropertyName("flags")]
     public CancelDeploymentResponseFlags? Flags { get; init; }
 
-    /// <summary>The <c>functions</c> field.</summary>
     [JsonPropertyName("functions")]
     public IReadOnlyDictionary<string, CancelDeploymentResponseFunctionsValue>? Functions { get; init; }
 
-    /// <summary>The <c>gitRepo</c> field.</summary>
     [JsonPropertyName("gitRepo")]
     public ICancelDeploymentResponseGitRepo? GitRepo { get; init; }
 
-    /// <summary>The <c>gitSource</c> field.</summary>
     [JsonPropertyName("gitSource")]
     public ICancelDeploymentResponseGitSource? GitSource { get; init; }
 
@@ -237,28 +205,22 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>images</c> field.</summary>
     [JsonPropertyName("images")]
     public CancelDeploymentResponseImages? Images { get; init; }
 
-    /// <summary>The <c>initReadyAt</c> field.</summary>
     [JsonPropertyName("initReadyAt")]
     public double? InitReadyAt { get; init; }
 
-    /// <summary>The <c>inspectorUrl</c> field.</summary>
     [JsonPropertyName("inspectorUrl")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? InspectorUrl { get; init; }
 
-    /// <summary>The <c>integrations</c> field.</summary>
     [JsonPropertyName("integrations")]
     public CancelDeploymentResponseIntegrations? Integrations { get; init; }
 
-    /// <summary>The <c>isFirstBranchDeployment</c> field.</summary>
     [JsonPropertyName("isFirstBranchDeployment")]
     public bool? IsFirstBranchDeployment { get; init; }
 
-    /// <summary>The <c>isInConcurrentBuildsQueue</c> field.</summary>
     [JsonPropertyName("isInConcurrentBuildsQueue")]
     [JsonRequired]
     public required bool IsInConcurrentBuildsQueue { get; init; }
@@ -267,12 +229,10 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("isInstantStatic")]
     public bool? IsInstantStatic { get; init; }
 
-    /// <summary>The <c>isInSystemBuildsQueue</c> field.</summary>
     [JsonPropertyName("isInSystemBuildsQueue")]
     [JsonRequired]
     public required bool IsInSystemBuildsQueue { get; init; }
 
-    /// <summary>The <c>lambdas</c> field.</summary>
     [JsonPropertyName("lambdas")]
     public IReadOnlyList<CancelDeploymentResponseLambda>? Lambdas { get; init; }
 
@@ -283,16 +243,13 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("manualProvisioning")]
     public CancelDeploymentResponseManualProvisioning? ManualProvisioning { get; init; }
 
-    /// <summary>The <c>meta</c> field.</summary>
     [JsonPropertyName("meta")]
     [JsonRequired]
     public required IReadOnlyDictionary<string, string> Meta { get; init; }
 
-    /// <summary>The <c>microfrontends</c> field.</summary>
     [JsonPropertyName("microfrontends")]
     public ICancelDeploymentResponseMicrofrontends? Microfrontends { get; init; }
 
-    /// <summary>The <c>monorepoManager</c> field.</summary>
     [JsonPropertyName("monorepoManager")]
     public string? MonorepoManager { get; init; }
 
@@ -307,19 +264,15 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("nodeVersion")]
     public CancelDeploymentResponseNodeVersion? NodeVersion { get; init; }
 
-    /// <summary>The <c>oidcTokenClaims</c> field.</summary>
     [JsonPropertyName("oidcTokenClaims")]
     public CancelDeploymentResponseOidcTokenClaims? OidcTokenClaims { get; init; }
 
-    /// <summary>The <c>oomReport</c> field.</summary>
     [JsonPropertyName("oomReport")]
     public CancelDeploymentResponseOomReport? OomReport { get; init; }
 
-    /// <summary>The <c>originCacheRegion</c> field.</summary>
     [JsonPropertyName("originCacheRegion")]
     public string? OriginCacheRegion { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     [JsonRequired]
     public required string OwnerId { get; init; }
@@ -339,7 +292,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("passiveRegions")]
     public IReadOnlyList<string>? PassiveRegions { get; init; }
 
-    /// <summary>The <c>plan</c> field.</summary>
     [JsonPropertyName("plan")]
     [JsonRequired]
     public required CancelDeploymentResponsePlan Plan { get; init; }
@@ -351,7 +303,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("platform")]
     public CancelDeploymentResponsePlatform? Platform { get; init; }
 
-    /// <summary>The <c>prebuilt</c> field.</summary>
     [JsonPropertyName("prebuilt")]
     public bool? Prebuilt { get; init; }
 
@@ -363,12 +314,10 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("project")]
     public CancelDeploymentResponseProject? Project { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectSettings</c> field.</summary>
     [JsonPropertyName("projectSettings")]
     [JsonRequired]
     public required CancelDeploymentResponseProjectSettings ProjectSettings { get; init; }
@@ -378,7 +327,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonRequired]
     public required bool Public { get; init; }
 
-    /// <summary>The <c>ready</c> field.</summary>
     [JsonPropertyName("ready")]
     public double? Ready { get; init; }
 
@@ -389,7 +337,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonRequired]
     public required CancelDeploymentResponseReadyState ReadyState { get; init; }
 
-    /// <summary>The <c>readyStateReason</c> field.</summary>
     [JsonPropertyName("readyStateReason")]
     public string? ReadyStateReason { get; init; }
 
@@ -406,11 +353,9 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonRequired]
     public required IReadOnlyList<string> Regions { get; init; }
 
-    /// <summary>The <c>resourceConfig</c> field.</summary>
     [JsonPropertyName("resourceConfig")]
     public CancelDeploymentResponseResourceConfig? ResourceConfig { get; init; }
 
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<ICancelDeploymentResponseRoutesItem>? Routes { get; init; }
@@ -437,7 +382,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("source")]
     public CancelDeploymentResponseSource? Source { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     [JsonRequired]
     public required CancelDeploymentResponseStatus Status { get; init; }
@@ -454,7 +398,6 @@ public sealed record CancelDeploymentResponse : SdkModel
     [JsonPropertyName("team")]
     public CancelDeploymentResponseTeam? Team { get; init; }
 
-    /// <summary>The <c>ttyBuildLogs</c> field.</summary>
     [JsonPropertyName("ttyBuildLogs")]
     public bool? TtyBuildLogs { get; init; }
 

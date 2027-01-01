@@ -3,30 +3,22 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArray</c> object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArray
     : SdkModel,
         ICreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue
 {
-    /// <summary>The <c>default</c> field.</summary>
     [JsonPropertyName("default")]
     public IReadOnlyList<double>? Default { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayItems Items { get; init; }
 
-    /// <summary>The <c>maxItems</c> field.</summary>
     [JsonPropertyName("maxItems")]
     public double? MaxItems { get; init; }
 
-    /// <summary>The <c>minItems</c> field.</summary>
     [JsonPropertyName("minItems")]
     public double? MinItems { get; init; }
 
@@ -40,35 +32,27 @@ public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataSch
     [JsonRequired]
     public string UiControl { get; init; } = "slider";
 
-    /// <summary>The <c>ui:description</c> field.</summary>
     [JsonPropertyName("ui:description")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayUiDescription? UiDescription { get; init; }
 
-    /// <summary>The <c>ui:disabled</c> field.</summary>
     [JsonPropertyName("ui:disabled")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayUiDisabled? UiDisabled { get; init; }
 
-    /// <summary>The <c>ui:formatted-value</c> field.</summary>
     [JsonPropertyName("ui:formatted-value")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayUiFormattedValue? UiFormattedValue { get; init; }
 
-    /// <summary>The <c>ui:hidden</c> field.</summary>
     [JsonPropertyName("ui:hidden")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayUiHidden? UiHidden { get; init; }
 
-    /// <summary>The <c>ui:label</c> field.</summary>
     [JsonPropertyName("ui:label")]
     public string? UiLabel { get; init; }
 
-    /// <summary>The <c>ui:paid-only</c> field.</summary>
     [JsonPropertyName("ui:paid-only")]
     public bool? UiPaidOnly { get; init; }
 
-    /// <summary>The <c>ui:read-only</c> field.</summary>
     [JsonPropertyName("ui:read-only")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayUiReadOnly? UiReadOnly { get; init; }
 
-    /// <summary>The <c>ui:steps</c> field.</summary>
     [JsonPropertyName("ui:steps")]
     public required IReadOnlyList<double> UiSteps { get; init; }
 }

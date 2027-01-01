@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithDeletedUidAndEmailDomain : SdkModel
 {
-    /// <summary>The <c>deletedUid</c> field.</summary>
     [JsonPropertyName("deletedUid")]
     public string? DeletedUid { get; init; }
 
-    /// <summary>The <c>deletedUser</c> field.</summary>
     [JsonPropertyName("deletedUser")]
     public UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser? DeletedUser { get; init; }
 
-    /// <summary>The <c>emailDomain</c> field.</summary>
     [JsonPropertyName("emailDomain")]
     public string? EmailDomain { get; init; }
 }

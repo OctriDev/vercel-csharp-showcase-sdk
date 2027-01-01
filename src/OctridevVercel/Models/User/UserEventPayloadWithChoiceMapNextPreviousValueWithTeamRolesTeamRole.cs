@@ -14,28 +14,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRoleJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRole ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>

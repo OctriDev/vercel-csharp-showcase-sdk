@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDrainsResponseDrainsItemProjectAccessAllManagedByJsonConverter))]
 public readonly record struct GetDrainsResponseDrainsItemProjectAccessAllManagedBy(string Value)
 {
-    /// <summary>The value <c>drain</c>.</summary>
     public static GetDrainsResponseDrainsItemProjectAccessAllManagedBy Drain { get; } = new("drain");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static GetDrainsResponseDrainsItemProjectAccessAllManagedBy Integration { get; } = new("integration");
 
     /// <summary>Converts a string to a <see cref="GetDrainsResponseDrainsItemProjectAccessAllManagedBy"/>.</summary>

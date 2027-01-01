@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemTransfer</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemTransfer : SdkModel, IGetOrderResponseDomainsItem
 {
     /// <summary>Always <c>transfer</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record GetOrderResponseDomainsItemTransfer : SdkModel, IGetOrderRe
     [JsonRequired]
     public string PurchaseType { get; init; } = "transfer";
 
-    /// <summary>The <c>autoRenew</c> field.</summary>
     [JsonPropertyName("autoRenew")]
     public required bool AutoRenew { get; init; }
 
@@ -23,15 +21,12 @@ public sealed record GetOrderResponseDomainsItemTransfer : SdkModel, IGetOrderRe
     [JsonPropertyName("domainName")]
     public required string DomainName { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetOrderResponseDomainsItemTransferStatus Status { get; init; }
 
-    /// <summary>The <c>price</c> field.</summary>
     [JsonPropertyName("price")]
     public required double Price { get; init; }
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public IGetOrderResponseDomainsItemTransferError? Error { get; init; }
 }

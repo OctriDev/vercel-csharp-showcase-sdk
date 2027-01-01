@@ -21,17 +21,14 @@ public sealed record UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords : SdkM
         ProjectId = null!;
     }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     [JsonRequired]
     public required UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious? Previous { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }

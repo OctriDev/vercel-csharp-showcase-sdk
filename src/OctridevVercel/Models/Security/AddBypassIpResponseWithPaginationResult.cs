@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddBypassIpResponseWithPaginationResult</c> object.</summary>
 public sealed record AddBypassIpResponseWithPaginationResult : SdkModel
 {
-    /// <summary>The <c>Domain</c> field.</summary>
     [JsonPropertyName("Domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>Id</c> field.</summary>
     [JsonPropertyName("Id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>Ip</c> field.</summary>
     [JsonPropertyName("Ip")]
     public string? Ip { get; init; }
 
-    /// <summary>The <c>IsProjectRule</c> field.</summary>
     [JsonPropertyName("IsProjectRule")]
     public required bool IsProjectRule { get; init; }
 
-    /// <summary>The <c>Note</c> field.</summary>
     [JsonPropertyName("Note")]
     public required string Note { get; init; }
 
-    /// <summary>The <c>OwnerId</c> field.</summary>
     [JsonPropertyName("OwnerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>ProjectId</c> field.</summary>
     [JsonPropertyName("ProjectId")]
     public required string ProjectId { get; init; }
 }

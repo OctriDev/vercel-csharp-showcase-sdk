@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionModeJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode(string Value)
 {
-    /// <summary>The value <c>additional</c>.</summary>
     public static UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode Additional { get; } = new("additional");
 
-    /// <summary>The value <c>exclusive</c>.</summary>
     public static UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode Exclusive { get; } = new("exclusive");
 
     /// <summary>

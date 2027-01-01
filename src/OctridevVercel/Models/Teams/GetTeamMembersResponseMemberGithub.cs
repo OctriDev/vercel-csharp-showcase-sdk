@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Information about the GitHub account for this user.</summary>
 public sealed record GetTeamMembersResponseMemberGithub : SdkModel
 {
-    /// <summary>The <c>login</c> field.</summary>
     [JsonPropertyName("login")]
     public string? Login { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PatchUrlProtectionBypassBodyWithTtl</c> object.</summary>
 public sealed record PatchUrlProtectionBypassBodyWithTtl : SdkModel, IPatchUrlProtectionBypassBody
 {
     /// <summary>

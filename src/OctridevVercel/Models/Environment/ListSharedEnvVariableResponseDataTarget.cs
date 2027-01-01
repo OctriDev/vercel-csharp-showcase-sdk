@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListSharedEnvVariableResponseDataTargetJsonConverter))]
 public readonly record struct ListSharedEnvVariableResponseDataTarget(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static ListSharedEnvVariableResponseDataTarget Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListSharedEnvVariableResponseDataTarget Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ListSharedEnvVariableResponseDataTarget Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="ListSharedEnvVariableResponseDataTarget"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayRuleMatch</c> object.</summary>
 public sealed record AiGatewayRuleMatch : SdkModel
 {
-    /// <summary>The <c>model</c> field.</summary>
     [JsonPropertyName("model")]
     public string? Model { get; init; }
 }

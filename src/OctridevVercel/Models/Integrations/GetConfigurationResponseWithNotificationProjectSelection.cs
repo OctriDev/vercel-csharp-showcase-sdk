@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithNotificationProjectSelectionJsonConverter))]
 public readonly record struct GetConfigurationResponseWithNotificationProjectSelection(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static GetConfigurationResponseWithNotificationProjectSelection All { get; } = new("all");
 
-    /// <summary>The value <c>selected</c>.</summary>
     public static GetConfigurationResponseWithNotificationProjectSelection Selected { get; } = new("selected");
 
     /// <summary>

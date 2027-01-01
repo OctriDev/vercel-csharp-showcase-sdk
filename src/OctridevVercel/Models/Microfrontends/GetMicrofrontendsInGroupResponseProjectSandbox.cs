@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectSandbox</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectSandbox : SdkModel
 {
-    /// <summary>The <c>failoverRegions</c> field.</summary>
     [JsonPropertyName("failoverRegions")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectSandboxFailoverRegion>? FailoverRegions { get; init; }
 
-    /// <summary>The <c>region</c> field.</summary>
     [JsonPropertyName("region")]
     public GetMicrofrontendsInGroupResponseProjectSandboxRegion? Region { get; init; }
 }

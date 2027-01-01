@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CountPageviewsResponseDataWithPageviews</c> object.</summary>
 public sealed record CountPageviewsResponseDataWithPageviews : SdkModel, ICountPageviewsResponseData
 {
-    /// <summary>The <c>pageviews</c> field.</summary>
     [JsonPropertyName("pageviews")]
     public required double Pageviews { get; init; }
 
-    /// <summary>The <c>visitors</c> field.</summary>
     [JsonPropertyName("visitors")]
     public required double Visitors { get; init; }
 }

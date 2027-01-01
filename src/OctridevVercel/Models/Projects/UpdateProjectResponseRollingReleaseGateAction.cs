@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResponseRollingReleaseGateActionJsonConverter))]
 public readonly record struct UpdateProjectResponseRollingReleaseGateAction(string Value)
 {
-    /// <summary>The value <c>pause</c>.</summary>
     public static UpdateProjectResponseRollingReleaseGateAction Pause { get; } = new("pause");
 
-    /// <summary>The value <c>rollback</c>.</summary>
     public static UpdateProjectResponseRollingReleaseGateAction Rollback { get; } = new("rollback");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResponseRollingReleaseGateAction"/>.</summary>

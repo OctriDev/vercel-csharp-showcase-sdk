@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueActionJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueAction Redirect { get; } = new("redirect");
 
     /// <summary>

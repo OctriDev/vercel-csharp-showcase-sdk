@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListSessionSnapshotsSortOrderJsonConverter))]
 public readonly record struct ListSessionSnapshotsSortOrder(string Value)
 {
-    /// <summary>The value <c>asc</c>.</summary>
     public static ListSessionSnapshotsSortOrder Asc { get; } = new("asc");
 
-    /// <summary>The value <c>desc</c>.</summary>
     public static ListSessionSnapshotsSortOrder Desc { get; } = new("desc");
 
     /// <summary>Converts a string to a <see cref="ListSessionSnapshotsSortOrder"/>.</summary>

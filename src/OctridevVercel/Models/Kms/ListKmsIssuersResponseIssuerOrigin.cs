@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListKmsIssuersResponseIssuerOriginJsonConverter))]
 public readonly record struct ListKmsIssuersResponseIssuerOrigin(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static ListKmsIssuersResponseIssuerOrigin External { get; } = new("external");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static ListKmsIssuersResponseIssuerOrigin Vercel { get; } = new("vercel");
 
     /// <summary>Converts a string to a <see cref="ListKmsIssuersResponseIssuerOrigin"/>.</summary>

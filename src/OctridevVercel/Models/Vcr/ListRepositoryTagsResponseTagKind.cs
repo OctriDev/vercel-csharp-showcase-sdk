@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListRepositoryTagsResponseTagKindJsonConverter))]
 public readonly record struct ListRepositoryTagsResponseTagKind(string Value)
 {
-    /// <summary>The value <c>attestation</c>.</summary>
     public static ListRepositoryTagsResponseTagKind Attestation { get; } = new("attestation");
 
-    /// <summary>The value <c>index</c>.</summary>
     public static ListRepositoryTagsResponseTagKind Index { get; } = new("index");
 
-    /// <summary>The value <c>manifest</c>.</summary>
     public static ListRepositoryTagsResponseTagKind Manifest { get; } = new("manifest");
 
     /// <summary>Converts a string to a <see cref="ListRepositoryTagsResponseTagKind"/>.</summary>

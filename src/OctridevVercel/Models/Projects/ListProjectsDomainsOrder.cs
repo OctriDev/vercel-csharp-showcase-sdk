@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsDomainsOrderJsonConverter))]
 public readonly record struct ListProjectsDomainsOrder(string Value)
 {
-    /// <summary>The value <c>ASC</c>.</summary>
     public static ListProjectsDomainsOrder Asc { get; } = new("ASC");
 
-    /// <summary>The value <c>DESC</c>.</summary>
     public static ListProjectsDomainsOrder Desc { get; } = new("DESC");
 
     /// <summary>Converts a string to a <see cref="ListProjectsDomainsOrder"/>.</summary>

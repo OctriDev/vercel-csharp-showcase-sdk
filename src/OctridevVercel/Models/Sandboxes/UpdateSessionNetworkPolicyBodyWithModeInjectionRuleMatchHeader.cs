@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSessionNetworkPolicyBodyWithModeInjectionRuleMatchHeader</c> object.</summary>
 public sealed record UpdateSessionNetworkPolicyBodyWithModeInjectionRuleMatchHeader : SdkModel
 {
     /// <summary>Matcher for the entry key (header name or query key).</summary>

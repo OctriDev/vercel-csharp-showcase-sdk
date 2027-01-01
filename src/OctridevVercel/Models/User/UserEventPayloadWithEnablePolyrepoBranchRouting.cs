@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEnablePolyrepoBranchRouting : SdkModel
 {
-    /// <summary>The <c>enablePolyrepoBranchRouting</c> field.</summary>
     [JsonPropertyName("enablePolyrepoBranchRouting")]
     public bool? EnablePolyrepoBranchRouting { get; init; }
 
-    /// <summary>The <c>fallbackEnvironment</c> field.</summary>
     [JsonPropertyName("fallbackEnvironment")]
     public string? FallbackEnvironment { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>prev</c> field.</summary>
     [JsonPropertyName("prev")]
     public required UserEventPayloadWithEnablePolyrepoBranchRoutingPrev Prev { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public string? Slug { get; init; }
 }

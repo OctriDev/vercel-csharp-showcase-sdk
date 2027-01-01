@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationsResponseObjectListWithOptionalItemCreatedAtTypeJsonConverter))]
 public readonly record struct GetConfigurationsResponseObjectListWithOptionalItemCreatedAtType(string Value)
 {
-    /// <summary>The value <c>integration-configuration</c>.</summary>
     public static GetConfigurationsResponseObjectListWithOptionalItemCreatedAtType IntegrationConfiguration { get; } = new("integration-configuration");
 
     /// <summary>

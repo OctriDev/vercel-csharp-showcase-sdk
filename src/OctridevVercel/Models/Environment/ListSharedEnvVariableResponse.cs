@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListSharedEnvVariableResponse</c> object.</summary>
 public sealed record ListSharedEnvVariableResponse : SdkModel
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required IReadOnlyList<ListSharedEnvVariableResponseData> Data { get; init; }
 

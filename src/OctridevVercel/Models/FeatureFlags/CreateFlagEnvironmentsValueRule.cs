@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagEnvironmentsValueRule</c> object.</summary>
 public sealed record CreateFlagEnvironmentsValueRule : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<CreateFlagEnvironmentsValueRuleCondition> Conditions { get; init; }
 
-    /// <summary>The <c>outcome</c> field.</summary>
     [JsonPropertyName("outcome")]
     public required ICreateFlagEnvironmentsValueRuleOutcome Outcome { get; init; }
 }

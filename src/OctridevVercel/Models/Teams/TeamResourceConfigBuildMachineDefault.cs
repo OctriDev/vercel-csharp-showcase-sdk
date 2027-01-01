@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamResourceConfigBuildMachineDefaultJsonConverter))]
 public readonly record struct TeamResourceConfigBuildMachineDefault(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static TeamResourceConfigBuildMachineDefault Basic { get; } = new("basic");
 
-    /// <summary>The value <c>elastic</c>.</summary>
     public static TeamResourceConfigBuildMachineDefault Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static TeamResourceConfigBuildMachineDefault Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static TeamResourceConfigBuildMachineDefault Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static TeamResourceConfigBuildMachineDefault Turbo { get; } = new("turbo");
 
     /// <summary>Converts a string to a <see cref="TeamResourceConfigBuildMachineDefault"/>.</summary>

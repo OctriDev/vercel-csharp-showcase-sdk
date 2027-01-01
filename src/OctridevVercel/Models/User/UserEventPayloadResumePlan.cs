@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadResumePlan : SdkModel
 {
-    /// <summary>The <c>subscriptionId</c> field.</summary>
     [JsonPropertyName("subscriptionId")]
     public string? SubscriptionId { get; init; }
 
@@ -15,7 +14,6 @@ public sealed record UserEventPayloadResumePlan : SdkModel
     [JsonRequired]
     public string Action { get; init; } = "resume_plan";
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required UserEventPayloadResumePlanData Data { get; init; }
 }

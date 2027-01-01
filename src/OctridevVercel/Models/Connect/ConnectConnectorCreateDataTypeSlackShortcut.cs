@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorCreateDataTypeSlackShortcut</c> object.</summary>
 public sealed record ConnectConnectorCreateDataTypeSlackShortcut : SdkModel
 {
     /// <summary>Where Slack exposes the shortcut.</summary>

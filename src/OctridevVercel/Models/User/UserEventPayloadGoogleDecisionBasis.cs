@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadGoogleDecisionBasisJsonConverter))]
 public readonly record struct UserEventPayloadGoogleDecisionBasis(string Value)
 {
-    /// <summary>The value <c>gmail</c>.</summary>
     public static UserEventPayloadGoogleDecisionBasis Gmail { get; } = new("gmail");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static UserEventPayloadGoogleDecisionBasis None { get; } = new("none");
 
-    /// <summary>The value <c>workspace-mx</c>.</summary>
     public static UserEventPayloadGoogleDecisionBasis WorkspaceMx { get; } = new("workspace-mx");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadGoogleDecisionBasis"/>.</summary>

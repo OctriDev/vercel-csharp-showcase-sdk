@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentRequestDataRulesItemOutcomeWithBase</c> object.</summary>
 public sealed record UpdateFlagSegmentRequestDataRulesItemOutcomeWithBase
     : SdkModel,
         IUpdateFlagSegmentRequestDataRulesItemOutcome
@@ -21,17 +20,14 @@ public sealed record UpdateFlagSegmentRequestDataRulesItemOutcomeWithBase
         Base = null!;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }
 
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     [JsonRequired]
     public required UpdateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase Base { get; init; }
 
-    /// <summary>The <c>passPromille</c> field.</summary>
     [JsonPropertyName("passPromille")]
     [JsonRequired]
     public required double PassPromille { get; init; }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegion</c> object.</summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegion : SdkModel
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required IListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination Pagination { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public required IReadOnlyList<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProject> Projects { get; init; }
 }

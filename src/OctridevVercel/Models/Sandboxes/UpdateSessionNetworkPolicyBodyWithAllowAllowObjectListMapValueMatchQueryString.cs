@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateSessionNetworkPolicyBodyWithAllowAllowObjectListMapValueMatchQueryString</c> object.
-/// </summary>
 public sealed record UpdateSessionNetworkPolicyBodyWithAllowAllowObjectListMapValueMatchQueryString : SdkModel
 {
     /// <summary>Matcher for the entry key (header name or query key).</summary>

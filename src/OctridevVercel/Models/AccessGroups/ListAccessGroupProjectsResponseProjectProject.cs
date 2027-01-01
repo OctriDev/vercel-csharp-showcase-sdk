@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListAccessGroupProjectsResponseProjectProject</c> object.</summary>
 public sealed record ListAccessGroupProjectsResponseProjectProject : SdkModel
 {
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public string? Framework { get; init; }
 
-    /// <summary>The <c>latestDeploymentId</c> field.</summary>
     [JsonPropertyName("latestDeploymentId")]
     public string? LatestDeploymentId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 }

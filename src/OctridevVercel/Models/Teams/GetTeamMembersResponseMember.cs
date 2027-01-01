@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetTeamMembersResponseMember</c> object.</summary>
 public sealed record GetTeamMembersResponseMember : SdkModel
 {
     /// <summary>Timestamp in milliseconds for when this team member was accepted by an owner.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetStorageStoresByIdResponseStoreProjectFilter</c> object.</summary>
 public sealed record GetStorageStoresByIdResponseStoreProjectFilter : SdkModel
 {
-    /// <summary>The <c>git</c> field.</summary>
     [JsonPropertyName("git")]
     public GetStorageStoresByIdResponseStoreProjectFilterGit? Git { get; init; }
 }

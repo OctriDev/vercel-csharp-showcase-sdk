@@ -12,7 +12,6 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorUserViaIntegrationIntegration Integration { get; init; }
 

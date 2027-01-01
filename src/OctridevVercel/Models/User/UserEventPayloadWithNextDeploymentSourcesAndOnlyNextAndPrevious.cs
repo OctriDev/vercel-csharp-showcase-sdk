@@ -21,12 +21,10 @@ public sealed record UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPrev
         Previous = previous;
     }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPreviousNext? Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPreviousPrevious? Previous { get; init; }

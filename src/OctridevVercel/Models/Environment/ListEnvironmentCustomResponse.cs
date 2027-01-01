@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListEnvironmentCustomResponse</c> object.</summary>
 public sealed record ListEnvironmentCustomResponse : SdkModel
 {
     /// <summary>
@@ -12,7 +11,6 @@ public sealed record ListEnvironmentCustomResponse : SdkModel
     [JsonPropertyName("accountLimit")]
     public required ListEnvironmentCustomResponseAccountLimit AccountLimit { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public required IReadOnlyList<ListEnvironmentCustomResponseEnvironment> Environments { get; init; }
 }

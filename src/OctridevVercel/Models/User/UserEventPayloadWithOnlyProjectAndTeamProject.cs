@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithOnlyProjectAndTeamProject</c> object.</summary>
 public sealed record UserEventPayloadWithOnlyProjectAndTeamProject : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -22,21 +21,17 @@ public sealed record UserEventPayloadWithOnlyProjectAndTeamProject : SdkModel
         Id = null!;
     }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>newConnectConfigurations</c> field.</summary>
     [JsonPropertyName("newConnectConfigurations")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfiguration>? NewConnectConfigurations { get; init; }
 
-    /// <summary>The <c>oldConnectConfigurations</c> field.</summary>
     [JsonPropertyName("oldConnectConfigurations")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfiguration>? OldConnectConfigurations { get; init; }

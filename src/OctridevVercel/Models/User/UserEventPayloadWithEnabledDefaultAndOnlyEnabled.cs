@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEnabledDefaultAndOnlyEnabled : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled Enabled { get; init; }
 }

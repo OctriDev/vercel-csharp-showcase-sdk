@@ -22,11 +22,9 @@ public sealed record UserEventPayloadWithAccountRequestId : SdkModel
     [JsonPropertyName("stripeOrganisation")]
     public string? StripeOrganisation { get; init; }
 
-    /// <summary>The <c>accountRequestId</c> field.</summary>
     [JsonPropertyName("accountRequestId")]
     public required string AccountRequestId { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 }

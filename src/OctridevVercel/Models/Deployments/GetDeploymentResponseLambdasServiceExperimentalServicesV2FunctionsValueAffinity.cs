@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetDeploymentResponseLambdasServiceExperimentalServicesV2FunctionsValueAffinity</c> object.
-/// </summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2FunctionsValueAffinity : SdkModel
 {
     /// <summary>Always <c>strict</c>.</summary>

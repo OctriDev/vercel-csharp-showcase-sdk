@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAllowedIntegrationCount : SdkModel
 {
-    /// <summary>The <c>allowedIntegrationCount</c> field.</summary>
     [JsonPropertyName("allowedIntegrationCount")]
     public double? AllowedIntegrationCount { get; init; }
 
-    /// <summary>The <c>allowedIntegrationIds</c> field.</summary>
     [JsonPropertyName("allowedIntegrationIds")]
     public IReadOnlyList<string>? AllowedIntegrationIds { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>resourceOnlyIntegrationCount</c> field.</summary>
     [JsonPropertyName("resourceOnlyIntegrationCount")]
     public double? ResourceOnlyIntegrationCount { get; init; }
 }

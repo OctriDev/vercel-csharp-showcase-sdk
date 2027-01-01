@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Set when this build produces a function for schedule entrypoints.</summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction : SdkModel
 {
-    /// <summary>The <c>entrypoints</c> field.</summary>
     [JsonPropertyName("entrypoints")]
     public required IReadOnlyList<CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypoint> Entrypoints { get; init; }
 

@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ClaimDomainOwnershipResponseDomainEchModeJsonConverter))]
 public readonly record struct ClaimDomainOwnershipResponseDomainEchMode(string Value)
 {
-    /// <summary>The value <c>auto</c>.</summary>
     public static ClaimDomainOwnershipResponseDomainEchMode Auto { get; } = new("auto");
 
-    /// <summary>The value <c>disabled</c>.</summary>
     public static ClaimDomainOwnershipResponseDomainEchMode Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static ClaimDomainOwnershipResponseDomainEchMode Enabled { get; } = new("enabled");
 
     /// <summary>Converts a string to a <see cref="ClaimDomainOwnershipResponseDomainEchMode"/>.</summary>

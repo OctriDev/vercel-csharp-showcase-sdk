@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectResponseTracing</c> object.</summary>
 public sealed record UpdateProjectResponseTracing : SdkModel
 {
-    /// <summary>The <c>domains</c> field.</summary>
     [JsonPropertyName("domains")]
     public string? Domains { get; init; }
 
-    /// <summary>The <c>ignorePaths</c> field.</summary>
     [JsonPropertyName("ignorePaths")]
     public IReadOnlyList<string>? IgnorePaths { get; init; }
 
-    /// <summary>The <c>samplingRules</c> field.</summary>
     [JsonPropertyName("samplingRules")]
     public IReadOnlyList<UpdateProjectResponseTracingSamplingRule>? SamplingRules { get; init; }
 }

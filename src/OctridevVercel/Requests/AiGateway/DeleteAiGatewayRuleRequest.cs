@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="AiGatewayClient.DeleteRuleAsync"/>.</summary>
 public sealed record DeleteAiGatewayRuleRequest
 {
-    /// <summary>The <c>ruleId</c> field.</summary>
     public required string RuleId { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

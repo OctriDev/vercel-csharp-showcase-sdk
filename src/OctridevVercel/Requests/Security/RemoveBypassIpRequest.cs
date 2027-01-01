@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.RemoveBypassIpAsync"/>.</summary>
 public sealed record RemoveBypassIpRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectId { get; init; }
 
@@ -18,23 +17,18 @@ public sealed record RemoveBypassIpRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public string? Domain { get; init; }
 
-    /// <summary>The <c>projectScope</c> field.</summary>
     [JsonPropertyName("projectScope")]
     public bool? ProjectScope { get; init; }
 
-    /// <summary>The <c>sourceIp</c> field.</summary>
     [JsonPropertyName("sourceIp")]
     public string? SourceIp { get; init; }
 
-    /// <summary>The <c>allSources</c> field.</summary>
     [JsonPropertyName("allSources")]
     public bool? AllSources { get; init; }
 
-    /// <summary>The <c>note</c> field.</summary>
     [JsonPropertyName("note")]
     public string? Note { get; init; }
 

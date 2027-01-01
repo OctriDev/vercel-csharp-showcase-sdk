@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RestoreRedirectsResponse</c> object.</summary>
 public sealed record RestoreRedirectsResponse : SdkModel
 {
-    /// <summary>The <c>failedToRestore</c> field.</summary>
     [JsonPropertyName("failedToRestore")]
     public required IReadOnlyList<string> FailedToRestore { get; init; }
 
-    /// <summary>The <c>restored</c> field.</summary>
     [JsonPropertyName("restored")]
     public required IReadOnlyList<string> Restored { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required RestoreRedirectsResponseVersion Version { get; init; }
 }

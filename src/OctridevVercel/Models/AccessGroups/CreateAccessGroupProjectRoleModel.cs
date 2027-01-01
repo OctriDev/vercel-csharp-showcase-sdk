@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateAccessGroupProjectRoleModelJsonConverter))]
 public readonly record struct CreateAccessGroupProjectRoleModel(string Value)
 {
-    /// <summary>The value <c>ADMIN</c>.</summary>
     public static CreateAccessGroupProjectRoleModel Admin { get; } = new("ADMIN");
 
-    /// <summary>The value <c>PROJECT_VIEWER</c>.</summary>
     public static CreateAccessGroupProjectRoleModel ProjectViewer { get; } = new("PROJECT_VIEWER");
 
-    /// <summary>The value <c>PROJECT_DEVELOPER</c>.</summary>
     public static CreateAccessGroupProjectRoleModel ProjectDeveloper { get; } = new("PROJECT_DEVELOPER");
 
     /// <summary>Converts a string to a <see cref="CreateAccessGroupProjectRoleModel"/>.</summary>

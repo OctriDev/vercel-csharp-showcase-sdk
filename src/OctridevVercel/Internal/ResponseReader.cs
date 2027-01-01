@@ -121,6 +121,34 @@ internal static class ResponseReader
         }
     }
 
+    /// <summary>Throws for an event that holds an <c>error</c> object.</summary>
+    public static void ThrowIfError(string text, HttpResponseMessage response)
+    {
+        if (text.Contains("\"error\"") && Field(Parse(text), "error") is JsonObject)
+        {
+            throw StreamError(text, response);
+        }
+    }
+
+    private static SdkApiException StreamError(string text, HttpResponseMessage response)
+    {
+        var headers = Headers(response);
+        var json = Parse(text);
+        var error = Field(json, "error");
+        var reason = json is null ? Shorten(text) : Detail(json);
+        return new SdkApiException(
+            reason is null
+                ? "The API ended the stream with an error."
+                : $"The API ended the stream with an error: {reason}")
+        {
+            StatusCode = response.StatusCode,
+            Headers = headers,
+            Code = String(error, "code") ?? String(error, "type") ?? String(json, "code"),
+            Body = text,
+            RequestId = RequestId(headers) ?? String(json, "request_id"),
+        };
+    }
+
     private static JsonElement? Part(JsonElement json, string[] path)
     {
         foreach (var name in path)

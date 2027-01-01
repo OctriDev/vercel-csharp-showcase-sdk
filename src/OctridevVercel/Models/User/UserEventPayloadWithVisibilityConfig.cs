@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithVisibilityConfig : SdkModel
 {
-    /// <summary>The <c>changedFields</c> field.</summary>
     [JsonPropertyName("changedFields")]
     public IReadOnlyList<string>? ChangedFields { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonPropertyName("organizationId")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required string Provider { get; init; }
 
-    /// <summary>The <c>repository</c> field.</summary>
     [JsonPropertyName("repository")]
     public required string Repository { get; init; }
 
-    /// <summary>The <c>visibility</c> field.</summary>
     [JsonPropertyName("visibility")]
     public required UserEventPayloadWithVisibilityConfigVisibility Visibility { get; init; }
 }

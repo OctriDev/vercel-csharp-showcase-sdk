@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationProductsResponseProductProtocolsLogDrainFormatJsonConverter))]
 public readonly record struct GetConfigurationProductsResponseProductProtocolsLogDrainFormat(string Value)
 {
-    /// <summary>The value <c>json</c>.</summary>
     public static GetConfigurationProductsResponseProductProtocolsLogDrainFormat Json { get; } = new("json");
 
-    /// <summary>The value <c>ndjson</c>.</summary>
     public static GetConfigurationProductsResponseProductProtocolsLogDrainFormat Ndjson { get; } = new("ndjson");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>environment</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class EnvironmentClient
 {
@@ -185,7 +184,6 @@ public class EnvironmentClient
     /// </summary>
     /// <remarks>Disconnects a shared environment variable for a given project</remarks>
     /// <param name="id">The unique ID for the Shared Environment Variable to unlink from the project.</param>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

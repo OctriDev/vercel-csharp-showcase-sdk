@@ -3,46 +3,35 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiTaskRunsResponseTaskRun</c> object.</summary>
 public sealed record ListVercelCiTaskRunsResponseTaskRun : SdkModel
 {
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>invocationAttempt</c> field.</summary>
     [JsonPropertyName("invocationAttempt")]
     public required double InvocationAttempt { get; init; }
 
-    /// <summary>The <c>jobDefinitionId</c> field.</summary>
     [JsonPropertyName("jobDefinitionId")]
     public required string JobDefinitionId { get; init; }
 
-    /// <summary>The <c>jobRunAttempt</c> field.</summary>
     [JsonPropertyName("jobRunAttempt")]
     public required double JobRunAttempt { get; init; }
 
-    /// <summary>The <c>taskDefinitionId</c> field.</summary>
     [JsonPropertyName("taskDefinitionId")]
     public required string TaskDefinitionId { get; init; }
 
-    /// <summary>The <c>attempt</c> field.</summary>
     [JsonPropertyName("attempt")]
     public required double Attempt { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>started</c> field.</summary>
     [JsonPropertyName("started")]
     public ListVercelCiTaskRunsResponseTaskRunStarted? Started { get; init; }
 
-    /// <summary>The <c>completed</c> field.</summary>
     [JsonPropertyName("completed")]
     public ListVercelCiTaskRunsResponseTaskRunCompleted? Completed { get; init; }
 
-    /// <summary>The <c>deploymentBinding</c> field.</summary>
     [JsonPropertyName("deploymentBinding")]
     public ListVercelCiTaskRunsResponseTaskRunDeploymentBinding? DeploymentBinding { get; init; }
 }

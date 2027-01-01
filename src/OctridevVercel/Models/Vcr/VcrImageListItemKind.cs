@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(VcrImageListItemKindJsonConverter))]
 public readonly record struct VcrImageListItemKind(string Value)
 {
-    /// <summary>The value <c>attestation</c>.</summary>
     public static VcrImageListItemKind Attestation { get; } = new("attestation");
 
-    /// <summary>The value <c>index</c>.</summary>
     public static VcrImageListItemKind Index { get; } = new("index");
 
-    /// <summary>The value <c>manifest</c>.</summary>
     public static VcrImageListItemKind Manifest { get; } = new("manifest");
 
     /// <summary>Converts a string to a <see cref="VcrImageListItemKind"/>.</summary>

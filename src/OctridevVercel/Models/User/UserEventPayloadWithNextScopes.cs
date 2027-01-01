@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNextScopes : SdkModel
 {
-    /// <summary>The <c>appId</c> field.</summary>
     [JsonPropertyName("appId")]
     public string? AppId { get; init; }
 
-    /// <summary>The <c>appName</c> field.</summary>
     [JsonPropertyName("appName")]
     public required string AppName { get; init; }
 
-    /// <summary>The <c>nextPermissions</c> field.</summary>
     [JsonPropertyName("nextPermissions")]
     public IReadOnlyList<UserEventPayloadWithNextScopesNextPermission>? NextPermissions { get; init; }
 
-    /// <summary>The <c>nextScopes</c> field.</summary>
     [JsonPropertyName("nextScopes")]
     public required IReadOnlyList<UserEventPayloadWithNextScopesNextScope> NextScopes { get; init; }
 }

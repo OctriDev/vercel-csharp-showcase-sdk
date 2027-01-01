@@ -3,15 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithOnlyDeploymentType</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithOnlyDeploymentType
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIps
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithOnlyDeploymentTypeDeploymentType DeploymentType { get; init; }
 }

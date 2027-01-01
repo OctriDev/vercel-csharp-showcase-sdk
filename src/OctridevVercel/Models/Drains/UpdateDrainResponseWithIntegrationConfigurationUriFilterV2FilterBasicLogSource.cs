@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourceJsonConverter))]
 public readonly record struct UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource(string Value)
 {
-    /// <summary>The value <c>build</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource Build { get; } = new("build");
 
-    /// <summary>The value <c>edge</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource Edge { get; } = new("edge");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource External { get; } = new("external");
 
-    /// <summary>The value <c>firewall</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource Firewall { get; } = new("firewall");
 
-    /// <summary>The value <c>lambda</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource Lambda { get; } = new("lambda");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource Redirect { get; } = new("redirect");
 
-    /// <summary>The value <c>static</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource Static { get; } = new("static");
 
     /// <summary>

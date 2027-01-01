@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadIpAllowListReasonJsonConverter))]
 public readonly record struct UserEventPayloadIpAllowListReason(string Value)
 {
-    /// <summary>The value <c>ip_allow_list</c>.</summary>
     public static UserEventPayloadIpAllowListReason IpAllowList { get; } = new("ip_allow_list");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadIpAllowListReason"/>.</summary>

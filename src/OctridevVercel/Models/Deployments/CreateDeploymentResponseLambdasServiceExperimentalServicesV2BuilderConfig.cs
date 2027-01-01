@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfig</c> object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfig : SdkModel
 {
-    /// <summary>The <c>buildCommand</c> field.</summary>
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
@@ -16,11 +12,9 @@ public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV
     [JsonPropertyName("buildpack")]
     public string? Buildpack { get; init; }
 
-    /// <summary>The <c>bundle</c> field.</summary>
     [JsonPropertyName("bundle")]
     public bool? Bundle { get; init; }
 
-    /// <summary>The <c>bunVersion</c> field.</summary>
     [JsonPropertyName("bunVersion")]
     public string? BunVersion { get; init; }
 
@@ -28,55 +22,42 @@ public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV
     [JsonPropertyName("daemon")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigDaemon? Daemon { get; init; }
 
-    /// <summary>The <c>debug</c> field.</summary>
     [JsonPropertyName("debug")]
     public bool? Debug { get; init; }
 
-    /// <summary>The <c>devCommand</c> field.</summary>
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
-    /// <summary>The <c>excludeFiles</c> field.</summary>
     [JsonPropertyName("excludeFiles")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigExcludeFiles? ExcludeFiles { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public string? Framework { get; init; }
 
-    /// <summary>The <c>functions</c> field.</summary>
     [JsonPropertyName("functions")]
     public IReadOnlyDictionary<string, CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigFunctionsValue>? Functions { get; init; }
 
-    /// <summary>The <c>helpers</c> field.</summary>
     [JsonPropertyName("helpers")]
     public bool? Helpers { get; init; }
 
-    /// <summary>The <c>import</c> field.</summary>
     [JsonPropertyName("import")]
     public IReadOnlyDictionary<string, string>? Import { get; init; }
 
-    /// <summary>The <c>includeFiles</c> field.</summary>
     [JsonPropertyName("includeFiles")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigIncludeFiles? IncludeFiles { get; init; }
 
-    /// <summary>The <c>installCommand</c> field.</summary>
     [JsonPropertyName("installCommand")]
     public string? InstallCommand { get; init; }
 
-    /// <summary>The <c>ldsflags</c> field.</summary>
     [JsonPropertyName("ldsflags")]
     public string? Ldsflags { get; init; }
 
-    /// <summary>The <c>maxLambdaSize</c> field.</summary>
     [JsonPropertyName("maxLambdaSize")]
     public string? MaxLambdaSize { get; init; }
 
-    /// <summary>The <c>middleware</c> field.</summary>
     [JsonPropertyName("middleware")]
     public bool? Middleware { get; init; }
 
-    /// <summary>The <c>middlewareMatcher</c> field.</summary>
     [JsonPropertyName("middlewareMatcher")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigMiddlewareMatcher? MiddlewareMatcher { get; init; }
 
@@ -84,19 +65,15 @@ public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV
     [JsonPropertyName("middlewareRuntime")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigMiddlewareRuntime? MiddlewareRuntime { get; init; }
 
-    /// <summary>The <c>nodeVersion</c> field.</summary>
     [JsonPropertyName("nodeVersion")]
     public string? NodeVersion { get; init; }
 
-    /// <summary>The <c>outputDirectory</c> field.</summary>
     [JsonPropertyName("outputDirectory")]
     public string? OutputDirectory { get; init; }
 
-    /// <summary>The <c>projectSettings</c> field.</summary>
     [JsonPropertyName("projectSettings")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigProjectSettings? ProjectSettings { get; init; }
 
-    /// <summary>The <c>rust</c> field.</summary>
     [JsonPropertyName("rust")]
     public string? Rust { get; init; }
 
@@ -108,7 +85,6 @@ public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV
     [JsonPropertyName("serviceName")]
     public string? ServiceName { get; init; }
 
-    /// <summary>The <c>zeroConfig</c> field.</summary>
     [JsonPropertyName("zeroConfig")]
     public bool? ZeroConfig { get; init; }
 }

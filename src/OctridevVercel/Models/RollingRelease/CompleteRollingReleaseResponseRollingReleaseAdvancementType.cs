@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CompleteRollingReleaseResponseRollingReleaseAdvancementTypeJsonConverter))]
 public readonly record struct CompleteRollingReleaseResponseRollingReleaseAdvancementType(string Value)
 {
-    /// <summary>The value <c>automatic</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseAdvancementType Automatic { get; } = new("automatic");
 
-    /// <summary>The value <c>manual-approval</c>.</summary>
     public static CompleteRollingReleaseResponseRollingReleaseAdvancementType ManualApproval { get; } = new("manual-approval");
 
     /// <summary>

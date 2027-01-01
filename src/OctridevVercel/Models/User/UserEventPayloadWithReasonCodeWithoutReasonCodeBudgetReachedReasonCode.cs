@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedReasonCodeJsonConverter))]
 public readonly record struct UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedReasonCode(string Value)
 {
-    /// <summary>The value <c>BACKOFFICE</c>.</summary>
     public static UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedReasonCode Backoffice { get; } = new("BACKOFFICE");
 
-    /// <summary>The value <c>PUBLIC_API</c>.</summary>
     public static UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedReasonCode PublicApi { get; } = new("PUBLIC_API");
 
     /// <summary>

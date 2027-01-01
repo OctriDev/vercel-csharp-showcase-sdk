@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TestDrainRequestDeliveryWithCompressionGzipEncodingJsonConverter))]
 public readonly record struct TestDrainRequestDeliveryWithCompressionGzipEncoding(string Value)
 {
-    /// <summary>The value <c>json</c>.</summary>
     public static TestDrainRequestDeliveryWithCompressionGzipEncoding Json { get; } = new("json");
 
-    /// <summary>The value <c>ndjson</c>.</summary>
     public static TestDrainRequestDeliveryWithCompressionGzipEncoding Ndjson { get; } = new("ndjson");
 
     /// <summary>Converts a string to a <see cref="TestDrainRequestDeliveryWithCompressionGzipEncoding"/>.</summary>

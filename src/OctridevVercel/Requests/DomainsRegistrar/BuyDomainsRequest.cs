@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.BuyDomainsAsync"/>.</summary>
 public sealed record BuyDomainsRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonIgnore]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>domains</c> field.</summary>
     [JsonPropertyName("domains")]
     public required IReadOnlyList<BuyDomainsDomain> Domains { get; init; }
 

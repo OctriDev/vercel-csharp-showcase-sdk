@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithOptionalAfterBeforeResources</c> object.</summary>
 public sealed record UserEventPayloadWithOptionalAfterBeforeResources : SdkModel
 {
     /// <summary>Specific project IDs or all projects on the team (<c>['*']</c>).</summary>

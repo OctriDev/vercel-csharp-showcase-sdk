@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(MarketplaceFlagCategoryJsonConverter))]
 public readonly record struct MarketplaceFlagCategory(string Value)
 {
-    /// <summary>The value <c>experiment</c>.</summary>
     public static MarketplaceFlagCategory Experiment { get; } = new("experiment");
 
-    /// <summary>The value <c>flag</c>.</summary>
     public static MarketplaceFlagCategory Flag { get; } = new("flag");
 
     /// <summary>Converts a string to a <see cref="MarketplaceFlagCategory"/>.</summary>

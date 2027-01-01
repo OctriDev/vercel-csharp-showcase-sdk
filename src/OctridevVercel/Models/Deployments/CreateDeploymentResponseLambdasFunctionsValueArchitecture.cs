@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasFunctionsValueArchitectureJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasFunctionsValueArchitecture(string Value)
 {
-    /// <summary>The value <c>arm64</c>.</summary>
     public static CreateDeploymentResponseLambdasFunctionsValueArchitecture Arm64 { get; } = new("arm64");
 
-    /// <summary>The value <c>x86_64</c>.</summary>
     public static CreateDeploymentResponseLambdasFunctionsValueArchitecture X8664 { get; } = new("x86_64");
 
     /// <summary>

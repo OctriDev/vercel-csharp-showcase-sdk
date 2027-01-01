@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseIpBucket</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseIpBucket : SdkModel
 {
-    /// <summary>The <c>bucket</c> field.</summary>
     [JsonPropertyName("bucket")]
     public required string Bucket { get; init; }
 
-    /// <summary>The <c>default</c> field.</summary>
     [JsonPropertyName("default")]
     public bool? Default { get; init; }
 
-    /// <summary>The <c>supportUntil</c> field.</summary>
     [JsonPropertyName("supportUntil")]
     public double? SupportUntil { get; init; }
 }

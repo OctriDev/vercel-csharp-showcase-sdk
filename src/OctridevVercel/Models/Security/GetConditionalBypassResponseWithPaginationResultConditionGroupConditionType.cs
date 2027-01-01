@@ -14,106 +14,72 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConditionalBypassResponseWithPaginationResultConditionGroupConditionTypeJsonConverter))]
 public readonly record struct GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType(string Value)
 {
-    /// <summary>The value <c>bot_category</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType BotCategory { get; } = new("bot_category");
 
-    /// <summary>The value <c>bot_name</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType BotName { get; } = new("bot_name");
 
-    /// <summary>The value <c>bot_protection</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType BotProtection { get; } = new("bot_protection");
 
-    /// <summary>The value <c>bot_status</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType BotStatus { get; } = new("bot_status");
 
-    /// <summary>The value <c>cookie</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>domain_environment</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType DomainEnvironment { get; } = new("domain_environment");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Environment { get; } = new("environment");
 
-    /// <summary>The value <c>geo_as_number</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType GeoAsNumber { get; } = new("geo_as_number");
 
-    /// <summary>The value <c>geo_city</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType GeoCity { get; } = new("geo_city");
 
-    /// <summary>The value <c>geo_continent</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType GeoContinent { get; } = new("geo_continent");
 
-    /// <summary>The value <c>geo_country</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType GeoCountry { get; } = new("geo_country");
 
-    /// <summary>The value <c>geo_country_region</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType GeoCountryRegion { get; } = new("geo_country_region");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Header { get; } = new("header");
 
-    /// <summary>The value <c>host</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Host { get; } = new("host");
 
-    /// <summary>The value <c>ip_address</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType IpAddress { get; } = new("ip_address");
 
-    /// <summary>The value <c>ja3_digest</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Ja3Digest { get; } = new("ja3_digest");
 
-    /// <summary>The value <c>ja4_digest</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Ja4Digest { get; } = new("ja4_digest");
 
-    /// <summary>The value <c>method</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Method { get; } = new("method");
 
-    /// <summary>The value <c>path</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Path { get; } = new("path");
 
-    /// <summary>The value <c>protocol</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Protocol { get; } = new("protocol");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Query { get; } = new("query");
 
-    /// <summary>The value <c>rate_limit_api_id</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType RateLimitApiId { get; } = new("rate_limit_api_id");
 
-    /// <summary>The value <c>raw_path</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType RawPath { get; } = new("raw_path");
 
-    /// <summary>The value <c>region</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Region { get; } = new("region");
 
-    /// <summary>The value <c>response_code</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType ResponseCode { get; } = new("response_code");
 
-    /// <summary>The value <c>route</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Route { get; } = new("route");
 
-    /// <summary>The value <c>ruleset</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Ruleset { get; } = new("ruleset");
 
-    /// <summary>The value <c>scheme</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType Scheme { get; } = new("scheme");
 
-    /// <summary>The value <c>server_action</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType ServerAction { get; } = new("server_action");
 
-    /// <summary>The value <c>shared_condition</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType SharedCondition { get; } = new("shared_condition");
 
-    /// <summary>The value <c>target_path</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType TargetPath { get; } = new("target_path");
 
-    /// <summary>The value <c>traffic_source</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType TrafficSource { get; } = new("traffic_source");
 
-    /// <summary>The value <c>trusted_source</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType TrustedSource { get; } = new("trusted_source");
 
-    /// <summary>The value <c>user_agent</c>.</summary>
     public static GetConditionalBypassResponseWithPaginationResultConditionGroupConditionType UserAgent { get; } = new("user_agent");
 
     /// <summary>

@@ -20,22 +20,18 @@ public sealed record UserEventPayloadWithAliasId : SdkModel
         AliasId = null!;
     }
 
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     [JsonRequired]
     public required string Alias { get; init; }
 
-    /// <summary>The <c>aliasId</c> field.</summary>
     [JsonPropertyName("aliasId")]
     [JsonRequired]
     public required string AliasId { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DeploymentId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 }

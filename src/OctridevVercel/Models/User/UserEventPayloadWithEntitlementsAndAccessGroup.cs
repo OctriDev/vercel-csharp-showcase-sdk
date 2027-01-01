@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEntitlementsAndAccessGroup : SdkModel
 {
-    /// <summary>The <c>accessGroup</c> field.</summary>
     [JsonPropertyName("accessGroup")]
     public required UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup AccessGroup { get; init; }
 
-    /// <summary>The <c>entitlements</c> field.</summary>
     [JsonPropertyName("entitlements")]
     public IReadOnlyList<string>? Entitlements { get; init; }
 
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<string>? TeamPermissions { get; init; }
 
-    /// <summary>The <c>teamRoles</c> field.</summary>
     [JsonPropertyName("teamRoles")]
     public IReadOnlyList<string>? TeamRoles { get; init; }
 }

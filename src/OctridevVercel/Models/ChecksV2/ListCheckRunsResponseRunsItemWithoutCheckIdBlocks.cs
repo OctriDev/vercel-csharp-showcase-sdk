@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListCheckRunsResponseRunsItemWithoutCheckIdBlocksJsonConverter))]
 public readonly record struct ListCheckRunsResponseRunsItemWithoutCheckIdBlocks(string Value)
 {
-    /// <summary>The value <c>build-start</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdBlocks BuildStart { get; } = new("build-start");
 
-    /// <summary>The value <c>deployment-alias</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdBlocks DeploymentAlias { get; } = new("deployment-alias");
 
-    /// <summary>The value <c>deployment-promotion</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdBlocks DeploymentPromotion { get; } = new("deployment-promotion");
 
-    /// <summary>The value <c>deployment-start</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdBlocks DeploymentStart { get; } = new("deployment-start");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithoutCheckIdBlocks None { get; } = new("none");
 
     /// <summary>Converts a string to a <see cref="ListCheckRunsResponseRunsItemWithoutCheckIdBlocks"/>.</summary>

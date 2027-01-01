@@ -12,6 +12,5 @@ public sealed record GetDomainPriceRequest
     /// </summary>
     public string? Years { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     public string? TeamId { get; init; }
 }
