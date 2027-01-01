@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PostTeamDsyncRolesRolesValuePresetJsonConverter))]
 public readonly record struct PostTeamDsyncRolesRolesValuePreset(string Value)
 {
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static PostTeamDsyncRolesRolesValuePreset Contributor { get; } = new("CONTRIBUTOR");
 
     /// <summary>Converts a string to a <see cref="PostTeamDsyncRolesRolesValuePreset"/>.</summary>

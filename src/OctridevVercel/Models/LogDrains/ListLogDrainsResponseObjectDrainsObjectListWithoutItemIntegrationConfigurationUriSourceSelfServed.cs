@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriSourceSelfServed</c>
-/// object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriSourceSelfServed
     : SdkModel,
         IListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriSource

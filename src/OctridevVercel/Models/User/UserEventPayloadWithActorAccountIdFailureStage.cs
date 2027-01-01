@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithActorAccountIdFailureStageJsonConverter))]
 public readonly record struct UserEventPayloadWithActorAccountIdFailureStage(string Value)
 {
-    /// <summary>The value <c>authorization</c>.</summary>
     public static UserEventPayloadWithActorAccountIdFailureStage Authorization { get; } = new("authorization");
 
-    /// <summary>The value <c>push</c>.</summary>
     public static UserEventPayloadWithActorAccountIdFailureStage Push { get; } = new("push");
 
-    /// <summary>The value <c>unexpected</c>.</summary>
     public static UserEventPayloadWithActorAccountIdFailureStage Unexpected { get; } = new("unexpected");
 
-    /// <summary>The value <c>unknown</c>.</summary>
     public static UserEventPayloadWithActorAccountIdFailureStage Unknown { get; } = new("unknown");
 
-    /// <summary>The value <c>validation</c>.</summary>
     public static UserEventPayloadWithActorAccountIdFailureStage Validation { get; } = new("validation");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithActorAccountIdFailureStage"/>.</summary>

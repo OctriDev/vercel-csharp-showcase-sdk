@@ -3,34 +3,24 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigate</c>
-/// object.
-/// </summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigate
     : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigateAction Action { get; init; }
 
-    /// <summary>The <c>actionDuration</c> field.</summary>
     [JsonPropertyName("actionDuration")]
     public string? ActionDuration { get; init; }
 
-    /// <summary>The <c>bypassSystem</c> field.</summary>
     [JsonPropertyName("bypassSystem")]
     public bool? BypassSystem { get; init; }
 
-    /// <summary>The <c>logHeaders</c> field.</summary>
     [JsonPropertyName("logHeaders")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigateLogHeaders? LogHeaders { get; init; }
 
-    /// <summary>The <c>rateLimit</c> field.</summary>
     [JsonPropertyName("rateLimit")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigateRateLimit? RateLimit { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigateRedirect? Redirect { get; init; }
 }

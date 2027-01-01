@@ -3,28 +3,22 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasGitSourceGithubWithOrg</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasGitSourceGithubWithOrg
     : SdkModel,
         ICreateDeploymentResponseLambdasGitSource
 {
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     public required string Org { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public double? PrId { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public string? Ref { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public required string Repo { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public string? Sha { get; init; }
 

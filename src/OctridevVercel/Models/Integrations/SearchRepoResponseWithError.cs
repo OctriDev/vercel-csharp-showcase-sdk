@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchRepoResponseWithError</c> object.</summary>
 public sealed record SearchRepoResponseWithError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required SearchRepoResponseWithErrorError Error { get; init; }
 }

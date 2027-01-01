@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthUserFeatureBlocksSpeedInsightsFreeBlockReasonJsonConverter))]
 public readonly record struct AuthUserFeatureBlocksSpeedInsightsFreeBlockReason(string Value)
 {
-    /// <summary>The value <c>admin_override</c>.</summary>
     public static AuthUserFeatureBlocksSpeedInsightsFreeBlockReason AdminOverride { get; } = new("admin_override");
 
-    /// <summary>The value <c>hard_blocked</c>.</summary>
     public static AuthUserFeatureBlocksSpeedInsightsFreeBlockReason HardBlocked { get; } = new("hard_blocked");
 
-    /// <summary>The value <c>limits_exceeded</c>.</summary>
     public static AuthUserFeatureBlocksSpeedInsightsFreeBlockReason LimitsExceeded { get; } = new("limits_exceeded");
 
     /// <summary>Converts a string to a <see cref="AuthUserFeatureBlocksSpeedInsightsFreeBlockReason"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagEnvironmentsValue</c> object.</summary>
 public sealed record CreateFlagEnvironmentsValue : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
@@ -21,15 +19,12 @@ public sealed record CreateFlagEnvironmentsValue : SdkModel
     [JsonPropertyName("targets")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<CreateFlagEnvironmentsValueTargetsValueValueValue>>>>? Targets { get; init; }
 
-    /// <summary>The <c>pausedOutcome</c> field.</summary>
     [JsonPropertyName("pausedOutcome")]
     public required CreateFlagEnvironmentsValuePausedOutcome PausedOutcome { get; init; }
 
-    /// <summary>The <c>rules</c> field.</summary>
     [JsonPropertyName("rules")]
     public required IReadOnlyList<CreateFlagEnvironmentsValueRule> Rules { get; init; }
 
-    /// <summary>The <c>fallthrough</c> field.</summary>
     [JsonPropertyName("fallthrough")]
     public required ICreateFlagEnvironmentsValueFallthrough Fallthrough { get; init; }
 

@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling</c> object.</summary>
 public sealed record UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling
     : SdkModel,
         IUploadProjectAvatarResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

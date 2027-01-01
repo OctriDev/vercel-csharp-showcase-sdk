@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ImportResourceStatusJsonConverter))]
 public readonly record struct ImportResourceStatus(string Value)
 {
-    /// <summary>The value <c>ready</c>.</summary>
     public static ImportResourceStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static ImportResourceStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static ImportResourceStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static ImportResourceStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>resumed</c>.</summary>
     public static ImportResourceStatus Resumed { get; } = new("resumed");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static ImportResourceStatus Uninstalled { get; } = new("uninstalled");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static ImportResourceStatus Error { get; } = new("error");
 
     /// <summary>Converts a string to a <see cref="ImportResourceStatus"/>.</summary>

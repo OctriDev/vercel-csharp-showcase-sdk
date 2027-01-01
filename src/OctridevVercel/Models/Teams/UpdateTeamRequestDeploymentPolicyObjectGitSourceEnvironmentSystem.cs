@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironmentSystem</c> object.</summary>
 public sealed record UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironmentSystem
     : SdkModel,
         IUpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironment
@@ -12,7 +11,6 @@ public sealed record UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironment
     [JsonPropertyName("type")]
     public string Type { get; } = "system";
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required UpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironmentSystemTarget Target { get; init; }
 }

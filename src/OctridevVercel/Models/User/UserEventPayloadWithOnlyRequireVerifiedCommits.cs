@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyRequireVerifiedCommits : SdkModel
 {
-    /// <summary>The <c>requireVerifiedCommits</c> field.</summary>
     [JsonPropertyName("requireVerifiedCommits")]
     public required bool RequireVerifiedCommits { get; init; }
 }

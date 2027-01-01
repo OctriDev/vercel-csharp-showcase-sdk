@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(InvitedTeamMemberTeamPermissionJsonConverter))]
 public readonly record struct InvitedTeamMemberTeamPermission(string Value)
 {
-    /// <summary>The value <c>AiGatewayBudgetManager</c>.</summary>
     public static InvitedTeamMemberTeamPermission AiGatewayBudgetManager { get; } = new("AiGatewayBudgetManager");
 
-    /// <summary>The value <c>AiGatewayCredits</c>.</summary>
     public static InvitedTeamMemberTeamPermission AiGatewayCredits { get; } = new("AiGatewayCredits");
 
-    /// <summary>The value <c>AiGatewaySettings</c>.</summary>
     public static InvitedTeamMemberTeamPermission AiGatewaySettings { get; } = new("AiGatewaySettings");
 
-    /// <summary>The value <c>AiGatewayTranscriptsManager</c>.</summary>
     public static InvitedTeamMemberTeamPermission AiGatewayTranscriptsManager { get; } = new("AiGatewayTranscriptsManager");
 
-    /// <summary>The value <c>AiGatewayTranscriptsViewer</c>.</summary>
     public static InvitedTeamMemberTeamPermission AiGatewayTranscriptsViewer { get; } = new("AiGatewayTranscriptsViewer");
 
-    /// <summary>The value <c>AiGatewayUser</c>.</summary>
     public static InvitedTeamMemberTeamPermission AiGatewayUser { get; } = new("AiGatewayUser");
 
-    /// <summary>The value <c>ConnectorManager</c>.</summary>
     public static InvitedTeamMemberTeamPermission ConnectorManager { get; } = new("ConnectorManager");
 
-    /// <summary>The value <c>CreateProject</c>.</summary>
     public static InvitedTeamMemberTeamPermission CreateProject { get; } = new("CreateProject");
 
-    /// <summary>The value <c>EnvVariableManager</c>.</summary>
     public static InvitedTeamMemberTeamPermission EnvVariableManager { get; } = new("EnvVariableManager");
 
-    /// <summary>The value <c>EnvironmentManager</c>.</summary>
     public static InvitedTeamMemberTeamPermission EnvironmentManager { get; } = new("EnvironmentManager");
 
-    /// <summary>The value <c>FullProductionDeployment</c>.</summary>
     public static InvitedTeamMemberTeamPermission FullProductionDeployment { get; } = new("FullProductionDeployment");
 
-    /// <summary>The value <c>IntegrationManager</c>.</summary>
     public static InvitedTeamMemberTeamPermission IntegrationManager { get; } = new("IntegrationManager");
 
-    /// <summary>The value <c>OrgAdmin</c>.</summary>
     public static InvitedTeamMemberTeamPermission OrgAdmin { get; } = new("OrgAdmin");
 
-    /// <summary>The value <c>OrgViewer</c>.</summary>
     public static InvitedTeamMemberTeamPermission OrgViewer { get; } = new("OrgViewer");
 
-    /// <summary>The value <c>UsageViewer</c>.</summary>
     public static InvitedTeamMemberTeamPermission UsageViewer { get; } = new("UsageViewer");
 
-    /// <summary>The value <c>V0Builder</c>.</summary>
     public static InvitedTeamMemberTeamPermission V0Builder { get; } = new("V0Builder");
 
-    /// <summary>The value <c>V0Chatter</c>.</summary>
     public static InvitedTeamMemberTeamPermission V0Chatter { get; } = new("V0Chatter");
 
-    /// <summary>The value <c>V0Viewer</c>.</summary>
     public static InvitedTeamMemberTeamPermission V0Viewer { get; } = new("V0Viewer");
 
-    /// <summary>The value <c>WorkflowDecryptor</c>.</summary>
     public static InvitedTeamMemberTeamPermission WorkflowDecryptor { get; } = new("WorkflowDecryptor");
 
     /// <summary>Converts a string to a <see cref="InvitedTeamMemberTeamPermission"/>.</summary>

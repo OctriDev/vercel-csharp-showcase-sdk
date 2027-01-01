@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseCreatorIntegrationIntegration</c> object.</summary>
 public sealed record GetProjectsResponseCreatorIntegrationIntegration : SdkModel
 {
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 }

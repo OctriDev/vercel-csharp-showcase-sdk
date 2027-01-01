@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithInviteIds : SdkModel
 {
-    /// <summary>The <c>deletedCount</c> field.</summary>
     [JsonPropertyName("deletedCount")]
     public required double DeletedCount { get; init; }
 
-    /// <summary>The <c>inviteIds</c> field.</summary>
     [JsonPropertyName("inviteIds")]
     public required IReadOnlyList<string> InviteIds { get; init; }
 }

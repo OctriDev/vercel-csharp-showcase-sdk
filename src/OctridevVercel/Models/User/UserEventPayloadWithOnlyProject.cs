@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyProject : SdkModel
 {
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithOnlyProjectProject Project { get; init; }
 }

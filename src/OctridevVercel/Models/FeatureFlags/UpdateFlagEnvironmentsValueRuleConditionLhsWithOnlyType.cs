@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagEnvironmentsValueRuleConditionLhsWithOnlyType</c> object.</summary>
 public sealed record UpdateFlagEnvironmentsValueRuleConditionLhsWithOnlyType
     : SdkModel,
         IUpdateFlagEnvironmentsValueRuleConditionLhs
@@ -20,7 +19,6 @@ public sealed record UpdateFlagEnvironmentsValueRuleConditionLhsWithOnlyType
         Type = type;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }

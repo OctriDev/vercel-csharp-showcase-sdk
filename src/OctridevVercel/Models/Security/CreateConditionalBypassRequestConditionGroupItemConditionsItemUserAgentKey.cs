@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKeyJsonConverter))]
 public readonly record struct CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey(string Value)
 {
-    /// <summary>The value <c>user-agent</c>.</summary>
     public static CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey UserAgent { get; } = new("user-agent");
 
     /// <summary>

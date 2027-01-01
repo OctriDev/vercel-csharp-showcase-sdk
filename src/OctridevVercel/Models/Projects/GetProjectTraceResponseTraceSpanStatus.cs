@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectTraceResponseTraceSpanStatus</c> object.</summary>
 public sealed record GetProjectTraceResponseTraceSpanStatus : SdkModel
 {
-    /// <summary>The <c>code</c> field.</summary>
     [JsonPropertyName("code")]
     public required double Code { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; init; }
 }

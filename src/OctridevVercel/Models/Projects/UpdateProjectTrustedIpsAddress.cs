@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectTrustedIpsAddress</c> object.</summary>
 public sealed record UpdateProjectTrustedIpsAddress : SdkModel
 {
     /// <summary>

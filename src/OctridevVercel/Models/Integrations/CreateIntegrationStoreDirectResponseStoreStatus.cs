@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreStatusJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreStatus(string Value)
 {
-    /// <summary>The value <c>available</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus Available { get; } = new("available");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>initializing</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus Initializing { get; } = new("initializing");
 
-    /// <summary>The value <c>limits-exceeded-suspended</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus LimitsExceededSuspended { get; } = new("limits-exceeded-suspended");
 
-    /// <summary>The value <c>limits-exceeded-suspended-store-count</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus LimitsExceededSuspendedStoreCount { get; } = new("limits-exceeded-suspended-store-count");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreStatus Uninstalled { get; } = new("uninstalled");
 
     /// <summary>Converts a string to a <see cref="CreateIntegrationStoreDirectResponseStoreStatus"/>.</summary>

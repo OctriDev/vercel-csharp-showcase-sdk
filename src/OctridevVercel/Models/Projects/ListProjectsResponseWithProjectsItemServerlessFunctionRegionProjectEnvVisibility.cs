@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvVisibilityJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvVisibility(string Value)
 {
-    /// <summary>The value <c>config</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvVisibility Config { get; } = new("config");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvVisibility Secret { get; } = new("secret");
 
     /// <summary>

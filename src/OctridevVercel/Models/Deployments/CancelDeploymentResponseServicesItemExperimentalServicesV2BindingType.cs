@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseServicesItemExperimentalServicesV2BindingTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseServicesItemExperimentalServicesV2BindingType(string Value)
 {
-    /// <summary>The value <c>service</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesV2BindingType Service { get; } = new("service");
 
     /// <summary>

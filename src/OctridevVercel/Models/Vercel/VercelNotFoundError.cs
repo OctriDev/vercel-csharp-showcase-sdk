@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>VercelNotFoundError</c> object.</summary>
 public sealed record VercelNotFoundError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required VercelNotFoundErrorError Error { get; init; }
 }

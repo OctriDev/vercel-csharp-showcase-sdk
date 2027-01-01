@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount</c> object.</summary>
 public sealed record SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,12 +18,10 @@ public sealed record SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount
         Provider = null!;
     }
 
-    /// <summary>The <c>namespaceId</c> field.</summary>
     [JsonPropertyName("namespaceId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? NamespaceId { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     [JsonRequired]
     public required string Provider { get; init; }

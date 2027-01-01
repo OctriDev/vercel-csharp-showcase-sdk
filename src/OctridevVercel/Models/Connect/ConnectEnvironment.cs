@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectEnvironmentJsonConverter))]
 public readonly record struct ConnectEnvironment(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static ConnectEnvironment Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ConnectEnvironment Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ConnectEnvironment Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="ConnectEnvironment"/>.</summary>

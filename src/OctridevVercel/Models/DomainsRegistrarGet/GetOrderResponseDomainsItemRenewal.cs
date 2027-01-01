@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewal</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewal : SdkModel, IGetOrderResponseDomainsItem
 {
     /// <summary>Always <c>renewal</c>.</summary>
@@ -19,15 +18,12 @@ public sealed record GetOrderResponseDomainsItemRenewal : SdkModel, IGetOrderRes
     [JsonPropertyName("domainName")]
     public required string DomainName { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetOrderResponseDomainsItemRenewalStatus Status { get; init; }
 
-    /// <summary>The <c>price</c> field.</summary>
     [JsonPropertyName("price")]
     public required double Price { get; init; }
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public IGetOrderResponseDomainsItemRenewalError? Error { get; init; }
 }

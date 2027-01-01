@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamSamlDefaultRedirectUriJsonConverter))]
 public readonly record struct TeamSamlDefaultRedirectUri(string Value)
 {
-    /// <summary>The value <c>v0.app</c>.</summary>
     public static TeamSamlDefaultRedirectUri V0App { get; } = new("v0.app");
 
-    /// <summary>The value <c>v0.dev</c>.</summary>
     public static TeamSamlDefaultRedirectUri V0Dev { get; } = new("v0.dev");
 
-    /// <summary>The value <c>vercel.com</c>.</summary>
     public static TeamSamlDefaultRedirectUri VercelCom { get; } = new("vercel.com");
 
     /// <summary>Converts a string to a <see cref="TeamSamlDefaultRedirectUri"/>.</summary>

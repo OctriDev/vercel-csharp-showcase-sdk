@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseLinkGithubDeployHook</c> object.</summary>
 public sealed record GetProjectsResponseLinkGithubDeployHook : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

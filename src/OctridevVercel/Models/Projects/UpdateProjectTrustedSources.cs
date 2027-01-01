@@ -15,11 +15,9 @@ public sealed record UpdateProjectTrustedSources : SdkModel
     [JsonPropertyName("enableVercelCiSameRepository")]
     public bool? EnableVercelCiSameRepository { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyDictionary<string, UpdateProjectTrustedSourcesProjectsValue>? Projects { get; init; }
 
-    /// <summary>The <c>oidcProviders</c> field.</summary>
     [JsonPropertyName("oidcProviders")]
     public IReadOnlyDictionary<string, IReadOnlyList<UpdateProjectTrustedSourcesOidcProvidersValue>>? OidcProviders { get; init; }
 }

@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(VcrImageListItemStatusJsonConverter))]
 public readonly record struct VcrImageListItemStatus(string Value)
 {
-    /// <summary>The value <c>errored</c>.</summary>
     public static VcrImageListItemStatus Errored { get; } = new("errored");
 
-    /// <summary>The value <c>preparing</c>.</summary>
     public static VcrImageListItemStatus Preparing { get; } = new("preparing");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static VcrImageListItemStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>unoptimized</c>.</summary>
     public static VcrImageListItemStatus Unoptimized { get; } = new("unoptimized");
 
     /// <summary>Converts a string to a <see cref="VcrImageListItemStatus"/>.</summary>

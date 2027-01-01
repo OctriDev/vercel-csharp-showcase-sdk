@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithActorAccountIdOutcomeJsonConverter))]
 public readonly record struct UserEventPayloadWithActorAccountIdOutcome(string Value)
 {
-    /// <summary>The value <c>failure</c>.</summary>
     public static UserEventPayloadWithActorAccountIdOutcome Failure { get; } = new("failure");
 
-    /// <summary>The value <c>success</c>.</summary>
     public static UserEventPayloadWithActorAccountIdOutcome Success { get; } = new("success");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithActorAccountIdOutcome"/>.</summary>

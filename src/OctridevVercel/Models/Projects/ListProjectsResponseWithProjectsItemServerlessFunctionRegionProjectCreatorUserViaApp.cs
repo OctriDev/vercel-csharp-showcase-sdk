@@ -12,7 +12,6 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     : SdkModel,
         IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreatorUserVia
 {
-    /// <summary>The <c>app</c> field.</summary>
     [JsonPropertyName("app")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectCreatorUserViaAppApp App { get; init; }
 

@@ -10,7 +10,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record ListContractCommitmentsEvent : SdkModel
 {
-    /// <summary>The <c>BillingCurrency</c> field.</summary>
     [JsonPropertyName("BillingCurrency")]
     public required string BillingCurrency { get; init; }
 

@@ -18,7 +18,6 @@ public sealed record CreateDeploymentResponseLambdasConfigResourceConfig : SdkMo
     [JsonPropertyName("elasticConcurrency")]
     public CreateDeploymentResponseLambdasConfigResourceConfigElasticConcurrency? ElasticConcurrency { get; init; }
 
-    /// <summary>The <c>buildMachine</c> field.</summary>
     [JsonPropertyName("buildMachine")]
     public CreateDeploymentResponseLambdasConfigResourceConfigBuildMachine? BuildMachine { get; init; }
 }

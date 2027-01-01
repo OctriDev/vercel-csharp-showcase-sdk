@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetIntegrationLogDrainsResponseDeliveryFormatJsonConverter))]
 public readonly record struct GetIntegrationLogDrainsResponseDeliveryFormat(string Value)
 {
-    /// <summary>The value <c>json</c>.</summary>
     public static GetIntegrationLogDrainsResponseDeliveryFormat Json { get; } = new("json");
 
-    /// <summary>The value <c>ndjson</c>.</summary>
     public static GetIntegrationLogDrainsResponseDeliveryFormat Ndjson { get; } = new("ndjson");
 
-    /// <summary>The value <c>protobuf</c>.</summary>
     public static GetIntegrationLogDrainsResponseDeliveryFormat Protobuf { get; } = new("protobuf");
 
     /// <summary>Converts a string to a <see cref="GetIntegrationLogDrainsResponseDeliveryFormat"/>.</summary>

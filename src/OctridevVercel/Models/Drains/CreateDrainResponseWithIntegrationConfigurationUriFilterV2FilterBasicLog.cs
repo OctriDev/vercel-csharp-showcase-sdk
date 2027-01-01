@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog</c> object.</summary>
 public sealed record CreateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog : SdkModel
 {
-    /// <summary>The <c>legacy_excludeCachedStaticAssetLogs</c> field.</summary>
     [JsonPropertyName("legacy_excludeCachedStaticAssetLogs")]
     public bool? LegacyExcludeCachedStaticAssetLogs { get; init; }
 
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public IReadOnlyList<CreateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSource>? Sources { get; init; }
 }

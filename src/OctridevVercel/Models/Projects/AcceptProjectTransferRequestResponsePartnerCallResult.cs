@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AcceptProjectTransferRequestResponsePartnerCallResult</c> object.</summary>
 public sealed record AcceptProjectTransferRequestResponsePartnerCallResult : SdkModel
 {
-    /// <summary>The <c>code</c> field.</summary>
     [JsonPropertyName("code")]
     public string? Code { get; init; }
 
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public IReadOnlyDictionary<string, JsonNode?>? Error { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required AcceptProjectTransferRequestResponsePartnerCallResultStatus Status { get; init; }
 }

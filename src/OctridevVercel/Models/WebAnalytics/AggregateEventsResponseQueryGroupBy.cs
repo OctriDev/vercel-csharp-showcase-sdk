@@ -12,52 +12,36 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AggregateEventsResponseQueryGroupByJsonConverter))]
 public readonly record struct AggregateEventsResponseQueryGroupBy(string Value)
 {
-    /// <summary>The value <c>browserName</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy BrowserName { get; } = new("browserName");
 
-    /// <summary>The value <c>country</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy Country { get; } = new("country");
 
-    /// <summary>The value <c>deviceType</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy DeviceType { get; } = new("deviceType");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy Environment { get; } = new("environment");
 
-    /// <summary>The value <c>eventData</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy EventData { get; } = new("eventData");
 
-    /// <summary>The value <c>eventName</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy EventName { get; } = new("eventName");
 
-    /// <summary>The value <c>flags</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy Flags { get; } = new("flags");
 
-    /// <summary>The value <c>osName</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy OsName { get; } = new("osName");
 
-    /// <summary>The value <c>referrerHostname</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy ReferrerHostname { get; } = new("referrerHostname");
 
-    /// <summary>The value <c>requestPath</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy RequestPath { get; } = new("requestPath");
 
-    /// <summary>The value <c>route</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy Route { get; } = new("route");
 
-    /// <summary>The value <c>utmCampaign</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy UtmCampaign { get; } = new("utmCampaign");
 
-    /// <summary>The value <c>utmContent</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy UtmContent { get; } = new("utmContent");
 
-    /// <summary>The value <c>utmMedium</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy UtmMedium { get; } = new("utmMedium");
 
-    /// <summary>The value <c>utmSource</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy UtmSource { get; } = new("utmSource");
 
-    /// <summary>The value <c>utmTerm</c>.</summary>
     public static AggregateEventsResponseQueryGroupBy UtmTerm { get; } = new("utmTerm");
 
     /// <summary>Converts a string to a <see cref="AggregateEventsResponseQueryGroupBy"/>.</summary>

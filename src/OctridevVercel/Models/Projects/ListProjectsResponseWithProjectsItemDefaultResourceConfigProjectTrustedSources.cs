@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSources</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSources : SdkModel
 {
     /// <summary>
@@ -16,11 +13,9 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonPropertyName("enableVercelCiSameRepository")]
     public bool? EnableVercelCiSameRepository { get; init; }
 
-    /// <summary>The <c>oidcProviders</c> field.</summary>
     [JsonPropertyName("oidcProviders")]
     public IReadOnlyDictionary<string, IReadOnlyList<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesOidcProvidersValue>>? OidcProviders { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyDictionary<string, ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValue>? Projects { get; init; }
 }

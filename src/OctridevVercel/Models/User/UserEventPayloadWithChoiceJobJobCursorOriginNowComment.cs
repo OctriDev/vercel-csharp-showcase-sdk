@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobCursorOriginNowComment</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobCursorOriginNowComment
     : SdkModel,
         IUserEventPayloadWithChoiceJobJob
@@ -25,19 +24,15 @@ public sealed record UserEventPayloadWithChoiceJobJobCursorOriginNowComment
         RepoId = null!;
     }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvId</c> field.</summary>
     [JsonPropertyName("customEnvId")]
     public JsonNode? CustomEnvId { get; init; }
 
-    /// <summary>The <c>eventful</c> field.</summary>
     [JsonPropertyName("eventful")]
     public bool? Eventful { get; init; }
 
-    /// <summary>The <c>gitComments</c> field.</summary>
     [JsonPropertyName("gitComments")]
     public UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments? GitComments { get; init; }
 
@@ -51,21 +46,17 @@ public sealed record UserEventPayloadWithChoiceJobJobCursorOriginNowComment
     [JsonRequired]
     public required string InstallationId { get; init; }
 
-    /// <summary>The <c>linkedProjectId</c> field.</summary>
     [JsonPropertyName("linkedProjectId")]
     public string? LinkedProjectId { get; init; }
 
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     [JsonRequired]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     [JsonRequired]
     public required double PrId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? ProjectId { get; init; }
@@ -75,12 +66,10 @@ public sealed record UserEventPayloadWithChoiceJobJobCursorOriginNowComment
     [JsonRequired]
     public string Provider { get; init; } = "cursor-origin";
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     [JsonRequired]
     public required string Repo { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     [JsonRequired]
     public required string RepoId { get; init; }

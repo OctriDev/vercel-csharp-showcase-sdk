@@ -12,40 +12,28 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListVercelCiInvocationsStatusJsonConverter))]
 public readonly record struct ListVercelCiInvocationsStatus(string Value)
 {
-    /// <summary>The value <c>new</c>.</summary>
     public static ListVercelCiInvocationsStatus New { get; } = new("new");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static ListVercelCiInvocationsStatus Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>bootstrapping</c>.</summary>
     public static ListVercelCiInvocationsStatus Bootstrapping { get; } = new("bootstrapping");
 
-    /// <summary>The value <c>bootstrapping_failed</c>.</summary>
     public static ListVercelCiInvocationsStatus BootstrappingFailed { get; } = new("bootstrapping_failed");
 
-    /// <summary>The value <c>snapshotted</c>.</summary>
     public static ListVercelCiInvocationsStatus Snapshotted { get; } = new("snapshotted");
 
-    /// <summary>The value <c>sandbox_named</c>.</summary>
     public static ListVercelCiInvocationsStatus SandboxNamed { get; } = new("sandbox_named");
 
-    /// <summary>The value <c>jobs_on_hive_clone_dispatched</c>.</summary>
     public static ListVercelCiInvocationsStatus JobsOnHiveCloneDispatched { get; } = new("jobs_on_hive_clone_dispatched");
 
-    /// <summary>The value <c>jobs_on_hive_dispatched</c>.</summary>
     public static ListVercelCiInvocationsStatus JobsOnHiveDispatched { get; } = new("jobs_on_hive_dispatched");
 
-    /// <summary>The value <c>jobs_on_hive_completed</c>.</summary>
     public static ListVercelCiInvocationsStatus JobsOnHiveCompleted { get; } = new("jobs_on_hive_completed");
 
-    /// <summary>The value <c>jobs_on_hive_failed</c>.</summary>
     public static ListVercelCiInvocationsStatus JobsOnHiveFailed { get; } = new("jobs_on_hive_failed");
 
-    /// <summary>The value <c>awaiting_jobs</c>.</summary>
     public static ListVercelCiInvocationsStatus AwaitingJobs { get; } = new("awaiting_jobs");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static ListVercelCiInvocationsStatus Completed { get; } = new("completed");
 
     /// <summary>Converts a string to a <see cref="ListVercelCiInvocationsStatus"/>.</summary>

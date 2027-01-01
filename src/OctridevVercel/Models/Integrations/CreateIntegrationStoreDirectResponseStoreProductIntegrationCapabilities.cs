@@ -3,82 +3,62 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilities</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilities : SdkModel
 {
-    /// <summary>The <c>billable</c> field.</summary>
     [JsonPropertyName("billable")]
     public bool? Billable { get; init; }
 
-    /// <summary>The <c>checks</c> field.</summary>
     [JsonPropertyName("checks")]
     public bool? Checks { get; init; }
 
-    /// <summary>The <c>connectedImportResource</c> field.</summary>
     [JsonPropertyName("connectedImportResource")]
     public bool? ConnectedImportResource { get; init; }
 
-    /// <summary>The <c>connectedProvisioning</c> field.</summary>
     [JsonPropertyName("connectedProvisioning")]
     public bool? ConnectedProvisioning { get; init; }
 
-    /// <summary>The <c>flexCommitEligible</c> field.</summary>
     [JsonPropertyName("flexCommitEligible")]
     public bool? FlexCommitEligible { get; init; }
 
-    /// <summary>The <c>importResource</c> field.</summary>
     [JsonPropertyName("importResource")]
     public bool? ImportResource { get; init; }
 
-    /// <summary>The <c>maxAllowedTeams</c> field.</summary>
     [JsonPropertyName("maxAllowedTeams")]
     public double? MaxAllowedTeams { get; init; }
 
-    /// <summary>The <c>mcp</c> field.</summary>
     [JsonPropertyName("mcp")]
     public bool? Mcp { get; init; }
 
-    /// <summary>The <c>mcpConfiguration</c> field.</summary>
     [JsonPropertyName("mcpConfiguration")]
     public bool? McpConfiguration { get; init; }
 
-    /// <summary>The <c>mcpReadonly</c> field.</summary>
     [JsonPropertyName("mcpReadonly")]
     public bool? McpReadonly { get; init; }
 
-    /// <summary>The <c>nativeImportResource</c> field.</summary>
     [JsonPropertyName("nativeImportResource")]
     public bool? NativeImportResource { get; init; }
 
-    /// <summary>The <c>provisioning</c> field.</summary>
     [JsonPropertyName("provisioning")]
     public bool? Provisioning { get; init; }
 
-    /// <summary>The <c>requiresBrowserInstall</c> field.</summary>
     [JsonPropertyName("requiresBrowserInstall")]
     public bool? RequiresBrowserInstall { get; init; }
 
-    /// <summary>The <c>secretRotation</c> field.</summary>
     [JsonPropertyName("secretRotation")]
     public CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation? SecretRotation { get; init; }
 
-    /// <summary>The <c>sso</c> field.</summary>
     [JsonPropertyName("sso")]
     public bool? Sso { get; init; }
 
-    /// <summary>The <c>templateCloneOnly</c> field.</summary>
     [JsonPropertyName("templateCloneOnly")]
     public bool? TemplateCloneOnly { get; init; }
 
-    /// <summary>The <c>transferable</c> field.</summary>
     [JsonPropertyName("transferable")]
     public bool? Transferable { get; init; }
 
-    /// <summary>The <c>updateConfiguration</c> field.</summary>
     [JsonPropertyName("updateConfiguration")]
     public bool? UpdateConfiguration { get; init; }
 
-    /// <summary>The <c>v0Flavors</c> field.</summary>
     [JsonPropertyName("v0Flavors")]
     public bool? V0Flavors { get; init; }
 }

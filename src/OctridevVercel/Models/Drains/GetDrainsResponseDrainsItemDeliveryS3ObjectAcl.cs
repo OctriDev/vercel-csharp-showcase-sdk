@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDrainsResponseDrainsItemDeliveryS3ObjectAclJsonConverter))]
 public readonly record struct GetDrainsResponseDrainsItemDeliveryS3ObjectAcl(string Value)
 {
-    /// <summary>The value <c>authenticated-read</c>.</summary>
     public static GetDrainsResponseDrainsItemDeliveryS3ObjectAcl AuthenticatedRead { get; } = new("authenticated-read");
 
-    /// <summary>The value <c>aws-exec-read</c>.</summary>
     public static GetDrainsResponseDrainsItemDeliveryS3ObjectAcl AwsExecRead { get; } = new("aws-exec-read");
 
-    /// <summary>The value <c>bucket-owner-full-control</c>.</summary>
     public static GetDrainsResponseDrainsItemDeliveryS3ObjectAcl BucketOwnerFullControl { get; } = new("bucket-owner-full-control");
 
-    /// <summary>The value <c>bucket-owner-read</c>.</summary>
     public static GetDrainsResponseDrainsItemDeliveryS3ObjectAcl BucketOwnerRead { get; } = new("bucket-owner-read");
 
-    /// <summary>The value <c>private</c>.</summary>
     public static GetDrainsResponseDrainsItemDeliveryS3ObjectAcl Private { get; } = new("private");
 
-    /// <summary>The value <c>public-read</c>.</summary>
     public static GetDrainsResponseDrainsItemDeliveryS3ObjectAcl PublicRead { get; } = new("public-read");
 
-    /// <summary>The value <c>public-read-write</c>.</summary>
     public static GetDrainsResponseDrainsItemDeliveryS3ObjectAcl PublicReadWrite { get; } = new("public-read-write");
 
     /// <summary>Converts a string to a <see cref="GetDrainsResponseDrainsItemDeliveryS3ObjectAcl"/>.</summary>

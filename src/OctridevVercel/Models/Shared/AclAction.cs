@@ -15,19 +15,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AclActionJsonConverter))]
 public readonly record struct AclAction(string Value)
 {
-    /// <summary>The value <c>create</c>.</summary>
     public static AclAction Create { get; } = new("create");
 
-    /// <summary>The value <c>delete</c>.</summary>
     public static AclAction Delete { get; } = new("delete");
 
-    /// <summary>The value <c>list</c>.</summary>
     public static AclAction List { get; } = new("list");
 
-    /// <summary>The value <c>read</c>.</summary>
     public static AclAction Read { get; } = new("read");
 
-    /// <summary>The value <c>update</c>.</summary>
     public static AclAction Update { get; } = new("update");
 
     /// <summary>Converts a string to a <see cref="AclAction"/>.</summary>

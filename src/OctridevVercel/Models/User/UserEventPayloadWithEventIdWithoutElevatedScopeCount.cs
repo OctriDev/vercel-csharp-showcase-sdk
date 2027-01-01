@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEventIdWithoutElevatedScopeCount : SdkModel
 {
-    /// <summary>The <c>eventId</c> field.</summary>
     [JsonPropertyName("eventId")]
     public required string EventId { get; init; }
 
-    /// <summary>The <c>occurredAt</c> field.</summary>
     [JsonPropertyName("occurredAt")]
     public required double OccurredAt { get; init; }
 
-    /// <summary>The <c>sessionId</c> field.</summary>
     [JsonPropertyName("sessionId")]
     public required string SessionId { get; init; }
 

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationLogsPermissionDeniedError</c> object.</summary>
 public sealed record GetVercelCiInvocationLogsPermissionDeniedError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required GetVercelCiInvocationLogsPermissionDeniedErrorError Error { get; init; }
 }

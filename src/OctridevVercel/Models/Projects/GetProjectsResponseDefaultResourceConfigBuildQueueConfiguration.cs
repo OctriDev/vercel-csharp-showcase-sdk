@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectsResponseDefaultResourceConfigBuildQueueConfigurationJsonConverter))]
 public readonly record struct GetProjectsResponseDefaultResourceConfigBuildQueueConfiguration(string Value)
 {
-    /// <summary>The value <c>SKIP_NAMESPACE_QUEUE</c>.</summary>
     public static GetProjectsResponseDefaultResourceConfigBuildQueueConfiguration SkipNamespaceQueue { get; } = new("SKIP_NAMESPACE_QUEUE");
 
-    /// <summary>The value <c>WAIT_FOR_NAMESPACE_QUEUE</c>.</summary>
     public static GetProjectsResponseDefaultResourceConfigBuildQueueConfiguration WaitForNamespaceQueue { get; } = new("WAIT_FOR_NAMESPACE_QUEUE");
 
     /// <summary>

@@ -9,19 +9,15 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record AiGatewayBudgetListDefaultCoveredCounts : SdkModel
 {
-    /// <summary>The <c>api-key</c> field.</summary>
     [JsonPropertyName("api-key")]
     public required double ApiKey { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required double Project { get; init; }
 
-    /// <summary>The <c>team</c> field.</summary>
     [JsonPropertyName("team")]
     public required double Team { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     public required double User { get; init; }
 }

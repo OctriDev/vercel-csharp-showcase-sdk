@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateCheckResponseConclusionJsonConverter))]
 public readonly record struct UpdateCheckResponseConclusion(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static UpdateCheckResponseConclusion Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static UpdateCheckResponseConclusion Failed { get; } = new("failed");
 
-    /// <summary>The value <c>neutral</c>.</summary>
     public static UpdateCheckResponseConclusion Neutral { get; } = new("neutral");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static UpdateCheckResponseConclusion Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>stale</c>.</summary>
     public static UpdateCheckResponseConclusion Stale { get; } = new("stale");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static UpdateCheckResponseConclusion Succeeded { get; } = new("succeeded");
 
     /// <summary>Converts a string to a <see cref="UpdateCheckResponseConclusion"/>.</summary>

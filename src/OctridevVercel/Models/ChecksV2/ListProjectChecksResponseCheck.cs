@@ -3,66 +3,50 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectChecksResponseCheck</c> object.</summary>
 public sealed record ListProjectChecksResponseCheck : SdkModel
 {
-    /// <summary>The <c>blocks</c> field.</summary>
     [JsonPropertyName("blocks")]
     public required ListProjectChecksResponseCheckBlocks Blocks { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>deletedAt</c> field.</summary>
     [JsonPropertyName("deletedAt")]
     public double? DeletedAt { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>isRerequestable</c> field.</summary>
     [JsonPropertyName("isRerequestable")]
     public required bool IsRerequestable { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>requires</c> field.</summary>
     [JsonPropertyName("requires")]
     public required ListProjectChecksResponseCheckRequires Requires { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required IListProjectChecksResponseChecksItemSource Source { get; init; }
 
-    /// <summary>The <c>sourceIntegrationConfigurationId</c> field.</summary>
     [JsonPropertyName("sourceIntegrationConfigurationId")]
     public string? SourceIntegrationConfigurationId { get; init; }
 
-    /// <summary>The <c>sourceKind</c> field.</summary>
     [JsonPropertyName("sourceKind")]
     public required ListProjectChecksResponseCheckSourceKind SourceKind { get; init; }
 
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public required IReadOnlyList<string> Targets { get; init; }
 
-    /// <summary>The <c>timeout</c> field.</summary>
     [JsonPropertyName("timeout")]
     public required double Timeout { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

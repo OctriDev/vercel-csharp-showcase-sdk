@@ -3,22 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissingWithKey</c> object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissingWithKey
     : SdkModel,
         ICreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissing
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissingWithKeyType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissingWithKeyValue? Value { get; init; }
 }

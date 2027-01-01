@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemLinkBitbucket</c> object.</summary>
 public sealed record ListProjectsResponseItemLinkBitbucket : SdkModel, IListProjectsResponseItemLink
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>deployHooks</c> field.</summary>
     [JsonPropertyName("deployHooks")]
     public required IReadOnlyList<ListProjectsResponseItemLinkBitbucketDeployHook> DeployHooks { get; init; }
 
-    /// <summary>The <c>gitCredentialId</c> field.</summary>
     [JsonPropertyName("gitCredentialId")]
     public required string GitCredentialId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>productionBranch</c> field.</summary>
     [JsonPropertyName("productionBranch")]
     public required string ProductionBranch { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>sourceless</c> field.</summary>
     [JsonPropertyName("sourceless")]
     public bool? Sourceless { get; init; }
 
@@ -43,15 +34,12 @@ public sealed record ListProjectsResponseItemLinkBitbucket : SdkModel, IListProj
     [JsonRequired]
     public string Type { get; init; } = "bitbucket";
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 
-    /// <summary>The <c>uuid</c> field.</summary>
     [JsonPropertyName("uuid")]
     public required string Uuid { get; init; }
 
-    /// <summary>The <c>workspaceUuid</c> field.</summary>
     [JsonPropertyName("workspaceUuid")]
     public required string WorkspaceUuid { get; init; }
 }

@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateRouteCurrentRouteCondition</c> object.</summary>
 public sealed record GenerateRouteCurrentRouteCondition : SdkModel
 {
-    /// <summary>The <c>field</c> field.</summary>
     [JsonPropertyName("field")]
     public string? Field { get; init; }
 
-    /// <summary>The <c>operator</c> field.</summary>
     [JsonPropertyName("operator")]
     public string? Operator { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 
-    /// <summary>The <c>missing</c> field.</summary>
     [JsonPropertyName("missing")]
     public bool? Missing { get; init; }
 }

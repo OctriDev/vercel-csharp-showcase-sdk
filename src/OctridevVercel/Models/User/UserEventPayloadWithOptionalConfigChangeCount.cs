@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOptionalConfigChangeCount : SdkModel
 {
-    /// <summary>The <c>configChangeCount</c> field.</summary>
     [JsonPropertyName("configChangeCount")]
     public double? ConfigChangeCount { get; init; }
 
-    /// <summary>The <c>configChanges</c> field.</summary>
     [JsonPropertyName("configChanges")]
     public IReadOnlyList<IReadOnlyDictionary<string, JsonNode?>>? ConfigChanges { get; init; }
 
-    /// <summary>The <c>configVersion</c> field.</summary>
     [JsonPropertyName("configVersion")]
     public required UserEventPayloadWithOptionalConfigChangeCountConfigVersion ConfigVersion { get; init; }
 }

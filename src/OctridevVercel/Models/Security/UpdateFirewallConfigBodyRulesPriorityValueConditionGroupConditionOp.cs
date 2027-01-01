@@ -14,49 +14,34 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOpJsonConverter))]
 public readonly record struct UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp(string Value)
 {
-    /// <summary>The value <c>re</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Re { get; } = new("re");
 
-    /// <summary>The value <c>eq</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Eq { get; } = new("eq");
 
-    /// <summary>The value <c>neq</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Neq { get; } = new("neq");
 
-    /// <summary>The value <c>ex</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Ex { get; } = new("ex");
 
-    /// <summary>The value <c>nex</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Nex { get; } = new("nex");
 
-    /// <summary>The value <c>inc</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Inc { get; } = new("inc");
 
-    /// <summary>The value <c>ninc</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Ninc { get; } = new("ninc");
 
-    /// <summary>The value <c>pre</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Pre { get; } = new("pre");
 
-    /// <summary>The value <c>suf</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Suf { get; } = new("suf");
 
-    /// <summary>The value <c>sub</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Sub { get; } = new("sub");
 
-    /// <summary>The value <c>gt</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Gt { get; } = new("gt");
 
-    /// <summary>The value <c>gte</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Gte { get; } = new("gte");
 
-    /// <summary>The value <c>lt</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Lt { get; } = new("lt");
 
-    /// <summary>The value <c>lte</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp Lte { get; } = new("lte");
 
-    /// <summary>The value <c>list</c>.</summary>
     public static UpdateFirewallConfigBodyRulesPriorityValueConditionGroupConditionOp List { get; } = new("list");
 
     /// <summary>

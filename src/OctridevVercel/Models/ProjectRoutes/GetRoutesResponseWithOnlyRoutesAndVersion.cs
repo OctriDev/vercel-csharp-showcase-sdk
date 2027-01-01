@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithOnlyRoutesAndVersion</c> object.</summary>
 public sealed record GetRoutesResponseWithOnlyRoutesAndVersion : SdkModel
 {
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     public required IReadOnlyList<GetRoutesResponseWithOnlyRoutesAndVersionRoute> Routes { get; init; }
 

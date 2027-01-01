@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCommitment : SdkModel
 {
-    /// <summary>The <c>change</c> field.</summary>
     [JsonPropertyName("change")]
     public required UserEventPayloadWithCommitmentChange Change { get; init; }
 
-    /// <summary>The <c>commitment</c> field.</summary>
     [JsonPropertyName("commitment")]
     public UserEventPayloadWithCommitmentCommitment? Commitment { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     public UserEventPayloadWithCommitmentPrevious? Previous { get; init; }
 
-    /// <summary>The <c>settings</c> field.</summary>
     [JsonPropertyName("settings")]
     public UserEventPayloadWithCommitmentSettings? Settings { get; init; }
 }

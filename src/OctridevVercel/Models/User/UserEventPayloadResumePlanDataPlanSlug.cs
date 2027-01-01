@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadResumePlanDataPlanSlugJsonConverter))]
 public readonly record struct UserEventPayloadResumePlanDataPlanSlug(string Value)
 {
-    /// <summary>The value <c>v0_business</c>.</summary>
     public static UserEventPayloadResumePlanDataPlanSlug V0Business { get; } = new("v0_business");
 
-    /// <summary>The value <c>v0_teams</c>.</summary>
     public static UserEventPayloadResumePlanDataPlanSlug V0Teams { get; } = new("v0_teams");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadResumePlanDataPlanSlug"/>.</summary>

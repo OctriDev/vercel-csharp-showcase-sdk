@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RetryVercelCiInvocationResponse</c> object.</summary>
 public sealed record RetryVercelCiInvocationResponse : SdkModel
 {
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>attempt</c> field.</summary>
     [JsonPropertyName("attempt")]
     public required double Attempt { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateApiKeysRateLimitError</c> object.</summary>
 public sealed record CreateApiKeysRateLimitError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required CreateApiKeysRateLimitErrorError Error { get; init; }
 }

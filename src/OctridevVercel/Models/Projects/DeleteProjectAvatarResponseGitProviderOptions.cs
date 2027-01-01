@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseGitProviderOptions</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseGitProviderOptions : SdkModel
 {
     /// <summary>

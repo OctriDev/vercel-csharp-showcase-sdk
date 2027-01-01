@@ -12,52 +12,36 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithWidgetWidgetJsonConverter))]
 public readonly record struct UserEventPayloadWithWidgetWidget(string Value)
 {
-    /// <summary>The value <c>alert</c>.</summary>
     public static UserEventPayloadWithWidgetWidget Alert { get; } = new("alert");
 
-    /// <summary>The value <c>analytics-online</c>.</summary>
     public static UserEventPayloadWithWidgetWidget AnalyticsOnline { get; } = new("analytics-online");
 
-    /// <summary>The value <c>analytics-page-views</c>.</summary>
     public static UserEventPayloadWithWidgetWidget AnalyticsPageViews { get; } = new("analytics-page-views");
 
-    /// <summary>The value <c>analytics-visitors</c>.</summary>
     public static UserEventPayloadWithWidgetWidget AnalyticsVisitors { get; } = new("analytics-visitors");
 
-    /// <summary>The value <c>firewall-allowed</c>.</summary>
     public static UserEventPayloadWithWidgetWidget FirewallAllowed { get; } = new("firewall-allowed");
 
-    /// <summary>The value <c>firewall-denied</c>.</summary>
     public static UserEventPayloadWithWidgetWidget FirewallDenied { get; } = new("firewall-denied");
 
-    /// <summary>The value <c>observability-alert</c>.</summary>
     public static UserEventPayloadWithWidgetWidget ObservabilityAlert { get; } = new("observability-alert");
 
-    /// <summary>The value <c>observability-edge-requests</c>.</summary>
     public static UserEventPayloadWithWidgetWidget ObservabilityEdgeRequests { get; } = new("observability-edge-requests");
 
-    /// <summary>The value <c>observability-error-rate</c>.</summary>
     public static UserEventPayloadWithWidgetWidget ObservabilityErrorRate { get; } = new("observability-error-rate");
 
-    /// <summary>The value <c>observability-function-invocations</c>.</summary>
     public static UserEventPayloadWithWidgetWidget ObservabilityFunctionInvocations { get; } = new("observability-function-invocations");
 
-    /// <summary>The value <c>online</c>.</summary>
     public static UserEventPayloadWithWidgetWidget Online { get; } = new("online");
 
-    /// <summary>The value <c>res</c>.</summary>
     public static UserEventPayloadWithWidgetWidget Res { get; } = new("res");
 
-    /// <summary>The value <c>shortcut</c>.</summary>
     public static UserEventPayloadWithWidgetWidget Shortcut { get; } = new("shortcut");
 
-    /// <summary>The value <c>speed-insights-cls</c>.</summary>
     public static UserEventPayloadWithWidgetWidget SpeedInsightsCls { get; } = new("speed-insights-cls");
 
-    /// <summary>The value <c>speed-insights-lcp</c>.</summary>
     public static UserEventPayloadWithWidgetWidget SpeedInsightsLcp { get; } = new("speed-insights-lcp");
 
-    /// <summary>The value <c>speed-insights-res</c>.</summary>
     public static UserEventPayloadWithWidgetWidget SpeedInsightsRes { get; } = new("speed-insights-res");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithWidgetWidget"/>.</summary>

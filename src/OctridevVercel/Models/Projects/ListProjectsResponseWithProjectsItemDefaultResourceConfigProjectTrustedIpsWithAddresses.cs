@@ -3,22 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddresses</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddresses
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIps
 {
-    /// <summary>The <c>addresses</c> field.</summary>
     [JsonPropertyName("addresses")]
     public required IReadOnlyList<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesAddress> Addresses { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesDeploymentType DeploymentType { get; init; }
 
-    /// <summary>The <c>protectionMode</c> field.</summary>
     [JsonPropertyName("protectionMode")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedIpsWithAddressesProtectionMode ProtectionMode { get; init; }
 }

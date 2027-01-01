@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallConfigResponseDraftConditionConditionGroupCondition</c> object.</summary>
 public sealed record GetSecurityFirewallConfigResponseDraftConditionConditionGroupCondition : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>neg</c> field.</summary>
     [JsonPropertyName("neg")]
     public bool? Neg { get; init; }
 
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public required GetSecurityFirewallConfigResponseDraftConditionConditionGroupConditionOp Op { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required GetSecurityFirewallConfigResponseDraftConditionConditionGroupConditionType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public GetSecurityFirewallConfigResponseDraftConditionConditionGroupConditionValue? Value { get; init; }
 }

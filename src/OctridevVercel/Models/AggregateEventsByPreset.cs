@@ -12,67 +12,46 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AggregateEventsByPresetJsonConverter))]
 public readonly record struct AggregateEventsByPreset(string Value)
 {
-    /// <summary>The value <c>hour</c>.</summary>
     public static AggregateEventsByPreset Hour { get; } = new("hour");
 
-    /// <summary>The value <c>day</c>.</summary>
     public static AggregateEventsByPreset Day { get; } = new("day");
 
-    /// <summary>The value <c>week</c>.</summary>
     public static AggregateEventsByPreset Week { get; } = new("week");
 
-    /// <summary>The value <c>month</c>.</summary>
     public static AggregateEventsByPreset Month { get; } = new("month");
 
-    /// <summary>The value <c>year</c>.</summary>
     public static AggregateEventsByPreset Year { get; } = new("year");
 
-    /// <summary>The value <c>country</c>.</summary>
     public static AggregateEventsByPreset Country { get; } = new("country");
 
-    /// <summary>The value <c>deviceType</c>.</summary>
     public static AggregateEventsByPreset DeviceType { get; } = new("deviceType");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static AggregateEventsByPreset Environment { get; } = new("environment");
 
-    /// <summary>The value <c>requestPath</c>.</summary>
     public static AggregateEventsByPreset RequestPath { get; } = new("requestPath");
 
-    /// <summary>The value <c>referrerHostname</c>.</summary>
     public static AggregateEventsByPreset ReferrerHostname { get; } = new("referrerHostname");
 
-    /// <summary>The value <c>osName</c>.</summary>
     public static AggregateEventsByPreset OsName { get; } = new("osName");
 
-    /// <summary>The value <c>browserName</c>.</summary>
     public static AggregateEventsByPreset BrowserName { get; } = new("browserName");
 
-    /// <summary>The value <c>route</c>.</summary>
     public static AggregateEventsByPreset Route { get; } = new("route");
 
-    /// <summary>The value <c>utmSource</c>.</summary>
     public static AggregateEventsByPreset UtmSource { get; } = new("utmSource");
 
-    /// <summary>The value <c>utmMedium</c>.</summary>
     public static AggregateEventsByPreset UtmMedium { get; } = new("utmMedium");
 
-    /// <summary>The value <c>utmCampaign</c>.</summary>
     public static AggregateEventsByPreset UtmCampaign { get; } = new("utmCampaign");
 
-    /// <summary>The value <c>utmContent</c>.</summary>
     public static AggregateEventsByPreset UtmContent { get; } = new("utmContent");
 
-    /// <summary>The value <c>utmTerm</c>.</summary>
     public static AggregateEventsByPreset UtmTerm { get; } = new("utmTerm");
 
-    /// <summary>The value <c>eventName</c>.</summary>
     public static AggregateEventsByPreset EventName { get; } = new("eventName");
 
-    /// <summary>The value <c>flags</c>.</summary>
     public static AggregateEventsByPreset Flags { get; } = new("flags");
 
-    /// <summary>The value <c>eventData</c>.</summary>
     public static AggregateEventsByPreset EventData { get; } = new("eventData");
 
     /// <summary>Converts a string to a <see cref="AggregateEventsByPreset"/>.</summary>

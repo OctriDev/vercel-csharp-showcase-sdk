@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationProductsResponseProductProtocolsStorage</c> object.</summary>
 public sealed record GetConfigurationProductsResponseProductProtocolsStorage : SdkModel
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetConfigurationProductsResponseProductProtocolsStorageStatus Status { get; init; }
 
-    /// <summary>The <c>repl</c> field.</summary>
     [JsonPropertyName("repl")]
     public GetConfigurationProductsResponseProductProtocolsStorageRepl? Repl { get; init; }
 }

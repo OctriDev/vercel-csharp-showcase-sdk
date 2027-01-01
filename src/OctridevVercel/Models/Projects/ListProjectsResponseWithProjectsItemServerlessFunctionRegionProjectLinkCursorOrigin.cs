@@ -3,22 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLinkCursorOrigin</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLinkCursorOrigin
     : SdkModel,
         IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLink
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>deployHooks</c> field.</summary>
     [JsonPropertyName("deployHooks")]
     public required IReadOnlyList<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLinkCursorOriginDeployHook> DeployHooks { get; init; }
 
-    /// <summary>The <c>gitCredentialId</c> field.</summary>
     [JsonPropertyName("gitCredentialId")]
     public required string GitCredentialId { get; init; }
 
@@ -30,11 +24,9 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>productionBranch</c> field.</summary>
     [JsonPropertyName("productionBranch")]
     public required string ProductionBranch { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public required string Repo { get; init; }
 
@@ -42,7 +34,6 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     [JsonPropertyName("repoId")]
     public required string RepoId { get; init; }
 
-    /// <summary>The <c>sourceless</c> field.</summary>
     [JsonPropertyName("sourceless")]
     public bool? Sourceless { get; init; }
 
@@ -51,7 +42,6 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     [JsonRequired]
     public string Type { get; init; } = "cursor-origin";
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 }

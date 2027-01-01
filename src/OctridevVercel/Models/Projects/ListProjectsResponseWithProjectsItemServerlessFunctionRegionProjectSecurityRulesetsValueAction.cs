@@ -15,25 +15,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueActionJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityRulesetsValueAction Redirect { get; } = new("redirect");
 
     /// <summary>

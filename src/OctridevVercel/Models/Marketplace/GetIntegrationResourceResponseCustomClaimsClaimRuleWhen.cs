@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationResourceResponseCustomClaimsClaimRuleWhen</c> object.</summary>
 public sealed record GetIntegrationResourceResponseCustomClaimsClaimRuleWhen : SdkModel
 {
-    /// <summary>The <c>environment</c> field.</summary>
     [JsonPropertyName("environment")]
     public IReadOnlyList<string>? Environment { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public IReadOnlyList<string>? Role { get; init; }
 }

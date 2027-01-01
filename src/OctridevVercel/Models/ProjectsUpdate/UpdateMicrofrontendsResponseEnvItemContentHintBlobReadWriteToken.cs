@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken
     : SdkModel,
         IUpdateMicrofrontendsResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

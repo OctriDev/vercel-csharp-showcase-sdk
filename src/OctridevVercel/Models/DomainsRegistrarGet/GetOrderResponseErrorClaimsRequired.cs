@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorClaimsRequired</c> object.</summary>
 public sealed record GetOrderResponseErrorClaimsRequired : SdkModel, IGetOrderResponseError
 {
     /// <summary>Always <c>claims-required</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record GetOrderResponseErrorClaimsRequired : SdkModel, IGetOrderRe
     [JsonRequired]
     public string Code { get; init; } = "claims-required";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseErrorClaimsRequiredDetails Details { get; init; }
 }

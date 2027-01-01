@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseUsageStatus</c> object.</summary>
 public sealed record UploadProjectAvatarResponseUsageStatus : SdkModel
 {
     /// <summary>Timestamp until which throttling is bypassed (project pays list rates for overage).</summary>

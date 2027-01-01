@@ -18,7 +18,6 @@ public sealed record CancelDeploymentResponseConfigResourceConfig : SdkModel
     [JsonPropertyName("elasticConcurrency")]
     public CancelDeploymentResponseConfigResourceConfigElasticConcurrency? ElasticConcurrency { get; init; }
 
-    /// <summary>The <c>buildMachine</c> field.</summary>
     [JsonPropertyName("buildMachine")]
     public CancelDeploymentResponseConfigResourceConfigBuildMachine? BuildMachine { get; init; }
 }

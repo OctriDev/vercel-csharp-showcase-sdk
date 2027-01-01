@@ -9,7 +9,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectDefaultResourceConfigElasticBuildMachine : SdkModel
 {
-    /// <summary>The <c>cores</c> field.</summary>
     [JsonPropertyName("cores")]
     public required double Cores { get; init; }
 
@@ -20,7 +19,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectDefaultResourceConfi
     [JsonPropertyName("label")]
     public required GetMicrofrontendsInGroupResponseProjectDefaultResourceConfigElasticBuildMachineLabel Label { get; init; }
 
-    /// <summary>The <c>memory</c> field.</summary>
     [JsonPropertyName("memory")]
     public required double Memory { get; init; }
 }

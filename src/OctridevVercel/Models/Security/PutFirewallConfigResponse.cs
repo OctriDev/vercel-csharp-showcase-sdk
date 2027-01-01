@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PutFirewallConfigResponse</c> object.</summary>
 public sealed record PutFirewallConfigResponse : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required PutFirewallConfigResponseActive Active { get; init; }
 }

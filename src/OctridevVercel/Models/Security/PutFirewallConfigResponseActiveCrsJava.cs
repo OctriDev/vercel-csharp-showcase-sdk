@@ -8,11 +8,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record PutFirewallConfigResponseActiveCrsJava : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required PutFirewallConfigResponseActiveCrsJavaAction Action { get; init; }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 }

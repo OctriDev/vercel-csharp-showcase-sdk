@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetails</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetails : SdkModel
 {
-    /// <summary>The <c>invalidField</c> field.</summary>
     [JsonPropertyName("invalidField")]
     public GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField? InvalidField { get; init; }
 }

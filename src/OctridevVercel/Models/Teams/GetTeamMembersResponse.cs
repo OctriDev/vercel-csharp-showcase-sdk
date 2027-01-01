@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetTeamMembersResponse</c> object.</summary>
 public sealed record GetTeamMembersResponse : SdkModel
 {
-    /// <summary>The <c>emailInviteCodes</c> field.</summary>
     [JsonPropertyName("emailInviteCodes")]
     public IReadOnlyList<GetTeamMembersResponseEmailInviteCode>? EmailInviteCodes { get; init; }
 
-    /// <summary>The <c>members</c> field.</summary>
     [JsonPropertyName("members")]
     public required IReadOnlyList<GetTeamMembersResponseMember> Members { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required GetTeamMembersResponsePagination Pagination { get; init; }
 }

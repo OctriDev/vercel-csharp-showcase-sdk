@@ -6,13 +6,10 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="IntegrationsClient.GetBillingPlansAsync"/>.</summary>
 public sealed record GetBillingPlansRequest
 {
-    /// <summary>The <c>integrationConfigurationId</c> field.</summary>
     public string? IntegrationConfigurationId { get; init; }
 
-    /// <summary>The <c>metadata</c> field.</summary>
     public string? Metadata { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     public GetBillingPlansSource? Source { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

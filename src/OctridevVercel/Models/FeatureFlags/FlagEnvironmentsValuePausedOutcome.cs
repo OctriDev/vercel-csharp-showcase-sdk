@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FlagEnvironmentsValuePausedOutcome</c> object.</summary>
 public sealed record FlagEnvironmentsValuePausedOutcome : SdkModel
 {
     /// <summary>Always <c>variant</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record FlagEnvironmentsValuePausedOutcome : SdkModel
     [JsonRequired]
     public string Type { get; init; } = "variant";
 
-    /// <summary>The <c>variantId</c> field.</summary>
     [JsonPropertyName("variantId")]
     public required string VariantId { get; init; }
 }

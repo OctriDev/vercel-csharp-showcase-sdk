@@ -14,11 +14,9 @@ public sealed record CreateEdgeConfigRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string SlugParameter { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public IReadOnlyDictionary<string, JsonNode?>? Items { get; init; }
 

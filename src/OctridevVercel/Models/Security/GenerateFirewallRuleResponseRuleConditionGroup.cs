@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateFirewallRuleResponseRuleConditionGroup</c> object.</summary>
 public sealed record GenerateFirewallRuleResponseRuleConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<GenerateFirewallRuleResponseRuleConditionGroupCondition> Conditions { get; init; }
 }

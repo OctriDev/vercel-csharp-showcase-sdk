@@ -12,7 +12,6 @@ public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigura
     [JsonPropertyName("options")]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionOptions Options { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionOutput Output { get; init; }
 

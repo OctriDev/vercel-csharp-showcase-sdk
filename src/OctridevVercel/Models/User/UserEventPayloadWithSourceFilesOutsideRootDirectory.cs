@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithSourceFilesOutsideRootDirectory : SdkModel
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>sourceFilesOutsideRootDirectory</c> field.</summary>
     [JsonPropertyName("sourceFilesOutsideRootDirectory")]
     public required bool SourceFilesOutsideRootDirectory { get; init; }
 }

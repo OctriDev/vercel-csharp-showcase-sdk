@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateKmsIssuerRequestPolicyConnexGrant</c> object.</summary>
 public sealed record CreateKmsIssuerRequestPolicyConnexGrant : SdkModel, ICreateKmsIssuerRequestPolicy
 {
     /// <summary>Always <c>connex-grant</c>.</summary>

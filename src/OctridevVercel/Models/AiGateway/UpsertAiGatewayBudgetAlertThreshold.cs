@@ -3,15 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The values of <c>UpsertAiGatewayBudgetAlertThreshold</c>.</summary>
 public enum UpsertAiGatewayBudgetAlertThreshold
 {
-    /// <summary>The value <c>50</c>.</summary>
     Value50 = 50,
 
-    /// <summary>The value <c>75</c>.</summary>
     Value75 = 75,
 
-    /// <summary>The value <c>100</c>.</summary>
     Value100 = 100,
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectTracingSamplingRule</c> object.</summary>
 public sealed record UpdateProjectTracingSamplingRule : SdkModel
 {
     /// <summary>Sampling rate from 0 to 1</summary>

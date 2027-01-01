@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseWithoutBootedAtReadyStateJsonConverter))]
 public readonly record struct CreateDeploymentResponseWithoutBootedAtReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static CreateDeploymentResponseWithoutBootedAtReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static CreateDeploymentResponseWithoutBootedAtReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static CreateDeploymentResponseWithoutBootedAtReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static CreateDeploymentResponseWithoutBootedAtReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static CreateDeploymentResponseWithoutBootedAtReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static CreateDeploymentResponseWithoutBootedAtReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static CreateDeploymentResponseWithoutBootedAtReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseWithoutBootedAtReadyState"/>.</summary>

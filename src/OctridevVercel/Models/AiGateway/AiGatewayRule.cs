@@ -9,51 +9,39 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record AiGatewayRule : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public AiGatewayRuleAction? Action { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public string? CreatedBy { get; init; }
 
-    /// <summary>The <c>deleted</c> field.</summary>
     [JsonPropertyName("deleted")]
     public bool? Deleted { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>match</c> field.</summary>
     [JsonPropertyName("match")]
     public AiGatewayRuleMatch? Match { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>ruleId</c> field.</summary>
     [JsonPropertyName("ruleId")]
     public required string RuleId { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required AiGatewayRuleType Type { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 
-    /// <summary>The <c>updatedBy</c> field.</summary>
     [JsonPropertyName("updatedBy")]
     public string? UpdatedBy { get; init; }
 }

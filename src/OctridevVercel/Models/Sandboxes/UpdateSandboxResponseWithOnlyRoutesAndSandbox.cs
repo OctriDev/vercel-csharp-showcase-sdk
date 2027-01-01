@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSandboxResponseWithOnlyRoutesAndSandbox</c> object.</summary>
 public sealed record UpdateSandboxResponseWithOnlyRoutesAndSandbox : SdkModel, IUpdateSandboxResponse
 {
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     public required IReadOnlyList<SandboxPublicRoute> Routes { get; init; }
 

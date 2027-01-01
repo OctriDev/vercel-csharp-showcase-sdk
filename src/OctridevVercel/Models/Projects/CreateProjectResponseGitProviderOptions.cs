@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseGitProviderOptions</c> object.</summary>
 public sealed record CreateProjectResponseGitProviderOptions : SdkModel
 {
     /// <summary>

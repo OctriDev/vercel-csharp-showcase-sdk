@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectCreateConnectorRequestTriggerDestinationDefaultDeployment</c> object.</summary>
 public sealed record ConnectCreateConnectorRequestTriggerDestinationDefaultDeployment
     : SdkModel,
         IConnectCreateConnectorRequestTriggerDestination

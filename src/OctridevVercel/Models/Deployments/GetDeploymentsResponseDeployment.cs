@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentsResponseDeployment</c> object.</summary>
 public sealed record GetDeploymentsResponseDeployment : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -23,7 +22,6 @@ public sealed record GetDeploymentsResponseDeployment : SdkModel
         Url = null!;
     }
 
-    /// <summary>The <c>aliasAssigned</c> field.</summary>
     [JsonPropertyName("aliasAssigned")]
     public GetDeploymentsResponseDeploymentAliasAssigned? AliasAssigned { get; init; }
 
@@ -67,7 +65,6 @@ public sealed record GetDeploymentsResponseDeployment : SdkModel
     [JsonRequired]
     public required double Created { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     [JsonRequired]
     public required double CreatedAt { get; init; }
@@ -112,7 +109,6 @@ public sealed record GetDeploymentsResponseDeployment : SdkModel
     [JsonPropertyName("isRollbackCandidate")]
     public bool? IsRollbackCandidate { get; init; }
 
-    /// <summary>The <c>manualProvisioning</c> field.</summary>
     [JsonPropertyName("manualProvisioning")]
     public GetDeploymentsResponseDeploymentManualProvisioning? ManualProvisioning { get; init; }
 
@@ -137,7 +133,6 @@ public sealed record GetDeploymentsResponseDeployment : SdkModel
     [JsonPropertyName("platform")]
     public GetDeploymentsResponseDeploymentPlatform? Platform { get; init; }
 
-    /// <summary>The <c>prebuilt</c> field.</summary>
     [JsonPropertyName("prebuilt")]
     public bool? Prebuilt { get; init; }
 
@@ -158,7 +153,6 @@ public sealed record GetDeploymentsResponseDeployment : SdkModel
     [JsonPropertyName("ready")]
     public double? Ready { get; init; }
 
-    /// <summary>The <c>readyState</c> field.</summary>
     [JsonPropertyName("readyState")]
     [JsonRequired]
     public required GetDeploymentsResponseDeploymentReadyState ReadyState { get; init; }

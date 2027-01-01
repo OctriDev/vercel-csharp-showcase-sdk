@@ -48,7 +48,6 @@ public sealed record Team : SdkModel, IListTeamsResponseTeamsItem
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required TeamBilling? Billing { get; init; }
 
-    /// <summary>The <c>connect</c> field.</summary>
     [JsonPropertyName("connect")]
     public TeamConnect? Connect { get; init; }
 
@@ -107,7 +106,6 @@ public sealed record Team : SdkModel, IListTeamsResponseTeamsItem
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Description { get; init; }
 
-    /// <summary>The <c>disableHardAutoBlocks</c> field.</summary>
     [JsonPropertyName("disableHardAutoBlocks")]
     public TeamDisableHardAutoBlocks? DisableHardAutoBlocks { get; init; }
 
@@ -163,7 +161,6 @@ public sealed record Team : SdkModel, IListTeamsResponseTeamsItem
     [JsonPropertyName("inviteCode")]
     public string? InviteCode { get; init; }
 
-    /// <summary>The <c>ipBuckets</c> field.</summary>
     [JsonPropertyName("ipBuckets")]
     public IReadOnlyList<TeamIpBucket>? IpBuckets { get; init; }
 
@@ -229,7 +226,6 @@ public sealed record Team : SdkModel, IListTeamsResponseTeamsItem
     [JsonPropertyName("requireVerifiedCommits")]
     public bool? RequireVerifiedCommits { get; init; }
 
-    /// <summary>The <c>resourceConfig</c> field.</summary>
     [JsonPropertyName("resourceConfig")]
     public TeamResourceConfig? ResourceConfig { get; init; }
 

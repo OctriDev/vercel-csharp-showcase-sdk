@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SnapshotCreationMethodJsonConverter))]
 public readonly record struct SnapshotCreationMethod(string Value)
 {
-    /// <summary>The value <c>automatic</c>.</summary>
     public static SnapshotCreationMethod Automatic { get; } = new("automatic");
 
-    /// <summary>The value <c>manual</c>.</summary>
     public static SnapshotCreationMethod Manual { get; } = new("manual");
 
     /// <summary>Converts a string to a <see cref="SnapshotCreationMethod"/>.</summary>

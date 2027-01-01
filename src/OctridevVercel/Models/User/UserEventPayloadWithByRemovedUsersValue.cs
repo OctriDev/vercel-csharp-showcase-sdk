@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithByRemovedUsersValue</c> object.</summary>
 public sealed record UserEventPayloadWithByRemovedUsersValue : SdkModel
 {
-    /// <summary>The <c>confirmed</c> field.</summary>
     [JsonPropertyName("confirmed")]
     public required bool Confirmed { get; init; }
 
-    /// <summary>The <c>confirmedAt</c> field.</summary>
     [JsonPropertyName("confirmedAt")]
     public double? ConfirmedAt { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public required UserEventPayloadWithByRemovedUsersValueRole Role { get; init; }
 }

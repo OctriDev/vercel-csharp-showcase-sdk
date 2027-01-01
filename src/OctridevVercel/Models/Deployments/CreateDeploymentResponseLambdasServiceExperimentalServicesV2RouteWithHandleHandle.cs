@@ -14,22 +14,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandleJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle Error { get; } = new("error");
 
-    /// <summary>The value <c>filesystem</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle Filesystem { get; } = new("filesystem");
 
-    /// <summary>The value <c>hit</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle Hit { get; } = new("hit");
 
-    /// <summary>The value <c>miss</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle Miss { get; } = new("miss");
 
-    /// <summary>The value <c>resource</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle Resource { get; } = new("resource");
 
-    /// <summary>The value <c>rewrite</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle Rewrite { get; } = new("rewrite");
 
     /// <summary>

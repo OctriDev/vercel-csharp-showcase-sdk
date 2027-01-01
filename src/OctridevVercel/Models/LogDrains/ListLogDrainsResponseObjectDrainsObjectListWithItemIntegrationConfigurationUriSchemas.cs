@@ -3,36 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSchemas</c> object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSchemas : SdkModel
 {
-    /// <summary>The <c>ai_gateway</c> field.</summary>
     [JsonPropertyName("ai_gateway")]
     public IReadOnlyDictionary<string, JsonNode?>? AiGateway { get; init; }
 
-    /// <summary>The <c>analytics</c> field.</summary>
     [JsonPropertyName("analytics")]
     public IReadOnlyDictionary<string, JsonNode?>? Analytics { get; init; }
 
-    /// <summary>The <c>audit_log</c> field.</summary>
     [JsonPropertyName("audit_log")]
     public IReadOnlyDictionary<string, JsonNode?>? AuditLog { get; init; }
 
-    /// <summary>The <c>connect</c> field.</summary>
     [JsonPropertyName("connect")]
     public IReadOnlyDictionary<string, JsonNode?>? Connect { get; init; }
 
-    /// <summary>The <c>log</c> field.</summary>
     [JsonPropertyName("log")]
     public IReadOnlyDictionary<string, JsonNode?>? Log { get; init; }
 
-    /// <summary>The <c>speed_insights</c> field.</summary>
     [JsonPropertyName("speed_insights")]
     public IReadOnlyDictionary<string, JsonNode?>? SpeedInsights { get; init; }
 
-    /// <summary>The <c>trace</c> field.</summary>
     [JsonPropertyName("trace")]
     public IReadOnlyDictionary<string, JsonNode?>? Trace { get; init; }
 }

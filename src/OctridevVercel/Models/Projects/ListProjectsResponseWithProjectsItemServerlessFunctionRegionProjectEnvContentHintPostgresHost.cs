@@ -3,15 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvContentHintPostgresHost</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvContentHintPostgresHost
     : SdkModel,
         IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RegistrantFieldNoticeRequiredWhenObject</c> object.</summary>
 public sealed record RegistrantFieldNoticeRequiredWhenObject : SdkModel
 {
-    /// <summary>The <c>value_in</c> field.</summary>
     [JsonPropertyName("value_in")]
     public required IReadOnlyList<string> ValueIn { get; init; }
 }

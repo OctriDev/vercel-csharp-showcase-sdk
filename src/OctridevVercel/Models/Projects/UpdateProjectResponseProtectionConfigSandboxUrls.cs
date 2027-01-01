@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectResponseProtectionConfigSandboxUrls</c> object.</summary>
 public sealed record UpdateProjectResponseProtectionConfigSandboxUrls : SdkModel
 {
-    /// <summary>The <c>inheritDeploymentProtection</c> field.</summary>
     [JsonPropertyName("inheritDeploymentProtection")]
     public bool? InheritDeploymentProtection { get; init; }
 }

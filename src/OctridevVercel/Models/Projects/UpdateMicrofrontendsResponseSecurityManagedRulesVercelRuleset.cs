@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction? Action { get; init; }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 }

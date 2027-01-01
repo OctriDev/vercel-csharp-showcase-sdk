@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse
     : SdkModel,
         ICreateDeploymentResponseLambdasMicrofrontends
@@ -26,7 +25,6 @@ public sealed record CreateDeploymentResponseLambdasMicrofrontendsWithIsDefaultA
     [JsonPropertyName("groupIds")]
     public required IReadOnlyList<string> GroupIds { get; init; }
 
-    /// <summary>The <c>isDefaultApp</c> field.</summary>
     [JsonPropertyName("isDefaultApp")]
     public bool? IsDefaultApp { get; init; }
 }

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCustomEnvironmentTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCustomEnvironmentType(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCustomEnvironmentType Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCustomEnvironmentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCustomEnvironmentType Production { get; } = new("production");
 
     /// <summary>

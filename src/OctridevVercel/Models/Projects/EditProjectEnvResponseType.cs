@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(EditProjectEnvResponseTypeJsonConverter))]
 public readonly record struct EditProjectEnvResponseType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static EditProjectEnvResponseType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>plain</c>.</summary>
     public static EditProjectEnvResponseType Plain { get; } = new("plain");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static EditProjectEnvResponseType Secret { get; } = new("secret");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static EditProjectEnvResponseType Sensitive { get; } = new("sensitive");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static EditProjectEnvResponseType System { get; } = new("system");
 
     /// <summary>Converts a string to a <see cref="EditProjectEnvResponseType"/>.</summary>

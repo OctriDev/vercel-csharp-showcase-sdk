@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponseCrs</c> object.</summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponseCrs : SdkModel
 {
-    /// <summary>The <c>gen</c> field.</summary>
     [JsonPropertyName("gen")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsGen Gen { get; init; }
 
-    /// <summary>The <c>java</c> field.</summary>
     [JsonPropertyName("java")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsJava Java { get; init; }
 
-    /// <summary>The <c>lfi</c> field.</summary>
     [JsonPropertyName("lfi")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsLfi Lfi { get; init; }
 
-    /// <summary>The <c>ma</c> field.</summary>
     [JsonPropertyName("ma")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsMa Ma { get; init; }
 
-    /// <summary>The <c>php</c> field.</summary>
     [JsonPropertyName("php")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsPhp Php { get; init; }
 
-    /// <summary>The <c>rce</c> field.</summary>
     [JsonPropertyName("rce")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsRce Rce { get; init; }
 
-    /// <summary>The <c>rfi</c> field.</summary>
     [JsonPropertyName("rfi")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsRfi Rfi { get; init; }
 
-    /// <summary>The <c>sd</c> field.</summary>
     [JsonPropertyName("sd")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsSd Sd { get; init; }
 
-    /// <summary>The <c>sf</c> field.</summary>
     [JsonPropertyName("sf")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsSf Sf { get; init; }
 
-    /// <summary>The <c>sqli</c> field.</summary>
     [JsonPropertyName("sqli")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsSqli Sqli { get; init; }
 
-    /// <summary>The <c>xss</c> field.</summary>
     [JsonPropertyName("xss")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsXss Xss { get; init; }
 }

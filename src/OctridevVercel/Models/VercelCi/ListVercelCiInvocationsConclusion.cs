@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListVercelCiInvocationsConclusionJsonConverter))]
 public readonly record struct ListVercelCiInvocationsConclusion(string Value)
 {
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static ListVercelCiInvocationsConclusion Succeeded { get; } = new("succeeded");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static ListVercelCiInvocationsConclusion Failed { get; } = new("failed");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static ListVercelCiInvocationsConclusion Skipped { get; } = new("skipped");
 
     /// <summary>Converts a string to a <see cref="ListVercelCiInvocationsConclusion"/>.</summary>

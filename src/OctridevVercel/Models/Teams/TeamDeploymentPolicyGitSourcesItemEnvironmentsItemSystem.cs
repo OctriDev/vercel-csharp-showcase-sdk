@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem</c> object.</summary>
 public sealed record TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem
     : SdkModel,
         ITeamDeploymentPolicyGitSourcesItemEnvironmentsItem
 {
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget Target { get; init; }
 

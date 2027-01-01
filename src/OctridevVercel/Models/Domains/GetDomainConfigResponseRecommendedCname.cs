@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Recommended CNAMEs for the domain. rank=1 is the preferred value to use.</summary>
 public sealed record GetDomainConfigResponseRecommendedCname : SdkModel
 {
-    /// <summary>The <c>rank</c> field.</summary>
     [JsonPropertyName("rank")]
     public required double Rank { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

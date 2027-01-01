@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponsePassport</c> object.</summary>
 public sealed record DeleteProjectAvatarResponsePassport : SdkModel
 {
-    /// <summary>The <c>connectorId</c> field.</summary>
     [JsonPropertyName("connectorId")]
     public required string ConnectorId { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required DeleteProjectAvatarResponsePassportDeploymentType DeploymentType { get; init; }
 }

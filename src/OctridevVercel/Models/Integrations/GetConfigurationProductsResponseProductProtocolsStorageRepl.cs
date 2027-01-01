@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationProductsResponseProductProtocolsStorageRepl</c> object.</summary>
 public sealed record GetConfigurationProductsResponseProductProtocolsStorageRepl : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>supportsReadOnlyMode</c> field.</summary>
     [JsonPropertyName("supportsReadOnlyMode")]
     public required bool SupportsReadOnlyMode { get; init; }
 
-    /// <summary>The <c>welcomeMessage</c> field.</summary>
     [JsonPropertyName("welcomeMessage")]
     public string? WelcomeMessage { get; init; }
 }

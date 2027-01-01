@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectConnectConfiguration</c> object.</summary>
 public sealed record UpdateProjectConnectConfiguration : SdkModel
 {
     /// <summary>The ID of the environment</summary>

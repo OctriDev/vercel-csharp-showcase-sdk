@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SessionArchitectureJsonConverter))]
 public readonly record struct SessionArchitecture(string Value)
 {
-    /// <summary>The value <c>amd64</c>.</summary>
     public static SessionArchitecture Amd64 { get; } = new("amd64");
 
-    /// <summary>The value <c>arm64</c>.</summary>
     public static SessionArchitecture Arm64 { get; } = new("arm64");
 
     /// <summary>Converts a string to a <see cref="SessionArchitecture"/>.</summary>

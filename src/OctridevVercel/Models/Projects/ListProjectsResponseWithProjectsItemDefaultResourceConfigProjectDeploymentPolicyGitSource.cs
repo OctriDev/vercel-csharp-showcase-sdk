@@ -7,15 +7,12 @@ namespace OctridevVercel;
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDeploymentPolicyGitSource
     : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public required IReadOnlyList<IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDeploymentPolicyGitSourceEnvironment> Environments { get; init; }
 
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public required IReadOnlyList<IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDeploymentPolicyGitSourceSource> Sources { get; init; }
 }

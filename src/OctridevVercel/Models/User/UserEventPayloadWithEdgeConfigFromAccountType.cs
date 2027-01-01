@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithEdgeConfigFromAccountTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithEdgeConfigFromAccountType(string Value)
 {
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadWithEdgeConfigFromAccountType Team { get; } = new("team");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UserEventPayloadWithEdgeConfigFromAccountType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithEdgeConfigFromAccountType"/>.</summary>

@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RemoveProjectEnvResponseWithoutSystemContentHintRedisRestApiUrl</c> object.</summary>
 public sealed record RemoveProjectEnvResponseWithoutSystemContentHintRedisRestApiUrl
     : SdkModel,
         IRemoveProjectEnvResponseWithoutSystemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

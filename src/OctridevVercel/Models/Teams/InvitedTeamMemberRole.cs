@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(InvitedTeamMemberRoleJsonConverter))]
 public readonly record struct InvitedTeamMemberRole(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static InvitedTeamMemberRole Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static InvitedTeamMemberRole Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static InvitedTeamMemberRole Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static InvitedTeamMemberRole Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static InvitedTeamMemberRole Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static InvitedTeamMemberRole Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static InvitedTeamMemberRole Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static InvitedTeamMemberRole ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>Converts a string to a <see cref="InvitedTeamMemberRole"/>.</summary>

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasGitRepoCursorOrigin</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasGitRepoCursorOrigin : SdkModel, IGetDeploymentResponseLambdasGitRepo
 {
-    /// <summary>The <c>defaultBranch</c> field.</summary>
     [JsonPropertyName("defaultBranch")]
     public required string DefaultBranch { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
@@ -18,19 +15,15 @@ public sealed record GetDeploymentResponseLambdasGitRepoCursorOrigin : SdkModel,
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>ownerType</c> field.</summary>
     [JsonPropertyName("ownerType")]
     public required GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType OwnerType { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public required string Path { get; init; }
 
-    /// <summary>The <c>private</c> field.</summary>
     [JsonPropertyName("private")]
     public required bool Private { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public required string Repo { get; init; }
 

@@ -3,13 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2</c> object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2
     : SdkModel
 {
-    /// <summary>The <c>filter</c> field.</summary>
     [JsonPropertyName("filter")]
     public required IListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2Filter Filter { get; init; }
 

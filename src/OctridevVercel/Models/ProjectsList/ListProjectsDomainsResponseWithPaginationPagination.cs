@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsDomainsResponseWithPaginationPagination</c> object.</summary>
 public sealed record ListProjectsDomainsResponseWithPaginationPagination : SdkModel, IListProjectsDomainsResponse
 {
-    /// <summary>The <c>domains</c> field.</summary>
     [JsonPropertyName("domains")]
     public required IReadOnlyList<ListProjectsDomainsResponseWithPaginationPaginationDomain> Domains { get; init; }
 

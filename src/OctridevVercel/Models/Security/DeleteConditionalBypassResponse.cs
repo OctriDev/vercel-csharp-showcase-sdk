@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteConditionalBypassResponse</c> object.</summary>
 public sealed record DeleteConditionalBypassResponse : SdkModel
 {
-    /// <summary>The <c>ok</c> field.</summary>
     [JsonPropertyName("ok")]
     public required bool Ok { get; init; }
 }

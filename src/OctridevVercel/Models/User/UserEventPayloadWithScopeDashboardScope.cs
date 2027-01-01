@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithScopeDashboardScopeJsonConverter))]
 public readonly record struct UserEventPayloadWithScopeDashboardScope(string Value)
 {
-    /// <summary>The value <c>dashboard</c>.</summary>
     public static UserEventPayloadWithScopeDashboardScope Dashboard { get; } = new("dashboard");
 
-    /// <summary>The value <c>log-drains</c>.</summary>
     public static UserEventPayloadWithScopeDashboardScope LogDrains { get; } = new("log-drains");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithScopeDashboardScope"/>.</summary>

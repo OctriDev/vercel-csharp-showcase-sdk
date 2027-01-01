@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>KillSessionCommandResponse</c> object.</summary>
 public sealed record KillSessionCommandResponse : SdkModel
 {
     /// <summary>This object represents a command run in a Vercel Sandbox session (v2 API).</summary>

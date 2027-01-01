@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeInjectionRule</c> object.</summary>
 public sealed record CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeInjectionRule : SdkModel
 {
     /// <summary>

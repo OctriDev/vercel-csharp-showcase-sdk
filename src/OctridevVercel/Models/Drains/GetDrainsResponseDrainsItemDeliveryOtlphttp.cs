@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponseDrainsItemDeliveryOtlphttp</c> object.</summary>
 public sealed record GetDrainsResponseDrainsItemDeliveryOtlphttp : SdkModel, IGetDrainsResponseDrainsItemDelivery
 {
-    /// <summary>The <c>encoding</c> field.</summary>
     [JsonPropertyName("encoding")]
     public required GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding Encoding { get; init; }
 
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required GetDrainsResponseDrainsItemDeliveryOtlphttpEndpoint Endpoint { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public required IReadOnlyDictionary<string, string> Headers { get; init; }
 
-    /// <summary>The <c>secret</c> field.</summary>
     [JsonPropertyName("secret")]
     public GetDrainsResponseDrainsItemDeliveryOtlphttpSecret? Secret { get; init; }
 

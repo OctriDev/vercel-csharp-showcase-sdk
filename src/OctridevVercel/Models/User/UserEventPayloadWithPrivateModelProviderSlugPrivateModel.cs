@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithPrivateModelProviderSlugPrivateModel</c> object.</summary>
 public sealed record UserEventPayloadWithPrivateModelProviderSlugPrivateModel : SdkModel
 {
-    /// <summary>The <c>providerSlug</c> field.</summary>
     [JsonPropertyName("providerSlug")]
     public required string ProviderSlug { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

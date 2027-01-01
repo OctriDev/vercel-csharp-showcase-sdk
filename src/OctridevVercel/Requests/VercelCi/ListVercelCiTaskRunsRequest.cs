@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="VercelCiClient.ListTaskRunsAsync"/>.</summary>
 public sealed record ListVercelCiTaskRunsRequest
 {
-    /// <summary>The <c>taskRunAttempt</c> field.</summary>
     public string? TaskRunAttempt { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

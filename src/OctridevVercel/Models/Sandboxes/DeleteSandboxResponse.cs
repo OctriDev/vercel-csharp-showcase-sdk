@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteSandboxResponse</c> object.</summary>
 public sealed record DeleteSandboxResponse : SdkModel
 {
     /// <summary>This object contains information related to a Vercel NamedSandbox.</summary>

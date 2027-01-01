@@ -15,22 +15,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseResourceConfigBuildMachineSelectionSourceJsonConverter))]
 public readonly record struct CancelDeploymentResponseResourceConfigBuildMachineSelectionSource(string Value)
 {
-    /// <summary>The value <c>deployment-override</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachineSelectionSource DeploymentOverride { get; } = new("deployment-override");
 
-    /// <summary>The value <c>elastic-algorithm</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachineSelectionSource ElasticAlgorithm { get; } = new("elastic-algorithm");
 
-    /// <summary>The value <c>plan-default</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachineSelectionSource PlanDefault { get; } = new("plan-default");
 
-    /// <summary>The value <c>project-setting</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachineSelectionSource ProjectSetting { get; } = new("project-setting");
 
-    /// <summary>The value <c>team-entitlement</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachineSelectionSource TeamEntitlement { get; } = new("team-entitlement");
 
-    /// <summary>The value <c>team-setting</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachineSelectionSource TeamSetting { get; } = new("team-setting");
 
     /// <summary>

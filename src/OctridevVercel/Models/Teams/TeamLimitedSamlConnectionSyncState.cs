@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamLimitedSamlConnectionSyncStateJsonConverter))]
 public readonly record struct TeamLimitedSamlConnectionSyncState(string Value)
 {
-    /// <summary>The value <c>ACTIVE</c>.</summary>
     public static TeamLimitedSamlConnectionSyncState Active { get; } = new("ACTIVE");
 
-    /// <summary>The value <c>SETUP</c>.</summary>
     public static TeamLimitedSamlConnectionSyncState Setup { get; } = new("SETUP");
 
     /// <summary>Converts a string to a <see cref="TeamLimitedSamlConnectionSyncState"/>.</summary>

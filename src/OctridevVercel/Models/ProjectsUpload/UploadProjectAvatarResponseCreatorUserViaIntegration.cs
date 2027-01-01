@@ -12,7 +12,6 @@ public sealed record UploadProjectAvatarResponseCreatorUserViaIntegration
     : SdkModel,
         IUploadProjectAvatarResponseCreatorUserVia
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration Integration { get; init; }
 

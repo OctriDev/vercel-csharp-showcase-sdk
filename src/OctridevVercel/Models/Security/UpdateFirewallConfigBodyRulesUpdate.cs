@@ -10,11 +10,9 @@ public sealed record UpdateFirewallConfigBodyRulesUpdate : SdkModel, IUpdateFire
     [JsonPropertyName("action")]
     public string Action { get; } = "rules.update";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 }

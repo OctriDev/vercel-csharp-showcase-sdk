@@ -21,7 +21,6 @@ public sealed record ExpectedPriceMismatch
     [JsonRequired]
     public string Code { get; init; } = "expected_price_mismatch";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

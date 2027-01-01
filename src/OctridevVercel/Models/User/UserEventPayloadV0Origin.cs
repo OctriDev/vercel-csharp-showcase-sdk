@@ -12,55 +12,38 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadV0OriginJsonConverter))]
 public readonly record struct UserEventPayloadV0Origin(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static UserEventPayloadV0Origin App { get; } = new("app");
 
-    /// <summary>The value <c>apple</c>.</summary>
     public static UserEventPayloadV0Origin Apple { get; } = new("apple");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadV0Origin Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadV0Origin Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static UserEventPayloadV0Origin Email { get; } = new("email");
 
-    /// <summary>The value <c>emu</c>.</summary>
     public static UserEventPayloadV0Origin Emu { get; } = new("emu");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadV0Origin Github { get; } = new("github");
 
-    /// <summary>The value <c>github-webhook</c>.</summary>
     public static UserEventPayloadV0Origin GithubWebhook { get; } = new("github-webhook");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadV0Origin Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>google</c>.</summary>
     public static UserEventPayloadV0Origin Google { get; } = new("google");
 
-    /// <summary>The value <c>invite</c>.</summary>
     public static UserEventPayloadV0Origin Invite { get; } = new("invite");
 
-    /// <summary>The value <c>manual</c>.</summary>
     public static UserEventPayloadV0Origin Manual { get; } = new("manual");
 
-    /// <summary>The value <c>otp</c>.</summary>
     public static UserEventPayloadV0Origin Otp { get; } = new("otp");
 
-    /// <summary>The value <c>passkey</c>.</summary>
     public static UserEventPayloadV0Origin Passkey { get; } = new("passkey");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static UserEventPayloadV0Origin Saml { get; } = new("saml");
 
-    /// <summary>The value <c>sms</c>.</summary>
     public static UserEventPayloadV0Origin Sms { get; } = new("sms");
 
-    /// <summary>The value <c>token-exchange-oidc</c>.</summary>
     public static UserEventPayloadV0Origin TokenExchangeOidc { get; } = new("token-exchange-oidc");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadV0Origin"/>.</summary>

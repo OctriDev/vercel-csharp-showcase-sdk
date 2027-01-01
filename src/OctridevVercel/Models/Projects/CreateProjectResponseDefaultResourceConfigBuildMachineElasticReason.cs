@@ -14,34 +14,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseDefaultResourceConfigBuildMachineElasticReasonJsonConverter))]
 public readonly record struct CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason(string Value)
 {
-    /// <summary>The value <c>basic-floor</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason BasicFloor { get; } = new("basic-floor");
 
-    /// <summary>The value <c>build-timeout-failure</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason BuildTimeoutFailure { get; } = new("build-timeout-failure");
 
-    /// <summary>The value <c>enospc-failure</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason EnospcFailure { get; } = new("enospc-failure");
 
-    /// <summary>The value <c>enterprise-floor</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason EnterpriseFloor { get; } = new("enterprise-floor");
 
-    /// <summary>The value <c>high-peak-disk</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason HighPeakDisk { get; } = new("high-peak-disk");
 
-    /// <summary>The value <c>high-peak-memory</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason HighPeakMemory { get; } = new("high-peak-memory");
 
-    /// <summary>The value <c>long-build-duration</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason LongBuildDuration { get; } = new("long-build-duration");
 
-    /// <summary>The value <c>oom-failure</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason OomFailure { get; } = new("oom-failure");
 
-    /// <summary>The value <c>short-build-duration</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason ShortBuildDuration { get; } = new("short-build-duration");
 
-    /// <summary>The value <c>sustained-high-cpu</c>.</summary>
     public static CreateProjectResponseDefaultResourceConfigBuildMachineElasticReason SustainedHighCpu { get; } = new("sustained-high-cpu");
 
     /// <summary>

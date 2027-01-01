@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseErrorUnexpectedError</c> object.</summary>
 public sealed record GetOrderResponseErrorUnexpectedError : SdkModel, IGetOrderResponseError
 {
     /// <summary>Always <c>unexpected-error</c>.</summary>

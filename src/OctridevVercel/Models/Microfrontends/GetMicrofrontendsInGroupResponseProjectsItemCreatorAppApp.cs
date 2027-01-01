@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectsItemCreatorAppApp</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectsItemCreatorAppApp : SdkModel
 {
     /// <summary>

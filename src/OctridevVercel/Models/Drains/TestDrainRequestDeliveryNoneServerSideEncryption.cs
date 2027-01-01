@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TestDrainRequestDeliveryNoneServerSideEncryptionJsonConverter))]
 public readonly record struct TestDrainRequestDeliveryNoneServerSideEncryption(string Value)
 {
-    /// <summary>The value <c>AES256</c>.</summary>
     public static TestDrainRequestDeliveryNoneServerSideEncryption Aes256 { get; } = new("AES256");
 
-    /// <summary>The value <c>aws:kms</c>.</summary>
     public static TestDrainRequestDeliveryNoneServerSideEncryption AwsKms { get; } = new("aws:kms");
 
-    /// <summary>The value <c>aws:kms:dsse</c>.</summary>
     public static TestDrainRequestDeliveryNoneServerSideEncryption AwsKmsDsse { get; } = new("aws:kms:dsse");
 
     /// <summary>Converts a string to a <see cref="TestDrainRequestDeliveryNoneServerSideEncryption"/>.</summary>

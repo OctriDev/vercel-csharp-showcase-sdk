@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasSeatBlockBlockCodeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasSeatBlockBlockCode(string Value)
 {
-    /// <summary>The value <c>COMMIT_AUTHOR_REQUIRED</c>.</summary>
     public static GetDeploymentResponseLambdasSeatBlockBlockCode CommitAuthorRequired { get; } = new("COMMIT_AUTHOR_REQUIRED");
 
-    /// <summary>The value <c>TEAM_ACCESS_REQUIRED</c>.</summary>
     public static GetDeploymentResponseLambdasSeatBlockBlockCode TeamAccessRequired { get; } = new("TEAM_ACCESS_REQUIRED");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasSeatBlockBlockCode"/>.</summary>

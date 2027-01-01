@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetWebhooksResponseObjectListWithItemProjectsMetadataProjectsMetadata</c> object.</summary>
 public sealed record GetWebhooksResponseObjectListWithItemProjectsMetadataProjectsMetadata : SdkModel
 {
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public GetWebhooksResponseObjectListWithItemProjectsMetadataProjectsMetadataFramework? Framework { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>latestDeployment</c> field.</summary>
     [JsonPropertyName("latestDeployment")]
     public string? LatestDeployment { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

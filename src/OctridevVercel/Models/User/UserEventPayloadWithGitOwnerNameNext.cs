@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithGitOwnerNameNext</c> object.</summary>
 public sealed record UserEventPayloadWithGitOwnerNameNext : SdkModel
 {
-    /// <summary>The <c>autoAddReviewers</c> field.</summary>
     [JsonPropertyName("autoAddReviewers")]
     public required bool AutoAddReviewers { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 }

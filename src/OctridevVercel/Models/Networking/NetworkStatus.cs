@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(NetworkStatusJsonConverter))]
 public readonly record struct NetworkStatus(string Value)
 {
-    /// <summary>The value <c>create_in_progress</c>.</summary>
     public static NetworkStatus CreateInProgress { get; } = new("create_in_progress");
 
-    /// <summary>The value <c>delete_in_progress</c>.</summary>
     public static NetworkStatus DeleteInProgress { get; } = new("delete_in_progress");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static NetworkStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static NetworkStatus Ready { get; } = new("ready");
 
     /// <summary>Converts a string to a <see cref="NetworkStatus"/>.</summary>

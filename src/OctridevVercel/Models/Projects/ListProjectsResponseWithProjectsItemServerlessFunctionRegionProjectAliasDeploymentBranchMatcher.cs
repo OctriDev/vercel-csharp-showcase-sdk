@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasDeploymentBranchMatcher</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasDeploymentBranchMatcher
     : SdkModel
 {

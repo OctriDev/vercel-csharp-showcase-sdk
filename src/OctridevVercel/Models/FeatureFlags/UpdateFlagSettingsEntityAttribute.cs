@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSettingsEntityAttribute</c> object.</summary>
 public sealed record UpdateFlagSettingsEntityAttribute : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>labels</c> field.</summary>
     [JsonPropertyName("labels")]
     public IReadOnlyList<UpdateFlagSettingsEntityAttributeLabel>? Labels { get; init; }
 }

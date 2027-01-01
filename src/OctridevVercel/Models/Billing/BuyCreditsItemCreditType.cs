@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsItemCreditTypeJsonConverter))]
 public readonly record struct BuyCreditsItemCreditType(string Value)
 {
-    /// <summary>The value <c>v0</c>.</summary>
     public static BuyCreditsItemCreditType V0 { get; } = new("v0");
 
-    /// <summary>The value <c>gateway</c>.</summary>
     public static BuyCreditsItemCreditType Gateway { get; } = new("gateway");
 
-    /// <summary>The value <c>agent</c>.</summary>
     public static BuyCreditsItemCreditType Agent { get; } = new("agent");
 
     /// <summary>Converts a string to a <see cref="BuyCreditsItemCreditType"/>.</summary>

@@ -3,13 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequests</c> object.
-/// </summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequests
     : SdkModel
 {
-    /// <summary>The <c>memory</c> field.</summary>
     [JsonPropertyName("memory")]
     public required GetDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory Memory { get; init; }
 }

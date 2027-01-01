@@ -22,27 +22,22 @@ public sealed record UserEventPayloadWithDeploymentName : SdkModel
         ProjectName = null!;
     }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     [JsonRequired]
     public required string DeploymentId { get; init; }
 
-    /// <summary>The <c>deploymentName</c> field.</summary>
     [JsonPropertyName("deploymentName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DeploymentName { get; init; }
 
-    /// <summary>The <c>deploymentUrl</c> field.</summary>
     [JsonPropertyName("deploymentUrl")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DeploymentUrl { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     [JsonRequired]
     public required string ProjectName { get; init; }

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithEchModeEchModeJsonConverter))]
 public readonly record struct UserEventPayloadWithEchModeEchMode(string Value)
 {
-    /// <summary>The value <c>auto</c>.</summary>
     public static UserEventPayloadWithEchModeEchMode Auto { get; } = new("auto");
 
-    /// <summary>The value <c>disabled</c>.</summary>
     public static UserEventPayloadWithEchModeEchMode Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static UserEventPayloadWithEchModeEchMode Enabled { get; } = new("enabled");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithEchModeEchMode"/>.</summary>

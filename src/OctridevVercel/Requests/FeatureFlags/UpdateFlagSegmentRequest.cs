@@ -18,15 +18,12 @@ public sealed record UpdateFlagSegmentRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>operations</c> field.</summary>
     [JsonPropertyName("operations")]
     public IReadOnlyList<UpdateFlagSegmentOperation>? Operations { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
@@ -34,7 +31,6 @@ public sealed record UpdateFlagSegmentRequest
     [JsonPropertyName("data")]
     public UpdateFlagSegmentData? Data { get; init; }
 
-    /// <summary>The <c>hint</c> field.</summary>
     [JsonPropertyName("hint")]
     public string? Hint { get; init; }
 }

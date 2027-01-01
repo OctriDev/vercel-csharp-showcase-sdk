@@ -10,7 +10,6 @@ public sealed record CreateTeamResponse : SdkModel
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

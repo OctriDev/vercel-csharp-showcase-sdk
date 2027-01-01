@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RevokeKmsSigningKeyResponsePoliciesItemProjectGrant</c> object.</summary>
 public sealed record RevokeKmsSigningKeyResponsePoliciesItemProjectGrant
     : SdkModel,
         IRevokeKmsSigningKeyResponsePoliciesItem
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required string CreatedAt { get; init; }
 
@@ -26,19 +24,15 @@ public sealed record RevokeKmsSigningKeyResponsePoliciesItemProjectGrant
     [JsonRequired]
     public string Kind { get; init; } = "project-grant";
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>tokenClaims</c> field.</summary>
     [JsonPropertyName("tokenClaims")]
     public IReadOnlyDictionary<string, JsonNode?>? TokenClaims { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required string UpdatedAt { get; init; }
 }

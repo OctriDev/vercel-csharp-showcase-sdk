@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListTeamFlagsStateJsonConverter))]
 public readonly record struct ListTeamFlagsState(string Value)
 {
-    /// <summary>The value <c>active</c>.</summary>
     public static ListTeamFlagsState Active { get; } = new("active");
 
-    /// <summary>The value <c>archived</c>.</summary>
     public static ListTeamFlagsState Archived { get; } = new("archived");
 
     /// <summary>Converts a string to a <see cref="ListTeamFlagsState"/>.</summary>

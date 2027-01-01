@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSandboxRequestNetworkPolicyWithAllowAllowObjectListMapValue</c> object.</summary>
 public sealed record UpdateSandboxRequestNetworkPolicyWithAllowAllowObjectListMapValue : SdkModel
 {
     /// <summary>
@@ -14,7 +13,6 @@ public sealed record UpdateSandboxRequestNetworkPolicyWithAllowAllowObjectListMa
     [JsonPropertyName("match")]
     public UpdateSandboxRequestNetworkPolicyWithAllowAllowObjectListMapValueMatch? Match { get; init; }
 
-    /// <summary>The <c>transform</c> field.</summary>
     [JsonPropertyName("transform")]
     public IReadOnlyList<UpdateSandboxRequestNetworkPolicyWithAllowAllowObjectListMapValueTransform>? Transform { get; init; }
 

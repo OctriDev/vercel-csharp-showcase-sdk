@@ -3,36 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan</c> object.
-/// </summary>
 public sealed record GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan : SdkModel
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public required string Description { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>paymentMethodRequired</c> field.</summary>
     [JsonPropertyName("paymentMethodRequired")]
     public bool? PaymentMethodRequired { get; init; }
 
-    /// <summary>The <c>preauthorizationAmount</c> field.</summary>
     [JsonPropertyName("preauthorizationAmount")]
     public double? PreauthorizationAmount { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     public GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope? Scope { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType Type { get; init; }
 }

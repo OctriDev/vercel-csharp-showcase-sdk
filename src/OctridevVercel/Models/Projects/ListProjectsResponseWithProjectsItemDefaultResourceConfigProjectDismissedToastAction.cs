@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDismissedToastActionJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDismissedToastAction(string Value)
 {
-    /// <summary>The value <c>accept</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDismissedToastAction Accept { get; } = new("accept");
 
-    /// <summary>The value <c>cancel</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDismissedToastAction Cancel { get; } = new("cancel");
 
-    /// <summary>The value <c>delete</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectDismissedToastAction Delete { get; } = new("delete");
 
     /// <summary>

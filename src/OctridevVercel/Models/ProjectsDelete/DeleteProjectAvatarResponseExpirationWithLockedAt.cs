@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseExpirationWithLockedAt</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseExpirationWithLockedAt
     : SdkModel,
         IDeleteProjectAvatarResponseExpiration

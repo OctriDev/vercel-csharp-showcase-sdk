@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchVercelCiLogsResponseInvocationTaskLine</c> object.</summary>
 public sealed record SearchVercelCiLogsResponseInvocationTaskLine : SdkModel
 {
-    /// <summary>The <c>level</c> field.</summary>
     [JsonPropertyName("level")]
     public required string Level { get; init; }
 
-    /// <summary>The <c>timestamp</c> field.</summary>
     [JsonPropertyName("timestamp")]
     public required double Timestamp { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

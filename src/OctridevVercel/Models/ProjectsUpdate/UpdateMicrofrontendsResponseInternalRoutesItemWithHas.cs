@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseInternalRoutesItemWithHas</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseInternalRoutesItemWithHas
     : SdkModel,
         IUpdateMicrofrontendsResponseInternalRoutesItem
 {
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public required IReadOnlyList<IUpdateMicrofrontendsResponseInternalRoutesItemWithHasHas> Has { get; init; }
 
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public required UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigate Mitigate { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public string? Src { get; init; }
 }

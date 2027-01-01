@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobBitbucketPush</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, IUserEventPayloadWithChoiceJobJob
 {
-    /// <summary>The <c>authorized</c> field.</summary>
     [JsonPropertyName("authorized")]
     public bool? Authorized { get; init; }
 
-    /// <summary>The <c>authorizedBy</c> field.</summary>
     [JsonPropertyName("authorizedBy")]
     public string? AuthorizedBy { get; init; }
 
@@ -28,27 +25,21 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonPropertyName("connectedProjectCount")]
     public double? ConnectedProjectCount { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvId</c> field.</summary>
     [JsonPropertyName("customEnvId")]
     public string? CustomEnvId { get; init; }
 
-    /// <summary>The <c>deployHook</c> field.</summary>
     [JsonPropertyName("deployHook")]
     public UserEventPayloadWithChoiceJobJobBitbucketPushDeployHook? DeployHook { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public string? DeploymentId { get; init; }
 
-    /// <summary>The <c>eventful</c> field.</summary>
     [JsonPropertyName("eventful")]
     public bool? Eventful { get; init; }
 
-    /// <summary>The <c>forceNew</c> field.</summary>
     [JsonPropertyName("forceNew")]
     public bool? ForceNew { get; init; }
 
@@ -66,7 +57,6 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonPropertyName("gitHashtagVercel")]
     public IReadOnlyList<UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercel>? GitHashtagVercel { get; init; }
 
-    /// <summary>The <c>headInfo</c> field.</summary>
     [JsonPropertyName("headInfo")]
     public required UserEventPayloadWithChoiceJobJobBitbucketPushHeadInfo HeadInfo { get; init; }
 
@@ -87,11 +77,9 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonPropertyName("jobProjectIds")]
     public IReadOnlyList<string>? JobProjectIds { get; init; }
 
-    /// <summary>The <c>linkedProjectId</c> field.</summary>
     [JsonPropertyName("linkedProjectId")]
     public string? LinkedProjectId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
@@ -102,11 +90,9 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonPropertyName("nsnbSideEffect")]
     public UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffect? NsnbSideEffect { get; init; }
 
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public double? PrId { get; init; }
 
@@ -117,7 +103,6 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonPropertyName("prIdOrZero")]
     public double? PrIdOrZero { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
@@ -126,23 +111,18 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonRequired]
     public string Provider { get; init; } = "bitbucket";
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>repoPushedAt</c> field.</summary>
     [JsonPropertyName("repoPushedAt")]
     public double? RepoPushedAt { get; init; }
 
-    /// <summary>The <c>repoUuid</c> field.</summary>
     [JsonPropertyName("repoUuid")]
     public required string RepoUuid { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 
-    /// <summary>The <c>silent</c> field.</summary>
     [JsonPropertyName("silent")]
     public bool? Silent { get; init; }
 
@@ -153,11 +133,9 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonPropertyName("skippedJobPairs")]
     public IReadOnlyList<IReadOnlyList<string>>? SkippedJobPairs { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public string? Target { get; init; }
 
@@ -166,15 +144,12 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketPush : SdkModel, I
     [JsonRequired]
     public string Type { get; init; } = "bitbucket-push";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public string? Url { get; init; }
 
-    /// <summary>The <c>withCache</c> field.</summary>
     [JsonPropertyName("withCache")]
     public bool? WithCache { get; init; }
 
-    /// <summary>The <c>workspaceUuid</c> field.</summary>
     [JsonPropertyName("workspaceUuid")]
     public required string WorkspaceUuid { get; init; }
 }

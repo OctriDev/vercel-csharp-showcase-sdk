@@ -6,9 +6,7 @@ namespace OctridevVercel;
 /// <summary>When enabled, this endpoint will return live events as they happen.</summary>
 public enum GetDeploymentEventsFollow
 {
-    /// <summary>The value <c>0</c>.</summary>
     Value0 = 0,
 
-    /// <summary>The value <c>1</c>.</summary>
     Value1 = 1,
 }

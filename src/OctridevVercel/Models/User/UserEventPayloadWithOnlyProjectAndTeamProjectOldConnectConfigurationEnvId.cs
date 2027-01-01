@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationEnvIdJsonConverter))]
 public readonly record struct UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationEnvId(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationEnvId Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationEnvId Production { get; } = new("production");
 
     /// <summary>

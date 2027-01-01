@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListKmsIssuersResponse</c> object.</summary>
 public sealed record ListKmsIssuersResponse : SdkModel
 {
-    /// <summary>The <c>issuers</c> field.</summary>
     [JsonPropertyName("issuers")]
     public required IReadOnlyList<ListKmsIssuersResponseIssuer> Issuers { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListKmsIssuersResponsePagination Pagination { get; init; }
 }

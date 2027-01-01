@@ -6,39 +6,30 @@ namespace OctridevVercel;
 /// <summary>List of domains associated with this environment</summary>
 public sealed record UpdateMicrofrontendsResponseCustomEnvironmentDomain : SdkModel
 {
-    /// <summary>The <c>apexName</c> field.</summary>
     [JsonPropertyName("apexName")]
     public required string ApexName { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvironmentId</c> field.</summary>
     [JsonPropertyName("customEnvironmentId")]
     public string? CustomEnvironmentId { get; init; }
 
-    /// <summary>The <c>gitBranch</c> field.</summary>
     [JsonPropertyName("gitBranch")]
     public string? GitBranch { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public string? Redirect { get; init; }
 
-    /// <summary>The <c>redirectStatusCode</c> field.</summary>
     [JsonPropertyName("redirectStatusCode")]
     public double? RedirectStatusCode { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 

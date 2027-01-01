@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvContentHintFlagsConnectionString</c> object.
-/// </summary>
 public sealed record FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvContentHintFlagsConnectionString
     : SdkModel,
         IFilterProjectEnvsResponseWithHiddenProductionEnvCountEnvContentHint
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 

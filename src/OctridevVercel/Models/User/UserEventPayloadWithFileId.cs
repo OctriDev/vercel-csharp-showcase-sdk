@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithFileId : SdkModel
 {
-    /// <summary>The <c>fileId</c> field.</summary>
     [JsonPropertyName("fileId")]
     public required string FileId { get; init; }
 }

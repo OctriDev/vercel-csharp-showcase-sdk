@@ -22,11 +22,9 @@ public sealed record UpdateFirewallConfigBodyIpRemove : SdkModel, IUpdateFirewal
     [JsonPropertyName("action")]
     public string Action { get; } = "ip.remove";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Value { get; init; }

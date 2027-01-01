@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TeamDefaultDeploymentProtectionPasswordProtection</c> object.</summary>
 public sealed record TeamDefaultDeploymentProtectionPasswordProtection : SdkModel
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required string DeploymentType { get; init; }
 }

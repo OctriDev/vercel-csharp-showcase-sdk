@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResponseSecurityRulesetsValueActionJsonConverter))]
 public readonly record struct UpdateProjectResponseSecurityRulesetsValueAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static UpdateProjectResponseSecurityRulesetsValueAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static UpdateProjectResponseSecurityRulesetsValueAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static UpdateProjectResponseSecurityRulesetsValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static UpdateProjectResponseSecurityRulesetsValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UpdateProjectResponseSecurityRulesetsValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static UpdateProjectResponseSecurityRulesetsValueAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static UpdateProjectResponseSecurityRulesetsValueAction Redirect { get; } = new("redirect");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResponseSecurityRulesetsValueAction"/>.</summary>

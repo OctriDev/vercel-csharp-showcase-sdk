@@ -6,35 +6,27 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithBy : SdkModel
 {
-    /// <summary>The <c>by</c> field.</summary>
     [JsonPropertyName("by")]
     public required string By { get; init; }
 
-    /// <summary>The <c>byUid</c> field.</summary>
     [JsonPropertyName("byUid")]
     public string? ByUid { get; init; }
 
-    /// <summary>The <c>reasons</c> field.</summary>
     [JsonPropertyName("reasons")]
     public IReadOnlyList<UserEventPayloadWithByReason>? Reasons { get; init; }
 
-    /// <summary>The <c>removedMemberCount</c> field.</summary>
     [JsonPropertyName("removedMemberCount")]
     public double? RemovedMemberCount { get; init; }
 
-    /// <summary>The <c>removedUsers</c> field.</summary>
     [JsonPropertyName("removedUsers")]
     public IReadOnlyDictionary<string, UserEventPayloadWithByRemovedUsersValue>? RemovedUsers { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>timestamp</c> field.</summary>
     [JsonPropertyName("timestamp")]
     public double? Timestamp { get; init; }
 }

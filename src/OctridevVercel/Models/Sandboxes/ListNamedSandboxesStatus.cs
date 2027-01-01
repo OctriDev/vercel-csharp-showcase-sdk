@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListNamedSandboxesStatusJsonConverter))]
 public readonly record struct ListNamedSandboxesStatus(string Value)
 {
-    /// <summary>The value <c>running</c>.</summary>
     public static ListNamedSandboxesStatus Running { get; } = new("running");
 
-    /// <summary>The value <c>stopping</c>.</summary>
     public static ListNamedSandboxesStatus Stopping { get; } = new("stopping");
 
-    /// <summary>The value <c>stopped</c>.</summary>
     public static ListNamedSandboxesStatus Stopped { get; } = new("stopped");
 
     /// <summary>Converts a string to a <see cref="ListNamedSandboxesStatus"/>.</summary>

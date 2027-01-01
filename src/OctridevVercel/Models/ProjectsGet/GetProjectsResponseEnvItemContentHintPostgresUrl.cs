@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseEnvItemContentHintPostgresUrl</c> object.</summary>
 public sealed record GetProjectsResponseEnvItemContentHintPostgresUrl : SdkModel, IGetProjectsResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

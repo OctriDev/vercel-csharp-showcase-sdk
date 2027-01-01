@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamDefaultExpirationSettingsExpirationCanceledJsonConverter))]
 public readonly record struct UpdateTeamDefaultExpirationSettingsExpirationCanceled(string Value)
 {
-    /// <summary>The value <c>1y</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value1y { get; } = new("1y");
 
-    /// <summary>The value <c>6m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value6m { get; } = new("6m");
 
-    /// <summary>The value <c>3m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value3m { get; } = new("3m");
 
-    /// <summary>The value <c>2m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value2m { get; } = new("2m");
 
-    /// <summary>The value <c>1m</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value1m { get; } = new("1m");
 
-    /// <summary>The value <c>2w</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value2w { get; } = new("2w");
 
-    /// <summary>The value <c>1w</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value1w { get; } = new("1w");
 
-    /// <summary>The value <c>1d</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Value1d { get; } = new("1d");
 
-    /// <summary>The value <c>unlimited</c>.</summary>
     public static UpdateTeamDefaultExpirationSettingsExpirationCanceled Unlimited { get; } = new("unlimited");
 
     /// <summary>Converts a string to a <see cref="UpdateTeamDefaultExpirationSettingsExpirationCanceled"/>.</summary>

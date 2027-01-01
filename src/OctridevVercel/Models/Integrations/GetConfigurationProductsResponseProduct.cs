@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationProductsResponseProduct</c> object.</summary>
 public sealed record GetConfigurationProductsResponseProduct : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>metadataSchema</c> field.</summary>
     [JsonPropertyName("metadataSchema")]
     public required GetConfigurationProductsResponseProductMetadataSchema MetadataSchema { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>primaryProtocol</c> field.</summary>
     [JsonPropertyName("primaryProtocol")]
     public GetConfigurationProductsResponseProductPrimaryProtocol? PrimaryProtocol { get; init; }
 
-    /// <summary>The <c>protocols</c> field.</summary>
     [JsonPropertyName("protocols")]
     public required GetConfigurationProductsResponseProductProtocols Protocols { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

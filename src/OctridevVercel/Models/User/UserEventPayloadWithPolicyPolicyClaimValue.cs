@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithPolicyPolicyClaimValue</c> object.</summary>
 public sealed record UserEventPayloadWithPolicyPolicyClaimValue : SdkModel
 {
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 
-    /// <summary>The <c>wildcards</c> field.</summary>
     [JsonPropertyName("wildcards")]
     public required bool Wildcards { get; init; }
 }

@@ -12,55 +12,38 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorCreateResultTypeJsonConverter))]
 public readonly record struct ConnectConnectorCreateResultType(string Value)
 {
-    /// <summary>The value <c>api-key</c>.</summary>
     public static ConnectConnectorCreateResultType ApiKey { get; } = new("api-key");
 
-    /// <summary>The value <c>aws-alpha</c>.</summary>
     public static ConnectConnectorCreateResultType AwsAlpha { get; } = new("aws-alpha");
 
-    /// <summary>The value <c>custom</c>.</summary>
     public static ConnectConnectorCreateResultType Custom { get; } = new("custom");
 
-    /// <summary>The value <c>discord</c>.</summary>
     public static ConnectConnectorCreateResultType Discord { get; } = new("discord");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static ConnectConnectorCreateResultType Github { get; } = new("github");
 
-    /// <summary>The value <c>linear</c>.</summary>
     public static ConnectConnectorCreateResultType Linear { get; } = new("linear");
 
-    /// <summary>The value <c>linq</c>.</summary>
     public static ConnectConnectorCreateResultType Linq { get; } = new("linq");
 
-    /// <summary>The value <c>microsoft-entra</c>.</summary>
     public static ConnectConnectorCreateResultType MicrosoftEntra { get; } = new("microsoft-entra");
 
-    /// <summary>The value <c>microsoft-teams</c>.</summary>
     public static ConnectConnectorCreateResultType MicrosoftTeams { get; } = new("microsoft-teams");
 
-    /// <summary>The value <c>oauth</c>.</summary>
     public static ConnectConnectorCreateResultType Oauth { get; } = new("oauth");
 
-    /// <summary>The value <c>photon</c>.</summary>
     public static ConnectConnectorCreateResultType Photon { get; } = new("photon");
 
-    /// <summary>The value <c>salesforce</c>.</summary>
     public static ConnectConnectorCreateResultType Salesforce { get; } = new("salesforce");
 
-    /// <summary>The value <c>sendblue</c>.</summary>
     public static ConnectConnectorCreateResultType Sendblue { get; } = new("sendblue");
 
-    /// <summary>The value <c>slack</c>.</summary>
     public static ConnectConnectorCreateResultType Slack { get; } = new("slack");
 
-    /// <summary>The value <c>snowflake</c>.</summary>
     public static ConnectConnectorCreateResultType Snowflake { get; } = new("snowflake");
 
-    /// <summary>The value <c>snowflake-wif</c>.</summary>
     public static ConnectConnectorCreateResultType SnowflakeWif { get; } = new("snowflake-wif");
 
-    /// <summary>The value <c>stripe-api-key</c>.</summary>
     public static ConnectConnectorCreateResultType StripeApiKey { get; } = new("stripe-api-key");
 
     /// <summary>Converts a string to a <see cref="ConnectConnectorCreateResultType"/>.</summary>

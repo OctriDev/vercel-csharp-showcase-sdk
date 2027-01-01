@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemTransferErrorInvalidContact</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemTransferErrorInvalidContact
     : SdkModel,
         IGetOrderResponseDomainsItemTransferError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemTransferErrorInvalidContact
     [JsonRequired]
     public string Code { get; init; } = "invalid-contact";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemTransferErrorInvalidContactDetails Details { get; init; }
 }

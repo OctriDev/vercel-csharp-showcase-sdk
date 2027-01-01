@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RestoreEdgeConfigBackupResponse</c> object.</summary>
 public sealed record RestoreEdgeConfigBackupResponse : SdkModel
 {
-    /// <summary>The <c>digest</c> field.</summary>
     [JsonPropertyName("digest")]
     public required string Digest { get; init; }
 
-    /// <summary>The <c>previousDigest</c> field.</summary>
     [JsonPropertyName("previousDigest")]
     public required string PreviousDigest { get; init; }
 
-    /// <summary>The <c>restoredFrom</c> field.</summary>
     [JsonPropertyName("restoredFrom")]
     public required string RestoredFrom { get; init; }
 

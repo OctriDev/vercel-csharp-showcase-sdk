@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SnapshotStatusJsonConverter))]
 public readonly record struct SnapshotStatus(string Value)
 {
-    /// <summary>The value <c>created</c>.</summary>
     public static SnapshotStatus Created { get; } = new("created");
 
-    /// <summary>The value <c>deleted</c>.</summary>
     public static SnapshotStatus Deleted { get; } = new("deleted");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static SnapshotStatus Failed { get; } = new("failed");
 
     /// <summary>Converts a string to a <see cref="SnapshotStatus"/>.</summary>

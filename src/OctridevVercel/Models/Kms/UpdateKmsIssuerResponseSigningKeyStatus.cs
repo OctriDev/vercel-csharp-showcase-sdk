@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateKmsIssuerResponseSigningKeyStatusJsonConverter))]
 public readonly record struct UpdateKmsIssuerResponseSigningKeyStatus(string Value)
 {
-    /// <summary>The value <c>active</c>.</summary>
     public static UpdateKmsIssuerResponseSigningKeyStatus Active { get; } = new("active");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static UpdateKmsIssuerResponseSigningKeyStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>revoking</c>.</summary>
     public static UpdateKmsIssuerResponseSigningKeyStatus Revoking { get; } = new("revoking");
 
     /// <summary>Converts a string to a <see cref="UpdateKmsIssuerResponseSigningKeyStatus"/>.</summary>

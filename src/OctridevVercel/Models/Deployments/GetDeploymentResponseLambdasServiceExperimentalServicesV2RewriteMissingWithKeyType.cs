@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteMissingWithKeyTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteMissingWithKeyType(string Value)
 {
-    /// <summary>The value <c>cookie</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteMissingWithKeyType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteMissingWithKeyType Header { get; } = new("header");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteMissingWithKeyType Query { get; } = new("query");
 
     /// <summary>

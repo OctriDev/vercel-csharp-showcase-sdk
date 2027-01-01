@@ -12,15 +12,12 @@ public sealed record TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrg
     : SdkModel,
         ITeamDeploymentPolicyGitSourcesItemSourcesItem
 {
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     public required string Org { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider Provider { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public string? Repo { get; init; }
 }

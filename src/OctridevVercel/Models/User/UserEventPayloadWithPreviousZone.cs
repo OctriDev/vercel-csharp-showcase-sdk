@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPreviousZone : SdkModel
 {
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>initiator</c> field.</summary>
     [JsonPropertyName("initiator")]
     public required UserEventPayloadWithPreviousZoneInitiator Initiator { get; init; }
 
-    /// <summary>The <c>previousZone</c> field.</summary>
     [JsonPropertyName("previousZone")]
     public bool? PreviousZone { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public string? Source { get; init; }
 
-    /// <summary>The <c>zone</c> field.</summary>
     [JsonPropertyName("zone")]
     public required bool Zone { get; init; }
 }

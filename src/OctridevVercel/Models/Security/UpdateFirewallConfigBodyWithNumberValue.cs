@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>Reorder a custom rule</summary>
 public sealed record UpdateFirewallConfigBodyWithNumberValue : SdkModel, IUpdateFirewallConfigBody
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required string Action { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required double Value { get; init; }
 }

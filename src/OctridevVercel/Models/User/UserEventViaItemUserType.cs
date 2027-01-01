@@ -3,11 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>The values of <c>UserEventViaItemUserType</c>.</summary>
 [JsonConverter(typeof(JsonStringEnumConverter<UserEventViaItemUserType>))]
 public enum UserEventViaItemUserType
 {
-    /// <summary>The value <c>user</c>.</summary>
     [JsonStringEnumMemberName("user")]
     User,
 }

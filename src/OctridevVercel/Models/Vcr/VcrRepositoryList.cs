@@ -10,7 +10,6 @@ public sealed record VcrRepositoryList : SdkModel
     [JsonPropertyName("nextCursor")]
     public string? NextCursor { get; init; }
 
-    /// <summary>The <c>repositories</c> field.</summary>
     [JsonPropertyName("repositories")]
     public required IReadOnlyList<VcrRepository> Repositories { get; init; }
 }

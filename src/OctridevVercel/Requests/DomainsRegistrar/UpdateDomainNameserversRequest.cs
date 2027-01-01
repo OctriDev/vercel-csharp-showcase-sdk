@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.UpdateDomainNameserversAsync"/>.</summary>
 public sealed record UpdateDomainNameserversRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonIgnore]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>nameservers</c> field.</summary>
     [JsonPropertyName("nameservers")]
     public required IReadOnlyList<string> Nameservers { get; init; }
 }

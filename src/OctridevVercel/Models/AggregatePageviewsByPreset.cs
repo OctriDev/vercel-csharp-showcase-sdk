@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AggregatePageviewsByPresetJsonConverter))]
 public readonly record struct AggregatePageviewsByPreset(string Value)
 {
-    /// <summary>The value <c>hour</c>.</summary>
     public static AggregatePageviewsByPreset Hour { get; } = new("hour");
 
-    /// <summary>The value <c>day</c>.</summary>
     public static AggregatePageviewsByPreset Day { get; } = new("day");
 
-    /// <summary>The value <c>week</c>.</summary>
     public static AggregatePageviewsByPreset Week { get; } = new("week");
 
-    /// <summary>The value <c>month</c>.</summary>
     public static AggregatePageviewsByPreset Month { get; } = new("month");
 
-    /// <summary>The value <c>year</c>.</summary>
     public static AggregatePageviewsByPreset Year { get; } = new("year");
 
-    /// <summary>The value <c>country</c>.</summary>
     public static AggregatePageviewsByPreset Country { get; } = new("country");
 
-    /// <summary>The value <c>deviceType</c>.</summary>
     public static AggregatePageviewsByPreset DeviceType { get; } = new("deviceType");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static AggregatePageviewsByPreset Environment { get; } = new("environment");
 
-    /// <summary>The value <c>requestPath</c>.</summary>
     public static AggregatePageviewsByPreset RequestPath { get; } = new("requestPath");
 
-    /// <summary>The value <c>referrerHostname</c>.</summary>
     public static AggregatePageviewsByPreset ReferrerHostname { get; } = new("referrerHostname");
 
-    /// <summary>The value <c>osName</c>.</summary>
     public static AggregatePageviewsByPreset OsName { get; } = new("osName");
 
-    /// <summary>The value <c>browserName</c>.</summary>
     public static AggregatePageviewsByPreset BrowserName { get; } = new("browserName");
 
-    /// <summary>The value <c>route</c>.</summary>
     public static AggregatePageviewsByPreset Route { get; } = new("route");
 
-    /// <summary>The value <c>utmSource</c>.</summary>
     public static AggregatePageviewsByPreset UtmSource { get; } = new("utmSource");
 
-    /// <summary>The value <c>utmMedium</c>.</summary>
     public static AggregatePageviewsByPreset UtmMedium { get; } = new("utmMedium");
 
-    /// <summary>The value <c>utmCampaign</c>.</summary>
     public static AggregatePageviewsByPreset UtmCampaign { get; } = new("utmCampaign");
 
-    /// <summary>The value <c>utmContent</c>.</summary>
     public static AggregatePageviewsByPreset UtmContent { get; } = new("utmContent");
 
-    /// <summary>The value <c>utmTerm</c>.</summary>
     public static AggregatePageviewsByPreset UtmTerm { get; } = new("utmTerm");
 
-    /// <summary>The value <c>flags</c>.</summary>
     public static AggregatePageviewsByPreset Flags { get; } = new("flags");
 
     /// <summary>Converts a string to a <see cref="AggregatePageviewsByPreset"/>.</summary>

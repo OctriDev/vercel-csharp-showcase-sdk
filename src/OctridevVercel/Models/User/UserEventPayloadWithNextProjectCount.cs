@@ -19,12 +19,10 @@ public sealed record UserEventPayloadWithNextProjectCount : SdkModel
         PreviousProjectCount = previousProjectCount;
     }
 
-    /// <summary>The <c>nextProjectCount</c> field.</summary>
     [JsonPropertyName("nextProjectCount")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? NextProjectCount { get; init; }
 
-    /// <summary>The <c>previousProjectCount</c> field.</summary>
     [JsonPropertyName("previousProjectCount")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? PreviousProjectCount { get; init; }

@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyExpiresAtAndProjectId : SdkModel
 {
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required double ExpiresAt { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 }

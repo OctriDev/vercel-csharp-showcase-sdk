@@ -12,11 +12,9 @@ public sealed record UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSo
     : SdkModel,
         IUploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem
 {
-    /// <summary>The <c>namespace</c> field.</summary>
     [JsonPropertyName("namespace")]
     public required string Namespace { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public string? Project { get; init; }
 

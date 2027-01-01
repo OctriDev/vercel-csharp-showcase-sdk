@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyConsent : SdkModel
 {
-    /// <summary>The <c>consent</c> field.</summary>
     [JsonPropertyName("consent")]
     public required UserEventPayloadWithOnlyConsentConsent Consent { get; init; }
 }

@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptions</c> object.
-/// </summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptions : SdkModel
 {
     /// <summary>The prices to add to the subscription</summary>

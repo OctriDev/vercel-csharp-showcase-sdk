@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyDomainsResponse</c> object.</summary>
 public sealed record BuyDomainsResponse : SdkModel
 {
     /// <summary>A valid order ID</summary>
     [JsonPropertyName("orderId")]
     public required string OrderId { get; init; }
 
-    /// <summary>The <c>_links</c> field.</summary>
     [JsonPropertyName("_links")]
     public required IReadOnlyDictionary<string, BuyDomainsResponseLinksValue> Links { get; init; }
 }

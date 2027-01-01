@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainResponseWithIntegrationConfigurationUriSourceSelfServed</c> object.</summary>
 public sealed record GetDrainResponseWithIntegrationConfigurationUriSourceSelfServed
     : SdkModel,
         IGetDrainResponseWithIntegrationConfigurationUriSource

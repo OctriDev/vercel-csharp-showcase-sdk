@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationProductsResponseProductMetadataValueStringWithUiControlRadioButtonUiDisabledPresetWithCreateJsonConverter))]
 public readonly record struct GetConfigurationProductsResponseProductMetadataValueStringWithUiControlRadioButtonUiDisabledPresetWithCreate(string Value)
 {
-    /// <summary>The value <c>create</c>.</summary>
     public static GetConfigurationProductsResponseProductMetadataValueStringWithUiControlRadioButtonUiDisabledPresetWithCreate Create { get; } = new("create");
 
-    /// <summary>The value <c>update</c>.</summary>
     public static GetConfigurationProductsResponseProductMetadataValueStringWithUiControlRadioButtonUiDisabledPresetWithCreate Update { get; } = new("update");
 
     /// <summary>

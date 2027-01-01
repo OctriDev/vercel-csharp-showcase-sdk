@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallConfigResponseDraftCrs</c> object.</summary>
 public sealed record GetSecurityFirewallConfigResponseDraftCrs : SdkModel
 {
-    /// <summary>The <c>gen</c> field.</summary>
     [JsonPropertyName("gen")]
     public required GetSecurityFirewallConfigResponseDraftCrsGen Gen { get; init; }
 
-    /// <summary>The <c>java</c> field.</summary>
     [JsonPropertyName("java")]
     public required GetSecurityFirewallConfigResponseDraftCrsJava Java { get; init; }
 
-    /// <summary>The <c>lfi</c> field.</summary>
     [JsonPropertyName("lfi")]
     public required GetSecurityFirewallConfigResponseDraftCrsLfi Lfi { get; init; }
 
-    /// <summary>The <c>ma</c> field.</summary>
     [JsonPropertyName("ma")]
     public required GetSecurityFirewallConfigResponseDraftCrsMa Ma { get; init; }
 
-    /// <summary>The <c>php</c> field.</summary>
     [JsonPropertyName("php")]
     public required GetSecurityFirewallConfigResponseDraftCrsPhp Php { get; init; }
 
-    /// <summary>The <c>rce</c> field.</summary>
     [JsonPropertyName("rce")]
     public required GetSecurityFirewallConfigResponseDraftCrsRce Rce { get; init; }
 
-    /// <summary>The <c>rfi</c> field.</summary>
     [JsonPropertyName("rfi")]
     public required GetSecurityFirewallConfigResponseDraftCrsRfi Rfi { get; init; }
 
-    /// <summary>The <c>sd</c> field.</summary>
     [JsonPropertyName("sd")]
     public required GetSecurityFirewallConfigResponseDraftCrsSd Sd { get; init; }
 
-    /// <summary>The <c>sf</c> field.</summary>
     [JsonPropertyName("sf")]
     public required GetSecurityFirewallConfigResponseDraftCrsSf Sf { get; init; }
 
-    /// <summary>The <c>sqli</c> field.</summary>
     [JsonPropertyName("sqli")]
     public required GetSecurityFirewallConfigResponseDraftCrsSqli Sqli { get; init; }
 
-    /// <summary>The <c>xss</c> field.</summary>
     [JsonPropertyName("xss")]
     public required GetSecurityFirewallConfigResponseDraftCrsXss Xss { get; init; }
 }

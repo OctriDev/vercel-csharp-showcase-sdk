@@ -14,28 +14,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRoleJsonConverter))]
 public readonly record struct UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueRole ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>

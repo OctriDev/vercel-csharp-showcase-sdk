@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectTriggerDestinationInputCustomEnvironment</c> object.</summary>
 public sealed record ConnectTriggerDestinationInputCustomEnvironment : SdkModel, IConnectTriggerDestinationInput
 {
     /// <summary>Project that receives matching trigger requests.</summary>

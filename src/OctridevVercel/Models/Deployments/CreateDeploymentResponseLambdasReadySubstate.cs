@@ -16,13 +16,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasReadySubstateJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasReadySubstate(string Value)
 {
-    /// <summary>The value <c>PROMOTED</c>.</summary>
     public static CreateDeploymentResponseLambdasReadySubstate Promoted { get; } = new("PROMOTED");
 
-    /// <summary>The value <c>ROLLING</c>.</summary>
     public static CreateDeploymentResponseLambdasReadySubstate Rolling { get; } = new("ROLLING");
 
-    /// <summary>The value <c>STAGED</c>.</summary>
     public static CreateDeploymentResponseLambdasReadySubstate Staged { get; } = new("STAGED");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasReadySubstate"/>.</summary>

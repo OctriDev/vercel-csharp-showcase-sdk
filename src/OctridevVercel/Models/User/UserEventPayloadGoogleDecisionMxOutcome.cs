@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadGoogleDecisionMxOutcomeJsonConverter))]
 public readonly record struct UserEventPayloadGoogleDecisionMxOutcome(string Value)
 {
-    /// <summary>The value <c>google</c>.</summary>
     public static UserEventPayloadGoogleDecisionMxOutcome Google { get; } = new("google");
 
-    /// <summary>The value <c>lookup-error</c>.</summary>
     public static UserEventPayloadGoogleDecisionMxOutcome LookupError { get; } = new("lookup-error");
 
-    /// <summary>The value <c>non-google</c>.</summary>
     public static UserEventPayloadGoogleDecisionMxOutcome NonGoogle { get; } = new("non-google");
 
-    /// <summary>The value <c>not-checked</c>.</summary>
     public static UserEventPayloadGoogleDecisionMxOutcome NotChecked { get; } = new("not-checked");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadGoogleDecisionMxOutcome"/>.</summary>

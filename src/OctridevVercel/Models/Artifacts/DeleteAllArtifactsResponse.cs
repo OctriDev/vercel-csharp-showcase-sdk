@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteAllArtifactsResponse</c> object.</summary>
 public sealed record DeleteAllArtifactsResponse : SdkModel
 {
-    /// <summary>The <c>deletedCount</c> field.</summary>
     [JsonPropertyName("deletedCount")]
     public required double DeletedCount { get; init; }
 }

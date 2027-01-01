@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScopeJsonConverter))]
 public readonly record struct UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope All { get; } = new("all");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope Preview { get; } = new("preview");
 
     /// <summary>

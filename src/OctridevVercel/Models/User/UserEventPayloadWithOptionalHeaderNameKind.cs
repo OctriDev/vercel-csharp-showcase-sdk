@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithOptionalHeaderNameKindJsonConverter))]
 public readonly record struct UserEventPayloadWithOptionalHeaderNameKind(string Value)
 {
-    /// <summary>The value <c>connectSrc</c>.</summary>
     public static UserEventPayloadWithOptionalHeaderNameKind ConnectSrc { get; } = new("connectSrc");
 
-    /// <summary>The value <c>script</c>.</summary>
     public static UserEventPayloadWithOptionalHeaderNameKind Script { get; } = new("script");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithOptionalHeaderNameKind"/>.</summary>

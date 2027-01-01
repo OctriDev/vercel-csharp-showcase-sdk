@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateResourceOwnershipJsonConverter))]
 public readonly record struct UpdateResourceOwnership(string Value)
 {
-    /// <summary>The value <c>owned</c>.</summary>
     public static UpdateResourceOwnership Owned { get; } = new("owned");
 
-    /// <summary>The value <c>linked</c>.</summary>
     public static UpdateResourceOwnership Linked { get; } = new("linked");
 
-    /// <summary>The value <c>sandbox</c>.</summary>
     public static UpdateResourceOwnership Sandbox { get; } = new("sandbox");
 
     /// <summary>Converts a string to a <see cref="UpdateResourceOwnership"/>.</summary>

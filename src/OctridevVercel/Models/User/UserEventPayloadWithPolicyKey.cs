@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPolicyKey : SdkModel
 {
-    /// <summary>The <c>issuerId</c> field.</summary>
     [JsonPropertyName("issuerId")]
     public required string IssuerId { get; init; }
 
-    /// <summary>The <c>issuerName</c> field.</summary>
     [JsonPropertyName("issuerName")]
     public required string IssuerName { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 
-    /// <summary>The <c>policyKey</c> field.</summary>
     [JsonPropertyName("policyKey")]
     public required string PolicyKey { get; init; }
 }

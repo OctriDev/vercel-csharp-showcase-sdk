@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ReadAccessGroupResponseEntitlementJsonConverter))]
 public readonly record struct ReadAccessGroupResponseEntitlement(string Value)
 {
-    /// <summary>The value <c>v0</c>.</summary>
     public static ReadAccessGroupResponseEntitlement V0 { get; } = new("v0");
 
     /// <summary>Converts a string to a <see cref="ReadAccessGroupResponseEntitlement"/>.</summary>

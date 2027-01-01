@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsStaticIpsEnabledJsonConverter))]
 public readonly record struct ListProjectsStaticIpsEnabled(string Value)
 {
-    /// <summary>The value <c>0</c>.</summary>
     public static ListProjectsStaticIpsEnabled Value0 { get; } = new("0");
 
-    /// <summary>The value <c>1</c>.</summary>
     public static ListProjectsStaticIpsEnabled Value1 { get; } = new("1");
 
     /// <summary>Converts a string to a <see cref="ListProjectsStaticIpsEnabled"/>.</summary>

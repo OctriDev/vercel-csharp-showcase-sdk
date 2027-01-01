@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyWithValueHostnameAndIdValue</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyWithValueHostnameAndIdValue : SdkModel
 {
-    /// <summary>The <c>hostname</c> field.</summary>
     [JsonPropertyName("hostname")]
     public required string Hostname { get; init; }
 
-    /// <summary>The <c>ip</c> field.</summary>
     [JsonPropertyName("ip")]
     public required string Ip { get; init; }
 
-    /// <summary>The <c>notes</c> field.</summary>
     [JsonPropertyName("notes")]
     public string? Notes { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateFirewallConfigBodyWithValueHostnameAndIdValueAction Action { get; init; }
 }

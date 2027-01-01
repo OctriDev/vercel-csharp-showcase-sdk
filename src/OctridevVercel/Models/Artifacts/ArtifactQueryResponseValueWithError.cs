@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ArtifactQueryResponseValueWithError</c> object.</summary>
 public sealed record ArtifactQueryResponseValueWithError : SdkModel, IArtifactQueryResponseValue
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required ArtifactQueryResponseValueWithErrorError Error { get; init; }
 }

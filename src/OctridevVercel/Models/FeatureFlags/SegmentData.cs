@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentData</c> object.</summary>
 public sealed record SegmentData : SdkModel
 {
-    /// <summary>The <c>exclude</c> field.</summary>
     [JsonPropertyName("exclude")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<SegmentDataExcludeValueValue>>>? Exclude { get; init; }
 
-    /// <summary>The <c>include</c> field.</summary>
     [JsonPropertyName("include")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<SegmentDataIncludeValueValue>>>? Include { get; init; }
 
-    /// <summary>The <c>rules</c> field.</summary>
     [JsonPropertyName("rules")]
     public IReadOnlyList<SegmentDataRule>? Rules { get; init; }
 }

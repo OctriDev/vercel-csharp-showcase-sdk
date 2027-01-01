@@ -26,22 +26,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamDeploymentPolicyDeploymentSourceSourceJsonConverter))]
 public readonly record struct TeamDeploymentPolicyDeploymentSourceSource(string Value)
 {
-    /// <summary>The value <c>cli</c>.</summary>
     public static TeamDeploymentPolicyDeploymentSourceSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>deploy-hook</c>.</summary>
     public static TeamDeploymentPolicyDeploymentSourceSource DeployHook { get; } = new("deploy-hook");
 
-    /// <summary>The value <c>git</c>.</summary>
     public static TeamDeploymentPolicyDeploymentSourceSource Git { get; } = new("git");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static TeamDeploymentPolicyDeploymentSourceSource Integration { get; } = new("integration");
 
-    /// <summary>The value <c>rest-api</c>.</summary>
     public static TeamDeploymentPolicyDeploymentSourceSource RestApi { get; } = new("rest-api");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static TeamDeploymentPolicyDeploymentSourceSource V0 { get; } = new("v0");
 
     /// <summary>Converts a string to a <see cref="TeamDeploymentPolicyDeploymentSourceSource"/>.</summary>

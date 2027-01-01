@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PatchEdgeConfigItemsRequestItemsItemDelete</c> object.</summary>
 public sealed record PatchEdgeConfigItemsRequestItemsItemDelete
     : SdkModel,
         IPatchEdgeConfigItemsRequestItemsItem,
@@ -13,15 +12,12 @@ public sealed record PatchEdgeConfigItemsRequestItemsItemDelete
     [JsonPropertyName("operation")]
     public string Operation { get; } = "delete";
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public JsonNode? Value { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 

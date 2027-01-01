@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles : SdkModel
 {
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermission>? TeamPermissions { get; init; }
 
-    /// <summary>The <c>teamRoles</c> field.</summary>
     [JsonPropertyName("teamRoles")]
     public required IReadOnlyList<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRole> TeamRoles { get; init; }
 }

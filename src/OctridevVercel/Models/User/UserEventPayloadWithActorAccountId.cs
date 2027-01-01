@@ -65,22 +65,18 @@ public sealed record UserEventPayloadWithActorAccountId : SdkModel
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? InstallationId { get; init; }
 
-    /// <summary>The <c>outcome</c> field.</summary>
     [JsonPropertyName("outcome")]
     [JsonRequired]
     public required UserEventPayloadWithActorAccountIdOutcome Outcome { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     [JsonRequired]
     public required UserEventPayloadWithActorAccountIdProvider Provider { get; init; }
 
-    /// <summary>The <c>resultCommitSha</c> field.</summary>
     [JsonPropertyName("resultCommitSha")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? ResultCommitSha { get; init; }
 
-    /// <summary>The <c>sourceCommitSha</c> field.</summary>
     [JsonPropertyName("sourceCommitSha")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? SourceCommitSha { get; init; }
@@ -93,7 +89,6 @@ public sealed record UserEventPayloadWithActorAccountId : SdkModel
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? SourceRepo { get; init; }
 
-    /// <summary>The <c>usedAppToken</c> field.</summary>
     [JsonPropertyName("usedAppToken")]
     [JsonRequired]
     public required bool UsedAppToken { get; init; }

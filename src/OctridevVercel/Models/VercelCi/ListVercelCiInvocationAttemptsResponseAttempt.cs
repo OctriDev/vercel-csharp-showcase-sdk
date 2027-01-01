@@ -3,66 +3,50 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationAttemptsResponseAttempt</c> object.</summary>
 public sealed record ListVercelCiInvocationAttemptsResponseAttempt : SdkModel
 {
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>attempt</c> field.</summary>
     [JsonPropertyName("attempt")]
     public required double Attempt { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required IListVercelCiInvocationAttemptsResponseAttemptsItemSource Source { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>repositoryKey</c> field.</summary>
     [JsonPropertyName("repositoryKey")]
     public required string RepositoryKey { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>commitSha</c> field.</summary>
     [JsonPropertyName("commitSha")]
     public required string CommitSha { get; init; }
 
-    /// <summary>The <c>skipped</c> field.</summary>
     [JsonPropertyName("skipped")]
     public ListVercelCiInvocationAttemptsResponseAttemptSkipped? Skipped { get; init; }
 
-    /// <summary>The <c>bootstrappingStarted</c> field.</summary>
     [JsonPropertyName("bootstrappingStarted")]
     public ListVercelCiInvocationAttemptsResponseAttemptBootstrappingStarted? BootstrappingStarted { get; init; }
 
-    /// <summary>The <c>bootstrappingFailed</c> field.</summary>
     [JsonPropertyName("bootstrappingFailed")]
     public ListVercelCiInvocationAttemptsResponseAttemptBootstrappingFailed? BootstrappingFailed { get; init; }
 
-    /// <summary>The <c>sandboxSnapshotted</c> field.</summary>
     [JsonPropertyName("sandboxSnapshotted")]
     public ListVercelCiInvocationAttemptsResponseAttemptSandboxSnapshotted? SandboxSnapshotted { get; init; }
 
-    /// <summary>The <c>sandboxNamed</c> field.</summary>
     [JsonPropertyName("sandboxNamed")]
     public ListVercelCiInvocationAttemptsResponseAttemptSandboxNamed? SandboxNamed { get; init; }
 
-    /// <summary>The <c>jobDefinitionsCreated</c> field.</summary>
     [JsonPropertyName("jobDefinitionsCreated")]
     public ListVercelCiInvocationAttemptsResponseAttemptJobDefinitionsCreated? JobDefinitionsCreated { get; init; }
 
-    /// <summary>The <c>completed</c> field.</summary>
     [JsonPropertyName("completed")]
     public ListVercelCiInvocationAttemptsResponseAttemptCompleted? Completed { get; init; }
 
@@ -78,7 +62,6 @@ public sealed record ListVercelCiInvocationAttemptsResponseAttempt : SdkModel
     [JsonPropertyName("runConclusion")]
     public ListVercelCiInvocationAttemptsResponseAttemptRunConclusion? RunConclusion { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required string Status { get; init; }
 }

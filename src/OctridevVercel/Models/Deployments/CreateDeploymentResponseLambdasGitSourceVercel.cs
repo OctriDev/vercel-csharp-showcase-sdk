@@ -3,40 +3,31 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasGitSourceVercel</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasGitSourceVercel
     : SdkModel,
         ICreateDeploymentResponseLambdasGitSource
 {
-    /// <summary>The <c>commitMetadata</c> field.</summary>
     [JsonPropertyName("commitMetadata")]
     public CreateDeploymentResponseLambdasGitSourceVercelCommitMetadata? CommitMetadata { get; init; }
 
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     public string? Org { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public double? PrId { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public string? Ref { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public string? Repo { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     public required string RepoId { get; init; }
 
-    /// <summary>The <c>repoPushedAt</c> field.</summary>
     [JsonPropertyName("repoPushedAt")]
     public double? RepoPushedAt { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 

@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItem</c> object.
-/// </summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItem : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
@@ -16,7 +12,6 @@ public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigura
     [JsonPropertyName("subtotal")]
     public required string Subtotal { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemType Type { get; init; }
 

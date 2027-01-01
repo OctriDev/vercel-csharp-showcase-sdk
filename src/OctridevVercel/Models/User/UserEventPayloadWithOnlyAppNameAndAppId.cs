@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyAppNameAndAppId : SdkModel
 {
-    /// <summary>The <c>appId</c> field.</summary>
     [JsonPropertyName("appId")]
     public string? AppId { get; init; }
 
-    /// <summary>The <c>appName</c> field.</summary>
     [JsonPropertyName("appName")]
     public required string AppName { get; init; }
 }

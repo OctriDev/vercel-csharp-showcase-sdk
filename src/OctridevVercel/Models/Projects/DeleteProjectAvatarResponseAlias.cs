@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseAlias</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseAlias : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,46 +18,36 @@ public sealed record DeleteProjectAvatarResponseAlias : SdkModel
         Domain = null!;
     }
 
-    /// <summary>The <c>configuredBy</c> field.</summary>
     [JsonPropertyName("configuredBy")]
     public DeleteProjectAvatarResponseAliasConfiguredBy? ConfiguredBy { get; init; }
 
-    /// <summary>The <c>configuredChangedAt</c> field.</summary>
     [JsonPropertyName("configuredChangedAt")]
     public double? ConfiguredChangedAt { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>deployment</c> field.</summary>
     [JsonPropertyName("deployment")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required DeleteProjectAvatarResponseAliasDeployment? Deployment { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     [JsonRequired]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>environment</c> field.</summary>
     [JsonPropertyName("environment")]
     [JsonRequired]
     public required DeleteProjectAvatarResponseAliasEnvironment Environment { get; init; }
 
-    /// <summary>The <c>gitBranch</c> field.</summary>
     [JsonPropertyName("gitBranch")]
     public string? GitBranch { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public string? Redirect { get; init; }
 
-    /// <summary>The <c>redirectStatusCode</c> field.</summary>
     [JsonPropertyName("redirectStatusCode")]
     public double? RedirectStatusCode { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     [JsonRequired]
     public required DeleteProjectAvatarResponseAliasTarget Target { get; init; }

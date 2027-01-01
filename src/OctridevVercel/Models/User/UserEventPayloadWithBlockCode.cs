@@ -22,11 +22,9 @@ public sealed record UserEventPayloadWithBlockCode : SdkModel
     [JsonPropertyName("stripeOrganisation")]
     public string? StripeOrganisation { get; init; }
 
-    /// <summary>The <c>blockCode</c> field.</summary>
     [JsonPropertyName("blockCode")]
     public required string BlockCode { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public required string Reason { get; init; }
 }

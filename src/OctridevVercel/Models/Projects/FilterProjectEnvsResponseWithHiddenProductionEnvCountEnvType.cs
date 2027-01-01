@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvTypeJsonConverter))]
 public readonly record struct FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>plain</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvType Plain { get; } = new("plain");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvType Secret { get; } = new("secret");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvType Sensitive { get; } = new("sensitive");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvType System { get; } = new("system");
 
     /// <summary>

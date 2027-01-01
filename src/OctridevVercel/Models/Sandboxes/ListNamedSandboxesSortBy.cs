@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListNamedSandboxesSortByJsonConverter))]
 public readonly record struct ListNamedSandboxesSortBy(string Value)
 {
-    /// <summary>The value <c>createdAt</c>.</summary>
     public static ListNamedSandboxesSortBy CreatedAt { get; } = new("createdAt");
 
-    /// <summary>The value <c>name</c>.</summary>
     public static ListNamedSandboxesSortBy Name { get; } = new("name");
 
-    /// <summary>The value <c>statusUpdatedAt</c>.</summary>
     public static ListNamedSandboxesSortBy StatusUpdatedAt { get; } = new("statusUpdatedAt");
 
-    /// <summary>The value <c>currentSnapshotId</c>.</summary>
     public static ListNamedSandboxesSortBy CurrentSnapshotId { get; } = new("currentSnapshotId");
 
     /// <summary>Converts a string to a <see cref="ListNamedSandboxesSortBy"/>.</summary>

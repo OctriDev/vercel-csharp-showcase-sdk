@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemSecurityFirewallRouteTransformTarget</c> object.</summary>
 public sealed record ListProjectsResponseItemSecurityFirewallRouteTransformTarget : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 }

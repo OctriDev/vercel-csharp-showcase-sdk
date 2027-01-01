@@ -11,19 +11,15 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UpdateMicrofrontendsResponseCustomEnvironmentDomainVerification : SdkModel
 {
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public required string Reason { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

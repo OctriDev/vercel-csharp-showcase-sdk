@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The project settings which was used for this deployment</summary>
 public sealed record GetDeploymentsResponseDeploymentProjectSettings : SdkModel
 {
-    /// <summary>The <c>buildCommand</c> field.</summary>
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customerSupportCodeVisibility</c> field.</summary>
     [JsonPropertyName("customerSupportCodeVisibility")]
     public bool? CustomerSupportCodeVisibility { get; init; }
 
-    /// <summary>The <c>devCommand</c> field.</summary>
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public GetDeploymentsResponseDeploymentProjectSettingsFramework? Framework { get; init; }
 
@@ -34,43 +28,33 @@ public sealed record GetDeploymentsResponseDeploymentProjectSettings : SdkModel
     [JsonPropertyName("gitComments")]
     public GetDeploymentsResponseDeploymentProjectSettingsGitComments? GitComments { get; init; }
 
-    /// <summary>The <c>gitForkProtection</c> field.</summary>
     [JsonPropertyName("gitForkProtection")]
     public bool? GitForkProtection { get; init; }
 
-    /// <summary>The <c>gitLFS</c> field.</summary>
     [JsonPropertyName("gitLFS")]
     public bool? GitLfs { get; init; }
 
-    /// <summary>The <c>installCommand</c> field.</summary>
     [JsonPropertyName("installCommand")]
     public string? InstallCommand { get; init; }
 
-    /// <summary>The <c>nodeVersion</c> field.</summary>
     [JsonPropertyName("nodeVersion")]
     public GetDeploymentsResponseDeploymentProjectSettingsNodeVersion? NodeVersion { get; init; }
 
-    /// <summary>The <c>outputDirectory</c> field.</summary>
     [JsonPropertyName("outputDirectory")]
     public string? OutputDirectory { get; init; }
 
-    /// <summary>The <c>rootDirectory</c> field.</summary>
     [JsonPropertyName("rootDirectory")]
     public string? RootDirectory { get; init; }
 
-    /// <summary>The <c>skipGitConnectDuringLink</c> field.</summary>
     [JsonPropertyName("skipGitConnectDuringLink")]
     public bool? SkipGitConnectDuringLink { get; init; }
 
-    /// <summary>The <c>sourceFilesOutsideRootDirectory</c> field.</summary>
     [JsonPropertyName("sourceFilesOutsideRootDirectory")]
     public bool? SourceFilesOutsideRootDirectory { get; init; }
 
-    /// <summary>The <c>speedInsights</c> field.</summary>
     [JsonPropertyName("speedInsights")]
     public GetDeploymentsResponseDeploymentProjectSettingsSpeedInsights? SpeedInsights { get; init; }
 
-    /// <summary>The <c>webAnalytics</c> field.</summary>
     [JsonPropertyName("webAnalytics")]
     public GetDeploymentsResponseDeploymentProjectSettingsWebAnalytics? WebAnalytics { get; init; }
 }

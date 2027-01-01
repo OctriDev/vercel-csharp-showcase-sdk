@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConnectorAuthorizationRequestResponse</c> object.</summary>
 public sealed record CreateConnectorAuthorizationRequestResponse : SdkModel
 {
-    /// <summary>The <c>connector</c> field.</summary>
     [JsonPropertyName("connector")]
     public required CreateConnectorAuthorizationRequestResponseConnector Connector { get; init; }
 
-    /// <summary>The <c>deviceCode</c> field.</summary>
     [JsonPropertyName("deviceCode")]
     public string? DeviceCode { get; init; }
 
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required double ExpiresAt { get; init; }
 
-    /// <summary>The <c>request</c> field.</summary>
     [JsonPropertyName("request")]
     public required string Request { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 
-    /// <summary>The <c>verifier</c> field.</summary>
     [JsonPropertyName("verifier")]
     public required string Verifier { get; init; }
 }

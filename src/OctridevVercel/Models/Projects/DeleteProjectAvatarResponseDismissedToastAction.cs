@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseDismissedToastActionJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseDismissedToastAction(string Value)
 {
-    /// <summary>The value <c>accept</c>.</summary>
     public static DeleteProjectAvatarResponseDismissedToastAction Accept { get; } = new("accept");
 
-    /// <summary>The value <c>cancel</c>.</summary>
     public static DeleteProjectAvatarResponseDismissedToastAction Cancel { get; } = new("cancel");
 
-    /// <summary>The value <c>delete</c>.</summary>
     public static DeleteProjectAvatarResponseDismissedToastAction Delete { get; } = new("delete");
 
     /// <summary>Converts a string to a <see cref="DeleteProjectAvatarResponseDismissedToastAction"/>.</summary>

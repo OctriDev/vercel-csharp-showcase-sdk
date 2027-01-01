@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNextRole : SdkModel
 {
-    /// <summary>The <c>accessGroup</c> field.</summary>
     [JsonPropertyName("accessGroup")]
     public required UserEventPayloadWithNextRoleAccessGroup AccessGroup { get; init; }
 
-    /// <summary>The <c>next_role</c> field.</summary>
     [JsonPropertyName("next_role")]
     public UserEventPayloadWithNextRoleNextRole? NextRole { get; init; }
 
-    /// <summary>The <c>previous_role</c> field.</summary>
     [JsonPropertyName("previous_role")]
     public UserEventPayloadWithNextRolePreviousRole? PreviousRole { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithNextRoleProject Project { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateTeamAttributionUtm</c> object.</summary>
 public sealed record CreateTeamAttributionUtm : SdkModel
 {
     /// <summary>UTM source</summary>

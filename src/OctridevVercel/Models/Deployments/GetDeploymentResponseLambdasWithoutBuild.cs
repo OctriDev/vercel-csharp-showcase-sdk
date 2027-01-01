@@ -29,11 +29,9 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("aliasError")]
     public GetDeploymentResponseLambdasWithoutBuildAliasError? AliasError { get; init; }
 
-    /// <summary>The <c>aliasFinal</c> field.</summary>
     [JsonPropertyName("aliasFinal")]
     public string? AliasFinal { get; init; }
 
-    /// <summary>The <c>aliasWarning</c> field.</summary>
     [JsonPropertyName("aliasWarning")]
     public GetDeploymentResponseLambdasWithoutBuildAliasWarning? AliasWarning { get; init; }
 
@@ -41,11 +39,9 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("autoAssignCustomDomains")]
     public bool? AutoAssignCustomDomains { get; init; }
 
-    /// <summary>The <c>automaticAliases</c> field.</summary>
     [JsonPropertyName("automaticAliases")]
     public IReadOnlyList<string>? AutomaticAliases { get; init; }
 
-    /// <summary>The <c>bootedAt</c> field.</summary>
     [JsonPropertyName("bootedAt")]
     public required double BootedAt { get; init; }
 
@@ -53,27 +49,21 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("buildContainerFinishedAt")]
     public double? BuildContainerFinishedAt { get; init; }
 
-    /// <summary>The <c>buildErrorAt</c> field.</summary>
     [JsonPropertyName("buildErrorAt")]
     public double? BuildErrorAt { get; init; }
 
-    /// <summary>The <c>buildingAt</c> field.</summary>
     [JsonPropertyName("buildingAt")]
     public required double BuildingAt { get; init; }
 
-    /// <summary>The <c>buildSkipped</c> field.</summary>
     [JsonPropertyName("buildSkipped")]
     public required bool BuildSkipped { get; init; }
 
-    /// <summary>The <c>canceledAt</c> field.</summary>
     [JsonPropertyName("canceledAt")]
     public double? CanceledAt { get; init; }
 
-    /// <summary>The <c>checksConclusion</c> field.</summary>
     [JsonPropertyName("checksConclusion")]
     public GetDeploymentResponseLambdasWithoutBuildChecksConclusion? ChecksConclusion { get; init; }
 
-    /// <summary>The <c>checksState</c> field.</summary>
     [JsonPropertyName("checksState")]
     public GetDeploymentResponseLambdasWithoutBuildChecksState? ChecksState { get; init; }
 
@@ -85,7 +75,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("creator")]
     public required GetDeploymentResponseLambdasWithoutBuildCreator Creator { get; init; }
 
-    /// <summary>The <c>customEnvironment</c> field.</summary>
     [JsonPropertyName("customEnvironment")]
     public IGetDeploymentResponseLambdasWithoutBuildCustomEnvironment? CustomEnvironment { get; init; }
 
@@ -104,23 +93,18 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("duration")]
     public required GetDeploymentResponseLambdasWithoutBuildDuration Duration { get; init; }
 
-    /// <summary>The <c>errorCode</c> field.</summary>
     [JsonPropertyName("errorCode")]
     public string? ErrorCode { get; init; }
 
-    /// <summary>The <c>errorLink</c> field.</summary>
     [JsonPropertyName("errorLink")]
     public string? ErrorLink { get; init; }
 
-    /// <summary>The <c>errorMessage</c> field.</summary>
     [JsonPropertyName("errorMessage")]
     public string? ErrorMessage { get; init; }
 
-    /// <summary>The <c>errorStep</c> field.</summary>
     [JsonPropertyName("errorStep")]
     public string? ErrorStep { get; init; }
 
-    /// <summary>The <c>gitSource</c> field.</summary>
     [JsonPropertyName("gitSource")]
     public IGetDeploymentResponseLambdasWithoutBuildGitSource? GitSource { get; init; }
 
@@ -128,15 +112,12 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>initReadyAt</c> field.</summary>
     [JsonPropertyName("initReadyAt")]
     public double? InitReadyAt { get; init; }
 
-    /// <summary>The <c>isFirstBranchDeployment</c> field.</summary>
     [JsonPropertyName("isFirstBranchDeployment")]
     public bool? IsFirstBranchDeployment { get; init; }
 
-    /// <summary>The <c>lambdas</c> field.</summary>
     [JsonPropertyName("lambdas")]
     public IReadOnlyList<GetDeploymentResponseLambdasWithoutBuildLambda>? Lambdas { get; init; }
 
@@ -147,7 +128,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("manualProvisioning")]
     public GetDeploymentResponseLambdasWithoutBuildManualProvisioning? ManualProvisioning { get; init; }
 
-    /// <summary>The <c>meta</c> field.</summary>
     [JsonPropertyName("meta")]
     public required IReadOnlyDictionary<string, string> Meta { get; init; }
 
@@ -161,15 +141,12 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("nodeVersion")]
     public GetDeploymentResponseLambdasWithoutBuildNodeVersion? NodeVersion { get; init; }
 
-    /// <summary>The <c>oidcTokenClaims</c> field.</summary>
     [JsonPropertyName("oidcTokenClaims")]
     public GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims? OidcTokenClaims { get; init; }
 
-    /// <summary>The <c>oomReport</c> field.</summary>
     [JsonPropertyName("oomReport")]
     public GetDeploymentResponseLambdasWithoutBuildOomReport? OomReport { get; init; }
 
-    /// <summary>The <c>originCacheRegion</c> field.</summary>
     [JsonPropertyName("originCacheRegion")]
     public string? OriginCacheRegion { get; init; }
 
@@ -181,7 +158,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("passiveRegions")]
     public IReadOnlyList<string>? PassiveRegions { get; init; }
 
-    /// <summary>The <c>prebuilt</c> field.</summary>
     [JsonPropertyName("prebuilt")]
     public bool? Prebuilt { get; init; }
 
@@ -197,7 +173,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("public")]
     public required bool Public { get; init; }
 
-    /// <summary>The <c>ready</c> field.</summary>
     [JsonPropertyName("ready")]
     public double? Ready { get; init; }
 
@@ -207,7 +182,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("readyState")]
     public required GetDeploymentResponseLambdasWithoutBuildReadyState ReadyState { get; init; }
 
-    /// <summary>The <c>readyStateReason</c> field.</summary>
     [JsonPropertyName("readyStateReason")]
     public string? ReadyStateReason { get; init; }
 
@@ -234,7 +208,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("source")]
     public GetDeploymentResponseLambdasWithoutBuildSource? Source { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetDeploymentResponseLambdasWithoutBuildStatus Status { get; init; }
 
@@ -250,7 +223,6 @@ public sealed record GetDeploymentResponseLambdasWithoutBuild : SdkModel, IGetDe
     [JsonPropertyName("team")]
     public GetDeploymentResponseLambdasWithoutBuildTeam? Team { get; init; }
 
-    /// <summary>The <c>ttyBuildLogs</c> field.</summary>
     [JsonPropertyName("ttyBuildLogs")]
     public bool? TtyBuildLogs { get; init; }
 

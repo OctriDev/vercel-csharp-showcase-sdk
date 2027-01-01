@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseSsoProtectionDeploymentTypeJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseSsoProtectionDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UploadProjectAvatarResponseSsoProtectionDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UploadProjectAvatarResponseSsoProtectionDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UploadProjectAvatarResponseSsoProtectionDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UploadProjectAvatarResponseSsoProtectionDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseSsoProtectionDeploymentType"/>.</summary>

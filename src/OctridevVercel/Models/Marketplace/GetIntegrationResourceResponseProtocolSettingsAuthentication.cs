@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationResourceResponseProtocolSettingsAuthentication</c> object.</summary>
 public sealed record GetIntegrationResourceResponseProtocolSettingsAuthentication : SdkModel
 {
-    /// <summary>The <c>appUrls</c> field.</summary>
     [JsonPropertyName("appUrls")]
     public IReadOnlyList<GetIntegrationResourceResponseProtocolSettingsAuthenticationAppUrl>? AppUrls { get; init; }
 }

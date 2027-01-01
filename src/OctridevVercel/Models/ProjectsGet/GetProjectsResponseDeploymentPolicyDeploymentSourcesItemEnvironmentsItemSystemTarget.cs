@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTargetJsonConverter))]
 public readonly record struct GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget Production { get; } = new("production");
 
     /// <summary>

@@ -18,11 +18,9 @@ public sealed record UserEventPayloadWithNullableLogDrainUrl : SdkModel
         LogDrainUrl = logDrainUrl;
     }
 
-    /// <summary>The <c>integrationName</c> field.</summary>
     [JsonPropertyName("integrationName")]
     public string? IntegrationName { get; init; }
 
-    /// <summary>The <c>logDrainUrl</c> field.</summary>
     [JsonPropertyName("logDrainUrl")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? LogDrainUrl { get; init; }

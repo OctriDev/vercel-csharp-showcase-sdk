@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDomainsResponseDomain</c> object.</summary>
 public sealed record GetDomainsResponseDomain : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -96,12 +95,10 @@ public sealed record GetDomainsResponseDomain : SdkModel
     [JsonRequired]
     public required GetDomainsResponseDomainServiceType ServiceType { get; init; }
 
-    /// <summary>The <c>suffix</c> field.</summary>
     [JsonPropertyName("suffix")]
     [JsonRequired]
     public required bool Suffix { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? TeamId { get; init; }
@@ -119,7 +116,6 @@ public sealed record GetDomainsResponseDomain : SdkModel
     [JsonPropertyName("transferStartedAt")]
     public double? TransferStartedAt { get; init; }
 
-    /// <summary>The <c>userId</c> field.</summary>
     [JsonPropertyName("userId")]
     [JsonRequired]
     public required string UserId { get; init; }

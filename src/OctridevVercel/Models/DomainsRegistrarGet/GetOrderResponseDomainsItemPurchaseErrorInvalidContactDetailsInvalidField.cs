@@ -14,40 +14,28 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidFieldJsonConverter))]
 public readonly record struct GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField(string Value)
 {
-    /// <summary>The value <c>firstName</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField FirstName { get; } = new("firstName");
 
-    /// <summary>The value <c>lastName</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField LastName { get; } = new("lastName");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField Email { get; } = new("email");
 
-    /// <summary>The value <c>phone</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField Phone { get; } = new("phone");
 
-    /// <summary>The value <c>address1</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField Address1 { get; } = new("address1");
 
-    /// <summary>The value <c>address2</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField Address2 { get; } = new("address2");
 
-    /// <summary>The value <c>city</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField City { get; } = new("city");
 
-    /// <summary>The value <c>state</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField State { get; } = new("state");
 
-    /// <summary>The value <c>zip</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField Zip { get; } = new("zip");
 
-    /// <summary>The value <c>country</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField Country { get; } = new("country");
 
-    /// <summary>The value <c>companyName</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField CompanyName { get; } = new("companyName");
 
-    /// <summary>The value <c>fax</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseErrorInvalidContactDetailsInvalidField Fax { get; } = new("fax");
 
     /// <summary>

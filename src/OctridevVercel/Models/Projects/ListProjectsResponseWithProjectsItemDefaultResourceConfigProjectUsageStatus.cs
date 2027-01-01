@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectUsageStatus</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectUsageStatus : SdkModel
 {
     /// <summary>Timestamp until which throttling is bypassed (project pays list rates for overage).</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateVersionResponse</c> object.</summary>
 public sealed record UpdateVersionResponse : SdkModel
 {
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required UpdateVersionResponseVersion Version { get; init; }
 }

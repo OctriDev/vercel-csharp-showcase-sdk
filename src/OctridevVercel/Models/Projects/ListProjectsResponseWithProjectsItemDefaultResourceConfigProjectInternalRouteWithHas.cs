@@ -3,22 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectInternalRouteWithHas</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectInternalRouteWithHas
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectInternalRoute
 {
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public required IReadOnlyList<IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectInternalRouteWithHasHas> Has { get; init; }
 
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectInternalRouteWithHasMitigate Mitigate { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public string? Src { get; init; }
 }

@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithScopeTypeApiKeyChangeJsonConverter))]
 public readonly record struct UserEventPayloadWithScopeTypeApiKeyChange(string Value)
 {
-    /// <summary>The value <c>disable</c>.</summary>
     public static UserEventPayloadWithScopeTypeApiKeyChange Disable { get; } = new("disable");
 
-    /// <summary>The value <c>enable</c>.</summary>
     public static UserEventPayloadWithScopeTypeApiKeyChange Enable { get; } = new("enable");
 
-    /// <summary>The value <c>remove</c>.</summary>
     public static UserEventPayloadWithScopeTypeApiKeyChange Remove { get; } = new("remove");
 
-    /// <summary>The value <c>set</c>.</summary>
     public static UserEventPayloadWithScopeTypeApiKeyChange Set { get; } = new("set");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithScopeTypeApiKeyChange"/>.</summary>

@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateStorageStoresBlobResponseStoreProjectFilterGit</c> object.</summary>
 public sealed record CreateStorageStoresBlobResponseStoreProjectFilterGit : SdkModel
 {
-    /// <summary>The <c>owners</c> field.</summary>
     [JsonPropertyName("owners")]
     public IReadOnlyList<string>? Owners { get; init; }
 
-    /// <summary>The <c>providers</c> field.</summary>
     [JsonPropertyName("providers")]
     public required CreateStorageStoresBlobResponseStoreProjectFilterGitProviders Providers { get; init; }
 
-    /// <summary>The <c>repos</c> field.</summary>
     [JsonPropertyName("repos")]
     public IReadOnlyList<string>? Repos { get; init; }
 }

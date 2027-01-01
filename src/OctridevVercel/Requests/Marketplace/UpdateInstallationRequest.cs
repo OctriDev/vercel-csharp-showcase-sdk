@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="MarketplaceClient.UpdateInstallationAsync"/>.</summary>
 public sealed record UpdateInstallationRequest
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public UpdateInstallationStatus? Status { get; init; }
 
-    /// <summary>The <c>externalId</c> field.</summary>
     [JsonPropertyName("externalId")]
     public string? ExternalId { get; init; }
 
-    /// <summary>The <c>billingPlan</c> field.</summary>
     [JsonPropertyName("billingPlan")]
     public UpdateInstallationBillingPlan? BillingPlan { get; init; }
 

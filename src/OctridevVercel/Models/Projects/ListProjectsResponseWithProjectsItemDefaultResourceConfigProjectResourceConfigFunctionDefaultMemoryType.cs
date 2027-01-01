@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectResourceConfigFunctionDefaultMemoryTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectResourceConfigFunctionDefaultMemoryType(string Value)
 {
-    /// <summary>The value <c>performance</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectResourceConfigFunctionDefaultMemoryType Performance { get; } = new("performance");
 
-    /// <summary>The value <c>performance_xl</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectResourceConfigFunctionDefaultMemoryType PerformanceXl { get; } = new("performance_xl");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectResourceConfigFunctionDefaultMemoryType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>standard_legacy</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectResourceConfigFunctionDefaultMemoryType StandardLegacy { get; } = new("standard_legacy");
 
     /// <summary>

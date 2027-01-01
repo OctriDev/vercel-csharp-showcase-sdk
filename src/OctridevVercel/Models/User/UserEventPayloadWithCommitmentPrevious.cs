@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithCommitmentPrevious</c> object.</summary>
 public sealed record UserEventPayloadWithCommitmentPrevious : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,17 +19,14 @@ public sealed record UserEventPayloadWithCommitmentPrevious : SdkModel
         TargetBalance = null!;
     }
 
-    /// <summary>The <c>maximumMonthlySpend</c> field.</summary>
     [JsonPropertyName("maximumMonthlySpend")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? MaximumMonthlySpend { get; init; }
 
-    /// <summary>The <c>minimumBalance</c> field.</summary>
     [JsonPropertyName("minimumBalance")]
     [JsonRequired]
     public required string MinimumBalance { get; init; }
 
-    /// <summary>The <c>targetBalance</c> field.</summary>
     [JsonPropertyName("targetBalance")]
     [JsonRequired]
     public required string TargetBalance { get; init; }

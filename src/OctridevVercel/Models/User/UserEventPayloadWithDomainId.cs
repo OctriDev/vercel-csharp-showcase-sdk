@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithDomainId : SdkModel
 {
-    /// <summary>The <c>domainId</c> field.</summary>
     [JsonPropertyName("domainId")]
     public required string DomainId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

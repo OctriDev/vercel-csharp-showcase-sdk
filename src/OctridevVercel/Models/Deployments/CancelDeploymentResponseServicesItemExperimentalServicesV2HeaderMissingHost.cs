@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesV2HeaderMissingHost</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2HeaderMissingHost
     : SdkModel,
         ICancelDeploymentResponseServicesItemExperimentalServicesV2HeaderMissing
@@ -15,7 +12,6 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2H
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required CancelDeploymentResponseServicesItemExperimentalServicesV2HeaderMissingHostValue Value { get; init; }
 }

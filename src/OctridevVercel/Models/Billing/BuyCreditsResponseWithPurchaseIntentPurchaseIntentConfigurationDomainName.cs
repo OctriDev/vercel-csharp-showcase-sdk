@@ -21,12 +21,10 @@ public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigura
         Options = null!;
     }
 
-    /// <summary>The <c>options</c> field.</summary>
     [JsonPropertyName("options")]
     [JsonRequired]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptions Options { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Output { get; init; }

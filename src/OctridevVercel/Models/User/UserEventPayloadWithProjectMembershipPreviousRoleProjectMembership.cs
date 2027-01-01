@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership</c> object.</summary>
 public sealed record UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole? Role { get; init; }
 
-    /// <summary>The <c>uid</c> field.</summary>
     [JsonPropertyName("uid")]
     public string? Uid { get; init; }
 
-    /// <summary>The <c>previousRole</c> field.</summary>
     [JsonPropertyName("previousRole")]
     public UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole? PreviousRole { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public string? Username { get; init; }
 }

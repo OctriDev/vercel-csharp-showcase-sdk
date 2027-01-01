@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListFlagVersionsResponseVersionDataStateJsonConverter))]
 public readonly record struct ListFlagVersionsResponseVersionDataState(string Value)
 {
-    /// <summary>The value <c>active</c>.</summary>
     public static ListFlagVersionsResponseVersionDataState Active { get; } = new("active");
 
-    /// <summary>The value <c>archived</c>.</summary>
     public static ListFlagVersionsResponseVersionDataState Archived { get; } = new("archived");
 
     /// <summary>Converts a string to a <see cref="ListFlagVersionsResponseVersionDataState"/>.</summary>

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseAliasDeploymentAliasError</c> object.</summary>
 public sealed record CreateProjectResponseAliasDeploymentAliasError : SdkModel
 {
-    /// <summary>The <c>code</c> field.</summary>
     [JsonPropertyName("code")]
     public required string Code { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

@@ -14,11 +14,9 @@ public sealed record StageRoutesRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>overwrite</c> field.</summary>
     [JsonPropertyName("overwrite")]
     public bool? Overwrite { get; init; }
 
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     public IReadOnlyList<StageRoutesRoute>? Routes { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayEvaluationFallbackConditionWithAny</c> object.</summary>
 public sealed record AiGatewayEvaluationFallbackConditionWithAny : SdkModel, IAiGatewayEvaluationFallbackCondition
 {
-    /// <summary>The <c>any</c> field.</summary>
     [JsonPropertyName("any")]
     public required IReadOnlyList<IAiGatewayEvaluationFallbackCondition> Any { get; init; }
 }

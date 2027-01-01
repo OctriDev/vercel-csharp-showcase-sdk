@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithNotificationDisabledReasonJsonConverter))]
 public readonly record struct GetConfigurationResponseWithNotificationDisabledReason(string Value)
 {
-    /// <summary>The value <c>account-plan-downgrade</c>.</summary>
     public static GetConfigurationResponseWithNotificationDisabledReason AccountPlanDowngrade { get; } = new("account-plan-downgrade");
 
-    /// <summary>The value <c>disabled-by-admin</c>.</summary>
     public static GetConfigurationResponseWithNotificationDisabledReason DisabledByAdmin { get; } = new("disabled-by-admin");
 
-    /// <summary>The value <c>disabled-by-owner</c>.</summary>
     public static GetConfigurationResponseWithNotificationDisabledReason DisabledByOwner { get; } = new("disabled-by-owner");
 
-    /// <summary>The value <c>feature-not-available</c>.</summary>
     public static GetConfigurationResponseWithNotificationDisabledReason FeatureNotAvailable { get; } = new("feature-not-available");
 
-    /// <summary>The value <c>original-owner-left-the-team</c>.</summary>
     public static GetConfigurationResponseWithNotificationDisabledReason OriginalOwnerLeftTheTeam { get; } = new("original-owner-left-the-team");
 
-    /// <summary>The value <c>original-owner-role-downgraded</c>.</summary>
     public static GetConfigurationResponseWithNotificationDisabledReason OriginalOwnerRoleDowngraded { get; } = new("original-owner-role-downgraded");
 
     /// <summary>Converts a string to a <see cref="GetConfigurationResponseWithNotificationDisabledReason"/>.</summary>

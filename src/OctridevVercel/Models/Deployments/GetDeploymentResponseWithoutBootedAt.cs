@@ -8,11 +8,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetDeploymentResponseWithoutBootedAt : SdkModel, IGetDeploymentResponse
 {
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public IReadOnlyList<string>? Alias { get; init; }
 
-    /// <summary>The <c>aliasAssigned</c> field.</summary>
     [JsonPropertyName("aliasAssigned")]
     public required bool AliasAssigned { get; init; }
 
@@ -23,19 +21,15 @@ public sealed record GetDeploymentResponseWithoutBootedAt : SdkModel, IGetDeploy
     [JsonPropertyName("aliasError")]
     public GetDeploymentResponseWithoutBootedAtAliasError? AliasError { get; init; }
 
-    /// <summary>The <c>aliasWarning</c> field.</summary>
     [JsonPropertyName("aliasWarning")]
     public GetDeploymentResponseWithoutBootedAtAliasWarning? AliasWarning { get; init; }
 
-    /// <summary>The <c>duration</c> field.</summary>
     [JsonPropertyName("duration")]
     public required GetDeploymentResponseWithoutBootedAtDuration Duration { get; init; }
 
-    /// <summary>The <c>errorCode</c> field.</summary>
     [JsonPropertyName("errorCode")]
     public string? ErrorCode { get; init; }
 
-    /// <summary>The <c>errorMessage</c> field.</summary>
     [JsonPropertyName("errorMessage")]
     public string? ErrorMessage { get; init; }
 

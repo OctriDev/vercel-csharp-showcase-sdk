@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UpdateProjectTrustedSourcesOidcProvidersValueTo : SdkModel
 {
-    /// <summary>The <c>slugs</c> field.</summary>
     [JsonPropertyName("slugs")]
     public IReadOnlyList<string>? Slugs { get; init; }
 
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public UpdateProjectTrustedSourcesOidcProvidersValueToPreset? Preset { get; init; }
 }

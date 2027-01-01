@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>When enabled, deployment protection settings require stricter permissions (owner-only).</summary>
 public sealed record TeamStrictDeploymentProtectionSettings : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

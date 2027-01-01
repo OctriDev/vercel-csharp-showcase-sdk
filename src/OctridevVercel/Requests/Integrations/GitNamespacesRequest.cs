@@ -9,7 +9,6 @@ public sealed record GitNamespacesRequest
     /// <summary>The custom Git host if using a custom Git provider, like GitHub Enterprise Server</summary>
     public string? Host { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     public GitNamespacesProvider? Provider { get; init; }
 
     /// <summary>When true, includes the viewer object for each namespace.</summary>

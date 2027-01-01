@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>marketplace</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class MarketplaceClient
 {
@@ -26,7 +25,6 @@ public class MarketplaceClient
     /// <c>null</c> for <c>notification</c> clears it.
     /// </summary>
     /// <remarks>This endpoint updates an integration installation.</remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -58,7 +56,6 @@ public class MarketplaceClient
     /// roles change.
     /// </summary>
     /// <remarks>Fetches the best account or user’s contact info</remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The <see cref="GetAccountInfoResponse"/>.</returns>
@@ -89,8 +86,6 @@ public class MarketplaceClient
     /// <remarks>
     /// Returns the member role and other information for a given member ID ("user_id" claim in the SSO OIDC token).
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="memberId">The <c>memberId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The <see cref="GetMemberResponse"/>.</returns>
@@ -130,7 +125,6 @@ public class MarketplaceClient
     /// valid so in-flight requests keep working. Retiring it is a separate, explicit operation — a partner is never
     /// left mid-rotation without a working credential.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -175,7 +169,6 @@ public class MarketplaceClient
     /// installation's last live credential. Rotation exists so remediation is not customer-visible; revoking the only
     /// credential would undo that and leave the install needing a reinstall.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -233,7 +226,6 @@ public class MarketplaceClient
     /// </description></item>
     /// </list>
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -264,7 +256,6 @@ public class MarketplaceClient
     /// its resources, including each resource's partner and product identifiers and its name.
     /// </summary>
     /// <remarks>Get all resources for a given installation ID.</remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The <see cref="GetIntegrationResourcesResponse"/>.</returns>
@@ -329,8 +320,6 @@ public class MarketplaceClient
     /// response body.
     /// </summary>
     /// <remarks>Delete a resource owned by the selected installation ID.</remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <exception cref="SdkException">The call failed.</exception>
@@ -367,8 +356,6 @@ public class MarketplaceClient
     /// <see href="https://vercel.com/docs/integrations/create-integration/marketplace-flows#import-existing-resources-flow">Import
     /// existing resources flow</see> for the full contract.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -406,8 +393,6 @@ public class MarketplaceClient
     /// This endpoint updates an existing resource in the installation. All parameters are optional, allowing partial
     /// updates.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -446,7 +431,6 @@ public class MarketplaceClient
     /// Sends the billing and usage data. The partner should do this at least once a day and ideally once per hour.
     /// Use the <c>credentials.access_token</c> we provided in the Upsert Installation body to authorize this request.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -502,7 +486,6 @@ public class MarketplaceClient
     /// <item><description>If provided, <c>externalId</c> must be unique for the installation.</description></item>
     /// </list>
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -543,7 +526,6 @@ public class MarketplaceClient
     /// paid. Use the <c>credentials.access_token</c> we provided in the Upsert Installation body to authorize this
     /// request.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <exception cref="SdkException">The call failed.</exception>
@@ -580,8 +562,6 @@ public class MarketplaceClient
     /// the invoice details.
     /// </para>
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="invoiceId">The <c>invoiceId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The <see cref="GetInvoiceResponse"/>.</returns>
@@ -617,8 +597,6 @@ public class MarketplaceClient
     /// This endpoint allows the partner to request a refund for an invoice to Vercel. The invoice is created using
     /// the Submit Invoice API.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="invoiceId">The <c>invoiceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -657,7 +635,6 @@ public class MarketplaceClient
     /// Sends the prepayment balances. The partner should do this at least once a day and ideally once per hour. Use
     /// the <c>credentials.access_token</c> we provided in the Upsert Installation body to authorize this request.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -707,9 +684,6 @@ public class MarketplaceClient
     /// </description></item>
     /// </list>
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="integrationProductIdOrSlug">The <c>integrationProductIdOrSlug</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -764,8 +738,6 @@ public class MarketplaceClient
     /// </description></item>
     /// </list>
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -801,8 +773,6 @@ public class MarketplaceClient
     /// and descriptive metadata.
     /// </summary>
     /// <remarks>Create one or multiple experimentation items</remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -840,9 +810,6 @@ public class MarketplaceClient
     /// provide its required <c>slug</c> and <c>origin</c>, along with any other fields you want to change.
     /// </summary>
     /// <remarks>Patch an existing experimentation item</remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
-    /// <param name="itemId">The <c>itemId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -883,9 +850,6 @@ public class MarketplaceClient
     /// <c>resourceId</c>, and <c>itemId</c> to identify the item to remove.
     /// </summary>
     /// <remarks>Delete an existing experimentation item</remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
-    /// <param name="itemId">The <c>itemId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <exception cref="SdkException">The call failed.</exception>
@@ -922,8 +886,6 @@ public class MarketplaceClient
     /// When the user enabled Global Config syncing, then this endpoint can be used by the partner to fetch the
     /// contents of the Global Config.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <exception cref="SdkException">The call failed.</exception>
@@ -957,8 +919,6 @@ public class MarketplaceClient
     /// When the user enabled Global Config syncing, then this endpoint can be used by the partner to fetch the
     /// contents of the Global Config.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The Global Config data</returns>
@@ -994,8 +954,6 @@ public class MarketplaceClient
     /// When the user enabled Global Config syncing, then this endpoint can be used by the partner to push their
     /// configuration data into the relevant Global Config.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

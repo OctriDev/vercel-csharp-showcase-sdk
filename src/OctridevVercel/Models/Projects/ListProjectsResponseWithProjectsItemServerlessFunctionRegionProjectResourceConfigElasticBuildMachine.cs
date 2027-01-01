@@ -10,7 +10,6 @@ namespace OctridevVercel;
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigElasticBuildMachine
     : SdkModel
 {
-    /// <summary>The <c>cores</c> field.</summary>
     [JsonPropertyName("cores")]
     public required double Cores { get; init; }
 
@@ -21,7 +20,6 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     [JsonPropertyName("label")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigElasticBuildMachineLabel Label { get; init; }
 
-    /// <summary>The <c>memory</c> field.</summary>
     [JsonPropertyName("memory")]
     public required double Memory { get; init; }
 }

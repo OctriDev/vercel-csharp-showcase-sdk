@@ -3,32 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityRulesetsValue</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityRulesetsValue : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityRulesetsValueAction Action { get; init; }
 
-    /// <summary>The <c>actionDuration</c> field.</summary>
     [JsonPropertyName("actionDuration")]
     public string? ActionDuration { get; init; }
 
-    /// <summary>The <c>bypassSystem</c> field.</summary>
     [JsonPropertyName("bypassSystem")]
     public bool? BypassSystem { get; init; }
 
-    /// <summary>The <c>logHeaders</c> field.</summary>
     [JsonPropertyName("logHeaders")]
     public ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityRulesetsValueLogHeaders? LogHeaders { get; init; }
 
-    /// <summary>The <c>rateLimit</c> field.</summary>
     [JsonPropertyName("rateLimit")]
     public ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityRulesetsValueRateLimit? RateLimit { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectSecurityRulesetsValueRedirect? Redirect { get; init; }
 }

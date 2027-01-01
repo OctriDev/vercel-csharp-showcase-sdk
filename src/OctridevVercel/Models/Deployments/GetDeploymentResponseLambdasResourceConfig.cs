@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasResourceConfig</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasResourceConfig : SdkModel
 {
     /// <summary>

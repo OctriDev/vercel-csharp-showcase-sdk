@@ -12,227 +12,154 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithOptionalAfterAfterPermissionJsonConverter))]
 public readonly record struct UserEventPayloadWithOptionalAfterAfterPermission(string Value)
 {
-    /// <summary>The value <c>manage:speed-insights</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ManageSpeedInsights { get; } = new("manage:speed-insights");
 
-    /// <summary>The value <c>manage:web-analytics</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ManageWebAnalytics { get; } = new("manage:web-analytics");
 
-    /// <summary>The value <c>read-write:ai-gateway-api-key</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAiGatewayApiKey { get; } = new("read-write:ai-gateway-api-key");
 
-    /// <summary>The value <c>read-write:ai-gateway-budgets</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAiGatewayBudgets { get; } = new("read-write:ai-gateway-budgets");
 
-    /// <summary>The value <c>read-write:ai-gateway-guardrails</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAiGatewayGuardrails { get; } = new("read-write:ai-gateway-guardrails");
 
-    /// <summary>The value <c>read-write:ai-gateway-private-models</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAiGatewayPrivateModels { get; } = new("read-write:ai-gateway-private-models");
 
-    /// <summary>The value <c>read-write:ai-gateway-rules</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAiGatewayRules { get; } = new("read-write:ai-gateway-rules");
 
-    /// <summary>The value <c>read-write:ai-gateway-virtual-model-configs</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAiGatewayVirtualModelConfigs { get; } = new(
         "read-write:ai-gateway-virtual-model-configs");
 
-    /// <summary>The value <c>read-write:alerts</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAlerts { get; } = new("read-write:alerts");
 
-    /// <summary>The value <c>read-write:automations</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteAutomations { get; } = new("read-write:automations");
 
-    /// <summary>The value <c>read-write:billing</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteBilling { get; } = new("read-write:billing");
 
-    /// <summary>The value <c>read-write:blob</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteBlob { get; } = new("read-write:blob");
 
-    /// <summary>The value <c>read-write:connect</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteConnect { get; } = new("read-write:connect");
 
-    /// <summary>The value <c>read-write:deployment</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteDeployment { get; } = new("read-write:deployment");
 
-    /// <summary>The value <c>read-write:domain</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteDomain { get; } = new("read-write:domain");
 
-    /// <summary>The value <c>read-write:domain-registrar</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteDomainRegistrar { get; } = new("read-write:domain-registrar");
 
-    /// <summary>The value <c>read-write:drains</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteDrains { get; } = new("read-write:drains");
 
-    /// <summary>The value <c>read-write:edge-cache</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteEdgeCache { get; } = new("read-write:edge-cache");
 
-    /// <summary>The value <c>read-write:edge-config</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteEdgeConfig { get; } = new("read-write:edge-config");
 
-    /// <summary>The value <c>read-write:firewall</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteFirewall { get; } = new("read-write:firewall");
 
-    /// <summary>The value <c>read-write:integration-configuration</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteIntegrationConfiguration { get; } = new("read-write:integration-configuration");
 
-    /// <summary>The value <c>read-write:integration-resource</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteIntegrationResource { get; } = new("read-write:integration-resource");
 
-    /// <summary>The value <c>read-write:kms</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteKms { get; } = new("read-write:kms");
 
-    /// <summary>The value <c>read-write:messageboard</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteMessageboard { get; } = new("read-write:messageboard");
 
-    /// <summary>The value <c>read-write:project</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProject { get; } = new("read-write:project");
 
-    /// <summary>The value <c>read-write:project-env-vars</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectEnvVars { get; } = new("read-write:project-env-vars");
 
-    /// <summary>The value <c>read-write:project-env-vars-non-production</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectEnvVarsNonProduction { get; } = new(
         "read-write:project-env-vars-non-production");
 
-    /// <summary>The value <c>read-write:project-env-vars-production</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectEnvVarsProduction { get; } = new(
         "read-write:project-env-vars-production");
 
-    /// <summary>The value <c>read-write:project-flags-non-production</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectFlagsNonProduction { get; } = new(
         "read-write:project-flags-non-production");
 
-    /// <summary>The value <c>read-write:project-flags-production</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectFlagsProduction { get; } = new("read-write:project-flags-production");
 
-    /// <summary>The value <c>read-write:project-members</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectMembers { get; } = new("read-write:project-members");
 
-    /// <summary>The value <c>read-write:project-protection-bypass</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectProtectionBypass { get; } = new("read-write:project-protection-bypass");
 
-    /// <summary>The value <c>read-write:project-trusted-sources</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteProjectTrustedSources { get; } = new("read-write:project-trusted-sources");
 
-    /// <summary>The value <c>read-write:remote-cache</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteRemoteCache { get; } = new("read-write:remote-cache");
 
-    /// <summary>The value <c>read-write:sandbox</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteSandbox { get; } = new("read-write:sandbox");
 
-    /// <summary>The value <c>read-write:schedule</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteSchedule { get; } = new("read-write:schedule");
 
-    /// <summary>The value <c>read-write:team-members</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteTeamMembers { get; } = new("read-write:team-members");
 
-    /// <summary>The value <c>read-write:vcr</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWriteVcr { get; } = new("read-write:vcr");
 
-    /// <summary>The value <c>read:access-group</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAccessGroup { get; } = new("read:access-group");
 
-    /// <summary>The value <c>read:ai-gateway-budgets</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAiGatewayBudgets { get; } = new("read:ai-gateway-budgets");
 
-    /// <summary>The value <c>read:ai-gateway-guardrails</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAiGatewayGuardrails { get; } = new("read:ai-gateway-guardrails");
 
-    /// <summary>The value <c>read:ai-gateway-private-models</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAiGatewayPrivateModels { get; } = new("read:ai-gateway-private-models");
 
-    /// <summary>The value <c>read:ai-gateway-rules</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAiGatewayRules { get; } = new("read:ai-gateway-rules");
 
-    /// <summary>The value <c>read:ai-gateway-virtual-model-configs</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAiGatewayVirtualModelConfigs { get; } = new("read:ai-gateway-virtual-model-configs");
 
-    /// <summary>The value <c>read:alerts</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAlerts { get; } = new("read:alerts");
 
-    /// <summary>The value <c>read:audit-log</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAuditLog { get; } = new("read:audit-log");
 
-    /// <summary>The value <c>read:automations</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadAutomations { get; } = new("read:automations");
 
-    /// <summary>The value <c>read:billing</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadBilling { get; } = new("read:billing");
 
-    /// <summary>The value <c>read:connect</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadConnect { get; } = new("read:connect");
 
-    /// <summary>The value <c>read:deployment</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadDeployment { get; } = new("read:deployment");
 
-    /// <summary>The value <c>read:domain</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadDomain { get; } = new("read:domain");
 
-    /// <summary>The value <c>read:event</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadEvent { get; } = new("read:event");
 
-    /// <summary>The value <c>read:firewall</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadFirewall { get; } = new("read:firewall");
 
-    /// <summary>The value <c>read:integration-configuration</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadIntegrationConfiguration { get; } = new("read:integration-configuration");
 
-    /// <summary>The value <c>read:integration-resource</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadIntegrationResource { get; } = new("read:integration-resource");
 
-    /// <summary>The value <c>read:kms</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadKms { get; } = new("read:kms");
 
-    /// <summary>The value <c>read:messageboard</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadMessageboard { get; } = new("read:messageboard");
 
-    /// <summary>The value <c>read:monitoring</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadMonitoring { get; } = new("read:monitoring");
 
-    /// <summary>The value <c>read:project</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadProject { get; } = new("read:project");
 
-    /// <summary>The value <c>read:project-env-vars-non-production</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadProjectEnvVarsNonProduction { get; } = new("read:project-env-vars-non-production");
 
-    /// <summary>The value <c>read:project-env-vars-production</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadProjectEnvVarsProduction { get; } = new("read:project-env-vars-production");
 
-    /// <summary>The value <c>read:project-flags</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadProjectFlags { get; } = new("read:project-flags");
 
-    /// <summary>The value <c>read:project-members</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadProjectMembers { get; } = new("read:project-members");
 
-    /// <summary>The value <c>read:project-trusted-sources</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadProjectTrustedSources { get; } = new("read:project-trusted-sources");
 
-    /// <summary>The value <c>read:remote-cache</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadRemoteCache { get; } = new("read:remote-cache");
 
-    /// <summary>The value <c>read:sandbox</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadSandbox { get; } = new("read:sandbox");
 
-    /// <summary>The value <c>read:schedule</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadSchedule { get; } = new("read:schedule");
 
-    /// <summary>The value <c>read:speed-insights</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadSpeedInsights { get; } = new("read:speed-insights");
 
-    /// <summary>The value <c>read:team</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadTeam { get; } = new("read:team");
 
-    /// <summary>The value <c>read:vcr</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadVcr { get; } = new("read:vcr");
 
-    /// <summary>The value <c>read:web-analytics</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWebAnalytics { get; } = new("read:web-analytics");
 
-    /// <summary>The value <c>read:webhooks</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission ReadWebhooks { get; } = new("read:webhooks");
 
-    /// <summary>The value <c>use:ai-gateway</c>.</summary>
     public static UserEventPayloadWithOptionalAfterAfterPermission UseAiGateway { get; } = new("use:ai-gateway");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithOptionalAfterAfterPermission"/>.</summary>

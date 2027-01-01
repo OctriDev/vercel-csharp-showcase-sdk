@@ -23,7 +23,6 @@ public sealed record UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccount
     [JsonPropertyName("stripeOrganisation")]
     public string? StripeOrganisation { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 }

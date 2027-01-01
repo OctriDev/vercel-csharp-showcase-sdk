@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>Update log headers configuration</summary>
 public sealed record UpdateFirewallConfigBodyWithChoiceValue : SdkModel, IUpdateFirewallConfigBody
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required string Action { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UpdateFirewallConfigBodyWithChoiceValueValue Value { get; init; }
 }

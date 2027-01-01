@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithSandboxName : SdkModel
 {
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public required string Alias { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>sandboxId</c> field.</summary>
     [JsonPropertyName("sandboxId")]
     public string? SandboxId { get; init; }
 
-    /// <summary>The <c>sandboxName</c> field.</summary>
     [JsonPropertyName("sandboxName")]
     public required string SandboxName { get; init; }
 }

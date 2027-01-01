@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorUpdateDataTypeOauthServerConfigJwksKey</c> object.</summary>
 public sealed record ConnectConnectorUpdateDataTypeOauthServerConfigJwksKey : SdkModel
 {
     /// <summary>JSON Web Key type.</summary>

@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>EditProjectEnvResponseContentHintPostgresUrlNonPooling</c> object.</summary>
 public sealed record EditProjectEnvResponseContentHintPostgresUrlNonPooling
     : SdkModel,
         IEditProjectEnvResponseContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

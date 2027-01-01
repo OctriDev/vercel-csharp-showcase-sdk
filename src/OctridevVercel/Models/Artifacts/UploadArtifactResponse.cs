@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadArtifactResponse</c> object.</summary>
 public sealed record UploadArtifactResponse : SdkModel
 {
-    /// <summary>The <c>urls</c> field.</summary>
     [JsonPropertyName("urls")]
     public required IReadOnlyList<string> Urls { get; init; }
 }

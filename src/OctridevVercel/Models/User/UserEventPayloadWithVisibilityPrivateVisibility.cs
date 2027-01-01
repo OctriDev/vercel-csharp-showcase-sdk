@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithVisibilityPrivateVisibilityJsonConverter))]
 public readonly record struct UserEventPayloadWithVisibilityPrivateVisibility(string Value)
 {
-    /// <summary>The value <c>private</c>.</summary>
     public static UserEventPayloadWithVisibilityPrivateVisibility Private { get; } = new("private");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadWithVisibilityPrivateVisibility Team { get; } = new("team");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithVisibilityPrivateVisibility"/>.</summary>

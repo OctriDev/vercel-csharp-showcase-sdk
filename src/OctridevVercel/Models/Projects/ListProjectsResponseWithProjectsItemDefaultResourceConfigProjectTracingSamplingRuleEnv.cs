@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRuleEnvJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRuleEnv(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRuleEnv Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTracingSamplingRuleEnv Production { get; } = new("production");
 
     /// <summary>

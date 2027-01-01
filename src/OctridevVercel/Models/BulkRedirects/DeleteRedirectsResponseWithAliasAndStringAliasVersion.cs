@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteRedirectsResponseWithAliasAndStringAliasVersion</c> object.</summary>
 public sealed record DeleteRedirectsResponseWithAliasAndStringAliasVersion : SdkModel
 {
     /// <summary>The staging link for previewing redirects in this version.</summary>
     [JsonPropertyName("alias")]
     public string? Alias { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public required string CreatedBy { get; init; }
 
@@ -33,7 +31,6 @@ public sealed record DeleteRedirectsResponseWithAliasAndStringAliasVersion : Sdk
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>lastModified</c> field.</summary>
     [JsonPropertyName("lastModified")]
     public required double LastModified { get; init; }
 

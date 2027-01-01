@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation</c> object.</summary>
 public sealed record CreateDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation
     : SdkModel,
         ICreateDeploymentCheckRunResponseWithCheckIdSourceApiSelection

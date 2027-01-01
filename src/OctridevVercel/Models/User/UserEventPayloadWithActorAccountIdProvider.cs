@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithActorAccountIdProviderJsonConverter))]
 public readonly record struct UserEventPayloadWithActorAccountIdProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadWithActorAccountIdProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static UserEventPayloadWithActorAccountIdProvider CursorOrigin { get; } = new("cursor-origin");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithActorAccountIdProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadWithActorAccountIdProvider Gitlab { get; } = new("gitlab");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithActorAccountIdProvider"/>.</summary>

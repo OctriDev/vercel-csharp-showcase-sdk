@@ -12,226 +12,152 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseServiceFrameworkJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseServiceFramework(string Value)
 {
-    /// <summary>The value <c>actix-web</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework ActixWeb { get; } = new("actix-web");
 
-    /// <summary>The value <c>angular</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Angular { get; } = new("angular");
 
-    /// <summary>The value <c>ash</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Ash { get; } = new("ash");
 
-    /// <summary>The value <c>astro</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Astro { get; } = new("astro");
 
-    /// <summary>The value <c>axum</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Axum { get; } = new("axum");
 
-    /// <summary>The value <c>blitzjs</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Blitzjs { get; } = new("blitzjs");
 
-    /// <summary>The value <c>brunch</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Brunch { get; } = new("brunch");
 
-    /// <summary>The value <c>bun</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Bun { get; } = new("bun");
 
-    /// <summary>The value <c>container</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Container { get; } = new("container");
 
-    /// <summary>The value <c>create-react-app</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework CreateReactApp { get; } = new("create-react-app");
 
-    /// <summary>The value <c>django</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Django { get; } = new("django");
 
-    /// <summary>The value <c>docusaurus</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Docusaurus { get; } = new("docusaurus");
 
-    /// <summary>The value <c>docusaurus-2</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Docusaurus2 { get; } = new("docusaurus-2");
 
-    /// <summary>The value <c>dojo</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Dojo { get; } = new("dojo");
 
-    /// <summary>The value <c>eleventy</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Eleventy { get; } = new("eleventy");
 
-    /// <summary>The value <c>elysia</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Elysia { get; } = new("elysia");
 
-    /// <summary>The value <c>ember</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Ember { get; } = new("ember");
 
-    /// <summary>The value <c>eve</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Eve { get; } = new("eve");
 
-    /// <summary>The value <c>express</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Express { get; } = new("express");
 
-    /// <summary>The value <c>factory-eve</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework FactoryEve { get; } = new("factory-eve");
 
-    /// <summary>The value <c>fastapi</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Fastapi { get; } = new("fastapi");
 
-    /// <summary>The value <c>fasthtml</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Fasthtml { get; } = new("fasthtml");
 
-    /// <summary>The value <c>fastify</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Fastify { get; } = new("fastify");
 
-    /// <summary>The value <c>flask</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Flask { get; } = new("flask");
 
-    /// <summary>The value <c>gatsby</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Gatsby { get; } = new("gatsby");
 
-    /// <summary>The value <c>go</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Go { get; } = new("go");
 
-    /// <summary>The value <c>gridsome</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Gridsome { get; } = new("gridsome");
 
-    /// <summary>The value <c>h3</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework H3 { get; } = new("h3");
 
-    /// <summary>The value <c>hexo</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Hexo { get; } = new("hexo");
 
-    /// <summary>The value <c>hono</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Hono { get; } = new("hono");
 
-    /// <summary>The value <c>hugo</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Hugo { get; } = new("hugo");
 
-    /// <summary>The value <c>hydrogen</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Hydrogen { get; } = new("hydrogen");
 
-    /// <summary>The value <c>ionic-angular</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework IonicAngular { get; } = new("ionic-angular");
 
-    /// <summary>The value <c>ionic-react</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework IonicReact { get; } = new("ionic-react");
 
-    /// <summary>The value <c>jekyll</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Jekyll { get; } = new("jekyll");
 
-    /// <summary>The value <c>koa</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Koa { get; } = new("koa");
 
-    /// <summary>The value <c>mastra</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Mastra { get; } = new("mastra");
 
-    /// <summary>The value <c>middleman</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Middleman { get; } = new("middleman");
 
-    /// <summary>The value <c>nestjs</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Nestjs { get; } = new("nestjs");
 
-    /// <summary>The value <c>nextjs</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Nextjs { get; } = new("nextjs");
 
-    /// <summary>The value <c>nitro</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Nitro { get; } = new("nitro");
 
-    /// <summary>The value <c>node</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Node { get; } = new("node");
 
-    /// <summary>The value <c>nuxtjs</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Nuxtjs { get; } = new("nuxtjs");
 
-    /// <summary>The value <c>parcel</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Parcel { get; } = new("parcel");
 
-    /// <summary>The value <c>polymer</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Polymer { get; } = new("polymer");
 
-    /// <summary>The value <c>preact</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Preact { get; } = new("preact");
 
-    /// <summary>The value <c>python</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Python { get; } = new("python");
 
-    /// <summary>The value <c>react-router</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework ReactRouter { get; } = new("react-router");
 
-    /// <summary>The value <c>redwoodjs</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Redwoodjs { get; } = new("redwoodjs");
 
-    /// <summary>The value <c>remix</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Remix { get; } = new("remix");
 
-    /// <summary>The value <c>ruby</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Ruby { get; } = new("ruby");
 
-    /// <summary>The value <c>rust</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Rust { get; } = new("rust");
 
-    /// <summary>The value <c>saber</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Saber { get; } = new("saber");
 
-    /// <summary>The value <c>sanity</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Sanity { get; } = new("sanity");
 
-    /// <summary>The value <c>sanity-v2</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework SanityV2 { get; } = new("sanity-v2");
 
-    /// <summary>The value <c>sapper</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Sapper { get; } = new("sapper");
 
-    /// <summary>The value <c>scully</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Scully { get; } = new("scully");
 
-    /// <summary>The value <c>services</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Services { get; } = new("services");
 
-    /// <summary>The value <c>solidstart</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Solidstart { get; } = new("solidstart");
 
-    /// <summary>The value <c>solidstart-1</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Solidstart1 { get; } = new("solidstart-1");
 
-    /// <summary>The value <c>stencil</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Stencil { get; } = new("stencil");
 
-    /// <summary>The value <c>storybook</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Storybook { get; } = new("storybook");
 
-    /// <summary>The value <c>svelte</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Svelte { get; } = new("svelte");
 
-    /// <summary>The value <c>sveltekit</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Sveltekit { get; } = new("sveltekit");
 
-    /// <summary>The value <c>sveltekit-1</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Sveltekit1 { get; } = new("sveltekit-1");
 
-    /// <summary>The value <c>tanstack-start</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework TanstackStart { get; } = new("tanstack-start");
 
-    /// <summary>The value <c>tanstack-start-lovable</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework TanstackStartLovable { get; } = new("tanstack-start-lovable");
 
-    /// <summary>The value <c>umijs</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Umijs { get; } = new("umijs");
 
-    /// <summary>The value <c>vite</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Vite { get; } = new("vite");
 
-    /// <summary>The value <c>vitepress</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Vitepress { get; } = new("vitepress");
 
-    /// <summary>The value <c>vue</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Vue { get; } = new("vue");
 
-    /// <summary>The value <c>vuepress</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Vuepress { get; } = new("vuepress");
 
-    /// <summary>The value <c>xmcp</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Xmcp { get; } = new("xmcp");
 
-    /// <summary>The value <c>zola</c>.</summary>
     public static UploadProjectAvatarResponseServiceFramework Zola { get; } = new("zola");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseServiceFramework"/>.</summary>

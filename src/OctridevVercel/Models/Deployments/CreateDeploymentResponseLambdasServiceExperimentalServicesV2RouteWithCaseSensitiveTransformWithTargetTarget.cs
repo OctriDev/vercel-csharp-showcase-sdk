@@ -3,15 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTargetTarget</c>
-/// object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTargetTarget
     : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTargetTargetKey Key { get; init; }
 }

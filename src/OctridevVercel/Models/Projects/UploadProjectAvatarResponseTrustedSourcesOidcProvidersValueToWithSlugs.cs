@@ -8,7 +8,6 @@ public sealed record UploadProjectAvatarResponseTrustedSourcesOidcProvidersValue
     : SdkModel,
         IUploadProjectAvatarResponseTrustedSourcesOidcProvidersValueTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueToWithSlugsPreset? Preset { get; init; }
 

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateStorageStoresBlobResponse</c> object.</summary>
 public sealed record CreateStorageStoresBlobResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,7 +17,6 @@ public sealed record CreateStorageStoresBlobResponse : SdkModel
         Store = store;
     }
 
-    /// <summary>The <c>store</c> field.</summary>
     [JsonPropertyName("store")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required CreateStorageStoresBlobResponseStore? Store { get; init; }

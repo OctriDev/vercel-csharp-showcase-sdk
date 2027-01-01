@@ -14,11 +14,9 @@ public sealed record CreateAuthTokenRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public double? ExpiresAt { get; init; }
 

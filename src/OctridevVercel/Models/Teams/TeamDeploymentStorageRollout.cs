@@ -9,7 +9,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record TeamDeploymentStorageRollout : SdkModel
 {
-    /// <summary>The <c>cohort</c> field.</summary>
     [JsonPropertyName("cohort")]
     public required TeamDeploymentStorageRolloutCohort Cohort { get; init; }
 
@@ -17,7 +16,6 @@ public sealed record TeamDeploymentStorageRollout : SdkModel
     [JsonPropertyName("meteredAt")]
     public double? MeteredAt { get; init; }
 
-    /// <summary>The <c>meterReason</c> field.</summary>
     [JsonPropertyName("meterReason")]
     public TeamDeploymentStorageRolloutMeterReason? MeterReason { get; init; }
 

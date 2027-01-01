@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(StageRoutesRouteRouteTransformOpJsonConverter))]
 public readonly record struct StageRoutesRouteRouteTransformOp(string Value)
 {
-    /// <summary>The value <c>append</c>.</summary>
     public static StageRoutesRouteRouteTransformOp Append { get; } = new("append");
 
-    /// <summary>The value <c>set</c>.</summary>
     public static StageRoutesRouteRouteTransformOp Set { get; } = new("set");
 
-    /// <summary>The value <c>delete</c>.</summary>
     public static StageRoutesRouteRouteTransformOp Delete { get; } = new("delete");
 
     /// <summary>Converts a string to a <see cref="StageRoutesRouteRouteTransformOp"/>.</summary>

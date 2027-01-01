@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOptionalBitbucketName : SdkModel
 {
-    /// <summary>The <c>bitbucketEmail</c> field.</summary>
     [JsonPropertyName("bitbucketEmail")]
     public required string BitbucketEmail { get; init; }
 
-    /// <summary>The <c>bitbucketLogin</c> field.</summary>
     [JsonPropertyName("bitbucketLogin")]
     public required string BitbucketLogin { get; init; }
 
-    /// <summary>The <c>bitbucketName</c> field.</summary>
     [JsonPropertyName("bitbucketName")]
     public string? BitbucketName { get; init; }
 }

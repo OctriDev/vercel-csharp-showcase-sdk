@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseImagesRemotePattern</c> object.</summary>
 public sealed record CancelDeploymentResponseImagesRemotePattern : SdkModel
 {
     /// <summary>

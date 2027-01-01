@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiTaskAnalysisTasksResponseTask</c> object.</summary>
 public sealed record ListVercelCiTaskAnalysisTasksResponseTask : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>configPath</c> field.</summary>
     [JsonPropertyName("configPath")]
     public required string ConfigPath { get; init; }
 
-    /// <summary>The <c>recommendationReasons</c> field.</summary>
     [JsonPropertyName("recommendationReasons")]
     public required IReadOnlyList<string> RecommendationReasons { get; init; }
 }

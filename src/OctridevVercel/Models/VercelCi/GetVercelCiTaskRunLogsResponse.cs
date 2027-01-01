@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiTaskRunLogsResponse</c> object.</summary>
 public sealed record GetVercelCiTaskRunLogsResponse : SdkModel
 {
-    /// <summary>The <c>lines</c> field.</summary>
     [JsonPropertyName("lines")]
     public required IReadOnlyList<GetVercelCiTaskRunLogsResponseLine> Lines { get; init; }
 }

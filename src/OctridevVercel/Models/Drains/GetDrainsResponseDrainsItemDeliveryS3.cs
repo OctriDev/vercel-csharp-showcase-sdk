@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponseDrainsItemDeliveryS3</c> object.</summary>
 public sealed record GetDrainsResponseDrainsItemDeliveryS3 : SdkModel, IGetDrainsResponseDrainsItemDelivery
 {
     /// <summary>Always <c>none</c>.</summary>
@@ -11,11 +10,9 @@ public sealed record GetDrainsResponseDrainsItemDeliveryS3 : SdkModel, IGetDrain
     [JsonRequired]
     public string Compression { get; init; } = "none";
 
-    /// <summary>The <c>encoding</c> field.</summary>
     [JsonPropertyName("encoding")]
     public required GetDrainsResponseDrainsItemDeliveryS3Encoding Encoding { get; init; }
 
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required string Endpoint { get; init; }
 
@@ -24,19 +21,15 @@ public sealed record GetDrainsResponseDrainsItemDeliveryS3 : SdkModel, IGetDrain
     [JsonRequired]
     public string FileStructure { get; init; } = "hive";
 
-    /// <summary>The <c>objectAcl</c> field.</summary>
     [JsonPropertyName("objectAcl")]
     public GetDrainsResponseDrainsItemDeliveryS3ObjectAcl? ObjectAcl { get; init; }
 
-    /// <summary>The <c>region</c> field.</summary>
     [JsonPropertyName("region")]
     public required string Region { get; init; }
 
-    /// <summary>The <c>roleArn</c> field.</summary>
     [JsonPropertyName("roleArn")]
     public required string RoleArn { get; init; }
 
-    /// <summary>The <c>serverSideEncryption</c> field.</summary>
     [JsonPropertyName("serverSideEncryption")]
     public GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption? ServerSideEncryption { get; init; }
 

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithRuleGroupsRuleGroupsValueActionJsonConverter))]
 public readonly record struct UserEventPayloadWithRuleGroupsRuleGroupsValueAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static UserEventPayloadWithRuleGroupsRuleGroupsValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static UserEventPayloadWithRuleGroupsRuleGroupsValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UserEventPayloadWithRuleGroupsRuleGroupsValueAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithRuleGroupsRuleGroupsValueAction"/>.</summary>

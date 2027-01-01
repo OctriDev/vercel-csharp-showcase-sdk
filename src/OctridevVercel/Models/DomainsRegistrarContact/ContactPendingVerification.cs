@@ -18,7 +18,6 @@ public sealed record ContactPendingVerification : SdkModel, IGetDomainContactVer
     [JsonPropertyName("verifyBy")]
     public required string VerifyBy { get; init; }
 
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 }

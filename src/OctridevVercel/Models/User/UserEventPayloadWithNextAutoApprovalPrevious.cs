@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextAutoApprovalPreviousJsonConverter))]
 public readonly record struct UserEventPayloadWithNextAutoApprovalPrevious(string Value)
 {
-    /// <summary>The value <c>auto-approval</c>.</summary>
     public static UserEventPayloadWithNextAutoApprovalPrevious AutoApproval { get; } = new("auto-approval");
 
-    /// <summary>The value <c>block</c>.</summary>
     public static UserEventPayloadWithNextAutoApprovalPrevious Block { get; } = new("block");
 
-    /// <summary>The value <c>manual-approval</c>.</summary>
     public static UserEventPayloadWithNextAutoApprovalPrevious ManualApproval { get; } = new("manual-approval");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNextAutoApprovalPrevious"/>.</summary>

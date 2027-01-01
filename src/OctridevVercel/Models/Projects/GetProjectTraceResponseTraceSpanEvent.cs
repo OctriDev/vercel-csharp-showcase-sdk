@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectTraceResponseTraceSpanEvent</c> object.</summary>
 public sealed record GetProjectTraceResponseTraceSpanEvent : SdkModel
 {
-    /// <summary>The <c>attributes</c> field.</summary>
     [JsonPropertyName("attributes")]
     public required IReadOnlyDictionary<string, JsonNode?> Attributes { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>timestamp</c> field.</summary>
     [JsonPropertyName("timestamp")]
     public required IReadOnlyList<double> Timestamp { get; init; }
 }

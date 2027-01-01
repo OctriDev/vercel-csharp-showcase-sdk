@@ -20,17 +20,14 @@ public sealed record UserEventPayloadWithWidget : SdkModel
         ProjectName = null!;
     }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     [JsonRequired]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>widget</c> field.</summary>
     [JsonPropertyName("widget")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithWidgetWidget? Widget { get; init; }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectCheckResponseSourceWebhook</c> object.</summary>
 public sealed record GetProjectCheckResponseSourceWebhook : SdkModel, IGetProjectCheckResponseSource
 {
     /// <summary>Always <c>webhook</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record GetProjectCheckResponseSourceWebhook : SdkModel, IGetProjec
     [JsonRequired]
     public string Kind { get; init; } = "webhook";
 
-    /// <summary>The <c>webhookId</c> field.</summary>
     [JsonPropertyName("webhookId")]
     public string? WebhookId { get; init; }
 }

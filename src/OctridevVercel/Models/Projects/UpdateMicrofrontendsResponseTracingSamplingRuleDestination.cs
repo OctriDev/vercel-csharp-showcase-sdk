@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseTracingSamplingRuleDestinationJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseTracingSamplingRuleDestination(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static UpdateMicrofrontendsResponseTracingSamplingRuleDestination External { get; } = new("external");
 
-    /// <summary>The value <c>internal</c>.</summary>
     public static UpdateMicrofrontendsResponseTracingSamplingRuleDestination Internal { get; } = new("internal");
 
     /// <summary>

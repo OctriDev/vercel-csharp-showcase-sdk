@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseCreatorAppApp</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseCreatorAppApp : SdkModel
 {
     /// <summary>

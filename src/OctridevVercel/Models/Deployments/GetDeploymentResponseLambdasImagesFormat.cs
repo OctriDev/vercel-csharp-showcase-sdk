@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasImagesFormatJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasImagesFormat(string Value)
 {
-    /// <summary>The value <c>image/avif</c>.</summary>
     public static GetDeploymentResponseLambdasImagesFormat ImageAvif { get; } = new("image/avif");
 
-    /// <summary>The value <c>image/webp</c>.</summary>
     public static GetDeploymentResponseLambdasImagesFormat ImageWebp { get; } = new("image/webp");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasImagesFormat"/>.</summary>

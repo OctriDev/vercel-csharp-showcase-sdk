@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValue</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValue
     : SdkModel
 {
@@ -16,7 +13,6 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonPropertyName("customAllow")]
     public IReadOnlyList<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValueCustomAllow>? CustomAllow { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 }

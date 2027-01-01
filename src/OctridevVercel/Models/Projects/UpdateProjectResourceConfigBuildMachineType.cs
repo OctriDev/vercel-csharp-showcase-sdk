@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResourceConfigBuildMachineTypeJsonConverter))]
 public readonly record struct UpdateProjectResourceConfigBuildMachineType(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static UpdateProjectResourceConfigBuildMachineType Basic { get; } = new("basic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static UpdateProjectResourceConfigBuildMachineType Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static UpdateProjectResourceConfigBuildMachineType Turbo { get; } = new("turbo");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static UpdateProjectResourceConfigBuildMachineType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>elastic</c>.</summary>
     public static UpdateProjectResourceConfigBuildMachineType Elastic { get; } = new("elastic");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResourceConfigBuildMachineType"/>.</summary>

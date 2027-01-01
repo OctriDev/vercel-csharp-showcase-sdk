@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextProjectNextProject</c> object.</summary>
 public sealed record UserEventPayloadWithNextProjectNextProject : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>staticIps</c> field.</summary>
     [JsonPropertyName("staticIps")]
     public required UserEventPayloadWithNextProjectNextProjectStaticIps StaticIps { get; init; }
 }

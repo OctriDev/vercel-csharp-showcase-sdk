@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadResumePlanData</c> object.</summary>
 public sealed record UserEventPayloadResumePlanData : SdkModel
 {
-    /// <summary>The <c>planSlug</c> field.</summary>
     [JsonPropertyName("planSlug")]
     public required UserEventPayloadResumePlanDataPlanSlug PlanSlug { get; init; }
 }

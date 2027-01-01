@@ -9,19 +9,15 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record AuthUserFeatureBlocksSpeedInsightsFree : SdkModel
 {
-    /// <summary>The <c>blockedFrom</c> field.</summary>
     [JsonPropertyName("blockedFrom")]
     public double? BlockedFrom { get; init; }
 
-    /// <summary>The <c>blockedUntil</c> field.</summary>
     [JsonPropertyName("blockedUntil")]
     public double? BlockedUntil { get; init; }
 
-    /// <summary>The <c>blockReason</c> field.</summary>
     [JsonPropertyName("blockReason")]
     public required AuthUserFeatureBlocksSpeedInsightsFreeBlockReason BlockReason { get; init; }
 
-    /// <summary>The <c>isCurrentlyBlocked</c> field.</summary>
     [JsonPropertyName("isCurrentlyBlocked")]
     public required bool IsCurrentlyBlocked { get; init; }
 }

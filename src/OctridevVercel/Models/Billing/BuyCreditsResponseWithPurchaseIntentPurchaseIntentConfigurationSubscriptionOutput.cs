@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionOutput</c> object.
-/// </summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionOutput : SdkModel
 {
     /// <summary>The committed Plan revision used to calculate the purchase price</summary>

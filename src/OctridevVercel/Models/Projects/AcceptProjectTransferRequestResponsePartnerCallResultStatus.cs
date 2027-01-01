@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AcceptProjectTransferRequestResponsePartnerCallResultStatusJsonConverter))]
 public readonly record struct AcceptProjectTransferRequestResponsePartnerCallResultStatus(string Value)
 {
-    /// <summary>The value <c>errored</c>.</summary>
     public static AcceptProjectTransferRequestResponsePartnerCallResultStatus Errored { get; } = new("errored");
 
-    /// <summary>The value <c>fulfilled</c>.</summary>
     public static AcceptProjectTransferRequestResponsePartnerCallResultStatus Fulfilled { get; } = new("fulfilled");
 
     /// <summary>

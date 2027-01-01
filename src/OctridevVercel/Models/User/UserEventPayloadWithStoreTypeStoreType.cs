@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithStoreTypeStoreTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithStoreTypeStoreType(string Value)
 {
-    /// <summary>The value <c>postgres</c>.</summary>
     public static UserEventPayloadWithStoreTypeStoreType Postgres { get; } = new("postgres");
 
-    /// <summary>The value <c>redis</c>.</summary>
     public static UserEventPayloadWithStoreTypeStoreType Redis { get; } = new("redis");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithStoreTypeStoreType"/>.</summary>

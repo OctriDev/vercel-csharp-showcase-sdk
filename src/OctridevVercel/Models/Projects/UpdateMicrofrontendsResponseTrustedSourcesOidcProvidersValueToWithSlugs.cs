@@ -8,7 +8,6 @@ public sealed record UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValu
     : SdkModel,
         IUpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueToWithSlugsPreset? Preset { get; init; }
 

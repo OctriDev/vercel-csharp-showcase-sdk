@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Successful response.</summary>
 public sealed record GetAuthUserResponse : SdkModel
 {
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     public required IGetAuthUserResponseUser User { get; init; }
 }

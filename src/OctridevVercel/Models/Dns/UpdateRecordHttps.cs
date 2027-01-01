@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateRecordHttps</c> object.</summary>
 public sealed record UpdateRecordHttps : SdkModel, IClearable
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,17 +18,14 @@ public sealed record UpdateRecordHttps : SdkModel, IClearable
         Target = target;
     }
 
-    /// <summary>The <c>priority</c> field.</summary>
     [JsonPropertyName("priority")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required long? Priority { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Target { get; init; }
 
-    /// <summary>The <c>params</c> field.</summary>
     [JsonPropertyName("params")]
     public string? Params { get; init; }
 

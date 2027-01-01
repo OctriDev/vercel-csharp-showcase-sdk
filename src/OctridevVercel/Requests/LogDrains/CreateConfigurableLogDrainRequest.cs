@@ -26,15 +26,12 @@ public sealed record CreateConfigurableLogDrainRequest
     [JsonPropertyName("headers")]
     public IReadOnlyDictionary<string, string>? Headers { get; init; }
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public IReadOnlyList<string>? ProjectIds { get; init; }
 
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public required IReadOnlyList<CreateConfigurableLogDrainSource> Sources { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public IReadOnlyList<CreateConfigurableLogDrainEnvironment>? Environments { get; init; }
 

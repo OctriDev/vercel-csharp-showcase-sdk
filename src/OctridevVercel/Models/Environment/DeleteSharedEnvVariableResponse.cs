@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteSharedEnvVariableResponse</c> object.</summary>
 public sealed record DeleteSharedEnvVariableResponse : SdkModel
 {
-    /// <summary>The <c>deleted</c> field.</summary>
     [JsonPropertyName("deleted")]
     public required IReadOnlyList<string> Deleted { get; init; }
 
-    /// <summary>The <c>failed</c> field.</summary>
     [JsonPropertyName("failed")]
     public required IReadOnlyList<DeleteSharedEnvVariableResponseFailed> Failed { get; init; }
 }

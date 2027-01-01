@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNextSkewProtectionAllowedDomains : SdkModel
 {
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     public required UserEventPayloadWithNextSkewProtectionAllowedDomainsNext Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     public required UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious Previous { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

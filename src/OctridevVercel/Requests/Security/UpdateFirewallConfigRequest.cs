@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.UpdateFirewallConfigAsync"/>.</summary>
 public sealed record UpdateFirewallConfigRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>
@@ -15,6 +14,5 @@ public sealed record UpdateFirewallConfigRequest
     /// <summary>The Team slug to perform the request on behalf of.</summary>
     public string? Slug { get; init; }
 
-    /// <summary>The <c>body</c> field.</summary>
     public required IUpdateFirewallConfigBody Body { get; init; }
 }

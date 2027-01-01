@@ -10,11 +10,9 @@ public sealed record UpdateFirewallConfigBodyFirewallEnabled : SdkModel, IUpdate
     [JsonPropertyName("action")]
     public string Action { get; } = "firewallEnabled";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public JsonNode? Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UpdateFirewallConfigBodyFirewallEnabledValue Value { get; init; }
 }

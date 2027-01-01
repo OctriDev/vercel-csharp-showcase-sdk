@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemSecurityFirewallRouteMissing</c> object.</summary>
 public sealed record ListProjectsResponseItemSecurityFirewallRouteMissing : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required ListProjectsResponseItemSecurityFirewallRouteMissingType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemValue? Value { get; init; }
 }

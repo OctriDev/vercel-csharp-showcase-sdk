@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseSecurityManagedRules</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseSecurityManagedRules : SdkModel
 {
-    /// <summary>The <c>ai_bots</c> field.</summary>
     [JsonPropertyName("ai_bots")]
     public required UpdateMicrofrontendsResponseSecurityManagedRulesAiBots AiBots { get; init; }
 
-    /// <summary>The <c>bot_filter</c> field.</summary>
     [JsonPropertyName("bot_filter")]
     public required UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter BotFilter { get; init; }
 
-    /// <summary>The <c>owasp</c> field.</summary>
     [JsonPropertyName("owasp")]
     public required UpdateMicrofrontendsResponseSecurityManagedRulesOwasp Owasp { get; init; }
 
-    /// <summary>The <c>traffic_sources</c> field.</summary>
     [JsonPropertyName("traffic_sources")]
     public required UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources TrafficSources { get; init; }
 
-    /// <summary>The <c>vercel_ruleset</c> field.</summary>
     [JsonPropertyName("vercel_ruleset")]
     public required UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset VercelRuleset { get; init; }
 }

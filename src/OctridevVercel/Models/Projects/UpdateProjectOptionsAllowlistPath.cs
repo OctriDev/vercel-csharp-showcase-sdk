@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectOptionsAllowlistPath</c> object.</summary>
 public sealed record UpdateProjectOptionsAllowlistPath : SdkModel
 {
     /// <summary>The regex path that should not be protected by Deployment Protection</summary>

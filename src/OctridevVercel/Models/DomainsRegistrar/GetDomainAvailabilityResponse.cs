@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDomainAvailabilityResponse</c> object.</summary>
 public sealed record GetDomainAvailabilityResponse : SdkModel
 {
-    /// <summary>The <c>available</c> field.</summary>
     [JsonPropertyName("available")]
     public required bool Available { get; init; }
 }

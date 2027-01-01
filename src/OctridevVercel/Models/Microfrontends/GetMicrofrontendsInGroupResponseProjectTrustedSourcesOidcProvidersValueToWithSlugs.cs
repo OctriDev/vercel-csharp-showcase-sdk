@@ -8,7 +8,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectTrustedSourcesOidcPr
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectTrustedSourcesOidcProvidersValueTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public GetMicrofrontendsInGroupResponseProjectTrustedSourcesOidcProvidersValueToWithSlugsPreset? Preset { get; init; }
 

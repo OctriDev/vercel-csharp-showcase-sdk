@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithCommitmentChangeJsonConverter))]
 public readonly record struct UserEventPayloadWithCommitmentChange(string Value)
 {
-    /// <summary>The value <c>disable</c>.</summary>
     public static UserEventPayloadWithCommitmentChange Disable { get; } = new("disable");
 
-    /// <summary>The value <c>disable-commitment</c>.</summary>
     public static UserEventPayloadWithCommitmentChange DisableCommitment { get; } = new("disable-commitment");
 
-    /// <summary>The value <c>enable</c>.</summary>
     public static UserEventPayloadWithCommitmentChange Enable { get; } = new("enable");
 
-    /// <summary>The value <c>enable-commitment</c>.</summary>
     public static UserEventPayloadWithCommitmentChange EnableCommitment { get; } = new("enable-commitment");
 
-    /// <summary>The value <c>update</c>.</summary>
     public static UserEventPayloadWithCommitmentChange Update { get; } = new("update");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithCommitmentChange"/>.</summary>

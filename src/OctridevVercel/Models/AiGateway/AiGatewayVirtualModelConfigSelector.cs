@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayVirtualModelConfigSelectorJsonConverter))]
 public readonly record struct AiGatewayVirtualModelConfigSelector(string Value)
 {
-    /// <summary>The value <c>cost</c>.</summary>
     public static AiGatewayVirtualModelConfigSelector Cost { get; } = new("cost");
 
-    /// <summary>The value <c>tps</c>.</summary>
     public static AiGatewayVirtualModelConfigSelector Tps { get; } = new("tps");
 
-    /// <summary>The value <c>ttft</c>.</summary>
     public static AiGatewayVirtualModelConfigSelector Ttft { get; } = new("ttft");
 
     /// <summary>Converts a string to a <see cref="AiGatewayVirtualModelConfigSelector"/>.</summary>

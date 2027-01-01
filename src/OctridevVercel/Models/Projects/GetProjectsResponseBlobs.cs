@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseBlobs</c> object.</summary>
 public sealed record GetProjectsResponseBlobs : SdkModel
 {
     /// <summary>

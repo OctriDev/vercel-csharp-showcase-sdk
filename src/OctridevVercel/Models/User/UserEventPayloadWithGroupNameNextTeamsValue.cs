@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithGroupNameNextTeamsValue</c> object.</summary>
 public sealed record UserEventPayloadWithGroupNameNextTeamsValue : SdkModel
 {
-    /// <summary>The <c>teamRoles</c> field.</summary>
     [JsonPropertyName("teamRoles")]
     public required IReadOnlyList<UserEventPayloadWithGroupNameNextTeamsValueTeamRole> TeamRoles { get; init; }
 }

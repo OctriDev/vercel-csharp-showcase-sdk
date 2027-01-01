@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConnectorTokenResponseConnector</c> object.</summary>
 public sealed record GetConnectorTokenResponseConnector : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>uid</c> field.</summary>
     [JsonPropertyName("uid")]
     public required string Uid { get; init; }
 }

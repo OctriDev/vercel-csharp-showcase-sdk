@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateFirewallRuleResponseRuleActionMitigate</c> object.</summary>
 public sealed record GenerateFirewallRuleResponseRuleActionMitigate : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required string Action { get; init; }
 
-    /// <summary>The <c>actionDuration</c> field.</summary>
     [JsonPropertyName("actionDuration")]
     public string? ActionDuration { get; init; }
 
-    /// <summary>The <c>rateLimit</c> field.</summary>
     [JsonPropertyName("rateLimit")]
     public GenerateFirewallRuleResponseRuleActionMitigateRateLimit? RateLimit { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public GenerateFirewallRuleResponseRuleActionMitigateRedirect? Redirect { get; init; }
 }

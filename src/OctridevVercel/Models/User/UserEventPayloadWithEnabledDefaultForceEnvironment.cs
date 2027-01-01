@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithEnabledDefaultForceEnvironmentJsonConverter))]
 public readonly record struct UserEventPayloadWithEnabledDefaultForceEnvironment(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnvironment Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UserEventPayloadWithEnabledDefaultForceEnvironment Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithEnabledDefaultForceEnvironment"/>.</summary>

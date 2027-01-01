@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentRequestGitSourceBitbucketWithOwner</c> object.</summary>
 public sealed record CreateDeploymentRequestGitSourceBitbucketWithOwner : SdkModel, ICreateDeploymentRequestGitSource
 {
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public string? Sha { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The membership of the authenticated User in relation to the Team.</summary>
 public sealed record TeamLimitedMembership : SdkModel
 {
-    /// <summary>The <c>accessRequestedAt</c> field.</summary>
     [JsonPropertyName("accessRequestedAt")]
     public double? AccessRequestedAt { get; init; }
 
@@ -15,47 +14,36 @@ public sealed record TeamLimitedMembership : SdkModel
     [JsonRequired]
     public bool Confirmed { get; init; } = true;
 
-    /// <summary>The <c>created</c> field.</summary>
     [JsonPropertyName("created")]
     public required double Created { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>entitlements</c> field.</summary>
     [JsonPropertyName("entitlements")]
     public IReadOnlyList<TeamLimitedMembershipEntitlement>? Entitlements { get; init; }
 
-    /// <summary>The <c>isOrgBackingTeamMembership</c> field.</summary>
     [JsonPropertyName("isOrgBackingTeamMembership")]
     public bool? IsOrgBackingTeamMembership { get; init; }
 
-    /// <summary>The <c>joinedFrom</c> field.</summary>
     [JsonPropertyName("joinedFrom")]
     public TeamLimitedMembershipJoinedFrom? JoinedFrom { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonPropertyName("organizationId")]
     public string? OrganizationId { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public required TeamLimitedMembershipRole Role { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<TeamLimitedMembershipTeamPermission>? TeamPermissions { get; init; }
 
-    /// <summary>The <c>teamRoles</c> field.</summary>
     [JsonPropertyName("teamRoles")]
     public IReadOnlyList<TeamLimitedMembershipTeamRole>? TeamRoles { get; init; }
 
-    /// <summary>The <c>uid</c> field.</summary>
     [JsonPropertyName("uid")]
     public string? Uid { get; init; }
 }

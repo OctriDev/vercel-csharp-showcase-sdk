@@ -3,46 +3,35 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationTreeResponseJobTaskDefinition</c> object.</summary>
 public sealed record GetVercelCiInvocationTreeResponseJobTaskDefinition : SdkModel
 {
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>invocationAttempt</c> field.</summary>
     [JsonPropertyName("invocationAttempt")]
     public required double InvocationAttempt { get; init; }
 
-    /// <summary>The <c>jobDefinitionId</c> field.</summary>
     [JsonPropertyName("jobDefinitionId")]
     public required string JobDefinitionId { get; init; }
 
-    /// <summary>The <c>jobRunAttempt</c> field.</summary>
     [JsonPropertyName("jobRunAttempt")]
     public required double JobRunAttempt { get; init; }
 
-    /// <summary>The <c>taskDefinitionId</c> field.</summary>
     [JsonPropertyName("taskDefinitionId")]
     public required string TaskDefinitionId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>packageDirectory</c> field.</summary>
     [JsonPropertyName("packageDirectory")]
     public string? PackageDirectory { get; init; }
 
-    /// <summary>The <c>operation</c> field.</summary>
     [JsonPropertyName("operation")]
     public required IGetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation Operation { get; init; }
 
-    /// <summary>The <c>dependencyTaskDefinitionIds</c> field.</summary>
     [JsonPropertyName("dependencyTaskDefinitionIds")]
     public required IReadOnlyList<string> DependencyTaskDefinitionIds { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 }

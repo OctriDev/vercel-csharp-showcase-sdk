@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Specific project IDs or all projects on the team (<c>['*']</c>).</summary>
 public sealed record UserEventPayloadWithResourcesResourcesProjectIds : SdkModel
 {
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required UserEventPayloadWithResourcesResourcesProjectIdsItems Items { get; init; }
 

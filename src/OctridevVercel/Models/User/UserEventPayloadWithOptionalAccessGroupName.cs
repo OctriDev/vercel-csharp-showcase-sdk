@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOptionalAccessGroupName : SdkModel
 {
-    /// <summary>The <c>accessGroup</c> field.</summary>
     [JsonPropertyName("accessGroup")]
     public required UserEventPayloadWithOptionalAccessGroupNameAccessGroup AccessGroup { get; init; }
 
-    /// <summary>The <c>directoryType</c> field.</summary>
     [JsonPropertyName("directoryType")]
     public string? DirectoryType { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     public required UserEventPayloadWithOptionalAccessGroupNameUser User { get; init; }
 }

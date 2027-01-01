@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentEventsResponseWithPayload</c> object.</summary>
 public sealed record GetDeploymentEventsResponseWithPayload : SdkModel, IGetDeploymentEventsResponse
 {
-    /// <summary>The <c>created</c> field.</summary>
     [JsonPropertyName("created")]
     public required double Created { get; init; }
 
-    /// <summary>The <c>payload</c> field.</summary>
     [JsonPropertyName("payload")]
     public required GetDeploymentEventsResponseWithPayloadPayload Payload { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required GetDeploymentEventsResponseWithPayloadType Type { get; init; }
 }

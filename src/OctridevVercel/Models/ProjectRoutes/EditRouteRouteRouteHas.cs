@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>EditRouteRouteRouteHas</c> object.</summary>
 public sealed record EditRouteRouteRouteHas : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public EditRouteRouteRouteHasType? Type { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 }

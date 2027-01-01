@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPrevPurchasedAmount : SdkModel
 {
-    /// <summary>The <c>prevPurchasedAmount</c> field.</summary>
     [JsonPropertyName("prevPurchasedAmount")]
     public required double PrevPurchasedAmount { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithPrevPurchasedAmountProject Project { get; init; }
 
-    /// <summary>The <c>purchasedAmount</c> field.</summary>
     [JsonPropertyName("purchasedAmount")]
     public required double PurchasedAmount { get; init; }
 }

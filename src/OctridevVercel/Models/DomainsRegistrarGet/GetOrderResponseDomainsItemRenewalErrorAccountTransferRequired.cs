@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError

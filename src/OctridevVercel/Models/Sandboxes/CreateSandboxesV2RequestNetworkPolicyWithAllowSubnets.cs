@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets</c> object.</summary>
 public sealed record CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets : SdkModel
 {
-    /// <summary>The <c>allow</c> field.</summary>
     [JsonPropertyName("allow")]
     public IReadOnlyList<string>? Allow { get; init; }
 
-    /// <summary>The <c>deny</c> field.</summary>
     [JsonPropertyName("deny")]
     public IReadOnlyList<string>? Deny { get; init; }
 }

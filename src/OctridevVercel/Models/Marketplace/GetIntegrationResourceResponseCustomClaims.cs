@@ -8,15 +8,12 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetIntegrationResourceResponseCustomClaims : SdkModel
 {
-    /// <summary>The <c>claimRules</c> field.</summary>
     [JsonPropertyName("claimRules")]
     public IReadOnlyList<GetIntegrationResourceResponseCustomClaimsClaimRule>? ClaimRules { get; init; }
 
-    /// <summary>The <c>defaultRole</c> field.</summary>
     [JsonPropertyName("defaultRole")]
     public string? DefaultRole { get; init; }
 
-    /// <summary>The <c>roles</c> field.</summary>
     [JsonPropertyName("roles")]
     public IReadOnlyList<string>? Roles { get; init; }
 }

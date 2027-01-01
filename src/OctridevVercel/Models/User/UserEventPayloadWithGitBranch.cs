@@ -24,41 +24,33 @@ public sealed record UserEventPayloadWithGitBranch : SdkModel
         Target = null!;
     }
 
-    /// <summary>The <c>configuredBy</c> field.</summary>
     [JsonPropertyName("configuredBy")]
     public string? ConfiguredBy { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     [JsonRequired]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>gitBranch</c> field.</summary>
     [JsonPropertyName("gitBranch")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? GitBranch { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     [JsonRequired]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Redirect { get; init; }
 
-    /// <summary>The <c>redirectStatusCode</c> field.</summary>
     [JsonPropertyName("redirectStatusCode")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? RedirectStatusCode { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     [JsonRequired]
     public required string Target { get; init; }

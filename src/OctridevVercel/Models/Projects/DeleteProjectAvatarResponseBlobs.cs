@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseBlobs</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseBlobs : SdkModel
 {
     /// <summary>

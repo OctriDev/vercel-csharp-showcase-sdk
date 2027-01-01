@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceProjectIdsProjectIdsAllJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceProjectIdsProjectIdsAll(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithChoiceProjectIdsProjectIdsAll All { get; } = new("all");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithChoiceProjectIdsProjectIdsAll"/>.</summary>

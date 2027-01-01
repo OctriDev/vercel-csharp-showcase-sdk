@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithOptionalAfterAfter</c> object.</summary>
 public sealed record UserEventPayloadWithOptionalAfterAfter : SdkModel
 {
-    /// <summary>The <c>permissions</c> field.</summary>
     [JsonPropertyName("permissions")]
     public IReadOnlyList<UserEventPayloadWithOptionalAfterAfterPermission>? Permissions { get; init; }
 
-    /// <summary>The <c>resources</c> field.</summary>
     [JsonPropertyName("resources")]
     public UserEventPayloadWithOptionalAfterAfterResources? Resources { get; init; }
 }

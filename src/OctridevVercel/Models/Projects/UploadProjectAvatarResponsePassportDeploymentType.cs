@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponsePassportDeploymentTypeJsonConverter))]
 public readonly record struct UploadProjectAvatarResponsePassportDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UploadProjectAvatarResponsePassportDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UploadProjectAvatarResponsePassportDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UploadProjectAvatarResponsePassportDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UploadProjectAvatarResponsePassportDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponsePassportDeploymentType"/>.</summary>

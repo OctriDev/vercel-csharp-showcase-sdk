@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectTrustedIpsDeploymentTypeJsonConverter))]
 public readonly record struct UpdateProjectTrustedIpsDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UpdateProjectTrustedIpsDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateProjectTrustedIpsDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UpdateProjectTrustedIpsDeploymentType Production { get; } = new("production");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UpdateProjectTrustedIpsDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UpdateProjectTrustedIpsDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectTrustedIpsDeploymentType"/>.</summary>

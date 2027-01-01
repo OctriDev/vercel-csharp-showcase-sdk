@@ -3,58 +3,44 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>MarketplaceFlag</c> object.</summary>
 public sealed record MarketplaceFlag : SdkModel, IListFlagsV2ResponseDataItem, IListTeamFlagsV2ResponseDataItem
 {
-    /// <summary>The <c>category</c> field.</summary>
     [JsonPropertyName("category")]
     public MarketplaceFlagCategory? Category { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>externalId</c> field.</summary>
     [JsonPropertyName("externalId")]
     public required string ExternalId { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>integrationConfigurationId</c> field.</summary>
     [JsonPropertyName("integrationConfigurationId")]
     public required string IntegrationConfigurationId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public required string Origin { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     public required string ResourceId { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>state</c> field.</summary>
     [JsonPropertyName("state")]
     public required MarketplaceFlagState State { get; init; }
 
@@ -63,7 +49,6 @@ public sealed record MarketplaceFlag : SdkModel, IListFlagsV2ResponseDataItem, I
     [JsonRequired]
     public string TypeName { get; init; } = "marketplaceFlag";
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 }

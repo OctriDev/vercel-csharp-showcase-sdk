@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasWithoutBuildTargetJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasWithoutBuildTarget(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildTarget Production { get; } = new("production");
 
-    /// <summary>The value <c>staging</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildTarget Staging { get; } = new("staging");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasWithoutBuildTarget"/>.</summary>

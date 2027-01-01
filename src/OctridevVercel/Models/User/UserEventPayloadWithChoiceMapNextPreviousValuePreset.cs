@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceMapNextPreviousValuePresetJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceMapNextPreviousValuePreset(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static UserEventPayloadWithChoiceMapNextPreviousValuePreset ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithChoiceMapNextPreviousValuePreset"/>.</summary>

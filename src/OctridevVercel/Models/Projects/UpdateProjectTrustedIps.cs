@@ -10,7 +10,6 @@ public sealed record UpdateProjectTrustedIps : SdkModel
     [JsonPropertyName("deploymentType")]
     public required UpdateProjectTrustedIpsDeploymentType DeploymentType { get; init; }
 
-    /// <summary>The <c>addresses</c> field.</summary>
     [JsonPropertyName("addresses")]
     public required IReadOnlyList<UpdateProjectTrustedIpsAddress> Addresses { get; init; }
 }

@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DeploymentsClient.UpdateActionAsync"/>.</summary>
 public sealed record UpdateIntegrationDeploymentActionRequest
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public UpdateIntegrationDeploymentActionStatus? Status { get; init; }
 
-    /// <summary>The <c>statusText</c> field.</summary>
     [JsonPropertyName("statusText")]
     public string? StatusText { get; init; }
 
-    /// <summary>The <c>statusUrl</c> field.</summary>
     [JsonPropertyName("statusUrl")]
     public string? StatusUrl { get; init; }
 
-    /// <summary>The <c>outcomes</c> field.</summary>
     [JsonPropertyName("outcomes")]
     public IReadOnlyList<IUpdateIntegrationDeploymentActionRequestOutcomesItem>? Outcomes { get; init; }
 

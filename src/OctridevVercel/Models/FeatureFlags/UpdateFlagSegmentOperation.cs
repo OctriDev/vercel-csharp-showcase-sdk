@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentOperation</c> object.</summary>
 public sealed record UpdateFlagSegmentOperation : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateFlagSegmentOperationAction Action { get; init; }
 
-    /// <summary>The <c>field</c> field.</summary>
     [JsonPropertyName("field")]
     public required UpdateFlagSegmentOperationField Field { get; init; }
 
-    /// <summary>The <c>entity</c> field.</summary>
     [JsonPropertyName("entity")]
     public required string Entity { get; init; }
 
-    /// <summary>The <c>attribute</c> field.</summary>
     [JsonPropertyName("attribute")]
     public required string Attribute { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UpdateFlagSegmentOperationValue Value { get; init; }
 }

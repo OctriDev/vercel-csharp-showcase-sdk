@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamDeploymentStorageRolloutCohortJsonConverter))]
 public readonly record struct TeamDeploymentStorageRolloutCohort(string Value)
 {
-    /// <summary>The value <c>already_metered</c>.</summary>
     public static TeamDeploymentStorageRolloutCohort AlreadyMetered { get; } = new("already_metered");
 
-    /// <summary>The value <c>extreme</c>.</summary>
     public static TeamDeploymentStorageRolloutCohort Extreme { get; } = new("extreme");
 
-    /// <summary>The value <c>high</c>.</summary>
     public static TeamDeploymentStorageRolloutCohort High { get; } = new("high");
 
-    /// <summary>The value <c>low</c>.</summary>
     public static TeamDeploymentStorageRolloutCohort Low { get; } = new("low");
 
-    /// <summary>The value <c>medium</c>.</summary>
     public static TeamDeploymentStorageRolloutCohort Medium { get; } = new("medium");
 
-    /// <summary>The value <c>medium_plus</c>.</summary>
     public static TeamDeploymentStorageRolloutCohort MediumPlus { get; } = new("medium_plus");
 
-    /// <summary>The value <c>metered_opt_in</c>.</summary>
     public static TeamDeploymentStorageRolloutCohort MeteredOptIn { get; } = new("metered_opt_in");
 
     /// <summary>Converts a string to a <see cref="TeamDeploymentStorageRolloutCohort"/>.</summary>

@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetOpJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetOp(string Value)
 {
-    /// <summary>The value <c>append</c>.</summary>
     public static CreateDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetOp Append { get; } = new("append");
 
-    /// <summary>The value <c>delete</c>.</summary>
     public static CreateDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetOp Delete { get; } = new("delete");
 
-    /// <summary>The value <c>set</c>.</summary>
     public static CreateDeploymentResponseLambdasRouteWithCaseSensitiveTransformWithTargetOp Set { get; } = new("set");
 
     /// <summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseRoutesItemWithCaseSensitiveMitigate</c> object.</summary>
 public sealed record CancelDeploymentResponseRoutesItemWithCaseSensitiveMitigate : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required CancelDeploymentResponseRoutesItemWithCaseSensitiveMitigateAction Action { get; init; }
 }

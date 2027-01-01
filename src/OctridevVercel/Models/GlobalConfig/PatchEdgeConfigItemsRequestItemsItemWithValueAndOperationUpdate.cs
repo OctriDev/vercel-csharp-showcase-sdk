@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate</c> object.</summary>
 public sealed record PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate
     : SdkModel,
         IPatchEdgeConfigItemsRequestItemsItem,
@@ -22,22 +21,18 @@ public sealed record PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUp
         Key = null!;
     }
 
-    /// <summary>The <c>operation</c> field.</summary>
     [JsonPropertyName("operation")]
     [JsonRequired]
     public required PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation Operation { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     [JsonRequired]
     public required string Key { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Value { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 

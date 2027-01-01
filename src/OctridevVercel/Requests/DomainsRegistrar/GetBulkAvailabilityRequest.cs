@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.GetBulkAvailabilityAsync"/>.</summary>
 public sealed record GetBulkAvailabilityRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonIgnore]
     public string? TeamId { get; init; }
 

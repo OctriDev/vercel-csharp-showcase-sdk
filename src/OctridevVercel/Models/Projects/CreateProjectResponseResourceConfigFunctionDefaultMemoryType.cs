@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseResourceConfigFunctionDefaultMemoryTypeJsonConverter))]
 public readonly record struct CreateProjectResponseResourceConfigFunctionDefaultMemoryType(string Value)
 {
-    /// <summary>The value <c>performance</c>.</summary>
     public static CreateProjectResponseResourceConfigFunctionDefaultMemoryType Performance { get; } = new("performance");
 
-    /// <summary>The value <c>performance_xl</c>.</summary>
     public static CreateProjectResponseResourceConfigFunctionDefaultMemoryType PerformanceXl { get; } = new("performance_xl");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static CreateProjectResponseResourceConfigFunctionDefaultMemoryType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>standard_legacy</c>.</summary>
     public static CreateProjectResponseResourceConfigFunctionDefaultMemoryType StandardLegacy { get; } = new("standard_legacy");
 
     /// <summary>

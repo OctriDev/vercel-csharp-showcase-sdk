@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Per-request provider timeouts in ms, keyed by provider slug for BYOK credentials.</summary>
 public sealed record AiGatewayVirtualModelConfigProviderTimeouts : SdkModel
 {
-    /// <summary>The <c>byok</c> field.</summary>
     [JsonPropertyName("byok")]
     public IReadOnlyDictionary<string, double>? Byok { get; init; }
 }

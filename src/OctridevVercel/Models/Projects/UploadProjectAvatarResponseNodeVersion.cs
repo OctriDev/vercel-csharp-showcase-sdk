@@ -12,34 +12,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseNodeVersionJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseNodeVersion(string Value)
 {
-    /// <summary>The value <c>10.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value10X { get; } = new("10.x");
 
-    /// <summary>The value <c>12.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value12X { get; } = new("12.x");
 
-    /// <summary>The value <c>14.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value14X { get; } = new("14.x");
 
-    /// <summary>The value <c>16.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value16X { get; } = new("16.x");
 
-    /// <summary>The value <c>18.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value18X { get; } = new("18.x");
 
-    /// <summary>The value <c>20.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value20X { get; } = new("20.x");
 
-    /// <summary>The value <c>22.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value22X { get; } = new("22.x");
 
-    /// <summary>The value <c>24.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value24X { get; } = new("24.x");
 
-    /// <summary>The value <c>26.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value26X { get; } = new("26.x");
 
-    /// <summary>The value <c>8.10.x</c>.</summary>
     public static UploadProjectAvatarResponseNodeVersion Value810X { get; } = new("8.10.x");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseNodeVersion"/>.</summary>

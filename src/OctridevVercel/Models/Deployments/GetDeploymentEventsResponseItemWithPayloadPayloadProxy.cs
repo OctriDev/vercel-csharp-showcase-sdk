@@ -3,82 +3,62 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentEventsResponseItemWithPayloadPayloadProxy</c> object.</summary>
 public sealed record GetDeploymentEventsResponseItemWithPayloadPayloadProxy : SdkModel
 {
-    /// <summary>The <c>cacheId</c> field.</summary>
     [JsonPropertyName("cacheId")]
     public string? CacheId { get; init; }
 
-    /// <summary>The <c>clientIp</c> field.</summary>
     [JsonPropertyName("clientIp")]
     public string? ClientIp { get; init; }
 
-    /// <summary>The <c>host</c> field.</summary>
     [JsonPropertyName("host")]
     public required string Host { get; init; }
 
-    /// <summary>The <c>lambdaRegion</c> field.</summary>
     [JsonPropertyName("lambdaRegion")]
     public string? LambdaRegion { get; init; }
 
-    /// <summary>The <c>method</c> field.</summary>
     [JsonPropertyName("method")]
     public required string Method { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public string? Path { get; init; }
 
-    /// <summary>The <c>pathType</c> field.</summary>
     [JsonPropertyName("pathType")]
     public string? PathType { get; init; }
 
-    /// <summary>The <c>pathTypeVariant</c> field.</summary>
     [JsonPropertyName("pathTypeVariant")]
     public string? PathTypeVariant { get; init; }
 
-    /// <summary>The <c>referer</c> field.</summary>
     [JsonPropertyName("referer")]
     public string? Referer { get; init; }
 
-    /// <summary>The <c>region</c> field.</summary>
     [JsonPropertyName("region")]
     public string? Region { get; init; }
 
-    /// <summary>The <c>responseByteSize</c> field.</summary>
     [JsonPropertyName("responseByteSize")]
     public double? ResponseByteSize { get; init; }
 
-    /// <summary>The <c>scheme</c> field.</summary>
     [JsonPropertyName("scheme")]
     public string? Scheme { get; init; }
 
-    /// <summary>The <c>statusCode</c> field.</summary>
     [JsonPropertyName("statusCode")]
     public double? StatusCode { get; init; }
 
-    /// <summary>The <c>timestamp</c> field.</summary>
     [JsonPropertyName("timestamp")]
     public required double Timestamp { get; init; }
 
-    /// <summary>The <c>userAgent</c> field.</summary>
     [JsonPropertyName("userAgent")]
     public IReadOnlyList<string>? UserAgent { get; init; }
 
-    /// <summary>The <c>vercelCache</c> field.</summary>
     [JsonPropertyName("vercelCache")]
     public GetDeploymentEventsResponseItemWithPayloadPayloadProxyVercelCache? VercelCache { get; init; }
 
-    /// <summary>The <c>vercelId</c> field.</summary>
     [JsonPropertyName("vercelId")]
     public string? VercelId { get; init; }
 
-    /// <summary>The <c>wafAction</c> field.</summary>
     [JsonPropertyName("wafAction")]
     public GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafAction? WafAction { get; init; }
 
-    /// <summary>The <c>wafRuleId</c> field.</summary>
     [JsonPropertyName("wafRuleId")]
     public string? WafRuleId { get; init; }
 }

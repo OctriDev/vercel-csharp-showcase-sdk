@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GitNamespacesProviderJsonConverter))]
 public readonly record struct GitNamespacesProvider(string Value)
 {
-    /// <summary>The value <c>github</c>.</summary>
     public static GitNamespacesProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static GitNamespacesProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static GitNamespacesProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static GitNamespacesProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static GitNamespacesProvider Bitbucket { get; } = new("bitbucket");
 
     /// <summary>Converts a string to a <see cref="GitNamespacesProvider"/>.</summary>

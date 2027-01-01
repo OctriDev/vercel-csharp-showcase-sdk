@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSessionNetworkPolicyBodyWithAllow</c> object.</summary>
 public sealed record UpdateSessionNetworkPolicyBodyWithAllow : SdkModel, IUpdateSessionNetworkPolicyBody
 {
-    /// <summary>The <c>allow</c> field.</summary>
     [JsonPropertyName("allow")]
     public UpdateSessionNetworkPolicyBodyWithAllowAllow? Allow { get; init; }
 
-    /// <summary>The <c>subnets</c> field.</summary>
     [JsonPropertyName("subnets")]
     public UpdateSessionNetworkPolicyBodyWithAllowSubnets? Subnets { get; init; }
 }

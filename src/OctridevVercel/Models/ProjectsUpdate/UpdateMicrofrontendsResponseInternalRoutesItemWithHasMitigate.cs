@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigate</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigate : SdkModel
 {
     /// <summary>Always <c>block_legal_cwc</c>.</summary>

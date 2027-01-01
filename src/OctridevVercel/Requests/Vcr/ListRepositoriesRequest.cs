@@ -12,7 +12,6 @@ public sealed record ListRepositoriesRequest
     /// </summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public long? Limit { get; init; }
 
     /// <summary>Opaque pagination cursor returned by a previous list response.</summary>

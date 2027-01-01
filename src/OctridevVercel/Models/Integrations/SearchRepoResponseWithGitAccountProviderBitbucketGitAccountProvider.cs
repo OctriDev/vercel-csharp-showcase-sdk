@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProviderJsonConverter))]
 public readonly record struct SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider CursorOrigin { get; } = new("cursor-origin");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider Vercel { get; } = new("vercel");
 
     /// <summary>

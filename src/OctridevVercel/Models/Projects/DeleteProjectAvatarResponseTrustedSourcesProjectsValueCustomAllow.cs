@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllow : SdkModel
 {
-    /// <summary>The <c>from</c> field.</summary>
     [JsonPropertyName("from")]
     public required IDeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowFrom From { get; init; }
 
-    /// <summary>The <c>to</c> field.</summary>
     [JsonPropertyName("to")]
     public required IDeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowTo To { get; init; }
 }

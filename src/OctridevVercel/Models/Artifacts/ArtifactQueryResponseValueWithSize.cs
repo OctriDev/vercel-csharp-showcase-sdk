@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ArtifactQueryResponseValueWithSize</c> object.</summary>
 public sealed record ArtifactQueryResponseValueWithSize : SdkModel, IArtifactQueryResponseValue
 {
-    /// <summary>The <c>dirtyHash</c> field.</summary>
     [JsonPropertyName("dirtyHash")]
     public string? DirtyHash { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public string? Sha { get; init; }
 
-    /// <summary>The <c>size</c> field.</summary>
     [JsonPropertyName("size")]
     public required double Size { get; init; }
 
-    /// <summary>The <c>tag</c> field.</summary>
     [JsonPropertyName("tag")]
     public string? Tag { get; init; }
 
-    /// <summary>The <c>taskDurationMs</c> field.</summary>
     [JsonPropertyName("taskDurationMs")]
     public required double TaskDurationMs { get; init; }
 }

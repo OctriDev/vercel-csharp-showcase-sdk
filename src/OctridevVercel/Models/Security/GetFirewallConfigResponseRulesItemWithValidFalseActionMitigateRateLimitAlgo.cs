@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateRateLimitAlgoJsonConverter))]
 public readonly record struct GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateRateLimitAlgo(string Value)
 {
-    /// <summary>The value <c>fixed_window</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateRateLimitAlgo FixedWindow { get; } = new("fixed_window");
 
-    /// <summary>The value <c>token_bucket</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateRateLimitAlgo TokenBucket { get; } = new("token_bucket");
 
     /// <summary>

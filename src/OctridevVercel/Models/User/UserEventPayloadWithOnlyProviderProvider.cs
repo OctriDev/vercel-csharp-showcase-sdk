@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithOnlyProviderProviderJsonConverter))]
 public readonly record struct UserEventPayloadWithOnlyProviderProvider(string Value)
 {
-    /// <summary>The value <c>apple</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider Apple { get; } = new("apple");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>google</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider Google { get; } = new("google");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static UserEventPayloadWithOnlyProviderProvider Saml { get; } = new("saml");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithOnlyProviderProvider"/>.</summary>

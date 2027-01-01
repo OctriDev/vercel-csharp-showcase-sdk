@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseInternalRoutesItemWithStatus</c> object.</summary>
 public sealed record GetProjectsResponseInternalRoutesItemWithStatus : SdkModel, IGetProjectsResponseInternalRoutesItem
 {
-    /// <summary>The <c>expiry</c> field.</summary>
     [JsonPropertyName("expiry")]
     public double? Expiry { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public required string Src { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required double Status { get; init; }
 }

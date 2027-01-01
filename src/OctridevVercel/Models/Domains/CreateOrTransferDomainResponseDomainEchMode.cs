@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateOrTransferDomainResponseDomainEchModeJsonConverter))]
 public readonly record struct CreateOrTransferDomainResponseDomainEchMode(string Value)
 {
-    /// <summary>The value <c>auto</c>.</summary>
     public static CreateOrTransferDomainResponseDomainEchMode Auto { get; } = new("auto");
 
-    /// <summary>The value <c>disabled</c>.</summary>
     public static CreateOrTransferDomainResponseDomainEchMode Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static CreateOrTransferDomainResponseDomainEchMode Enabled { get; } = new("enabled");
 
     /// <summary>Converts a string to a <see cref="CreateOrTransferDomainResponseDomainEchMode"/>.</summary>

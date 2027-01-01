@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer</c> object.</summary>
 public sealed record CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer
     : SdkModel,
         ICreateConnectorAuthorizationRequestRequestSubject
@@ -12,19 +11,15 @@ public sealed record CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBea
     [JsonPropertyName("type")]
     public string Type { get; } = "jwt-bearer";
 
-    /// <summary>The <c>sub</c> field.</summary>
     [JsonPropertyName("sub")]
     public string? Sub { get; init; }
 
-    /// <summary>The <c>iss</c> field.</summary>
     [JsonPropertyName("iss")]
     public string? Iss { get; init; }
 
-    /// <summary>The <c>aud</c> field.</summary>
     [JsonPropertyName("aud")]
     public string? Aud { get; init; }
 
-    /// <summary>The <c>additionalClaims</c> field.</summary>
     [JsonPropertyName("additionalClaims")]
     public IReadOnlyDictionary<string, JsonNode?>? AdditionalClaims { get; init; }
 }

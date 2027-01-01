@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithDatabaseNameQuery</c> object.</summary>
 public sealed record UserEventPayloadWithDatabaseNameQuery : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,20 +17,16 @@ public sealed record UserEventPayloadWithDatabaseNameQuery : SdkModel
         Command = command;
     }
 
-    /// <summary>The <c>command</c> field.</summary>
     [JsonPropertyName("command")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Command { get; init; }
 
-    /// <summary>The <c>primaryKey</c> field.</summary>
     [JsonPropertyName("primaryKey")]
     public IReadOnlyList<UserEventPayloadWithDatabaseNameQueryPrimaryKey>? PrimaryKey { get; init; }
 
-    /// <summary>The <c>rowCount</c> field.</summary>
     [JsonPropertyName("rowCount")]
     public double? RowCount { get; init; }
 
-    /// <summary>The <c>tables</c> field.</summary>
     [JsonPropertyName("tables")]
     public IReadOnlyList<string>? Tables { get; init; }
 }

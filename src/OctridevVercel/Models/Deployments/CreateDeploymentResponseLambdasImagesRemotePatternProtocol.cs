@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasImagesRemotePatternProtocolJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasImagesRemotePatternProtocol(string Value)
 {
-    /// <summary>The value <c>http</c>.</summary>
     public static CreateDeploymentResponseLambdasImagesRemotePatternProtocol Http { get; } = new("http");
 
-    /// <summary>The value <c>https</c>.</summary>
     public static CreateDeploymentResponseLambdasImagesRemotePatternProtocol Https { get; } = new("https");
 
     /// <summary>

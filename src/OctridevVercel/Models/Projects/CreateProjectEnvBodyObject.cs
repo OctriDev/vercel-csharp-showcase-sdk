@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectEnvBodyObject</c> object.</summary>
 public sealed record CreateProjectEnvBodyObject : SdkModel, IClearable
 {
     /// <summary>The name of the environment variable</summary>

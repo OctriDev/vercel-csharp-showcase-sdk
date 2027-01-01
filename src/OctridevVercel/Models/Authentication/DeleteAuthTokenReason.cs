@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteAuthTokenReasonJsonConverter))]
 public readonly record struct DeleteAuthTokenReason(string Value)
 {
-    /// <summary>The value <c>logout</c>.</summary>
     public static DeleteAuthTokenReason Logout { get; } = new("logout");
 
     /// <summary>Converts a string to a <see cref="DeleteAuthTokenReason"/>.</summary>

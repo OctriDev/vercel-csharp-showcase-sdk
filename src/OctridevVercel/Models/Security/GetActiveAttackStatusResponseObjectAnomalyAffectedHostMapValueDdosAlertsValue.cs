@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetActiveAttackStatusResponseObjectAnomalyAffectedHostMapValueDdosAlertsValue</c> object.
-/// </summary>
 public sealed record GetActiveAttackStatusResponseObjectAnomalyAffectedHostMapValueDdosAlertsValue : SdkModel
 {
-    /// <summary>The <c>atMinute</c> field.</summary>
     [JsonPropertyName("atMinute")]
     public required string AtMinute { get; init; }
 
-    /// <summary>The <c>totalReqs</c> field.</summary>
     [JsonPropertyName("totalReqs")]
     public required double TotalReqs { get; init; }
 }

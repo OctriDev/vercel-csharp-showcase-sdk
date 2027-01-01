@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyRulesInsertValue</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyRulesInsertValue : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>conditionGroup</c> field.</summary>
     [JsonPropertyName("conditionGroup")]
     public required IReadOnlyList<UpdateFirewallConfigBodyRulesInsertValueConditionGroup> ConditionGroup { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public UpdateFirewallConfigBodyRulesInsertValueAction? Action { get; init; }
 
-    /// <summary>The <c>valid</c> field.</summary>
     [JsonPropertyName("valid")]
     public bool? Valid { get; init; }
 
-    /// <summary>The <c>validationErrors</c> field.</summary>
     [JsonPropertyName("validationErrors")]
     public UpdateFirewallConfigBodyRulesInsertValueValidationErrors? ValidationErrors { get; init; }
 }

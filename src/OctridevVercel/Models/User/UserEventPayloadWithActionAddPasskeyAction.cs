@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithActionAddPasskeyActionJsonConverter))]
 public readonly record struct UserEventPayloadWithActionAddPasskeyAction(string Value)
 {
-    /// <summary>The value <c>add-passkey</c>.</summary>
     public static UserEventPayloadWithActionAddPasskeyAction AddPasskey { get; } = new("add-passkey");
 
-    /// <summary>The value <c>add-totp</c>.</summary>
     public static UserEventPayloadWithActionAddPasskeyAction AddTotp { get; } = new("add-totp");
 
-    /// <summary>The value <c>admin-remove</c>.</summary>
     public static UserEventPayloadWithActionAddPasskeyAction AdminRemove { get; } = new("admin-remove");
 
-    /// <summary>The value <c>disable</c>.</summary>
     public static UserEventPayloadWithActionAddPasskeyAction Disable { get; } = new("disable");
 
-    /// <summary>The value <c>enable</c>.</summary>
     public static UserEventPayloadWithActionAddPasskeyAction Enable { get; } = new("enable");
 
-    /// <summary>The value <c>regenerate-recovery-codes</c>.</summary>
     public static UserEventPayloadWithActionAddPasskeyAction RegenerateRecoveryCodes { get; } = new("regenerate-recovery-codes");
 
-    /// <summary>The value <c>remove-passkey</c>.</summary>
     public static UserEventPayloadWithActionAddPasskeyAction RemovePasskey { get; } = new("remove-passkey");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithActionAddPasskeyAction"/>.</summary>

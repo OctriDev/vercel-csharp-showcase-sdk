@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentDataRuleCondition</c> object.</summary>
 public sealed record UpdateFlagSegmentDataRuleCondition : SdkModel
 {
-    /// <summary>The <c>lhs</c> field.</summary>
     [JsonPropertyName("lhs")]
     public required IUpdateFlagSegmentRequestDataRulesItemConditionsItemLhs Lhs { get; init; }
 
-    /// <summary>The <c>cmp</c> field.</summary>
     [JsonPropertyName("cmp")]
     public required UpdateFlagSegmentDataRuleConditionCmp Cmp { get; init; }
 
-    /// <summary>The <c>rhs</c> field.</summary>
     [JsonPropertyName("rhs")]
     public UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs? Rhs { get; init; }
 
-    /// <summary>The <c>cmpOptions</c> field.</summary>
     [JsonPropertyName("cmpOptions")]
     public UpdateFlagSegmentDataRuleConditionCmpOptions? CmpOptions { get; init; }
 }

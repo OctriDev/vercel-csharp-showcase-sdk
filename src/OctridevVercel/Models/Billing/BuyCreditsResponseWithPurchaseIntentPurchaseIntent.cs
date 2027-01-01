@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The created purchase intent</summary>
 public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntent : SdkModel
 {
-    /// <summary>The <c>configuration</c> field.</summary>
     [JsonPropertyName("configuration")]
     public required IBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration Configuration { get; init; }
 
@@ -38,7 +37,6 @@ public sealed record BuyCreditsResponseWithPurchaseIntentPurchaseIntent : SdkMod
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider Provider { get; init; }
 

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseSecurityRulesetsValueRedirect</c> object.</summary>
 public sealed record GetProjectsResponseSecurityRulesetsValueRedirect : SdkModel
 {
-    /// <summary>The <c>location</c> field.</summary>
     [JsonPropertyName("location")]
     public required string Location { get; init; }
 
-    /// <summary>The <c>permanent</c> field.</summary>
     [JsonPropertyName("permanent")]
     public required bool Permanent { get; init; }
 }

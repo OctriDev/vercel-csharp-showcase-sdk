@@ -12,226 +12,152 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectsResponseServiceFrameworkJsonConverter))]
 public readonly record struct GetProjectsResponseServiceFramework(string Value)
 {
-    /// <summary>The value <c>actix-web</c>.</summary>
     public static GetProjectsResponseServiceFramework ActixWeb { get; } = new("actix-web");
 
-    /// <summary>The value <c>angular</c>.</summary>
     public static GetProjectsResponseServiceFramework Angular { get; } = new("angular");
 
-    /// <summary>The value <c>ash</c>.</summary>
     public static GetProjectsResponseServiceFramework Ash { get; } = new("ash");
 
-    /// <summary>The value <c>astro</c>.</summary>
     public static GetProjectsResponseServiceFramework Astro { get; } = new("astro");
 
-    /// <summary>The value <c>axum</c>.</summary>
     public static GetProjectsResponseServiceFramework Axum { get; } = new("axum");
 
-    /// <summary>The value <c>blitzjs</c>.</summary>
     public static GetProjectsResponseServiceFramework Blitzjs { get; } = new("blitzjs");
 
-    /// <summary>The value <c>brunch</c>.</summary>
     public static GetProjectsResponseServiceFramework Brunch { get; } = new("brunch");
 
-    /// <summary>The value <c>bun</c>.</summary>
     public static GetProjectsResponseServiceFramework Bun { get; } = new("bun");
 
-    /// <summary>The value <c>container</c>.</summary>
     public static GetProjectsResponseServiceFramework Container { get; } = new("container");
 
-    /// <summary>The value <c>create-react-app</c>.</summary>
     public static GetProjectsResponseServiceFramework CreateReactApp { get; } = new("create-react-app");
 
-    /// <summary>The value <c>django</c>.</summary>
     public static GetProjectsResponseServiceFramework Django { get; } = new("django");
 
-    /// <summary>The value <c>docusaurus</c>.</summary>
     public static GetProjectsResponseServiceFramework Docusaurus { get; } = new("docusaurus");
 
-    /// <summary>The value <c>docusaurus-2</c>.</summary>
     public static GetProjectsResponseServiceFramework Docusaurus2 { get; } = new("docusaurus-2");
 
-    /// <summary>The value <c>dojo</c>.</summary>
     public static GetProjectsResponseServiceFramework Dojo { get; } = new("dojo");
 
-    /// <summary>The value <c>eleventy</c>.</summary>
     public static GetProjectsResponseServiceFramework Eleventy { get; } = new("eleventy");
 
-    /// <summary>The value <c>elysia</c>.</summary>
     public static GetProjectsResponseServiceFramework Elysia { get; } = new("elysia");
 
-    /// <summary>The value <c>ember</c>.</summary>
     public static GetProjectsResponseServiceFramework Ember { get; } = new("ember");
 
-    /// <summary>The value <c>eve</c>.</summary>
     public static GetProjectsResponseServiceFramework Eve { get; } = new("eve");
 
-    /// <summary>The value <c>express</c>.</summary>
     public static GetProjectsResponseServiceFramework Express { get; } = new("express");
 
-    /// <summary>The value <c>factory-eve</c>.</summary>
     public static GetProjectsResponseServiceFramework FactoryEve { get; } = new("factory-eve");
 
-    /// <summary>The value <c>fastapi</c>.</summary>
     public static GetProjectsResponseServiceFramework Fastapi { get; } = new("fastapi");
 
-    /// <summary>The value <c>fasthtml</c>.</summary>
     public static GetProjectsResponseServiceFramework Fasthtml { get; } = new("fasthtml");
 
-    /// <summary>The value <c>fastify</c>.</summary>
     public static GetProjectsResponseServiceFramework Fastify { get; } = new("fastify");
 
-    /// <summary>The value <c>flask</c>.</summary>
     public static GetProjectsResponseServiceFramework Flask { get; } = new("flask");
 
-    /// <summary>The value <c>gatsby</c>.</summary>
     public static GetProjectsResponseServiceFramework Gatsby { get; } = new("gatsby");
 
-    /// <summary>The value <c>go</c>.</summary>
     public static GetProjectsResponseServiceFramework Go { get; } = new("go");
 
-    /// <summary>The value <c>gridsome</c>.</summary>
     public static GetProjectsResponseServiceFramework Gridsome { get; } = new("gridsome");
 
-    /// <summary>The value <c>h3</c>.</summary>
     public static GetProjectsResponseServiceFramework H3 { get; } = new("h3");
 
-    /// <summary>The value <c>hexo</c>.</summary>
     public static GetProjectsResponseServiceFramework Hexo { get; } = new("hexo");
 
-    /// <summary>The value <c>hono</c>.</summary>
     public static GetProjectsResponseServiceFramework Hono { get; } = new("hono");
 
-    /// <summary>The value <c>hugo</c>.</summary>
     public static GetProjectsResponseServiceFramework Hugo { get; } = new("hugo");
 
-    /// <summary>The value <c>hydrogen</c>.</summary>
     public static GetProjectsResponseServiceFramework Hydrogen { get; } = new("hydrogen");
 
-    /// <summary>The value <c>ionic-angular</c>.</summary>
     public static GetProjectsResponseServiceFramework IonicAngular { get; } = new("ionic-angular");
 
-    /// <summary>The value <c>ionic-react</c>.</summary>
     public static GetProjectsResponseServiceFramework IonicReact { get; } = new("ionic-react");
 
-    /// <summary>The value <c>jekyll</c>.</summary>
     public static GetProjectsResponseServiceFramework Jekyll { get; } = new("jekyll");
 
-    /// <summary>The value <c>koa</c>.</summary>
     public static GetProjectsResponseServiceFramework Koa { get; } = new("koa");
 
-    /// <summary>The value <c>mastra</c>.</summary>
     public static GetProjectsResponseServiceFramework Mastra { get; } = new("mastra");
 
-    /// <summary>The value <c>middleman</c>.</summary>
     public static GetProjectsResponseServiceFramework Middleman { get; } = new("middleman");
 
-    /// <summary>The value <c>nestjs</c>.</summary>
     public static GetProjectsResponseServiceFramework Nestjs { get; } = new("nestjs");
 
-    /// <summary>The value <c>nextjs</c>.</summary>
     public static GetProjectsResponseServiceFramework Nextjs { get; } = new("nextjs");
 
-    /// <summary>The value <c>nitro</c>.</summary>
     public static GetProjectsResponseServiceFramework Nitro { get; } = new("nitro");
 
-    /// <summary>The value <c>node</c>.</summary>
     public static GetProjectsResponseServiceFramework Node { get; } = new("node");
 
-    /// <summary>The value <c>nuxtjs</c>.</summary>
     public static GetProjectsResponseServiceFramework Nuxtjs { get; } = new("nuxtjs");
 
-    /// <summary>The value <c>parcel</c>.</summary>
     public static GetProjectsResponseServiceFramework Parcel { get; } = new("parcel");
 
-    /// <summary>The value <c>polymer</c>.</summary>
     public static GetProjectsResponseServiceFramework Polymer { get; } = new("polymer");
 
-    /// <summary>The value <c>preact</c>.</summary>
     public static GetProjectsResponseServiceFramework Preact { get; } = new("preact");
 
-    /// <summary>The value <c>python</c>.</summary>
     public static GetProjectsResponseServiceFramework Python { get; } = new("python");
 
-    /// <summary>The value <c>react-router</c>.</summary>
     public static GetProjectsResponseServiceFramework ReactRouter { get; } = new("react-router");
 
-    /// <summary>The value <c>redwoodjs</c>.</summary>
     public static GetProjectsResponseServiceFramework Redwoodjs { get; } = new("redwoodjs");
 
-    /// <summary>The value <c>remix</c>.</summary>
     public static GetProjectsResponseServiceFramework Remix { get; } = new("remix");
 
-    /// <summary>The value <c>ruby</c>.</summary>
     public static GetProjectsResponseServiceFramework Ruby { get; } = new("ruby");
 
-    /// <summary>The value <c>rust</c>.</summary>
     public static GetProjectsResponseServiceFramework Rust { get; } = new("rust");
 
-    /// <summary>The value <c>saber</c>.</summary>
     public static GetProjectsResponseServiceFramework Saber { get; } = new("saber");
 
-    /// <summary>The value <c>sanity</c>.</summary>
     public static GetProjectsResponseServiceFramework Sanity { get; } = new("sanity");
 
-    /// <summary>The value <c>sanity-v2</c>.</summary>
     public static GetProjectsResponseServiceFramework SanityV2 { get; } = new("sanity-v2");
 
-    /// <summary>The value <c>sapper</c>.</summary>
     public static GetProjectsResponseServiceFramework Sapper { get; } = new("sapper");
 
-    /// <summary>The value <c>scully</c>.</summary>
     public static GetProjectsResponseServiceFramework Scully { get; } = new("scully");
 
-    /// <summary>The value <c>services</c>.</summary>
     public static GetProjectsResponseServiceFramework Services { get; } = new("services");
 
-    /// <summary>The value <c>solidstart</c>.</summary>
     public static GetProjectsResponseServiceFramework Solidstart { get; } = new("solidstart");
 
-    /// <summary>The value <c>solidstart-1</c>.</summary>
     public static GetProjectsResponseServiceFramework Solidstart1 { get; } = new("solidstart-1");
 
-    /// <summary>The value <c>stencil</c>.</summary>
     public static GetProjectsResponseServiceFramework Stencil { get; } = new("stencil");
 
-    /// <summary>The value <c>storybook</c>.</summary>
     public static GetProjectsResponseServiceFramework Storybook { get; } = new("storybook");
 
-    /// <summary>The value <c>svelte</c>.</summary>
     public static GetProjectsResponseServiceFramework Svelte { get; } = new("svelte");
 
-    /// <summary>The value <c>sveltekit</c>.</summary>
     public static GetProjectsResponseServiceFramework Sveltekit { get; } = new("sveltekit");
 
-    /// <summary>The value <c>sveltekit-1</c>.</summary>
     public static GetProjectsResponseServiceFramework Sveltekit1 { get; } = new("sveltekit-1");
 
-    /// <summary>The value <c>tanstack-start</c>.</summary>
     public static GetProjectsResponseServiceFramework TanstackStart { get; } = new("tanstack-start");
 
-    /// <summary>The value <c>tanstack-start-lovable</c>.</summary>
     public static GetProjectsResponseServiceFramework TanstackStartLovable { get; } = new("tanstack-start-lovable");
 
-    /// <summary>The value <c>umijs</c>.</summary>
     public static GetProjectsResponseServiceFramework Umijs { get; } = new("umijs");
 
-    /// <summary>The value <c>vite</c>.</summary>
     public static GetProjectsResponseServiceFramework Vite { get; } = new("vite");
 
-    /// <summary>The value <c>vitepress</c>.</summary>
     public static GetProjectsResponseServiceFramework Vitepress { get; } = new("vitepress");
 
-    /// <summary>The value <c>vue</c>.</summary>
     public static GetProjectsResponseServiceFramework Vue { get; } = new("vue");
 
-    /// <summary>The value <c>vuepress</c>.</summary>
     public static GetProjectsResponseServiceFramework Vuepress { get; } = new("vuepress");
 
-    /// <summary>The value <c>xmcp</c>.</summary>
     public static GetProjectsResponseServiceFramework Xmcp { get; } = new("xmcp");
 
-    /// <summary>The value <c>zola</c>.</summary>
     public static GetProjectsResponseServiceFramework Zola { get; } = new("zola");
 
     /// <summary>Converts a string to a <see cref="GetProjectsResponseServiceFramework"/>.</summary>

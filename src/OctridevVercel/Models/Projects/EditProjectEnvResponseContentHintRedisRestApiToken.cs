@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>EditProjectEnvResponseContentHintRedisRestApiToken</c> object.</summary>
 public sealed record EditProjectEnvResponseContentHintRedisRestApiToken : SdkModel, IEditProjectEnvResponseContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

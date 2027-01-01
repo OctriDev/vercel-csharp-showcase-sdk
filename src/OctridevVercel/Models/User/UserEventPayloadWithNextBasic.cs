@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNextBasic : SdkModel
 {
-    /// <summary>The <c>isSystemInitiated</c> field.</summary>
     [JsonPropertyName("isSystemInitiated")]
     public bool? IsSystemInitiated { get; init; }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     public UserEventPayloadWithNextBasicNext? Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     public UserEventPayloadWithNextBasicPrevious? Previous { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public UserEventPayloadWithNextBasicReason? Reason { get; init; }
 }

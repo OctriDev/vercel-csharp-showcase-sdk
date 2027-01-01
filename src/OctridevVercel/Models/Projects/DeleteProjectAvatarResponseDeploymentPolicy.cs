@@ -11,11 +11,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record DeleteProjectAvatarResponseDeploymentPolicy : SdkModel
 {
-    /// <summary>The <c>deploymentSources</c> field.</summary>
     [JsonPropertyName("deploymentSources")]
     public IReadOnlyList<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSource>? DeploymentSources { get; init; }
 
-    /// <summary>The <c>gitSources</c> field.</summary>
     [JsonPropertyName("gitSources")]
     public IReadOnlyList<DeleteProjectAvatarResponseDeploymentPolicyGitSource>? GitSources { get; init; }
 }

@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasTargetJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasTarget(string Value)
 {
-    /// <summary>The value <c>PREVIEW</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasTarget Preview { get; } = new("PREVIEW");
 
-    /// <summary>The value <c>PRODUCTION</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasTarget Production { get; } = new("PRODUCTION");
 
-    /// <summary>The value <c>STAGING</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectAliasTarget Staging { get; } = new("STAGING");
 
     /// <summary>

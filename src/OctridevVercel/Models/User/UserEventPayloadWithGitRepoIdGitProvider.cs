@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithGitRepoIdGitProviderJsonConverter))]
 public readonly record struct UserEventPayloadWithGitRepoIdGitProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider CursorOrigin { get; } = new("cursor-origin");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider V0 { get; } = new("v0");
 
-    /// <summary>The value <c>vercel</c>.</summary>
     public static UserEventPayloadWithGitRepoIdGitProvider Vercel { get; } = new("vercel");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithGitRepoIdGitProvider"/>.</summary>

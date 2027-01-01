@@ -20,12 +20,10 @@ public sealed record UserEventPayloadAdminWithSigningEnabled : SdkModel
         KeyId = null!;
     }
 
-    /// <summary>The <c>connectionId</c> field.</summary>
     [JsonPropertyName("connectionId")]
     [JsonRequired]
     public required string ConnectionId { get; init; }
 
-    /// <summary>The <c>actorName</c> field.</summary>
     [JsonPropertyName("actorName")]
     public string? ActorName { get; init; }
 
@@ -34,17 +32,14 @@ public sealed record UserEventPayloadAdminWithSigningEnabled : SdkModel
     [JsonRequired]
     public string ActorType { get; init; } = "admin";
 
-    /// <summary>The <c>keyId</c> field.</summary>
     [JsonPropertyName("keyId")]
     [JsonRequired]
     public required string KeyId { get; init; }
 
-    /// <summary>The <c>signingEnabled</c> field.</summary>
     [JsonPropertyName("signingEnabled")]
     [JsonRequired]
     public required bool SigningEnabled { get; init; }
 
-    /// <summary>The <c>signingKeyId</c> field.</summary>
     [JsonPropertyName("signingKeyId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? SigningKeyId { get; init; }

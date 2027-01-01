@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseServicesItemExperimentalServicesRoutePrefixSourceJsonConverter))]
 public readonly record struct CancelDeploymentResponseServicesItemExperimentalServicesRoutePrefixSource(string Value)
 {
-    /// <summary>The value <c>configured</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesRoutePrefixSource Configured { get; } = new("configured");
 
-    /// <summary>The value <c>generated</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesRoutePrefixSource Generated { get; } = new("generated");
 
     /// <summary>

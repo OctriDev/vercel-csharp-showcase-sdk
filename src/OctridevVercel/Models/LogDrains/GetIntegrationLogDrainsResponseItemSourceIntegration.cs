@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationLogDrainsResponseItemSourceIntegration</c> object.</summary>
 public sealed record GetIntegrationLogDrainsResponseItemSourceIntegration
     : SdkModel,
         IGetIntegrationLogDrainsResponseItemSource
 {
-    /// <summary>The <c>externalResourceId</c> field.</summary>
     [JsonPropertyName("externalResourceId")]
     public string? ExternalResourceId { get; init; }
 
-    /// <summary>The <c>integrationConfigurationId</c> field.</summary>
     [JsonPropertyName("integrationConfigurationId")]
     public required string IntegrationConfigurationId { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
@@ -25,7 +21,6 @@ public sealed record GetIntegrationLogDrainsResponseItemSourceIntegration
     [JsonRequired]
     public string Kind { get; init; } = "integration";
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     public string? ResourceId { get; init; }
 }

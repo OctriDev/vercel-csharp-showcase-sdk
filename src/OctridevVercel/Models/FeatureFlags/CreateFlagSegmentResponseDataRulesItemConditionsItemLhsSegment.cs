@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegment</c> object.</summary>
 public sealed record CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegment
     : SdkModel,
         ICreateFlagSegmentResponseDataRulesItemConditionsItemLhs

@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithTrialCreditsIssuedAt : SdkModel
 {
-    /// <summary>The <c>amount</c> field.</summary>
     [JsonPropertyName("amount")]
     public required string Amount { get; init; }
 
-    /// <summary>The <c>currency</c> field.</summary>
     [JsonPropertyName("currency")]
     public required string Currency { get; init; }
 
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required string ExpiresAt { get; init; }
 
-    /// <summary>The <c>trialCreditsIssuedAt</c> field.</summary>
     [JsonPropertyName("trialCreditsIssuedAt")]
     public required double TrialCreditsIssuedAt { get; init; }
 }

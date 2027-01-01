@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadNetworkWithCurrentPrev</c> object.</summary>
 public sealed record UserEventPayloadNetworkWithCurrentPrev : SdkModel
 {
-    /// <summary>The <c>awsServiceName</c> field.</summary>
     [JsonPropertyName("awsServiceName")]
     public required string AwsServiceName { get; init; }
 
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>privateDnsNames</c> field.</summary>
     [JsonPropertyName("privateDnsNames")]
     public IReadOnlyList<string>? PrivateDnsNames { get; init; }
 
-    /// <summary>The <c>vercelRegion</c> field.</summary>
     [JsonPropertyName("vercelRegion")]
     public required string VercelRegion { get; init; }
 }

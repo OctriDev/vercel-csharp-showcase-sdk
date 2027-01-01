@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TeamResourceConfig</c> object.</summary>
 public sealed record TeamResourceConfig : SdkModel
 {
     /// <summary>The maximum number of blob stores an account can create.</summary>
     [JsonPropertyName("blobStores")]
     public double? BlobStores { get; init; }
 
-    /// <summary>The <c>buildEntitlements</c> field.</summary>
     [JsonPropertyName("buildEntitlements")]
     public TeamResourceConfigBuildEntitlements? BuildEntitlements { get; init; }
 

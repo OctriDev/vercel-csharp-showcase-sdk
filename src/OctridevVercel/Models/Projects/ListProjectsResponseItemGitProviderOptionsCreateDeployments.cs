@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseItemGitProviderOptionsCreateDeploymentsJsonConverter))]
 public readonly record struct ListProjectsResponseItemGitProviderOptionsCreateDeployments(string Value)
 {
-    /// <summary>The value <c>disabled</c>.</summary>
     public static ListProjectsResponseItemGitProviderOptionsCreateDeployments Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static ListProjectsResponseItemGitProviderOptionsCreateDeployments Enabled { get; } = new("enabled");
 
     /// <summary>

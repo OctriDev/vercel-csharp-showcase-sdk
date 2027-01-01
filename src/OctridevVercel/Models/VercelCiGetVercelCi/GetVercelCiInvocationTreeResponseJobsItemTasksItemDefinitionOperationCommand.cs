@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommand</c> object.
-/// </summary>
 public sealed record GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommand
     : SdkModel,
         IGetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation
@@ -15,7 +12,6 @@ public sealed record GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitio
     [JsonRequired]
     public string Kind { get; init; } = "command";
 
-    /// <summary>The <c>command</c> field.</summary>
     [JsonPropertyName("command")]
     public required string Command { get; init; }
 }

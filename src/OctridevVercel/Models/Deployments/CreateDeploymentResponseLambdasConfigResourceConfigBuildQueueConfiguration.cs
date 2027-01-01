@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasConfigResourceConfigBuildQueueConfigurationJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration(string Value)
 {
-    /// <summary>The value <c>SKIP_NAMESPACE_QUEUE</c>.</summary>
     public static CreateDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration SkipNamespaceQueue { get; } = new("SKIP_NAMESPACE_QUEUE");
 
-    /// <summary>The value <c>WAIT_FOR_NAMESPACE_QUEUE</c>.</summary>
     public static CreateDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration WaitForNamespaceQueue { get; } = new("WAIT_FOR_NAMESPACE_QUEUE");
 
     /// <summary>

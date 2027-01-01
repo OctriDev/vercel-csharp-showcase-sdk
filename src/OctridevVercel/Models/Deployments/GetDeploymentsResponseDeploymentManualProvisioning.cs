@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentsResponseDeploymentManualProvisioning</c> object.</summary>
 public sealed record GetDeploymentsResponseDeploymentManualProvisioning : SdkModel
 {
     /// <summary>Timestamp when manual provisioning completed</summary>

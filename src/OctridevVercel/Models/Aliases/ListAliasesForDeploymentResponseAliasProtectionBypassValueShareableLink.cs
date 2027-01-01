@@ -8,15 +8,12 @@ public sealed record ListAliasesForDeploymentResponseAliasProtectionBypassValueS
     : SdkModel,
         IListAliasesForDeploymentResponseAliasProtectionBypassValue
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public required string CreatedBy { get; init; }
 
-    /// <summary>The <c>expires</c> field.</summary>
     [JsonPropertyName("expires")]
     public double? Expires { get; init; }
 

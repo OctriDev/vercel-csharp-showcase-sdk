@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSharedEnvVariableEv</c> object.</summary>
 public sealed record CreateSharedEnvVariableEv : SdkModel
 {
     /// <summary>The name of the Shared Environment Variable</summary>

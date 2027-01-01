@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDrainRequestDeliveryWithEncodingProtoEncodingJsonConverter))]
 public readonly record struct UpdateDrainRequestDeliveryWithEncodingProtoEncoding(string Value)
 {
-    /// <summary>The value <c>proto</c>.</summary>
     public static UpdateDrainRequestDeliveryWithEncodingProtoEncoding Proto { get; } = new("proto");
 
-    /// <summary>The value <c>json</c>.</summary>
     public static UpdateDrainRequestDeliveryWithEncodingProtoEncoding Json { get; } = new("json");
 
     /// <summary>Converts a string to a <see cref="UpdateDrainRequestDeliveryWithEncodingProtoEncoding"/>.</summary>

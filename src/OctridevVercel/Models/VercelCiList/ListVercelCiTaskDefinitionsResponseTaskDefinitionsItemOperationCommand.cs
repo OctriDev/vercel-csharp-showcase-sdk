@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand</c> object.</summary>
 public sealed record ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
     : SdkModel,
         IListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation
@@ -13,7 +12,6 @@ public sealed record ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOpera
     [JsonRequired]
     public string Kind { get; init; } = "command";
 
-    /// <summary>The <c>command</c> field.</summary>
     [JsonPropertyName("command")]
     public required string Command { get; init; }
 }

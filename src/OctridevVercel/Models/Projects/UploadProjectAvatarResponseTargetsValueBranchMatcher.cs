@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseTargetsValueBranchMatcher</c> object.</summary>
 public sealed record UploadProjectAvatarResponseTargetsValueBranchMatcher : SdkModel
 {
     /// <summary>The pattern to match against branch names</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorCreateDataTypeApiKeyValue</c> object.</summary>
 public sealed record ConnectConnectorCreateDataTypeApiKeyValue : SdkModel
 {
     /// <summary>API key value.</summary>

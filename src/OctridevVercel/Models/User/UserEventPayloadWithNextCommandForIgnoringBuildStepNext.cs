@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextCommandForIgnoringBuildStepNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextCommandForIgnoringBuildStepNext : SdkModel
 {
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 }

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasImagesContentDispositionTypeJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasImagesContentDispositionType(string Value)
 {
-    /// <summary>The value <c>attachment</c>.</summary>
     public static CreateDeploymentResponseLambdasImagesContentDispositionType Attachment { get; } = new("attachment");
 
-    /// <summary>The value <c>inline</c>.</summary>
     public static CreateDeploymentResponseLambdasImagesContentDispositionType Inline { get; } = new("inline");
 
     /// <summary>

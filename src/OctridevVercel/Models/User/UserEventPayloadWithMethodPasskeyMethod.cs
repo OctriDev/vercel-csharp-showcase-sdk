@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithMethodPasskeyMethodJsonConverter))]
 public readonly record struct UserEventPayloadWithMethodPasskeyMethod(string Value)
 {
-    /// <summary>The value <c>passkey</c>.</summary>
     public static UserEventPayloadWithMethodPasskeyMethod Passkey { get; } = new("passkey");
 
-    /// <summary>The value <c>self_serve_recovery</c>.</summary>
     public static UserEventPayloadWithMethodPasskeyMethod SelfServeRecovery { get; } = new("self_serve_recovery");
 
-    /// <summary>The value <c>totp</c>.</summary>
     public static UserEventPayloadWithMethodPasskeyMethod Totp { get; } = new("totp");
 
-    /// <summary>The value <c>user_disabled</c>.</summary>
     public static UserEventPayloadWithMethodPasskeyMethod UserDisabled { get; } = new("user_disabled");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithMethodPasskeyMethod"/>.</summary>

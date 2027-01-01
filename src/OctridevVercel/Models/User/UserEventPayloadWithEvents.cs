@@ -6,35 +6,27 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEvents : SdkModel
 {
-    /// <summary>The <c>chatId</c> field.</summary>
     [JsonPropertyName("chatId")]
     public required string ChatId { get; init; }
 
-    /// <summary>The <c>events</c> field.</summary>
     [JsonPropertyName("events")]
     public required IReadOnlyList<UserEventPayloadWithEventsEvent> Events { get; init; }
 
-    /// <summary>The <c>inputTokens</c> field.</summary>
     [JsonPropertyName("inputTokens")]
     public required double InputTokens { get; init; }
 
-    /// <summary>The <c>messageId</c> field.</summary>
     [JsonPropertyName("messageId")]
     public required string MessageId { get; init; }
 
-    /// <summary>The <c>model</c> field.</summary>
     [JsonPropertyName("model")]
     public required string Model { get; init; }
 
-    /// <summary>The <c>outputTokens</c> field.</summary>
     [JsonPropertyName("outputTokens")]
     public required double OutputTokens { get; init; }
 
-    /// <summary>The <c>timestamp</c> field.</summary>
     [JsonPropertyName("timestamp")]
     public required double Timestamp { get; init; }
 
-    /// <summary>The <c>useCase</c> field.</summary>
     [JsonPropertyName("useCase")]
     public required string UseCase { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithChoiceJob : SdkModel
 {
-    /// <summary>The <c>job</c> field.</summary>
     [JsonPropertyName("job")]
     public required IUserEventPayloadWithChoiceJobJob Job { get; init; }
 }

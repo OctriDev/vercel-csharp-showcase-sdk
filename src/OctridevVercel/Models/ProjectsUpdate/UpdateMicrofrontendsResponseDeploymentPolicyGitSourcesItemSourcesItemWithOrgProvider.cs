@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProviderJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider Github { get; } = new("github");
 
     /// <summary>

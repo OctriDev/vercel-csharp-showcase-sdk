@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMetricName : SdkModel
 {
-    /// <summary>The <c>metricName</c> field.</summary>
     [JsonPropertyName("metricName")]
     public required string MetricName { get; init; }
 }

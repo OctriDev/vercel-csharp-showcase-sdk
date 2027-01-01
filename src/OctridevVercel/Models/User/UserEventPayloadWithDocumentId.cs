@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithDocumentId : SdkModel
 {
-    /// <summary>The <c>documentId</c> field.</summary>
     [JsonPropertyName("documentId")]
     public required string DocumentId { get; init; }
 
-    /// <summary>The <c>fingerprint</c> field.</summary>
     [JsonPropertyName("fingerprint")]
     public required string Fingerprint { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public required string Title { get; init; }
 }

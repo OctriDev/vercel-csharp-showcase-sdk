@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResponseLastAliasRequestJobStatusJsonConverter))]
 public readonly record struct UpdateProjectResponseLastAliasRequestJobStatus(string Value)
 {
-    /// <summary>The value <c>failed</c>.</summary>
     public static UpdateProjectResponseLastAliasRequestJobStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>in-progress</c>.</summary>
     public static UpdateProjectResponseLastAliasRequestJobStatus InProgress { get; } = new("in-progress");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static UpdateProjectResponseLastAliasRequestJobStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static UpdateProjectResponseLastAliasRequestJobStatus Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static UpdateProjectResponseLastAliasRequestJobStatus Succeeded { get; } = new("succeeded");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResponseLastAliasRequestJobStatus"/>.</summary>

@@ -14,19 +14,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentTypeJsonConverter))]
 public readonly record struct CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType Production { get; } = new("production");
 
     /// <summary>

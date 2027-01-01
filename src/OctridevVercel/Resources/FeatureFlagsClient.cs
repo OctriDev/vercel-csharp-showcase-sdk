@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>featureFlags</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class FeatureFlagsClient
 {
@@ -287,8 +286,6 @@ public class FeatureFlagsClient
     /// alongside the version records.
     /// </summary>
     /// <remarks>Lists flag versions for a given flag.</remarks>
-    /// <param name="projectIdOrName">The <c>projectIdOrName</c> in the path.</param>
-    /// <param name="flagIdOrSlug">The <c>flagIdOrSlug</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -716,7 +713,6 @@ public class FeatureFlagsClient
     /// whose flags you need. The response includes the flags and status information for the deployment.
     /// </summary>
     /// <remarks>Retrieve the feature flags of a deployment.</remarks>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

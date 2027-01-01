@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasAtprotoWithSubscription</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasAtprotoWithSubscription
     : SdkModel,
         ICreateDeploymentResponseLambdasAtproto
@@ -13,7 +12,6 @@ public sealed record CreateDeploymentResponseLambdasAtprotoWithSubscription
     [JsonRequired]
     public bool Enabled { get; init; } = true;
 
-    /// <summary>The <c>subscription</c> field.</summary>
     [JsonPropertyName("subscription")]
     public required CreateDeploymentResponseLambdasAtprotoWithSubscriptionSubscription Subscription { get; init; }
 }

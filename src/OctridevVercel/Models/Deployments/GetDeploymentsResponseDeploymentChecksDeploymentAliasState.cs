@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentsResponseDeploymentChecksDeploymentAliasStateJsonConverter))]
 public readonly record struct GetDeploymentsResponseDeploymentChecksDeploymentAliasState(string Value)
 {
-    /// <summary>The value <c>failed</c>.</summary>
     public static GetDeploymentsResponseDeploymentChecksDeploymentAliasState Failed { get; } = new("failed");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static GetDeploymentsResponseDeploymentChecksDeploymentAliasState Pending { get; } = new("pending");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static GetDeploymentsResponseDeploymentChecksDeploymentAliasState Succeeded { get; } = new("succeeded");
 
     /// <summary>

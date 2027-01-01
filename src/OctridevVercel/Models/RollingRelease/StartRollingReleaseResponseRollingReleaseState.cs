@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(StartRollingReleaseResponseRollingReleaseStateJsonConverter))]
 public readonly record struct StartRollingReleaseResponseRollingReleaseState(string Value)
 {
-    /// <summary>The value <c>ABORTED</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseState Aborted { get; } = new("ABORTED");
 
-    /// <summary>The value <c>ACTIVE</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseState Active { get; } = new("ACTIVE");
 
-    /// <summary>The value <c>COMPLETE</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseState Complete { get; } = new("COMPLETE");
 
     /// <summary>Converts a string to a <see cref="StartRollingReleaseResponseRollingReleaseState"/>.</summary>

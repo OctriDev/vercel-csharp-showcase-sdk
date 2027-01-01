@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompressionJsonConverter))]
 public readonly record struct CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression(string Value)
 {
-    /// <summary>The value <c>gzip</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression Gzip { get; } = new("gzip");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression None { get; } = new("none");
 
     /// <summary>

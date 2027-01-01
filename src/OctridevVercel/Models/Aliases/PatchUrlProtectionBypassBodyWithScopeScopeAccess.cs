@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PatchUrlProtectionBypassBodyWithScopeScopeAccessJsonConverter))]
 public readonly record struct PatchUrlProtectionBypassBodyWithScopeScopeAccess(string Value)
 {
-    /// <summary>The value <c>denied</c>.</summary>
     public static PatchUrlProtectionBypassBodyWithScopeScopeAccess Denied { get; } = new("denied");
 
-    /// <summary>The value <c>granted</c>.</summary>
     public static PatchUrlProtectionBypassBodyWithScopeScopeAccess Granted { get; } = new("granted");
 
     /// <summary>Converts a string to a <see cref="PatchUrlProtectionBypassBodyWithScopeScopeAccess"/>.</summary>

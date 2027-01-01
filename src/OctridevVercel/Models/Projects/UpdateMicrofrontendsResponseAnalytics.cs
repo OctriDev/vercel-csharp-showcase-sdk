@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseAnalytics</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseAnalytics : SdkModel
 {
-    /// <summary>The <c>canceledAt</c> field.</summary>
     [JsonPropertyName("canceledAt")]
     public double? CanceledAt { get; init; }
 
-    /// <summary>The <c>disabledAt</c> field.</summary>
     [JsonPropertyName("disabledAt")]
     public required double DisabledAt { get; init; }
 
-    /// <summary>The <c>enabledAt</c> field.</summary>
     [JsonPropertyName("enabledAt")]
     public required double EnabledAt { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>paidAt</c> field.</summary>
     [JsonPropertyName("paidAt")]
     public double? PaidAt { get; init; }
 
-    /// <summary>The <c>sampleRatePercent</c> field.</summary>
     [JsonPropertyName("sampleRatePercent")]
     public double? SampleRatePercent { get; init; }
 
-    /// <summary>The <c>spendLimitInDollars</c> field.</summary>
     [JsonPropertyName("spendLimitInDollars")]
     public double? SpendLimitInDollars { get; init; }
 }

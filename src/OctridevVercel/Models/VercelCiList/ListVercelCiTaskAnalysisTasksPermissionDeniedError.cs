@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiTaskAnalysisTasksPermissionDeniedError</c> object.</summary>
 public sealed record ListVercelCiTaskAnalysisTasksPermissionDeniedError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError Error { get; init; }
 }

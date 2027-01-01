@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>NotFound</c> object.</summary>
 public sealed record NotFound : SdkModel
 {
     /// <summary>Always <c>404</c>.</summary>
@@ -16,7 +15,6 @@ public sealed record NotFound : SdkModel
     [JsonRequired]
     public string Code { get; init; } = "not_found";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

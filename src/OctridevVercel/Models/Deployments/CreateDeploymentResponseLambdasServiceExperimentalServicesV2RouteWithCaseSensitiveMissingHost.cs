@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveMissingHost</c>
-/// object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveMissingHost
     : SdkModel,
         ICreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveMissing
@@ -16,7 +12,6 @@ public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveMissingHostValue Value { get; init; }
 }

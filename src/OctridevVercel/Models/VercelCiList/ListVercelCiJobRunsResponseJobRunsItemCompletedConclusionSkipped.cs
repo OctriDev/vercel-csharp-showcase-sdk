@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped</c> object.</summary>
 public sealed record ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped
     : SdkModel,
         IListVercelCiJobRunsResponseJobRunsItemCompletedConclusion
@@ -13,7 +12,6 @@ public sealed record ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSk
     [JsonRequired]
     public string Result { get; init; } = "skipped";
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public required string Reason { get; init; }
 }

@@ -12,226 +12,152 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetStorageStoresByIdResponseStoreProjectsMetadataFrameworkJsonConverter))]
 public readonly record struct GetStorageStoresByIdResponseStoreProjectsMetadataFramework(string Value)
 {
-    /// <summary>The value <c>actix-web</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework ActixWeb { get; } = new("actix-web");
 
-    /// <summary>The value <c>angular</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Angular { get; } = new("angular");
 
-    /// <summary>The value <c>ash</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Ash { get; } = new("ash");
 
-    /// <summary>The value <c>astro</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Astro { get; } = new("astro");
 
-    /// <summary>The value <c>axum</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Axum { get; } = new("axum");
 
-    /// <summary>The value <c>blitzjs</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Blitzjs { get; } = new("blitzjs");
 
-    /// <summary>The value <c>brunch</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Brunch { get; } = new("brunch");
 
-    /// <summary>The value <c>bun</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Bun { get; } = new("bun");
 
-    /// <summary>The value <c>container</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Container { get; } = new("container");
 
-    /// <summary>The value <c>create-react-app</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework CreateReactApp { get; } = new("create-react-app");
 
-    /// <summary>The value <c>django</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Django { get; } = new("django");
 
-    /// <summary>The value <c>docusaurus</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Docusaurus { get; } = new("docusaurus");
 
-    /// <summary>The value <c>docusaurus-2</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Docusaurus2 { get; } = new("docusaurus-2");
 
-    /// <summary>The value <c>dojo</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Dojo { get; } = new("dojo");
 
-    /// <summary>The value <c>eleventy</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Eleventy { get; } = new("eleventy");
 
-    /// <summary>The value <c>elysia</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Elysia { get; } = new("elysia");
 
-    /// <summary>The value <c>ember</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Ember { get; } = new("ember");
 
-    /// <summary>The value <c>eve</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Eve { get; } = new("eve");
 
-    /// <summary>The value <c>express</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Express { get; } = new("express");
 
-    /// <summary>The value <c>factory-eve</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework FactoryEve { get; } = new("factory-eve");
 
-    /// <summary>The value <c>fastapi</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Fastapi { get; } = new("fastapi");
 
-    /// <summary>The value <c>fasthtml</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Fasthtml { get; } = new("fasthtml");
 
-    /// <summary>The value <c>fastify</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Fastify { get; } = new("fastify");
 
-    /// <summary>The value <c>flask</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Flask { get; } = new("flask");
 
-    /// <summary>The value <c>gatsby</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Gatsby { get; } = new("gatsby");
 
-    /// <summary>The value <c>go</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Go { get; } = new("go");
 
-    /// <summary>The value <c>gridsome</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Gridsome { get; } = new("gridsome");
 
-    /// <summary>The value <c>h3</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework H3 { get; } = new("h3");
 
-    /// <summary>The value <c>hexo</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Hexo { get; } = new("hexo");
 
-    /// <summary>The value <c>hono</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Hono { get; } = new("hono");
 
-    /// <summary>The value <c>hugo</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Hugo { get; } = new("hugo");
 
-    /// <summary>The value <c>hydrogen</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Hydrogen { get; } = new("hydrogen");
 
-    /// <summary>The value <c>ionic-angular</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework IonicAngular { get; } = new("ionic-angular");
 
-    /// <summary>The value <c>ionic-react</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework IonicReact { get; } = new("ionic-react");
 
-    /// <summary>The value <c>jekyll</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Jekyll { get; } = new("jekyll");
 
-    /// <summary>The value <c>koa</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Koa { get; } = new("koa");
 
-    /// <summary>The value <c>mastra</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Mastra { get; } = new("mastra");
 
-    /// <summary>The value <c>middleman</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Middleman { get; } = new("middleman");
 
-    /// <summary>The value <c>nestjs</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Nestjs { get; } = new("nestjs");
 
-    /// <summary>The value <c>nextjs</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Nextjs { get; } = new("nextjs");
 
-    /// <summary>The value <c>nitro</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Nitro { get; } = new("nitro");
 
-    /// <summary>The value <c>node</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Node { get; } = new("node");
 
-    /// <summary>The value <c>nuxtjs</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Nuxtjs { get; } = new("nuxtjs");
 
-    /// <summary>The value <c>parcel</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Parcel { get; } = new("parcel");
 
-    /// <summary>The value <c>polymer</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Polymer { get; } = new("polymer");
 
-    /// <summary>The value <c>preact</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Preact { get; } = new("preact");
 
-    /// <summary>The value <c>python</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Python { get; } = new("python");
 
-    /// <summary>The value <c>react-router</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework ReactRouter { get; } = new("react-router");
 
-    /// <summary>The value <c>redwoodjs</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Redwoodjs { get; } = new("redwoodjs");
 
-    /// <summary>The value <c>remix</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Remix { get; } = new("remix");
 
-    /// <summary>The value <c>ruby</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Ruby { get; } = new("ruby");
 
-    /// <summary>The value <c>rust</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Rust { get; } = new("rust");
 
-    /// <summary>The value <c>saber</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Saber { get; } = new("saber");
 
-    /// <summary>The value <c>sanity</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Sanity { get; } = new("sanity");
 
-    /// <summary>The value <c>sanity-v2</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework SanityV2 { get; } = new("sanity-v2");
 
-    /// <summary>The value <c>sapper</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Sapper { get; } = new("sapper");
 
-    /// <summary>The value <c>scully</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Scully { get; } = new("scully");
 
-    /// <summary>The value <c>services</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Services { get; } = new("services");
 
-    /// <summary>The value <c>solidstart</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Solidstart { get; } = new("solidstart");
 
-    /// <summary>The value <c>solidstart-1</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Solidstart1 { get; } = new("solidstart-1");
 
-    /// <summary>The value <c>stencil</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Stencil { get; } = new("stencil");
 
-    /// <summary>The value <c>storybook</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Storybook { get; } = new("storybook");
 
-    /// <summary>The value <c>svelte</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Svelte { get; } = new("svelte");
 
-    /// <summary>The value <c>sveltekit</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Sveltekit { get; } = new("sveltekit");
 
-    /// <summary>The value <c>sveltekit-1</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Sveltekit1 { get; } = new("sveltekit-1");
 
-    /// <summary>The value <c>tanstack-start</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework TanstackStart { get; } = new("tanstack-start");
 
-    /// <summary>The value <c>tanstack-start-lovable</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework TanstackStartLovable { get; } = new("tanstack-start-lovable");
 
-    /// <summary>The value <c>umijs</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Umijs { get; } = new("umijs");
 
-    /// <summary>The value <c>vite</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Vite { get; } = new("vite");
 
-    /// <summary>The value <c>vitepress</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Vitepress { get; } = new("vitepress");
 
-    /// <summary>The value <c>vue</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Vue { get; } = new("vue");
 
-    /// <summary>The value <c>vuepress</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Vuepress { get; } = new("vuepress");
 
-    /// <summary>The value <c>xmcp</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Xmcp { get; } = new("xmcp");
 
-    /// <summary>The value <c>zola</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectsMetadataFramework Zola { get; } = new("zola");
 
     /// <summary>

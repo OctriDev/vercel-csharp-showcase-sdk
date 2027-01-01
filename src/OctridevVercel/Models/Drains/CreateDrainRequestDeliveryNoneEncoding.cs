@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainRequestDeliveryNoneEncodingJsonConverter))]
 public readonly record struct CreateDrainRequestDeliveryNoneEncoding(string Value)
 {
-    /// <summary>The value <c>json</c>.</summary>
     public static CreateDrainRequestDeliveryNoneEncoding Json { get; } = new("json");
 
-    /// <summary>The value <c>ndjson</c>.</summary>
     public static CreateDrainRequestDeliveryNoneEncoding Ndjson { get; } = new("ndjson");
 
     /// <summary>Converts a string to a <see cref="CreateDrainRequestDeliveryNoneEncoding"/>.</summary>

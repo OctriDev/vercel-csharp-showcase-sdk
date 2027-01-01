@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectActionJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction(string Value)
 {
-    /// <summary>The value <c>auto-approved-member</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction AutoApprovedMember { get; } = new("auto-approved-member");
 
-    /// <summary>The value <c>auto-approved-pending-invite</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction AutoApprovedPendingInvite { get; } = new("auto-approved-pending-invite");
 
     /// <summary>

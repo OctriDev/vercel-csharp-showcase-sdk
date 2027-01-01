@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResources</c> object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResources : SdkModel
 {
-    /// <summary>The <c>requests</c> field.</summary>
     [JsonPropertyName("requests")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigDaemonResourcesRequests Requests { get; init; }
 }

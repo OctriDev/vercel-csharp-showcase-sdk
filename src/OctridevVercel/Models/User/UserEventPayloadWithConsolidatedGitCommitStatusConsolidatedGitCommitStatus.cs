@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UserEventPayloadWithConsolidatedGitCommitStatusConsolidatedGitCommitStatus</c> object.
-/// </summary>
 public sealed record UserEventPayloadWithConsolidatedGitCommitStatusConsolidatedGitCommitStatus : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>propagateFailures</c> field.</summary>
     [JsonPropertyName("propagateFailures")]
     public required bool PropagateFailures { get; init; }
 }

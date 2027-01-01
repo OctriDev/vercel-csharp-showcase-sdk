@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsGitForkProtectionJsonConverter))]
 public readonly record struct ListProjectsGitForkProtection(string Value)
 {
-    /// <summary>The value <c>1</c>.</summary>
     public static ListProjectsGitForkProtection Value1 { get; } = new("1");
 
-    /// <summary>The value <c>0</c>.</summary>
     public static ListProjectsGitForkProtection Value0 { get; } = new("0");
 
     /// <summary>Converts a string to a <see cref="ListProjectsGitForkProtection"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>projectRoutes</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class ProjectRoutesClient
 {
@@ -29,7 +28,6 @@ public class ProjectRoutesClient
     /// Get the routing rules for a project. Supports searching by name/ID/pattern, filtering by route type, and
     /// diffing staged changes against production.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -70,7 +68,6 @@ public class ProjectRoutesClient
     /// Stage routing rules for a project. Set <c>overwrite</c> to true to replace all existing rules, or omit it to
     /// merge with existing rules by ID. Returns the new staged version.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -104,7 +101,6 @@ public class ProjectRoutesClient
     /// Add a single routing rule to a project at a specified position. Defaults to the end of the list if no position
     /// is provided. The route is enabled by default. Stages a new version with the added route.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -137,7 +133,6 @@ public class ProjectRoutesClient
     /// <remarks>
     /// Delete one or more routing rules from a project by ID. Stages a new version with the routes removed.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -172,8 +167,6 @@ public class ProjectRoutesClient
     /// Replace a routing rule identified by its ID, or restore it from the current production version. Stages a new
     /// version with the modified route.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
-    /// <param name="routeId">The <c>routeId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -212,7 +205,6 @@ public class ProjectRoutesClient
     /// Generate a routing rule configuration from a natural language description. Returns a suggested route
     /// configuration that can be reviewed and saved.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -250,7 +242,6 @@ public class ProjectRoutesClient
     /// production versions, most recent first. The staging version has <c>isStaging: true</c> and the current
     /// production version has <c>isLive: true</c>.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -284,7 +275,6 @@ public class ProjectRoutesClient
     /// - <c>promote</c>: Publishes the staging version to production. - <c>restore</c>: Rolls back to a previous
     /// production version. - <c>discard</c>: Removes the staging version without publishing.
     /// </remarks>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

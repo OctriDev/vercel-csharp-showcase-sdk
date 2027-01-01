@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GenerateRouteResponseRouteConditionFieldJsonConverter))]
 public readonly record struct GenerateRouteResponseRouteConditionField(string Value)
 {
-    /// <summary>The value <c>cookie</c>.</summary>
     public static GenerateRouteResponseRouteConditionField Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static GenerateRouteResponseRouteConditionField Header { get; } = new("header");
 
-    /// <summary>The value <c>host</c>.</summary>
     public static GenerateRouteResponseRouteConditionField Host { get; } = new("host");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static GenerateRouteResponseRouteConditionField Query { get; } = new("query");
 
     /// <summary>Converts a string to a <see cref="GenerateRouteResponseRouteConditionField"/>.</summary>

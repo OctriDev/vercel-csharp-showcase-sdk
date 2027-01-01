@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithActionAddedActionJsonConverter))]
 public readonly record struct UserEventPayloadWithActionAddedAction(string Value)
 {
-    /// <summary>The value <c>added</c>.</summary>
     public static UserEventPayloadWithActionAddedAction Added { get; } = new("added");
 
-    /// <summary>The value <c>deleted</c>.</summary>
     public static UserEventPayloadWithActionAddedAction Deleted { get; } = new("deleted");
 
-    /// <summary>The value <c>rotated</c>.</summary>
     public static UserEventPayloadWithActionAddedAction Rotated { get; } = new("rotated");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithActionAddedAction"/>.</summary>

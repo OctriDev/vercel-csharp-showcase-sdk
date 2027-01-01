@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimitActionJsonConverter))]
 public readonly record struct CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimitAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimitAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimitAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimitAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimitAction RateLimit { get; } = new("rate_limit");
 
     /// <summary>

@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListFlagVersionsResponseVersionDataEnvironmentsValueRuleConditionLhsSegment</c> object.
-/// </summary>
 public sealed record ListFlagVersionsResponseVersionDataEnvironmentsValueRuleConditionLhsSegment
     : SdkModel,
         IListFlagVersionsResponseVersionDataEnvironmentsValueRuleConditionLhs

@@ -18,7 +18,6 @@ public sealed record CreateTeamAttribution : SdkModel
     [JsonPropertyName("pageBeforeConversionPage")]
     public string? PageBeforeConversionPage { get; init; }
 
-    /// <summary>The <c>utm</c> field.</summary>
     [JsonPropertyName("utm")]
     public CreateTeamAttributionUtm? Utm { get; init; }
 }

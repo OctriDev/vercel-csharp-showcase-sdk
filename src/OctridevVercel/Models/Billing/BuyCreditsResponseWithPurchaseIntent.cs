@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyCreditsResponseWithPurchaseIntent</c> object.</summary>
 public sealed record BuyCreditsResponseWithPurchaseIntent : SdkModel, IBuyCreditsResponse
 {
     /// <summary>The created purchase intent</summary>

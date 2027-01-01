@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AcceptProjectTransferRequestAcceptedPoliciesValue</c> object.</summary>
 public sealed record AcceptProjectTransferRequestAcceptedPoliciesValue : SdkModel
 {
-    /// <summary>The <c>eula</c> field.</summary>
     [JsonPropertyName("eula")]
     public required DateTimeOffset Eula { get; init; }
 
-    /// <summary>The <c>privacy</c> field.</summary>
     [JsonPropertyName("privacy")]
     public required DateTimeOffset Privacy { get; init; }
 }

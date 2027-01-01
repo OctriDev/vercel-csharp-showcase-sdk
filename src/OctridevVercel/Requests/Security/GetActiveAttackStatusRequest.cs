@@ -6,10 +6,8 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.GetActiveAttackStatusAsync"/>.</summary>
 public sealed record GetActiveAttackStatusRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>since</c> field.</summary>
     public double? Since { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

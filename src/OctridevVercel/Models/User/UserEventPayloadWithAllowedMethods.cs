@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAllowedMethods : SdkModel
 {
-    /// <summary>The <c>allowedMethods</c> field.</summary>
     [JsonPropertyName("allowedMethods")]
     public required IReadOnlyList<UserEventPayloadWithAllowedMethodsAllowedMethod> AllowedMethods { get; init; }
 
-    /// <summary>The <c>firstFactor</c> field.</summary>
     [JsonPropertyName("firstFactor")]
     public required string FirstFactor { get; init; }
 
-    /// <summary>The <c>flowId</c> field.</summary>
     [JsonPropertyName("flowId")]
     public required string FlowId { get; init; }
 
-    /// <summary>The <c>loginSessionId</c> field.</summary>
     [JsonPropertyName("loginSessionId")]
     public string? LoginSessionId { get; init; }
 }

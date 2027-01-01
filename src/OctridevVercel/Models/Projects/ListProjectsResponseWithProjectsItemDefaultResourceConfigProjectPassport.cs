@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPassport</c> object.</summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPassport : SdkModel
 {
-    /// <summary>The <c>connectorId</c> field.</summary>
     [JsonPropertyName("connectorId")]
     public required string ConnectorId { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectPassportDeploymentType DeploymentType { get; init; }
 }

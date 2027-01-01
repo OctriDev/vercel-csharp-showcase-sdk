@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicyJsonConverter))]
 public readonly record struct UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy Allow { get; } = new("allow");
 
-    /// <summary>The value <c>block</c>.</summary>
     public static UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy Block { get; } = new("block");
 
     /// <summary>

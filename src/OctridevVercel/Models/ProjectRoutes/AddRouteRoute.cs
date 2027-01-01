@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRouteRoute</c> object.</summary>
 public sealed record AddRouteRoute : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; init; }
 
@@ -22,7 +18,6 @@ public sealed record AddRouteRoute : SdkModel
     [JsonPropertyName("srcSyntax")]
     public AddRouteRouteSrcSyntax? SrcSyntax { get; init; }
 
-    /// <summary>The <c>route</c> field.</summary>
     [JsonPropertyName("route")]
     public required AddRouteRouteRoute Route { get; init; }
 }

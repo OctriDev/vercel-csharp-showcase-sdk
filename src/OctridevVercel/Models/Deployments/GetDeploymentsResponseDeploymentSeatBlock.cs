@@ -14,7 +14,6 @@ public sealed record GetDeploymentsResponseDeploymentSeatBlock : SdkModel
     [JsonPropertyName("gitProvider")]
     public GetDeploymentsResponseDeploymentSeatBlockGitProvider? GitProvider { get; init; }
 
-    /// <summary>The <c>gitUserId</c> field.</summary>
     [JsonPropertyName("gitUserId")]
     public GetDeploymentsResponseDeploymentSeatBlockGitUserId? GitUserId { get; init; }
 

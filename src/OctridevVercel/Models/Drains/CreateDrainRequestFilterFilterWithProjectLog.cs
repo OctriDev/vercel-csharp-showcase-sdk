@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDrainRequestFilterFilterWithProjectLog</c> object.</summary>
 public sealed record CreateDrainRequestFilterFilterWithProjectLog : SdkModel
 {
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public IReadOnlyList<CreateDrainRequestFilterFilterWithProjectLogSource>? Sources { get; init; }
 }

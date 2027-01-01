@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallEventsSummaryActionJsonConverter))]
 public readonly record struct GetSecurityFirewallEventsSummaryAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetSecurityFirewallEventsSummaryAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetSecurityFirewallEventsSummaryAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetSecurityFirewallEventsSummaryAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetSecurityFirewallEventsSummaryAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetSecurityFirewallEventsSummaryAction Bypass { get; } = new("bypass");
 
     /// <summary>Converts a string to a <see cref="GetSecurityFirewallEventsSummaryAction"/>.</summary>

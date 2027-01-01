@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>optional since entries prior to 2025-10-13 do not contain app information</summary>
 public sealed record UserEventPayloadVcrApp : SdkModel
 {
-    /// <summary>The <c>clientAuthenticationUsed</c> field.</summary>
     [JsonPropertyName("clientAuthenticationUsed")]
     public required UserEventPayloadVcrAppClientAuthenticationUsed ClientAuthenticationUsed { get; init; }
 
-    /// <summary>The <c>clientId</c> field.</summary>
     [JsonPropertyName("clientId")]
     public required string ClientId { get; init; }
 

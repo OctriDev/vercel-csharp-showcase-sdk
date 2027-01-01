@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="FeatureFlagsClient.ListFlagVersionsAsync"/>.</summary>
 public sealed record ListFlagVersionsRequest
 {
-    /// <summary>The <c>limit</c> field.</summary>
     public double? Limit { get; init; }
 
     /// <summary>Pagination cursor</summary>

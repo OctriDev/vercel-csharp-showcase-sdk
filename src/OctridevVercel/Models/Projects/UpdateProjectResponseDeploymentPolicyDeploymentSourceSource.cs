@@ -26,22 +26,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResponseDeploymentPolicyDeploymentSourceSourceJsonConverter))]
 public readonly record struct UpdateProjectResponseDeploymentPolicyDeploymentSourceSource(string Value)
 {
-    /// <summary>The value <c>cli</c>.</summary>
     public static UpdateProjectResponseDeploymentPolicyDeploymentSourceSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>deploy-hook</c>.</summary>
     public static UpdateProjectResponseDeploymentPolicyDeploymentSourceSource DeployHook { get; } = new("deploy-hook");
 
-    /// <summary>The value <c>git</c>.</summary>
     public static UpdateProjectResponseDeploymentPolicyDeploymentSourceSource Git { get; } = new("git");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static UpdateProjectResponseDeploymentPolicyDeploymentSourceSource Integration { get; } = new("integration");
 
-    /// <summary>The value <c>rest-api</c>.</summary>
     public static UpdateProjectResponseDeploymentPolicyDeploymentSourceSource RestApi { get; } = new("rest-api");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static UpdateProjectResponseDeploymentPolicyDeploymentSourceSource V0 { get; } = new("v0");
 
     /// <summary>

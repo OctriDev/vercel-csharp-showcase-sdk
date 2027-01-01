@@ -26,7 +26,6 @@ public sealed record ApproveRollingReleaseStageResponseRollingReleaseCanaryDeplo
     [JsonPropertyName("readyState")]
     public required ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState ReadyState { get; init; }
 
-    /// <summary>The <c>readyStateAt</c> field.</summary>
     [JsonPropertyName("readyStateAt")]
     public double? ReadyStateAt { get; init; }
 

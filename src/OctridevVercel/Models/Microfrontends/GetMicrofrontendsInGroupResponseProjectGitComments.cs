@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectGitComments</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectGitComments : SdkModel
 {
     /// <summary>Whether the Vercel bot should comment on commits</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceeded</c> object.</summary>
 public sealed record GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceeded
     : SdkModel,
         IGetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusion

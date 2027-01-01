@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNameservers : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>nameservers</c> field.</summary>
     [JsonPropertyName("nameservers")]
     public required IReadOnlyList<string> Nameservers { get; init; }
 
-    /// <summary>The <c>previousServiceType</c> field.</summary>
     [JsonPropertyName("previousServiceType")]
     public required string PreviousServiceType { get; init; }
 
-    /// <summary>The <c>serviceType</c> field.</summary>
     [JsonPropertyName("serviceType")]
     public required string ServiceType { get; init; }
 }

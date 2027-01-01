@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadV0 : SdkModel
 {
-    /// <summary>The <c>createdByParentTeamId</c> field.</summary>
     [JsonPropertyName("createdByParentTeamId")]
     public string? CreatedByParentTeamId { get; init; }
 
@@ -14,7 +13,6 @@ public sealed record UserEventPayloadV0 : SdkModel
     [JsonPropertyName("expiresAt")]
     public double? ExpiresAt { get; init; }
 
-    /// <summary>The <c>geolocation</c> field.</summary>
     [JsonPropertyName("geolocation")]
     public UserEventPayloadV0Geolocation? Geolocation { get; init; }
 
@@ -22,7 +20,6 @@ public sealed record UserEventPayloadV0 : SdkModel
     [JsonPropertyName("hasAuthorizationDetails")]
     public bool? HasAuthorizationDetails { get; init; }
 
-    /// <summary>The <c>ip</c> field.</summary>
     [JsonPropertyName("ip")]
     public string? Ip { get; init; }
 
@@ -42,11 +39,9 @@ public sealed record UserEventPayloadV0 : SdkModel
     [JsonPropertyName("projectScope")]
     public UserEventPayloadV0ProjectScope? ProjectScope { get; init; }
 
-    /// <summary>The <c>reqId</c> field.</summary>
     [JsonPropertyName("reqId")]
     public string? ReqId { get; init; }
 
-    /// <summary>The <c>reqUrl</c> field.</summary>
     [JsonPropertyName("reqUrl")]
     public string? ReqUrl { get; init; }
 
@@ -57,7 +52,6 @@ public sealed record UserEventPayloadV0 : SdkModel
     [JsonPropertyName("scope")]
     public required UserEventPayloadV0Scope Scope { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public UserEventPayloadV0Source? Source { get; init; }
 
@@ -85,7 +79,6 @@ public sealed record UserEventPayloadV0 : SdkModel
     [JsonPropertyName("tokenSuffix")]
     public string? TokenSuffix { get; init; }
 
-    /// <summary>The <c>userAgent</c> field.</summary>
     [JsonPropertyName("userAgent")]
     public string? UserAgent { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AuthUserDismissedToastDismissal</c> object.</summary>
 public sealed record AuthUserDismissedToastDismissal : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>scopeId</c> field.</summary>
     [JsonPropertyName("scopeId")]
     public required string ScopeId { get; init; }
 }

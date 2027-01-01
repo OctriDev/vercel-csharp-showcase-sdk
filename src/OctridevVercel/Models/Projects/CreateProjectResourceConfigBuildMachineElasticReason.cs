@@ -12,34 +12,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResourceConfigBuildMachineElasticReasonJsonConverter))]
 public readonly record struct CreateProjectResourceConfigBuildMachineElasticReason(string Value)
 {
-    /// <summary>The value <c>oom-failure</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason OomFailure { get; } = new("oom-failure");
 
-    /// <summary>The value <c>enospc-failure</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason EnospcFailure { get; } = new("enospc-failure");
 
-    /// <summary>The value <c>build-timeout-failure</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason BuildTimeoutFailure { get; } = new("build-timeout-failure");
 
-    /// <summary>The value <c>basic-floor</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason BasicFloor { get; } = new("basic-floor");
 
-    /// <summary>The value <c>high-peak-memory</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason HighPeakMemory { get; } = new("high-peak-memory");
 
-    /// <summary>The value <c>sustained-high-cpu</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason SustainedHighCpu { get; } = new("sustained-high-cpu");
 
-    /// <summary>The value <c>high-peak-disk</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason HighPeakDisk { get; } = new("high-peak-disk");
 
-    /// <summary>The value <c>long-build-duration</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason LongBuildDuration { get; } = new("long-build-duration");
 
-    /// <summary>The value <c>short-build-duration</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason ShortBuildDuration { get; } = new("short-build-duration");
 
-    /// <summary>The value <c>enterprise-floor</c>.</summary>
     public static CreateProjectResourceConfigBuildMachineElasticReason EnterpriseFloor { get; } = new("enterprise-floor");
 
     /// <summary>Converts a string to a <see cref="CreateProjectResourceConfigBuildMachineElasticReason"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRecordsResponseWithOnlyRecordsRecord</c> object.</summary>
 public sealed record GetRecordsResponseWithOnlyRecordsRecord : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -30,68 +29,54 @@ public sealed record GetRecordsResponseWithOnlyRecordsRecord : SdkModel
         Value = null!;
     }
 
-    /// <summary>The <c>comment</c> field.</summary>
     [JsonPropertyName("comment")]
     public string? Comment { get; init; }
 
-    /// <summary>The <c>created</c> field.</summary>
     [JsonPropertyName("created")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? Created { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? CreatedAt { get; init; }
 
-    /// <summary>The <c>creator</c> field.</summary>
     [JsonPropertyName("creator")]
     [JsonRequired]
     public required string Creator { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>mxPriority</c> field.</summary>
     [JsonPropertyName("mxPriority")]
     public double? MxPriority { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }
 
-    /// <summary>The <c>priority</c> field.</summary>
     [JsonPropertyName("priority")]
     public double? Priority { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     [JsonRequired]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>ttl</c> field.</summary>
     [JsonPropertyName("ttl")]
     public double? Ttl { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonRequired]
     public required GetRecordsResponseWithOnlyRecordsRecordType Type { get; init; }
 
-    /// <summary>The <c>updated</c> field.</summary>
     [JsonPropertyName("updated")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? Updated { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? UpdatedAt { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonRequired]
     public required string Value { get; init; }

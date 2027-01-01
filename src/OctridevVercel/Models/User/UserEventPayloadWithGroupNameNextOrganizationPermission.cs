@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithGroupNameNextOrganizationPermissionJsonConverter))]
 public readonly record struct UserEventPayloadWithGroupNameNextOrganizationPermission(string Value)
 {
-    /// <summary>The value <c>OrgAdmin</c>.</summary>
     public static UserEventPayloadWithGroupNameNextOrganizationPermission OrgAdmin { get; } = new("OrgAdmin");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithGroupNameNextOrganizationPermission"/>.</summary>

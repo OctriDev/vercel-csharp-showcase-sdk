@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListChecksResponseCheckOutputMetricsLcp</c> object.</summary>
 public sealed record ListChecksResponseCheckOutputMetricsLcp : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,7 +17,6 @@ public sealed record ListChecksResponseCheckOutputMetricsLcp : SdkModel
         Value = value;
     }
 
-    /// <summary>The <c>previousValue</c> field.</summary>
     [JsonPropertyName("previousValue")]
     public double? PreviousValue { get; init; }
 
@@ -27,7 +25,6 @@ public sealed record ListChecksResponseCheckOutputMetricsLcp : SdkModel
     [JsonRequired]
     public string Source { get; init; } = "web-vitals";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? Value { get; init; }

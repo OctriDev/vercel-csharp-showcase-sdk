@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTierJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTier(string Value)
 {
-    /// <summary>The value <c>priority</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTier Priority { get; } = new("priority");
 
     /// <summary>

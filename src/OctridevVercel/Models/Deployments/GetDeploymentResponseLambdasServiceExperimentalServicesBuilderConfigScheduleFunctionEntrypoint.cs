@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigScheduleFunctionEntrypoint</c>
-/// object.
-/// </summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesBuilderConfigScheduleFunctionEntrypoint
     : SdkModel
 {

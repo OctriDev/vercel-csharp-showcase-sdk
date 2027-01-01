@@ -14,23 +14,18 @@ public sealed record StageRedirectsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamIdParameter { get; init; }
 
-    /// <summary>The <c>overwrite</c> field.</summary>
     [JsonPropertyName("overwrite")]
     public bool? Overwrite { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>redirects</c> field.</summary>
     [JsonPropertyName("redirects")]
     public IReadOnlyList<StageRedirectsRedirect>? Redirects { get; init; }
 

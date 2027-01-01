@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyConfigVersion : SdkModel
 {
-    /// <summary>The <c>configVersion</c> field.</summary>
     [JsonPropertyName("configVersion")]
     public required UserEventPayloadWithOnlyConfigVersionConfigVersion ConfigVersion { get; init; }
 }

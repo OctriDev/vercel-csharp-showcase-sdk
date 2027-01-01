@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="VercelCiClient.UpdateRepositorySettingsAsync"/>.</summary>
 public sealed record UpdateVercelCiRepositorySettingsRequest
 {
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required UpdateVercelCiRepositorySettingsProvider Provider { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>repository</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string Repository { get; init; }
 
@@ -26,7 +23,6 @@ public sealed record UpdateVercelCiRepositorySettingsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>ciEnabled</c> field.</summary>
     [JsonPropertyName("ciEnabled")]
     public required bool CiEnabled { get; init; }
 }

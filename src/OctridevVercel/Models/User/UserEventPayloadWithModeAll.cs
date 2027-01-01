@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithModeAll : SdkModel
 {
-    /// <summary>The <c>mode</c> field.</summary>
     [JsonPropertyName("mode")]
     public required UserEventPayloadWithModeAllMode Mode { get; init; }
 
-    /// <summary>The <c>previousMode</c> field.</summary>
     [JsonPropertyName("previousMode")]
     public required UserEventPayloadWithModeAllPreviousMode PreviousMode { get; init; }
 }

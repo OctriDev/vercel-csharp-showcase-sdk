@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsRce</c> object.</summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsRce : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required CreateSecurityFirewallConfigByConfigVersionActivateResponseCrsRceAction Action { get; init; }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 }

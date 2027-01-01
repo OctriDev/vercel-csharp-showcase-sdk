@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemTransferErrorUnavailableLegal</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemTransferErrorUnavailableLegal
     : SdkModel,
         IGetOrderResponseDomainsItemTransferError

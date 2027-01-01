@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListSessionSnapshotsResponseObject</c> object.</summary>
 public sealed record ListSessionSnapshotsResponseObject : SdkModel
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListSessionSnapshotsResponseObjectPagination Pagination { get; init; }
 
-    /// <summary>The <c>snapshots</c> field.</summary>
     [JsonPropertyName("snapshots")]
     public required IReadOnlyList<Snapshot> Snapshots { get; init; }
 }

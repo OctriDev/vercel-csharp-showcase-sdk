@@ -34,7 +34,6 @@ public sealed record TeamSamlConnection : SdkModel
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required string Status { get; init; }
 }

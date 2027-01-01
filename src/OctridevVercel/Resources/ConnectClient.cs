@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>connect</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class ConnectClient
 {
@@ -497,7 +496,6 @@ public class ConnectClient
     /// <remarks>
     /// Get an access token for a connector identified by the path parameter and scoped to the requester.
     /// </remarks>
-    /// <param name="connector">The <c>connector</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -533,7 +531,6 @@ public class ConnectClient
     /// Create an authorization request for a connector and return the URL and verifier details needed to complete the
     /// flow.
     /// </remarks>
-    /// <param name="connector">The <c>connector</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorInvalidContact</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorInvalidContact
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemRenewalErrorInvalidContact
     [JsonRequired]
     public string Code { get; init; } = "invalid-contact";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails Details { get; init; }
 }

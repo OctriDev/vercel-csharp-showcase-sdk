@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayBudgetDefaultList</c> object.</summary>
 public sealed record AiGatewayBudgetDefaultList : SdkModel
 {
-    /// <summary>The <c>defaults</c> field.</summary>
     [JsonPropertyName("defaults")]
     public required IReadOnlyList<AiGatewayBudgetDefault> Defaults { get; init; }
 }

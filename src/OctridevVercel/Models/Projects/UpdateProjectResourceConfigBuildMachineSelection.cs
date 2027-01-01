@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResourceConfigBuildMachineSelectionJsonConverter))]
 public readonly record struct UpdateProjectResourceConfigBuildMachineSelection(string Value)
 {
-    /// <summary>The value <c>elastic</c>.</summary>
     public static UpdateProjectResourceConfigBuildMachineSelection Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>fixed</c>.</summary>
     public static UpdateProjectResourceConfigBuildMachineSelection Fixed { get; } = new("fixed");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResourceConfigBuildMachineSelection"/>.</summary>

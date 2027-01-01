@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextBasicNextJsonConverter))]
 public readonly record struct UserEventPayloadWithNextBasicNext(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static UserEventPayloadWithNextBasicNext Basic { get; } = new("basic");
 
-    /// <summary>The value <c>elastic</c>.</summary>
     public static UserEventPayloadWithNextBasicNext Elastic { get; } = new("elastic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static UserEventPayloadWithNextBasicNext Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static UserEventPayloadWithNextBasicNext Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static UserEventPayloadWithNextBasicNext Turbo { get; } = new("turbo");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithNextBasicNext"/>.</summary>

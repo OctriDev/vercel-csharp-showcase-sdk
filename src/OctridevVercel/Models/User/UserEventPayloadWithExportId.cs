@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithExportId : SdkModel
 {
-    /// <summary>The <c>exportId</c> field.</summary>
     [JsonPropertyName("exportId")]
     public required string ExportId { get; init; }
 
-    /// <summary>The <c>format</c> field.</summary>
     [JsonPropertyName("format")]
     public required string Format { get; init; }
 
-    /// <summary>The <c>from</c> field.</summary>
     [JsonPropertyName("from")]
     public required double From { get; init; }
 
-    /// <summary>The <c>to</c> field.</summary>
     [JsonPropertyName("to")]
     public required double To { get; init; }
 }

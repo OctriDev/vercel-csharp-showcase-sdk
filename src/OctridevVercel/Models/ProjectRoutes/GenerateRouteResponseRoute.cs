@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateRouteResponseRoute</c> object.</summary>
 public sealed record GenerateRouteResponseRoute : SdkModel
 {
-    /// <summary>The <c>actions</c> field.</summary>
     [JsonPropertyName("actions")]
     public required IReadOnlyList<GenerateRouteResponseRouteAction> Actions { get; init; }
 
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public IReadOnlyList<GenerateRouteResponseRouteCondition>? Conditions { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public required string Description { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>pathCondition</c> field.</summary>
     [JsonPropertyName("pathCondition")]
     public required GenerateRouteResponseRoutePathCondition PathCondition { get; init; }
 }

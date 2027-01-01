@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchVercelCiLogsResponseInvocation</c> object.</summary>
 public sealed record SearchVercelCiLogsResponseInvocation : SdkModel
 {
-    /// <summary>The <c>invocationId</c> field.</summary>
     [JsonPropertyName("invocationId")]
     public required string InvocationId { get; init; }
 
-    /// <summary>The <c>attempt</c> field.</summary>
     [JsonPropertyName("attempt")]
     public required double Attempt { get; init; }
 
-    /// <summary>The <c>tasks</c> field.</summary>
     [JsonPropertyName("tasks")]
     public required IReadOnlyList<SearchVercelCiLogsResponseInvocationTask> Tasks { get; init; }
 }

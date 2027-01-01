@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetActiveAttackStatusResponseObject</c> object.</summary>
 public sealed record GetActiveAttackStatusResponseObject : SdkModel
 {
-    /// <summary>The <c>anomalies</c> field.</summary>
     [JsonPropertyName("anomalies")]
     public required IReadOnlyList<GetActiveAttackStatusResponseObjectAnomaly> Anomalies { get; init; }
 }

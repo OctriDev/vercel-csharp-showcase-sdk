@@ -32,7 +32,6 @@ public sealed record SubmitBillingDataRequest
     [JsonPropertyName("billing")]
     public required SubmitBillingDataBilling Billing { get; init; }
 
-    /// <summary>The <c>usage</c> field.</summary>
     [JsonPropertyName("usage")]
     public required IReadOnlyList<SubmitBillingDataUsage> Usage { get; init; }
 }

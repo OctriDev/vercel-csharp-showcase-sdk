@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainSchemasValue</c> object.</summary>
 public sealed record UpdateDrainSchemasValue : SdkModel
 {
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required string Version { get; init; }
 }

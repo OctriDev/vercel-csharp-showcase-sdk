@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseConfigFunctionMemoryTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseConfigFunctionMemoryType(string Value)
 {
-    /// <summary>The value <c>performance</c>.</summary>
     public static CancelDeploymentResponseConfigFunctionMemoryType Performance { get; } = new("performance");
 
-    /// <summary>The value <c>performance_xl</c>.</summary>
     public static CancelDeploymentResponseConfigFunctionMemoryType PerformanceXl { get; } = new("performance_xl");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static CancelDeploymentResponseConfigFunctionMemoryType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>standard_legacy</c>.</summary>
     public static CancelDeploymentResponseConfigFunctionMemoryType StandardLegacy { get; } = new("standard_legacy");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseConfigFunctionMemoryType"/>.</summary>

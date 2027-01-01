@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectCheckResponse</c> object.</summary>
 public sealed record DeleteProjectCheckResponse : SdkModel
 {
     /// <summary>Always <c>true</c>.</summary>

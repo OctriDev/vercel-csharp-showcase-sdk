@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyUsernameAndDeletedAt : SdkModel
 {
-    /// <summary>The <c>deletedAt</c> field.</summary>
     [JsonPropertyName("deletedAt")]
     public double? DeletedAt { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public required string Username { get; init; }
 }

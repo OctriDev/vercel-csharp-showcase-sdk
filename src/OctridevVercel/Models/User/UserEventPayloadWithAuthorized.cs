@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAuthorized : SdkModel
 {
-    /// <summary>The <c>authorized</c> field.</summary>
     [JsonPropertyName("authorized")]
     public required bool Authorized { get; init; }
 
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public string? Email { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 }

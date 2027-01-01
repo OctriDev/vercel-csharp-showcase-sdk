@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthTokenScopesItemUserSudoOriginJsonConverter))]
 public readonly record struct AuthTokenScopesItemUserSudoOrigin(string Value)
 {
-    /// <summary>The value <c>email-otp</c>.</summary>
     public static AuthTokenScopesItemUserSudoOrigin EmailOtp { get; } = new("email-otp");
 
-    /// <summary>The value <c>otp</c>.</summary>
     public static AuthTokenScopesItemUserSudoOrigin Otp { get; } = new("otp");
 
-    /// <summary>The value <c>recovery-code</c>.</summary>
     public static AuthTokenScopesItemUserSudoOrigin RecoveryCode { get; } = new("recovery-code");
 
-    /// <summary>The value <c>totp</c>.</summary>
     public static AuthTokenScopesItemUserSudoOrigin Totp { get; } = new("totp");
 
-    /// <summary>The value <c>webauthn</c>.</summary>
     public static AuthTokenScopesItemUserSudoOrigin Webauthn { get; } = new("webauthn");
 
     /// <summary>Converts a string to a <see cref="AuthTokenScopesItemUserSudoOrigin"/>.</summary>

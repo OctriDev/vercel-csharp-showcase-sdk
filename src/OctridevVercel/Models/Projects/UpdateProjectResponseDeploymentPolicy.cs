@@ -11,11 +11,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UpdateProjectResponseDeploymentPolicy : SdkModel
 {
-    /// <summary>The <c>deploymentSources</c> field.</summary>
     [JsonPropertyName("deploymentSources")]
     public IReadOnlyList<UpdateProjectResponseDeploymentPolicyDeploymentSource>? DeploymentSources { get; init; }
 
-    /// <summary>The <c>gitSources</c> field.</summary>
     [JsonPropertyName("gitSources")]
     public IReadOnlyList<UpdateProjectResponseDeploymentPolicyGitSource>? GitSources { get; init; }
 }

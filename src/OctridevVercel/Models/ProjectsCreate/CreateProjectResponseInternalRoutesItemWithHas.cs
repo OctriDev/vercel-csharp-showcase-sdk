@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseInternalRoutesItemWithHas</c> object.</summary>
 public sealed record CreateProjectResponseInternalRoutesItemWithHas : SdkModel, ICreateProjectResponseInternalRoutesItem
 {
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public required IReadOnlyList<ICreateProjectResponseInternalRoutesItemWithHasHas> Has { get; init; }
 
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public required CreateProjectResponseInternalRoutesItemWithHasMitigate Mitigate { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public string? Src { get; init; }
 }

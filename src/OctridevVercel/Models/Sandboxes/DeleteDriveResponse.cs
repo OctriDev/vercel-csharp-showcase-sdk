@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteDriveResponse</c> object.</summary>
 public sealed record DeleteDriveResponse : SdkModel
 {
     /// <summary>This object contains information related to a Vercel Sandbox Drive.</summary>

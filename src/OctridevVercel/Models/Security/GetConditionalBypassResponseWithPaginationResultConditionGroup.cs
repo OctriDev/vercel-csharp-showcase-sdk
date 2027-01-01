@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConditionalBypassResponseWithPaginationResultConditionGroup</c> object.</summary>
 public sealed record GetConditionalBypassResponseWithPaginationResultConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<GetConditionalBypassResponseWithPaginationResultConditionGroupCondition> Conditions { get; init; }
 }

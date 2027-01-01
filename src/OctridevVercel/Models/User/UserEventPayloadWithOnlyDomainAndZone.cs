@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyDomainAndZone : SdkModel
 {
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>zone</c> field.</summary>
     [JsonPropertyName("zone")]
     public required bool Zone { get; init; }
 }

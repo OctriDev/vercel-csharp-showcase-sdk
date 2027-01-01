@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseEnvItemContentHintRedisUrl</c> object.</summary>
 public sealed record CreateProjectResponseEnvItemContentHintRedisUrl
     : SdkModel,
         ICreateProjectResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

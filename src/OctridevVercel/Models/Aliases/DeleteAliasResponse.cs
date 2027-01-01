@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteAliasResponse</c> object.</summary>
 public sealed record DeleteAliasResponse : SdkModel
 {
     /// <summary>Always <c>SUCCESS</c>.</summary>

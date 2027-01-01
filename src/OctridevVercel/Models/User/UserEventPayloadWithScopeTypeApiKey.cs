@@ -15,11 +15,9 @@ public sealed record UserEventPayloadWithScopeTypeApiKey : SdkModel
     [JsonPropertyName("budget")]
     public UserEventPayloadWithScopeTypeApiKeyBudget? Budget { get; init; }
 
-    /// <summary>The <c>change</c> field.</summary>
     [JsonPropertyName("change")]
     public required UserEventPayloadWithScopeTypeApiKeyChange Change { get; init; }
 
-    /// <summary>The <c>scopeType</c> field.</summary>
     [JsonPropertyName("scopeType")]
     public required UserEventPayloadWithScopeTypeApiKeyScopeType ScopeType { get; init; }
 }

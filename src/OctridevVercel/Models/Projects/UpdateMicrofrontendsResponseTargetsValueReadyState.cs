@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseTargetsValueReadyStateJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseTargetsValueReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static UpdateMicrofrontendsResponseTargetsValueReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static UpdateMicrofrontendsResponseTargetsValueReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static UpdateMicrofrontendsResponseTargetsValueReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static UpdateMicrofrontendsResponseTargetsValueReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static UpdateMicrofrontendsResponseTargetsValueReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static UpdateMicrofrontendsResponseTargetsValueReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static UpdateMicrofrontendsResponseTargetsValueReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponseTargetsValueReadyState"/>.</summary>

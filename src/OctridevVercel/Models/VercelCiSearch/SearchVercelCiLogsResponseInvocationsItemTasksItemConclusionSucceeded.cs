@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceeded</c> object.</summary>
 public sealed record SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceeded
     : SdkModel,
         ISearchVercelCiLogsResponseInvocationsItemTasksItemConclusion

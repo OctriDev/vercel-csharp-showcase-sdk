@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponsePassportDeploymentTypeJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponsePassportDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static DeleteProjectAvatarResponsePassportDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static DeleteProjectAvatarResponsePassportDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static DeleteProjectAvatarResponsePassportDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static DeleteProjectAvatarResponsePassportDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>Converts a string to a <see cref="DeleteProjectAvatarResponsePassportDeploymentType"/>.</summary>

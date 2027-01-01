@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllow : SdkModel
 {
-    /// <summary>The <c>from</c> field.</summary>
     [JsonPropertyName("from")]
     public required IUpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowFrom From { get; init; }
 
-    /// <summary>The <c>to</c> field.</summary>
     [JsonPropertyName("to")]
     public required IUpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowTo To { get; init; }
 }

@@ -6,59 +6,45 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAcceptedTokenCount : SdkModel
 {
-    /// <summary>The <c>acceptedTokenCount</c> field.</summary>
     [JsonPropertyName("acceptedTokenCount")]
     public double? AcceptedTokenCount { get; init; }
 
-    /// <summary>The <c>clientId</c> field.</summary>
     [JsonPropertyName("clientId")]
     public string? ClientId { get; init; }
 
-    /// <summary>The <c>clientName</c> field.</summary>
     [JsonPropertyName("clientName")]
     public string? ClientName { get; init; }
 
-    /// <summary>The <c>clientUid</c> field.</summary>
     [JsonPropertyName("clientUid")]
     public string? ClientUid { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public IReadOnlyList<string>? Environments { get; init; }
 
-    /// <summary>The <c>fields</c> field.</summary>
     [JsonPropertyName("fields")]
     public IReadOnlyList<string>? Fields { get; init; }
 
-    /// <summary>The <c>importedTokenCount</c> field.</summary>
     [JsonPropertyName("importedTokenCount")]
     public double? ImportedTokenCount { get; init; }
 
-    /// <summary>The <c>installationId</c> field.</summary>
     [JsonPropertyName("installationId")]
     public string? InstallationId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>subjectType</c> field.</summary>
     [JsonPropertyName("subjectType")]
     public UserEventPayloadWithAcceptedTokenCountSubjectType? SubjectType { get; init; }
 
-    /// <summary>The <c>tokenCount</c> field.</summary>
     [JsonPropertyName("tokenCount")]
     public double? TokenCount { get; init; }
 
-    /// <summary>The <c>tokensDeleted</c> field.</summary>
     [JsonPropertyName("tokensDeleted")]
     public double? TokensDeleted { get; init; }
 
-    /// <summary>The <c>triggerDestinationCount</c> field.</summary>
     [JsonPropertyName("triggerDestinationCount")]
     public double? TriggerDestinationCount { get; init; }
 }

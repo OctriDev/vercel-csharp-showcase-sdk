@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem</c> object.
-/// </summary>
 public sealed record UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
     : SdkModel,
         IUploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
 {
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget Target { get; init; }
 

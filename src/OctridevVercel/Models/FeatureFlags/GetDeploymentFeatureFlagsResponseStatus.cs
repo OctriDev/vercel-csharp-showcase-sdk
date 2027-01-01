@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentFeatureFlagsResponseStatus</c> object.</summary>
 public sealed record GetDeploymentFeatureFlagsResponseStatus : SdkModel
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public required string DeploymentId { get; init; }
 
@@ -18,7 +15,6 @@ public sealed record GetDeploymentFeatureFlagsResponseStatus : SdkModel
     [JsonPropertyName("flagCount")]
     public required double FlagCount { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 

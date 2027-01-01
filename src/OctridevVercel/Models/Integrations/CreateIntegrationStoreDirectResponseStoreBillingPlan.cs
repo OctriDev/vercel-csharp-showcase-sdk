@@ -3,74 +3,56 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreBillingPlan</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreBillingPlan : SdkModel
 {
-    /// <summary>The <c>cost</c> field.</summary>
     [JsonPropertyName("cost")]
     public string? Cost { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public required string Description { get; init; }
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreBillingPlanDetail>? Details { get; init; }
 
-    /// <summary>The <c>disabled</c> field.</summary>
     [JsonPropertyName("disabled")]
     public bool? Disabled { get; init; }
 
-    /// <summary>The <c>effectiveDate</c> field.</summary>
     [JsonPropertyName("effectiveDate")]
     public string? EffectiveDate { get; init; }
 
-    /// <summary>The <c>highlightedDetails</c> field.</summary>
     [JsonPropertyName("highlightedDetails")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetail>? HighlightedDetails { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>initialCharge</c> field.</summary>
     [JsonPropertyName("initialCharge")]
     public string? InitialCharge { get; init; }
 
-    /// <summary>The <c>maximumAmount</c> field.</summary>
     [JsonPropertyName("maximumAmount")]
     public string? MaximumAmount { get; init; }
 
-    /// <summary>The <c>maximumAmountAutoPurchasePerPeriod</c> field.</summary>
     [JsonPropertyName("maximumAmountAutoPurchasePerPeriod")]
     public string? MaximumAmountAutoPurchasePerPeriod { get; init; }
 
-    /// <summary>The <c>minimumAmount</c> field.</summary>
     [JsonPropertyName("minimumAmount")]
     public string? MinimumAmount { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>paymentMethodRequired</c> field.</summary>
     [JsonPropertyName("paymentMethodRequired")]
     public required bool PaymentMethodRequired { get; init; }
 
-    /// <summary>The <c>preauthorizationAmount</c> field.</summary>
     [JsonPropertyName("preauthorizationAmount")]
     public double? PreauthorizationAmount { get; init; }
 
-    /// <summary>The <c>quote</c> field.</summary>
     [JsonPropertyName("quote")]
     public IReadOnlyList<CreateIntegrationStoreDirectResponseStoreBillingPlanQuote>? Quote { get; init; }
 
-    /// <summary>The <c>scope</c> field.</summary>
     [JsonPropertyName("scope")]
     public required CreateIntegrationStoreDirectResponseStoreBillingPlanScope Scope { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required CreateIntegrationStoreDirectResponseStoreBillingPlanType Type { get; init; }
 }

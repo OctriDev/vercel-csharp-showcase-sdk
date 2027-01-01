@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProvider</c> object.</summary>
 public sealed record UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProvider
     : SdkModel,
         IUpdateDeploymentCheckRunResponseWithCheckIdSource
 {
-    /// <summary>The <c>externalCheckName</c> field.</summary>
     [JsonPropertyName("externalCheckName")]
     public required string ExternalCheckName { get; init; }
 
@@ -17,7 +15,6 @@ public sealed record UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProvide
     [JsonRequired]
     public string Kind { get; init; } = "git-provider";
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider Provider { get; init; }
 }

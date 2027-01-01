@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectProtectionBypassResponse</c> object.</summary>
 public sealed record UpdateProjectProtectionBypassResponse : SdkModel
 {
-    /// <summary>The <c>protectionBypass</c> field.</summary>
     [JsonPropertyName("protectionBypass")]
     public IReadOnlyDictionary<string, IUpdateProjectProtectionBypassResponseProtectionBypassValue>? ProtectionBypass { get; init; }
 }

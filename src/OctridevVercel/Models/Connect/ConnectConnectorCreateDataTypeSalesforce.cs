@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorCreateDataTypeSalesforce</c> object.</summary>
 public sealed record ConnectConnectorCreateDataTypeSalesforce : SdkModel
 {
     /// <summary>Salesforce connected app consumer key.</summary>

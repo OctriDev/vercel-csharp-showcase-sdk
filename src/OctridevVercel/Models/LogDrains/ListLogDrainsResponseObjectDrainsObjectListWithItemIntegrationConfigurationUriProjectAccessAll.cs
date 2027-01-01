@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriProjectAccessAll</c>
-/// object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriProjectAccessAll
     : SdkModel,
         IListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriProjectAccess
@@ -16,7 +12,6 @@ public sealed record ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrat
     [JsonRequired]
     public string Access { get; init; } = "all";
 
-    /// <summary>The <c>managedBy</c> field.</summary>
     [JsonPropertyName("managedBy")]
     public required ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriProjectAccessAllManagedBy ManagedBy { get; init; }
 }

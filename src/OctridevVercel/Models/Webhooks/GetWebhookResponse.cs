@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetWebhookResponse</c> object.</summary>
 public sealed record GetWebhookResponse : SdkModel
 {
-    /// <summary>The <c>alertRuleIds</c> field.</summary>
     [JsonPropertyName("alertRuleIds")]
     public IReadOnlyList<string>? AlertRuleIds { get; init; }
 

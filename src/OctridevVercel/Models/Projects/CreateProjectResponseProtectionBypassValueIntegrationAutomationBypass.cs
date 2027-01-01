@@ -3,24 +3,19 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseProtectionBypassValueIntegrationAutomationBypass</c> object.</summary>
 public sealed record CreateProjectResponseProtectionBypassValueIntegrationAutomationBypass
     : SdkModel,
         ICreateProjectResponseProtectionBypassValue
 {
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public required string CreatedBy { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 

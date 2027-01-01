@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseConnectConfiguration</c> object.</summary>
 public sealed record GetProjectsResponseConnectConfiguration : SdkModel
 {
-    /// <summary>The <c>aws</c> field.</summary>
     [JsonPropertyName("aws")]
     public GetProjectsResponseConnectConfigurationAws? Aws { get; init; }
 
-    /// <summary>The <c>buildsEnabled</c> field.</summary>
     [JsonPropertyName("buildsEnabled")]
     public required bool BuildsEnabled { get; init; }
 
-    /// <summary>The <c>connectConfigurationId</c> field.</summary>
     [JsonPropertyName("connectConfigurationId")]
     public required string ConnectConfigurationId { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>dc</c> field.</summary>
     [JsonPropertyName("dc")]
     public string? Dc { get; init; }
 
-    /// <summary>The <c>envId</c> field.</summary>
     [JsonPropertyName("envId")]
     public required GetProjectsResponseConnectConfigurationEnvId EnvId { get; init; }
 
-    /// <summary>The <c>passive</c> field.</summary>
     [JsonPropertyName("passive")]
     public required bool Passive { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

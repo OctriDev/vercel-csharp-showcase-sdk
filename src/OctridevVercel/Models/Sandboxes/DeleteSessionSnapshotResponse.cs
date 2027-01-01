@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteSessionSnapshotResponse</c> object.</summary>
 public sealed record DeleteSessionSnapshotResponse : SdkModel
 {
     /// <summary>

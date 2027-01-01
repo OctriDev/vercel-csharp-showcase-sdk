@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasDuration</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasDuration : SdkModel
 {
     /// <summary>Unix timestamp in milliseconds when the build container exited.</summary>

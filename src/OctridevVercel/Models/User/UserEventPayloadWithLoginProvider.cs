@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithLoginProviderJsonConverter))]
 public readonly record struct UserEventPayloadWithLoginProvider(string Value)
 {
-    /// <summary>The value <c>apple</c>.</summary>
     public static UserEventPayloadWithLoginProvider Apple { get; } = new("apple");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadWithLoginProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadWithLoginProvider Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithLoginProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static UserEventPayloadWithLoginProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static UserEventPayloadWithLoginProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadWithLoginProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>google</c>.</summary>
     public static UserEventPayloadWithLoginProvider Google { get; } = new("google");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static UserEventPayloadWithLoginProvider Saml { get; } = new("saml");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithLoginProvider"/>.</summary>

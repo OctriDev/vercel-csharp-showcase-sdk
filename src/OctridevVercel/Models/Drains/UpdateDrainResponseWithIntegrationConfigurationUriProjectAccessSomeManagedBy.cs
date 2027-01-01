@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedByJsonConverter))]
 public readonly record struct UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy(string Value)
 {
-    /// <summary>The value <c>drain</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy Drain { get; } = new("drain");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy Integration { get; } = new("integration");
 
     /// <summary>

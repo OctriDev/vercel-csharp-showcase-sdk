@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPresetJsonConverter))]
 public readonly record struct GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset(string Value)
 {
-    /// <summary>The value <c>*</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset Empty { get; } = new("*");
 
     /// <summary>

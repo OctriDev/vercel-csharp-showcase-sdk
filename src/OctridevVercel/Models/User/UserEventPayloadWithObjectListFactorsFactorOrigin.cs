@@ -12,31 +12,22 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithObjectListFactorsFactorOriginJsonConverter))]
 public readonly record struct UserEventPayloadWithObjectListFactorsFactorOrigin(string Value)
 {
-    /// <summary>The value <c>apple</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Apple { get; } = new("apple");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>chatgpt</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Chatgpt { get; } = new("chatgpt");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Email { get; } = new("email");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>google</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Google { get; } = new("google");
 
-    /// <summary>The value <c>otp</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Otp { get; } = new("otp");
 
-    /// <summary>The value <c>saml</c>.</summary>
     public static UserEventPayloadWithObjectListFactorsFactorOrigin Saml { get; } = new("saml");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithObjectListFactorsFactorOrigin"/>.</summary>

@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Default Passport configuration for new projects.</summary>
 public sealed record UpdateTeamDefaultPassport : SdkModel
 {
-    /// <summary>The <c>connectorId</c> field.</summary>
     [JsonPropertyName("connectorId")]
     public required string ConnectorId { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public UpdateTeamDefaultPassportDeploymentType? DeploymentType { get; init; }
 }

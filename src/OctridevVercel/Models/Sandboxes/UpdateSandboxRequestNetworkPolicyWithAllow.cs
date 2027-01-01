@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSandboxRequestNetworkPolicyWithAllow</c> object.</summary>
 public sealed record UpdateSandboxRequestNetworkPolicyWithAllow : SdkModel, IUpdateSandboxRequestNetworkPolicy
 {
-    /// <summary>The <c>allow</c> field.</summary>
     [JsonPropertyName("allow")]
     public UpdateSandboxRequestNetworkPolicyWithAllowAllow? Allow { get; init; }
 
-    /// <summary>The <c>subnets</c> field.</summary>
     [JsonPropertyName("subnets")]
     public UpdateSandboxRequestNetworkPolicyWithAllowSubnets? Subnets { get; init; }
 }

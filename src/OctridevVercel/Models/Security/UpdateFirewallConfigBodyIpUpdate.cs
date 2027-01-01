@@ -10,11 +10,9 @@ public sealed record UpdateFirewallConfigBodyIpUpdate : SdkModel, IUpdateFirewal
     [JsonPropertyName("action")]
     public string Action { get; } = "ip.update";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 }

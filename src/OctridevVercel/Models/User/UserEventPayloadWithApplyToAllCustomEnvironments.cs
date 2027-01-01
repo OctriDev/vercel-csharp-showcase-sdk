@@ -54,7 +54,6 @@ public sealed record UserEventPayloadWithApplyToAllCustomEnvironments : SdkModel
     [JsonPropertyName("lastEditedByDisplayName")]
     public string? LastEditedByDisplayName { get; init; }
 
-    /// <summary>The <c>lastEditedByPrincipal</c> field.</summary>
     [JsonPropertyName("lastEditedByPrincipal")]
     public IUserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal? LastEditedByPrincipal { get; init; }
 
@@ -86,11 +85,9 @@ public sealed record UserEventPayloadWithApplyToAllCustomEnvironments : SdkModel
     [JsonPropertyName("value")]
     public string? Value { get; init; }
 
-    /// <summary>The <c>ipAddress</c> field.</summary>
     [JsonPropertyName("ipAddress")]
     public string? IpAddress { get; init; }
 
-    /// <summary>The <c>projectNames</c> field.</summary>
     [JsonPropertyName("projectNames")]
     public IReadOnlyList<string>? ProjectNames { get; init; }
 }

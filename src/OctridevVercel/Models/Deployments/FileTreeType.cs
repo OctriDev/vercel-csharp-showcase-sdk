@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FileTreeTypeJsonConverter))]
 public readonly record struct FileTreeType(string Value)
 {
-    /// <summary>The value <c>directory</c>.</summary>
     public static FileTreeType Directory { get; } = new("directory");
 
-    /// <summary>The value <c>file</c>.</summary>
     public static FileTreeType File { get; } = new("file");
 
-    /// <summary>The value <c>invalid</c>.</summary>
     public static FileTreeType Invalid { get; } = new("invalid");
 
-    /// <summary>The value <c>lambda</c>.</summary>
     public static FileTreeType Lambda { get; } = new("lambda");
 
-    /// <summary>The value <c>middleware</c>.</summary>
     public static FileTreeType Middleware { get; } = new("middleware");
 
-    /// <summary>The value <c>symlink</c>.</summary>
     public static FileTreeType Symlink { get; } = new("symlink");
 
     /// <summary>Converts a string to a <see cref="FileTreeType"/>.</summary>

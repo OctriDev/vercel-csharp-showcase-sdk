@@ -6,13 +6,10 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.DeleteConditionalBypassAsync"/>.</summary>
 public sealed record DeleteConditionalBypassRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     public string? Slug { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     public required string Domain { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

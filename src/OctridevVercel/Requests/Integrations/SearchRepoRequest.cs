@@ -6,16 +6,12 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="IntegrationsClient.SearchRepoAsync"/>.</summary>
 public sealed record SearchRepoRequest
 {
-    /// <summary>The <c>query</c> field.</summary>
     public string? Query { get; init; }
 
-    /// <summary>The <c>namespaceId</c> field.</summary>
     public SearchRepoNamespaceId? NamespaceId { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     public SearchRepoProvider? Provider { get; init; }
 
-    /// <summary>The <c>installationId</c> field.</summary>
     public string? InstallationId { get; init; }
 
     /// <summary>The custom Git host if using a custom Git provider, like GitHub Enterprise Server</summary>

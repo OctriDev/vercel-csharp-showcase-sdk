@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineElasticTransitionDirectionJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineElasticTransitionDirection(string Value)
 {
-    /// <summary>The value <c>downgrade</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineElasticTransitionDirection Downgrade { get; } = new("downgrade");
 
-    /// <summary>The value <c>upgrade</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineElasticTransitionDirection Upgrade { get; } = new("upgrade");
 
     /// <summary>

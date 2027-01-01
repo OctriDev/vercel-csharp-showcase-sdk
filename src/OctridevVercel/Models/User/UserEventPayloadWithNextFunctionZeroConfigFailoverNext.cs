@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextFunctionZeroConfigFailoverNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextFunctionZeroConfigFailoverNext : SdkModel
 {
-    /// <summary>The <c>functionZeroConfigFailover</c> field.</summary>
     [JsonPropertyName("functionZeroConfigFailover")]
     public required bool FunctionZeroConfigFailover { get; init; }
 }

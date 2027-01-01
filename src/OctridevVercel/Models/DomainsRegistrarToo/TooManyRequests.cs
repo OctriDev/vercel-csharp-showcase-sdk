@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TooManyRequests</c> object.</summary>
 public sealed record TooManyRequests : SdkModel
 {
     /// <summary>Always <c>429</c>.</summary>
@@ -16,15 +15,12 @@ public sealed record TooManyRequests : SdkModel
     [JsonRequired]
     public string Code { get; init; } = "too_many_requests";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 
-    /// <summary>The <c>retryAfter</c> field.</summary>
     [JsonPropertyName("retryAfter")]
     public required TooManyRequestsRetryAfter RetryAfter { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     [JsonPropertyName("limit")]
     public required TooManyRequestsLimit Limit { get; init; }
 }

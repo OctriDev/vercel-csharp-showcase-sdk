@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasLambdaOutput</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasLambdaOutput : SdkModel
 {
-    /// <summary>The <c>functionName</c> field.</summary>
     [JsonPropertyName("functionName")]
     public required string FunctionName { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public required string Path { get; init; }
 }

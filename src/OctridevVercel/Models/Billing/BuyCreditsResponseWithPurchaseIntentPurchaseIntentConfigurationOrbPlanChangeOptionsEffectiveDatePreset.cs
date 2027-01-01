@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePresetJsonConverter))]
 public readonly record struct BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset(string Value)
 {
-    /// <summary>The value <c>end_of_subscription_term</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset EndOfSubscriptionTerm { get; } = new("end_of_subscription_term");
 
-    /// <summary>The value <c>immediate</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset Immediate { get; } = new("immediate");
 
     /// <summary>

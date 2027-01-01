@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Paginated list of members for the project.</summary>
 public sealed record GetProjectMembersResponseObject : SdkModel
 {
-    /// <summary>The <c>members</c> field.</summary>
     [JsonPropertyName("members")]
     public required IReadOnlyList<GetProjectMembersResponseObjectMember> Members { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required GetProjectMembersResponseObjectPagination Pagination { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseTracingSamplingRule</c> object.</summary>
 public sealed record UploadProjectAvatarResponseTracingSamplingRule : SdkModel
 {
     /// <summary>
@@ -14,15 +13,12 @@ public sealed record UploadProjectAvatarResponseTracingSamplingRule : SdkModel
     [JsonPropertyName("destination")]
     public UploadProjectAvatarResponseTracingSamplingRuleDestination? Destination { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public UploadProjectAvatarResponseTracingSamplingRuleEnv? Env { get; init; }
 
-    /// <summary>The <c>rate</c> field.</summary>
     [JsonPropertyName("rate")]
     public required double Rate { get; init; }
 
-    /// <summary>The <c>requestPath</c> field.</summary>
     [JsonPropertyName("requestPath")]
     public string? RequestPath { get; init; }
 }

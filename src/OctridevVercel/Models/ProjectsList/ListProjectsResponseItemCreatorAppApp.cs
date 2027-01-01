@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemCreatorAppApp</c> object.</summary>
 public sealed record ListProjectsResponseItemCreatorAppApp : SdkModel
 {
     /// <summary>

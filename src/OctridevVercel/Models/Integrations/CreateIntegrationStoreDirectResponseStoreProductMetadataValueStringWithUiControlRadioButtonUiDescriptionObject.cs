@@ -3,17 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>
-/// CreateIntegrationStoreDirectResponseStoreProductMetadataValueStringWithUiControlRadioButtonUiDescriptionObject
-/// </c>
-/// object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataValueStringWithUiControlRadioButtonUiDescriptionObject
     : SdkModel
 {
-    /// <summary>The <c>expr</c> field.</summary>
     [JsonPropertyName("expr")]
     public required string Expr { get; init; }
 }

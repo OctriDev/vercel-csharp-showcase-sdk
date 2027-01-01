@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadGoogleOutcomeJsonConverter))]
 public readonly record struct UserEventPayloadGoogleOutcome(string Value)
 {
-    /// <summary>The value <c>account-matched</c>.</summary>
     public static UserEventPayloadGoogleOutcome AccountMatched { get; } = new("account-matched");
 
-    /// <summary>The value <c>linking-required</c>.</summary>
     public static UserEventPayloadGoogleOutcome LinkingRequired { get; } = new("linking-required");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadGoogleOutcome"/>.</summary>

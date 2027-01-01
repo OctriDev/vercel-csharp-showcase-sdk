@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadRawCommandsCommand</c> object.</summary>
 public sealed record UserEventPayloadRawCommandsCommand : SdkModel
 {
-    /// <summary>The <c>command</c> field.</summary>
     [JsonPropertyName("command")]
     public required string Command { get; init; }
 
-    /// <summary>The <c>errorCode</c> field.</summary>
     [JsonPropertyName("errorCode")]
     public string? ErrorCode { get; init; }
 }

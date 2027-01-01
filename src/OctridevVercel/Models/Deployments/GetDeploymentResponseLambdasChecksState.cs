@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasChecksStateJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasChecksState(string Value)
 {
-    /// <summary>The value <c>completed</c>.</summary>
     public static GetDeploymentResponseLambdasChecksState Completed { get; } = new("completed");
 
-    /// <summary>The value <c>registered</c>.</summary>
     public static GetDeploymentResponseLambdasChecksState Registered { get; } = new("registered");
 
-    /// <summary>The value <c>running</c>.</summary>
     public static GetDeploymentResponseLambdasChecksState Running { get; } = new("running");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasChecksState"/>.</summary>

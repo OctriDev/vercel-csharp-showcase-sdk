@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrl : SdkModel
 {
-    /// <summary>The <c>integrationName</c> field.</summary>
     [JsonPropertyName("integrationName")]
     public string? IntegrationName { get; init; }
 
-    /// <summary>The <c>logDrainUrl</c> field.</summary>
     [JsonPropertyName("logDrainUrl")]
     public required string LogDrainUrl { get; init; }
 }

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectRollingReleaseGateActionJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectRollingReleaseGateAction(string Value)
 {
-    /// <summary>The value <c>pause</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectRollingReleaseGateAction Pause { get; } = new("pause");
 
-    /// <summary>The value <c>rollback</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectRollingReleaseGateAction Rollback { get; } = new("rollback");
 
     /// <summary>

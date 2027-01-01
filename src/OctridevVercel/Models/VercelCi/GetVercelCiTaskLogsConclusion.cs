@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetVercelCiTaskLogsConclusionJsonConverter))]
 public readonly record struct GetVercelCiTaskLogsConclusion(string Value)
 {
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static GetVercelCiTaskLogsConclusion Succeeded { get; } = new("succeeded");
 
-    /// <summary>The value <c>cached</c>.</summary>
     public static GetVercelCiTaskLogsConclusion Cached { get; } = new("cached");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static GetVercelCiTaskLogsConclusion Failed { get; } = new("failed");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static GetVercelCiTaskLogsConclusion Skipped { get; } = new("skipped");
 
     /// <summary>Converts a string to a <see cref="GetVercelCiTaskLogsConclusion"/>.</summary>

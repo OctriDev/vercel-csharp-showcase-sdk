@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListAliasesResponse</c> object.</summary>
 public sealed record ListAliasesResponse : SdkModel
 {
-    /// <summary>The <c>aliases</c> field.</summary>
     [JsonPropertyName("aliases")]
     public required IReadOnlyList<ListAliasesResponseAlias> Aliases { get; init; }
 

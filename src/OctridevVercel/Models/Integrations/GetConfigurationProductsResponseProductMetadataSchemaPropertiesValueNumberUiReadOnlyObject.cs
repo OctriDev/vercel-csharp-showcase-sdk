@@ -3,13 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueNumberUiReadOnlyObject</c> object.
-/// </summary>
 public sealed record GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueNumberUiReadOnlyObject
     : SdkModel
 {
-    /// <summary>The <c>expr</c> field.</summary>
     [JsonPropertyName("expr")]
     public required string Expr { get; init; }
 }

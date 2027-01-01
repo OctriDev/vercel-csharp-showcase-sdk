@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseTracingSamplingRuleDestinationJsonConverter))]
 public readonly record struct CreateProjectResponseTracingSamplingRuleDestination(string Value)
 {
-    /// <summary>The value <c>external</c>.</summary>
     public static CreateProjectResponseTracingSamplingRuleDestination External { get; } = new("external");
 
-    /// <summary>The value <c>internal</c>.</summary>
     public static CreateProjectResponseTracingSamplingRuleDestination Internal { get; } = new("internal");
 
     /// <summary>Converts a string to a <see cref="CreateProjectResponseTracingSamplingRuleDestination"/>.</summary>

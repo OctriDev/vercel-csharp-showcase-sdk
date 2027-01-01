@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentsResponseDeploymentPlatformOriginTypeJsonConverter))]
 public readonly record struct GetDeploymentsResponseDeploymentPlatformOriginType(string Value)
 {
-    /// <summary>The value <c>id</c>.</summary>
     public static GetDeploymentsResponseDeploymentPlatformOriginType Id { get; } = new("id");
 
-    /// <summary>The value <c>url</c>.</summary>
     public static GetDeploymentsResponseDeploymentPlatformOriginType Url { get; } = new("url");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentsResponseDeploymentPlatformOriginType"/>.</summary>

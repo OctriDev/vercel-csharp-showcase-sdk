@@ -3,21 +3,15 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetMicrofrontendsInGroupResponseProjectDefaultResourceConfigBuildMachineElasticTransition</c> object.
-/// </summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectDefaultResourceConfigBuildMachineElasticTransition
     : SdkModel
 {
-    /// <summary>The <c>algorithmVersion</c> field.</summary>
     [JsonPropertyName("algorithmVersion")]
     public required string AlgorithmVersion { get; init; }
 
-    /// <summary>The <c>at</c> field.</summary>
     [JsonPropertyName("at")]
     public required double At { get; init; }
 
-    /// <summary>The <c>direction</c> field.</summary>
     [JsonPropertyName("direction")]
     public required GetMicrofrontendsInGroupResponseProjectDefaultResourceConfigBuildMachineElasticTransitionDirection Direction { get; init; }
 }

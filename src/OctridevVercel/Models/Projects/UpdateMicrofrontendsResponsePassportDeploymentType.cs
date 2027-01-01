@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponsePassportDeploymentTypeJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponsePassportDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UpdateMicrofrontendsResponsePassportDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UpdateMicrofrontendsResponsePassportDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateMicrofrontendsResponsePassportDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UpdateMicrofrontendsResponsePassportDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponsePassportDeploymentType"/>.</summary>

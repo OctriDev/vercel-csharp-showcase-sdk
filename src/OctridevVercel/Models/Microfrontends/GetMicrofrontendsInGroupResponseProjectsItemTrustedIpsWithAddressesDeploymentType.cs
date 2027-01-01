@@ -14,19 +14,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesDeploymentTypeJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesDeploymentType Production { get; } = new("production");
 
     /// <summary>

@@ -8,7 +8,6 @@ public sealed record ListProjectsResponseWithProjectsServerlessFunctionRegionPro
     : SdkModel,
         IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectTrustedSourcesProjectsValueCustomAllowTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public ListProjectsResponseProjectsServerlessFunctionRegionProjectTrustedSourcesProjectsCustomAllowToWithSlugsPreset? Preset { get; init; }
 

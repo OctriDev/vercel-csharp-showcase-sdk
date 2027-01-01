@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SearchRepoResponseWithGitAccountProviderBitbucketRepo</c> object.</summary>
 public sealed record SearchRepoResponseWithGitAccountProviderBitbucketRepo : SdkModel
 {
-    /// <summary>The <c>defaultBranch</c> field.</summary>
     [JsonPropertyName("defaultBranch")]
     public required string DefaultBranch { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required SearchRepoResponseWithGitAccountProviderBitbucketRepoId Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>namespace</c> field.</summary>
     [JsonPropertyName("namespace")]
     public required string Namespace { get; init; }
 
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required SearchRepoResponseWithGitAccountProviderBitbucketRepoOwner Owner { get; init; }
 
-    /// <summary>The <c>ownerType</c> field.</summary>
     [JsonPropertyName("ownerType")]
     public required SearchRepoResponseWithGitAccountProviderBitbucketRepoOwnerType OwnerType { get; init; }
 
-    /// <summary>The <c>private</c> field.</summary>
     [JsonPropertyName("private")]
     public required bool Private { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required SearchRepoResponseWithGitAccountProviderBitbucketRepoProvider Provider { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

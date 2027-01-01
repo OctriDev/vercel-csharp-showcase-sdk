@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateKmsIssuerPolicyKindJsonConverter))]
 public readonly record struct UpdateKmsIssuerPolicyKind(string Value)
 {
-    /// <summary>The value <c>project-grant</c>.</summary>
     public static UpdateKmsIssuerPolicyKind ProjectGrant { get; } = new("project-grant");
 
     /// <summary>Converts a string to a <see cref="UpdateKmsIssuerPolicyKind"/>.</summary>

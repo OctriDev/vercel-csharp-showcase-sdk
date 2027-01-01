@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="EdgeCacheClient.DangerouslyDeleteByTagsAsync"/>.</summary>
 public sealed record DangerouslyDeleteByTagsRequest
 {
-    /// <summary>The <c>projectIdOrName</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectIdOrName { get; init; }
 
@@ -18,15 +17,12 @@ public sealed record DangerouslyDeleteByTagsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>revalidationDeadlineSeconds</c> field.</summary>
     [JsonPropertyName("revalidationDeadlineSeconds")]
     public long? RevalidationDeadlineSeconds { get; init; }
 
-    /// <summary>The <c>tags</c> field.</summary>
     [JsonPropertyName("tags")]
     public required DangerouslyDeleteByTagsTags Tags { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public DangerouslyDeleteByTagsTarget? Target { get; init; }
 

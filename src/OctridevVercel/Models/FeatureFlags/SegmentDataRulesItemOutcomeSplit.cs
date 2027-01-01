@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentDataRulesItemOutcomeSplit</c> object.</summary>
 public sealed record SegmentDataRulesItemOutcomeSplit : SdkModel, ISegmentDataRulesItemOutcome
 {
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     public required SegmentDataRulesItemOutcomeSplitBase Base { get; init; }
 
-    /// <summary>The <c>passPromille</c> field.</summary>
     [JsonPropertyName("passPromille")]
     public required double PassPromille { get; init; }
 

@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigMiddlewareRuntimeJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigMiddlewareRuntime(string Value)
 {
-    /// <summary>The value <c>nodejs</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2BuilderConfigMiddlewareRuntime Nodejs { get; } = new("nodejs");
 
     /// <summary>

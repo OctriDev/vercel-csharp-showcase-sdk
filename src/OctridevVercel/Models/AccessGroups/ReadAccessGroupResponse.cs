@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ReadAccessGroupResponse</c> object.</summary>
 public sealed record ReadAccessGroupResponse : SdkModel
 {
     /// <summary>ID of the access group.</summary>
@@ -14,11 +13,9 @@ public sealed record ReadAccessGroupResponse : SdkModel
     [JsonPropertyName("createdAt")]
     public required string CreatedAt { get; init; }
 
-    /// <summary>The <c>entitlements</c> field.</summary>
     [JsonPropertyName("entitlements")]
     public IReadOnlyList<ReadAccessGroupResponseEntitlement>? Entitlements { get; init; }
 
-    /// <summary>The <c>isDsyncManaged</c> field.</summary>
     [JsonPropertyName("isDsyncManaged")]
     public required bool IsDsyncManaged { get; init; }
 
@@ -38,7 +35,6 @@ public sealed record ReadAccessGroupResponse : SdkModel
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<ReadAccessGroupResponseTeamPermission>? TeamPermissions { get; init; }
 

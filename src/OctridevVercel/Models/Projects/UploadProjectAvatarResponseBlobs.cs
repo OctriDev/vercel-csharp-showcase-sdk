@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseBlobs</c> object.</summary>
 public sealed record UploadProjectAvatarResponseBlobs : SdkModel
 {
     /// <summary>

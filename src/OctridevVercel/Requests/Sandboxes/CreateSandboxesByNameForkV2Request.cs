@@ -20,7 +20,6 @@ public sealed record CreateSandboxesByNameForkV2Request
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>networkPolicy</c> field.</summary>
     [JsonPropertyName("networkPolicy")]
     public ICreateSandboxesByNameForkV2RequestNetworkPolicy? NetworkPolicy { get; init; }
 

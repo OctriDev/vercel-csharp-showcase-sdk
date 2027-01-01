@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSharedEnvVariableUpdatesValue</c> object.</summary>
 public sealed record UpdateSharedEnvVariableUpdatesValue : SdkModel
 {
     /// <summary>The name of the Shared Environment Variable</summary>

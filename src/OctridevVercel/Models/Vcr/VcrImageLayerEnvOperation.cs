@@ -12,58 +12,40 @@ namespace OctridevVercel;
 [JsonConverter(typeof(VcrImageLayerEnvOperationJsonConverter))]
 public readonly record struct VcrImageLayerEnvOperation(string Value)
 {
-    /// <summary>The value <c>ADD</c>.</summary>
     public static VcrImageLayerEnvOperation Add { get; } = new("ADD");
 
-    /// <summary>The value <c>ARG</c>.</summary>
     public static VcrImageLayerEnvOperation Arg { get; } = new("ARG");
 
-    /// <summary>The value <c>CMD</c>.</summary>
     public static VcrImageLayerEnvOperation Cmd { get; } = new("CMD");
 
-    /// <summary>The value <c>COPY</c>.</summary>
     public static VcrImageLayerEnvOperation Copy { get; } = new("COPY");
 
-    /// <summary>The value <c>ENTRYPOINT</c>.</summary>
     public static VcrImageLayerEnvOperation Entrypoint { get; } = new("ENTRYPOINT");
 
-    /// <summary>The value <c>ENV</c>.</summary>
     public static VcrImageLayerEnvOperation Env { get; } = new("ENV");
 
-    /// <summary>The value <c>EXPOSE</c>.</summary>
     public static VcrImageLayerEnvOperation Expose { get; } = new("EXPOSE");
 
-    /// <summary>The value <c>FROM</c>.</summary>
     public static VcrImageLayerEnvOperation From { get; } = new("FROM");
 
-    /// <summary>The value <c>HEALTHCHECK</c>.</summary>
     public static VcrImageLayerEnvOperation Healthcheck { get; } = new("HEALTHCHECK");
 
-    /// <summary>The value <c>LABEL</c>.</summary>
     public static VcrImageLayerEnvOperation Label { get; } = new("LABEL");
 
-    /// <summary>The value <c>ONBUILD</c>.</summary>
     public static VcrImageLayerEnvOperation Onbuild { get; } = new("ONBUILD");
 
-    /// <summary>The value <c>RUN</c>.</summary>
     public static VcrImageLayerEnvOperation Run { get; } = new("RUN");
 
-    /// <summary>The value <c>SHELL</c>.</summary>
     public static VcrImageLayerEnvOperation Shell { get; } = new("SHELL");
 
-    /// <summary>The value <c>STOPSIGNAL</c>.</summary>
     public static VcrImageLayerEnvOperation Stopsignal { get; } = new("STOPSIGNAL");
 
-    /// <summary>The value <c>UNKNOWN</c>.</summary>
     public static VcrImageLayerEnvOperation Unknown { get; } = new("UNKNOWN");
 
-    /// <summary>The value <c>USER</c>.</summary>
     public static VcrImageLayerEnvOperation User { get; } = new("USER");
 
-    /// <summary>The value <c>VOLUME</c>.</summary>
     public static VcrImageLayerEnvOperation Volume { get; } = new("VOLUME");
 
-    /// <summary>The value <c>WORKDIR</c>.</summary>
     public static VcrImageLayerEnvOperation Workdir { get; } = new("WORKDIR");
 
     /// <summary>Converts a string to a <see cref="VcrImageLayerEnvOperation"/>.</summary>

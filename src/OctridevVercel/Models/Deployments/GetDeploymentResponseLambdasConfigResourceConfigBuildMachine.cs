@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasConfigResourceConfigBuildMachine</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasConfigResourceConfigBuildMachine : SdkModel
 {
     /// <summary>Machine type that was used for the build.</summary>

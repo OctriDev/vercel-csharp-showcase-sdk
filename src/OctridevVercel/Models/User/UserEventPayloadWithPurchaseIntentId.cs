@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPurchaseIntentId : SdkModel
 {
-    /// <summary>The <c>amount</c> field.</summary>
     [JsonPropertyName("amount")]
     public required string Amount { get; init; }
 
-    /// <summary>The <c>purchaseIntentId</c> field.</summary>
     [JsonPropertyName("purchaseIntentId")]
     public required string PurchaseIntentId { get; init; }
 }

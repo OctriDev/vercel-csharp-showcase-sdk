@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseResourceConfigBuildMachineTypeJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseResourceConfigBuildMachineType(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static DeleteProjectAvatarResponseResourceConfigBuildMachineType Basic { get; } = new("basic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static DeleteProjectAvatarResponseResourceConfigBuildMachineType Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static DeleteProjectAvatarResponseResourceConfigBuildMachineType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static DeleteProjectAvatarResponseResourceConfigBuildMachineType Turbo { get; } = new("turbo");
 
     /// <summary>

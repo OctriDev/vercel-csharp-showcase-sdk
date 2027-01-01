@@ -44,7 +44,6 @@ public sealed record ListProjectsRequest
     /// <summary>Filter results by connected Global Config Token ID</summary>
     public string? EdgeConfigTokenId { get; init; }
 
-    /// <summary>The <c>deprecated</c> field.</summary>
     public bool? Deprecated { get; init; }
 
     /// <summary>Filter results by projects with elastic concurrency enabled</summary>

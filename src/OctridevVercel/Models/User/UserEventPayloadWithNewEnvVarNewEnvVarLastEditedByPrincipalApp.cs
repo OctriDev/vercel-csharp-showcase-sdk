@@ -11,15 +11,12 @@ public sealed record UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal
     : SdkModel,
         IUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal
 {
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     public string? Avatar { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 

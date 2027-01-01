@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithOnlyActionActionJsonConverter))]
 public readonly record struct UserEventPayloadWithOnlyActionAction(string Value)
 {
-    /// <summary>The value <c>disable</c>.</summary>
     public static UserEventPayloadWithOnlyActionAction Disable { get; } = new("disable");
 
-    /// <summary>The value <c>enable</c>.</summary>
     public static UserEventPayloadWithOnlyActionAction Enable { get; } = new("enable");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithOnlyActionAction"/>.</summary>

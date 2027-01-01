@@ -15,49 +15,34 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOpJsonConverter))]
 public readonly record struct CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp(string Value)
 {
-    /// <summary>The value <c>eq</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Eq { get; } = new("eq");
 
-    /// <summary>The value <c>ex</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Ex { get; } = new("ex");
 
-    /// <summary>The value <c>gt</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Gt { get; } = new("gt");
 
-    /// <summary>The value <c>gte</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Gte { get; } = new("gte");
 
-    /// <summary>The value <c>inc</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Inc { get; } = new("inc");
 
-    /// <summary>The value <c>list</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp List { get; } = new("list");
 
-    /// <summary>The value <c>lt</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Lt { get; } = new("lt");
 
-    /// <summary>The value <c>lte</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Lte { get; } = new("lte");
 
-    /// <summary>The value <c>neq</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Neq { get; } = new("neq");
 
-    /// <summary>The value <c>nex</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Nex { get; } = new("nex");
 
-    /// <summary>The value <c>ninc</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Ninc { get; } = new("ninc");
 
-    /// <summary>The value <c>pre</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Pre { get; } = new("pre");
 
-    /// <summary>The value <c>re</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Re { get; } = new("re");
 
-    /// <summary>The value <c>sub</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Sub { get; } = new("sub");
 
-    /// <summary>The value <c>suf</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueConditionGroupConditionOp Suf { get; } = new("suf");
 
     /// <summary>

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectEnvResponseWithInternalContentHintTargetPresetJsonConverter))]
 public readonly record struct GetProjectEnvResponseWithInternalContentHintTargetPreset(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static GetProjectEnvResponseWithInternalContentHintTargetPreset Production { get; } = new("production");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetProjectEnvResponseWithInternalContentHintTargetPreset Preview { get; } = new("preview");
 
-    /// <summary>The value <c>development</c>.</summary>
     public static GetProjectEnvResponseWithInternalContentHintTargetPreset Development { get; } = new("development");
 
     /// <summary>

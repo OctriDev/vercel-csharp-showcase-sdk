@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectResponseAliasDeploymentBranchMatcher</c> object.</summary>
 public sealed record CreateProjectResponseAliasDeploymentBranchMatcher : SdkModel
 {
     /// <summary>The pattern to match against branch names</summary>

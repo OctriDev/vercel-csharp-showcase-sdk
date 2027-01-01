@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithChoiceConfigVersionAndProjectId : SdkModel
 {
-    /// <summary>The <c>configVersion</c> field.</summary>
     [JsonPropertyName("configVersion")]
     public required UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion ConfigVersion { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

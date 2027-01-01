@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadLogoutGeolocation</c> object.</summary>
 public sealed record UserEventPayloadLogoutGeolocation : SdkModel
 {
-    /// <summary>The <c>city</c> field.</summary>
     [JsonPropertyName("city")]
     public UserEventPayloadLogoutGeolocationCity? City { get; init; }
 
-    /// <summary>The <c>country</c> field.</summary>
     [JsonPropertyName("country")]
     public required UserEventPayloadLogoutGeolocationCountry Country { get; init; }
 
-    /// <summary>The <c>most_specific_subdivision</c> field.</summary>
     [JsonPropertyName("most_specific_subdivision")]
     public UserEventPayloadLogoutGeolocationMostSpecificSubdivision? MostSpecificSubdivision { get; init; }
 
-    /// <summary>The <c>regionName</c> field.</summary>
     [JsonPropertyName("regionName")]
     public string? RegionName { get; init; }
 }

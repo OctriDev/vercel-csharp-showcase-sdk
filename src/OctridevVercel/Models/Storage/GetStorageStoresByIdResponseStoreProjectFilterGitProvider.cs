@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetStorageStoresByIdResponseStoreProjectFilterGitProviderJsonConverter))]
 public readonly record struct GetStorageStoresByIdResponseStoreProjectFilterGitProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectFilterGitProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectFilterGitProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static GetStorageStoresByIdResponseStoreProjectFilterGitProvider Gitlab { get; } = new("gitlab");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemPurchaseErrorUnavailableLegal</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemPurchaseErrorUnavailableLegal
     : SdkModel,
         IGetOrderResponseDomainsItemPurchaseError

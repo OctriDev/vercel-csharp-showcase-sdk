@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFirewallConfigBodyRulesInsertValueActionMitigateActionJsonConverter))]
 public readonly record struct UpdateFirewallConfigBodyRulesInsertValueActionMitigateAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static UpdateFirewallConfigBodyRulesInsertValueActionMitigateAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static UpdateFirewallConfigBodyRulesInsertValueActionMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UpdateFirewallConfigBodyRulesInsertValueActionMitigateAction Log { get; } = new("log");
 
     /// <summary>

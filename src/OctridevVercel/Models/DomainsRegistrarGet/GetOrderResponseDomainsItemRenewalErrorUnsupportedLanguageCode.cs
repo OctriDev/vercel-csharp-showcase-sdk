@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageC
     [JsonRequired]
     public string Code { get; init; } = "unsupported-language-code";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeDetails Details { get; init; }
 }

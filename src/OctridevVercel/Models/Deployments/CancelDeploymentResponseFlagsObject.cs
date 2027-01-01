@@ -9,7 +9,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record CancelDeploymentResponseFlagsObject : SdkModel
 {
-    /// <summary>The <c>definitions</c> field.</summary>
     [JsonPropertyName("definitions")]
     public required IReadOnlyDictionary<string, CancelDeploymentResponseFlagsObjectDefinitionsValue> Definitions { get; init; }
 }

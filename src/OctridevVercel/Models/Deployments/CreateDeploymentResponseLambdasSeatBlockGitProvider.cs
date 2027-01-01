@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasSeatBlockGitProviderJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasSeatBlockGitProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static CreateDeploymentResponseLambdasSeatBlockGitProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static CreateDeploymentResponseLambdasSeatBlockGitProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static CreateDeploymentResponseLambdasSeatBlockGitProvider Gitlab { get; } = new("gitlab");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasSeatBlockGitProvider"/>.</summary>

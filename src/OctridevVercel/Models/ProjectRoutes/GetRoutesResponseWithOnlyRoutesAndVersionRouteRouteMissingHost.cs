@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMissingHost</c> object.</summary>
 public sealed record GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMissingHost
     : SdkModel,
         IGetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMissing
@@ -13,7 +12,6 @@ public sealed record GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMissingH
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMissingHostValue Value { get; init; }
 }

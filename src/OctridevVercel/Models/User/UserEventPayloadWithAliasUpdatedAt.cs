@@ -6,51 +6,39 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAliasUpdatedAt : SdkModel
 {
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public string? Alias { get; init; }
 
-    /// <summary>The <c>aliasId</c> field.</summary>
     [JsonPropertyName("aliasId")]
     public string? AliasId { get; init; }
 
-    /// <summary>The <c>aliasUpdatedAt</c> field.</summary>
     [JsonPropertyName("aliasUpdatedAt")]
     public double? AliasUpdatedAt { get; init; }
 
-    /// <summary>The <c>deployment</c> field.</summary>
     [JsonPropertyName("deployment")]
     public UserEventPayloadWithAliasUpdatedAtDeployment? Deployment { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public string? DeploymentId { get; init; }
 
-    /// <summary>The <c>deploymentUrl</c> field.</summary>
     [JsonPropertyName("deploymentUrl")]
     public string? DeploymentUrl { get; init; }
 
-    /// <summary>The <c>oldDeploymentId</c> field.</summary>
     [JsonPropertyName("oldDeploymentId")]
     public string? OldDeploymentId { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public string? Redirect { get; init; }
 
-    /// <summary>The <c>redirectStatusCode</c> field.</summary>
     [JsonPropertyName("redirectStatusCode")]
     public double? RedirectStatusCode { get; init; }
 
-    /// <summary>The <c>ruleCount</c> field.</summary>
     [JsonPropertyName("ruleCount")]
     public double? RuleCount { get; init; }
 
-    /// <summary>The <c>system</c> field.</summary>
     [JsonPropertyName("system")]
     public bool? System { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public string? Target { get; init; }
 }

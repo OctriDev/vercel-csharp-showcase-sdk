@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayRuleTypeJsonConverter))]
 public readonly record struct AiGatewayRuleType(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static AiGatewayRuleType Deny { get; } = new("deny");
 
-    /// <summary>The value <c>rewrite</c>.</summary>
     public static AiGatewayRuleType Rewrite { get; } = new("rewrite");
 
     /// <summary>Converts a string to a <see cref="AiGatewayRuleType"/>.</summary>

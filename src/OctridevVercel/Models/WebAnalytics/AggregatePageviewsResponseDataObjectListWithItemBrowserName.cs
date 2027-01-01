@@ -3,78 +3,59 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AggregatePageviewsResponseDataObjectListWithItemBrowserName</c> object.</summary>
 public sealed record AggregatePageviewsResponseDataObjectListWithItemBrowserName : SdkModel
 {
-    /// <summary>The <c>browserName</c> field.</summary>
     [JsonPropertyName("browserName")]
     public required string BrowserName { get; init; }
 
-    /// <summary>The <c>country</c> field.</summary>
     [JsonPropertyName("country")]
     public required string Country { get; init; }
 
-    /// <summary>The <c>deviceType</c> field.</summary>
     [JsonPropertyName("deviceType")]
     public required string DeviceType { get; init; }
 
-    /// <summary>The <c>environment</c> field.</summary>
     [JsonPropertyName("environment")]
     public required string Environment { get; init; }
 
-    /// <summary>The <c>flags</c> field.</summary>
     [JsonPropertyName("flags")]
     public required string Flags { get; init; }
 
-    /// <summary>The <c>osName</c> field.</summary>
     [JsonPropertyName("osName")]
     public required string OsName { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>referrerHostname</c> field.</summary>
     [JsonPropertyName("referrerHostname")]
     public required string ReferrerHostname { get; init; }
 
-    /// <summary>The <c>requestHostname</c> field.</summary>
     [JsonPropertyName("requestHostname")]
     public required string RequestHostname { get; init; }
 
-    /// <summary>The <c>requestPath</c> field.</summary>
     [JsonPropertyName("requestPath")]
     public required string RequestPath { get; init; }
 
-    /// <summary>The <c>route</c> field.</summary>
     [JsonPropertyName("route")]
     public required string Route { get; init; }
 
-    /// <summary>The <c>utmCampaign</c> field.</summary>
     [JsonPropertyName("utmCampaign")]
     public required string UtmCampaign { get; init; }
 
-    /// <summary>The <c>utmContent</c> field.</summary>
     [JsonPropertyName("utmContent")]
     public required string UtmContent { get; init; }
 
-    /// <summary>The <c>utmMedium</c> field.</summary>
     [JsonPropertyName("utmMedium")]
     public required string UtmMedium { get; init; }
 
-    /// <summary>The <c>utmSource</c> field.</summary>
     [JsonPropertyName("utmSource")]
     public required string UtmSource { get; init; }
 
-    /// <summary>The <c>utmTerm</c> field.</summary>
     [JsonPropertyName("utmTerm")]
     public required string UtmTerm { get; init; }
 
-    /// <summary>The <c>visitorId</c> field.</summary>
     [JsonPropertyName("visitorId")]
     public required string VisitorId { get; init; }
 }

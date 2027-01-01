@@ -3,28 +3,22 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>EditRouteResponseRouteRouteTransformsItemWithTarget</c> object.</summary>
 public sealed record EditRouteResponseRouteRouteTransformsItemWithTarget
     : SdkModel,
         IEditRouteResponseRouteRouteTransformsItem
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public EditRouteResponseRouteRouteTransformsItemWithTargetArgs? Args { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public required EditRouteResponseRouteRouteTransformsItemWithTargetOp Op { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required EditRouteResponseRouteRouteTransformsItemWithTargetTarget Target { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required EditRouteResponseRouteRouteTransformsItemWithTargetType Type { get; init; }
 }

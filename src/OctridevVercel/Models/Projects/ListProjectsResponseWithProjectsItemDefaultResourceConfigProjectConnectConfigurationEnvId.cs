@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectConnectConfigurationEnvIdJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectConnectConfigurationEnvId(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectConnectConfigurationEnvId Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectConnectConfigurationEnvId Production { get; } = new("production");
 
     /// <summary>

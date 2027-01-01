@@ -6,6 +6,5 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="ConnectClient.EjectManagedConnectorAsync"/>.</summary>
 public sealed record EjectManagedConnectorRequest
 {
-    /// <summary>The <c>slug</c> field.</summary>
     public string? Slug { get; init; }
 }

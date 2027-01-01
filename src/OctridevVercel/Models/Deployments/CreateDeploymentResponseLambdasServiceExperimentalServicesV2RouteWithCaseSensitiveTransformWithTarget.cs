@@ -3,32 +3,22 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTarget</c>
-/// object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTarget
     : SdkModel,
         ICreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransform
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTargetArgs? Args { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTargetOp Op { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTargetTarget Target { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformWithTargetType Type { get; init; }
 }

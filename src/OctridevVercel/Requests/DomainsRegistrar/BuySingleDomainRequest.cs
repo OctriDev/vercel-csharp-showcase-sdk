@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.BuySingleDomainAsync"/>.</summary>
 public sealed record BuySingleDomainRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonIgnore]
     public string? TeamId { get; init; }
 
@@ -23,7 +22,6 @@ public sealed record BuySingleDomainRequest
     [JsonPropertyName("years")]
     public required double Years { get; init; }
 
-    /// <summary>The <c>expectedPrice</c> field.</summary>
     [JsonPropertyName("expectedPrice")]
     public required double ExpectedPrice { get; init; }
 

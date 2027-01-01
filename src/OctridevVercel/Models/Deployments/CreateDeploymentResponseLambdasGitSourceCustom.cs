@@ -8,15 +8,12 @@ public sealed record CreateDeploymentResponseLambdasGitSourceCustom
     : SdkModel,
         ICreateDeploymentResponseLambdasGitSource
 {
-    /// <summary>The <c>gitUrl</c> field.</summary>
     [JsonPropertyName("gitUrl")]
     public required string GitUrl { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 

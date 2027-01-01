@@ -3,12 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>The values of <c>GetDeploymentEventsDelimiter</c>.</summary>
 public enum GetDeploymentEventsDelimiter
 {
-    /// <summary>The value <c>0</c>.</summary>
     Value0 = 0,
 
-    /// <summary>The value <c>1</c>.</summary>
     Value1 = 1,
 }

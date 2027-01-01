@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectEnvResponseWithoutValueVisibilityJsonConverter))]
 public readonly record struct GetProjectEnvResponseWithoutValueVisibility(string Value)
 {
-    /// <summary>The value <c>config</c>.</summary>
     public static GetProjectEnvResponseWithoutValueVisibility Config { get; } = new("config");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static GetProjectEnvResponseWithoutValueVisibility Secret { get; } = new("secret");
 
     /// <summary>Converts a string to a <see cref="GetProjectEnvResponseWithoutValueVisibility"/>.</summary>

@@ -6,9 +6,7 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="StorageClient.GetStoresByIdAsync"/>.</summary>
 public sealed record GetStorageStoresByIdRequest
 {
-    /// <summary>The <c>skip-metadata</c> field.</summary>
     public bool? SkipMetadata { get; init; }
 
-    /// <summary>The <c>include-guides</c> field.</summary>
     public bool? IncludeGuides { get; init; }
 }

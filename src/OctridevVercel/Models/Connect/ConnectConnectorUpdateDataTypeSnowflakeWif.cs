@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorUpdateDataTypeSnowflakeWif</c> object.</summary>
 public sealed record ConnectConnectorUpdateDataTypeSnowflakeWif : SdkModel
 {
     /// <summary>Snowflake account identifier.</summary>

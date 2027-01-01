@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroup</c> object.
-/// </summary>
 public sealed record UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupCondition> Conditions { get; init; }
 }

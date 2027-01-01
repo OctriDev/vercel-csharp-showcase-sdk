@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetBypassIpResponsePagination</c> object.</summary>
 public sealed record GetBypassIpResponsePagination : SdkModel
 {
-    /// <summary>The <c>Id</c> field.</summary>
     [JsonPropertyName("Id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>OwnerId</c> field.</summary>
     [JsonPropertyName("OwnerId")]
     public required string OwnerId { get; init; }
 }

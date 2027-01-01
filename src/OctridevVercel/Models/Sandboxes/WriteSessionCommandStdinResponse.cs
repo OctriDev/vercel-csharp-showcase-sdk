@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>WriteSessionCommandStdinResponse</c> object.</summary>
 public sealed record WriteSessionCommandStdinResponse : SdkModel
 {
-    /// <summary>The <c>bytesWritten</c> field.</summary>
     [JsonPropertyName("bytesWritten")]
     public double? BytesWritten { get; init; }
 

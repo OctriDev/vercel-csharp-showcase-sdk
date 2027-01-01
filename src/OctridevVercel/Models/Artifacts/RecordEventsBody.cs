@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RecordEventsBody</c> object.</summary>
 public sealed record RecordEventsBody : SdkModel
 {
     /// <summary>A UUID (universally unique identifer) for the session that generated this event.</summary>

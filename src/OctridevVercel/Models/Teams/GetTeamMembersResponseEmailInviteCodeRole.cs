@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetTeamMembersResponseEmailInviteCodeRoleJsonConverter))]
 public readonly record struct GetTeamMembersResponseEmailInviteCodeRole(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static GetTeamMembersResponseEmailInviteCodeRole ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>Converts a string to a <see cref="GetTeamMembersResponseEmailInviteCodeRole"/>.</summary>

@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithBrand : SdkModel
 {
-    /// <summary>The <c>brand</c> field.</summary>
     [JsonPropertyName("brand")]
     public string? Brand { get; init; }
 
-    /// <summary>The <c>last4</c> field.</summary>
     [JsonPropertyName("last4")]
     public string? Last4 { get; init; }
 
-    /// <summary>The <c>paymentMethodId</c> field.</summary>
     [JsonPropertyName("paymentMethodId")]
     public required string PaymentMethodId { get; init; }
 }

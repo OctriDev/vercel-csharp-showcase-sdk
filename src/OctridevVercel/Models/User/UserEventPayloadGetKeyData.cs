@@ -6,31 +6,24 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadGetKeyData : SdkModel
 {
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>errorCode</c> field.</summary>
     [JsonPropertyName("errorCode")]
     public string? ErrorCode { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>integrationProductSlug</c> field.</summary>
     [JsonPropertyName("integrationProductSlug")]
     public required string IntegrationProductSlug { get; init; }
 
-    /// <summary>The <c>integrationSlug</c> field.</summary>
     [JsonPropertyName("integrationSlug")]
     public required string IntegrationSlug { get; init; }
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     public required string ResourceId { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 

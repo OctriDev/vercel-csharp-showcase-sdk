@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection</c> object.</summary>
 public sealed record UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection : SdkModel
 {
-    /// <summary>The <c>april2026SecurityIncidentMigrationAppliedFrom</c> field.</summary>
     [JsonPropertyName("april2026SecurityIncidentMigrationAppliedFrom")]
     public UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom? April2026SecurityIncidentMigrationAppliedFrom { get; init; }
 
-    /// <summary>The <c>cve55182MigrationAppliedFrom</c> field.</summary>
     [JsonPropertyName("cve55182MigrationAppliedFrom")]
     public UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom? Cve55182MigrationAppliedFrom { get; init; }
 
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType DeploymentType { get; init; }
 }

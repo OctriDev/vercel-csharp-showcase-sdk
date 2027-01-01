@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Default deployment protection for this team null indicates protection is disabled</summary>
 public sealed record TeamDefaultDeploymentProtection : SdkModel
 {
-    /// <summary>The <c>passwordProtection</c> field.</summary>
     [JsonPropertyName("passwordProtection")]
     public TeamDefaultDeploymentProtectionPasswordProtection? PasswordProtection { get; init; }
 
-    /// <summary>The <c>ssoProtection</c> field.</summary>
     [JsonPropertyName("ssoProtection")]
     public TeamDefaultDeploymentProtectionSsoProtection? SsoProtection { get; init; }
 }

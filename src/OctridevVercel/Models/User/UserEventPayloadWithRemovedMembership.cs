@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithRemovedMembership : SdkModel
 {
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithRemovedMembershipProject Project { get; init; }
 
-    /// <summary>The <c>removedMembership</c> field.</summary>
     [JsonPropertyName("removedMembership")]
     public required UserEventPayloadWithRemovedMembershipRemovedMembership RemovedMembership { get; init; }
 }

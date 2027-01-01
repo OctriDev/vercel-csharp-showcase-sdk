@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateResourceStatusJsonConverter))]
 public readonly record struct UpdateResourceStatus(string Value)
 {
-    /// <summary>The value <c>ready</c>.</summary>
     public static UpdateResourceStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static UpdateResourceStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>onboarding</c>.</summary>
     public static UpdateResourceStatus Onboarding { get; } = new("onboarding");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static UpdateResourceStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>resumed</c>.</summary>
     public static UpdateResourceStatus Resumed { get; } = new("resumed");
 
-    /// <summary>The value <c>uninstalled</c>.</summary>
     public static UpdateResourceStatus Uninstalled { get; } = new("uninstalled");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static UpdateResourceStatus Error { get; } = new("error");
 
     /// <summary>Converts a string to a <see cref="UpdateResourceStatus"/>.</summary>

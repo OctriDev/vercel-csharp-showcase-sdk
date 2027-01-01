@@ -12,13 +12,11 @@ public sealed record ListRepositoryImagesRequest
     /// </summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public long? Limit { get; init; }
 
     /// <summary>Opaque pagination cursor returned by a previous list response.</summary>
     public string? Cursor { get; init; }
 
-    /// <summary>The <c>untagged</c> field.</summary>
     public bool? Untagged { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

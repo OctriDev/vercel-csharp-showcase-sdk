@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSdkKeysResponseDataTypeJsonConverter))]
 public readonly record struct GetSdkKeysResponseDataType(string Value)
 {
-    /// <summary>The value <c>client</c>.</summary>
     public static GetSdkKeysResponseDataType Client { get; } = new("client");
 
-    /// <summary>The value <c>mobile</c>.</summary>
     public static GetSdkKeysResponseDataType Mobile { get; } = new("mobile");
 
-    /// <summary>The value <c>server</c>.</summary>
     public static GetSdkKeysResponseDataType Server { get; } = new("server");
 
     /// <summary>Converts a string to a <see cref="GetSdkKeysResponseDataType"/>.</summary>

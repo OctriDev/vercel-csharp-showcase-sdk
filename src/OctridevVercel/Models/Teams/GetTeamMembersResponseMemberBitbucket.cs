@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Information about the Bitbucket account of this user.</summary>
 public sealed record GetTeamMembersResponseMemberBitbucket : SdkModel
 {
-    /// <summary>The <c>login</c> field.</summary>
     [JsonPropertyName("login")]
     public string? Login { get; init; }
 }

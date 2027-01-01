@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetOrderResponseDomainsItemPurchaseStatusJsonConverter))]
 public readonly record struct GetOrderResponseDomainsItemPurchaseStatus(string Value)
 {
-    /// <summary>The value <c>pending</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseStatus Completed { get; } = new("completed");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>refunded</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseStatus Refunded { get; } = new("refunded");
 
-    /// <summary>The value <c>refund-failed</c>.</summary>
     public static GetOrderResponseDomainsItemPurchaseStatus RefundFailed { get; } = new("refund-failed");
 
     /// <summary>Converts a string to a <see cref="GetOrderResponseDomainsItemPurchaseStatus"/>.</summary>

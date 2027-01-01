@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithIntegrationAndOriginTeamIdIntegration</c> object.</summary>
 public sealed record UserEventPayloadWithIntegrationAndOriginTeamIdIntegration : SdkModel
 {
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

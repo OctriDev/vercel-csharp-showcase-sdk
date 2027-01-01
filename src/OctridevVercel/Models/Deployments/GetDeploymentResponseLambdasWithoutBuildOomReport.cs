@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasWithoutBuildOomReportJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasWithoutBuildOomReport(string Value)
 {
-    /// <summary>The value <c>out-of-memory</c>.</summary>
     public static GetDeploymentResponseLambdasWithoutBuildOomReport OutOfMemory { get; } = new("out-of-memory");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasWithoutBuildOomReport"/>.</summary>

@@ -12,34 +12,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateRecordResponseRecordTypeJsonConverter))]
 public readonly record struct UpdateRecordResponseRecordType(string Value)
 {
-    /// <summary>The value <c>A</c>.</summary>
     public static UpdateRecordResponseRecordType A { get; } = new("A");
 
-    /// <summary>The value <c>AAAA</c>.</summary>
     public static UpdateRecordResponseRecordType Aaaa { get; } = new("AAAA");
 
-    /// <summary>The value <c>ALIAS</c>.</summary>
     public static UpdateRecordResponseRecordType Alias { get; } = new("ALIAS");
 
-    /// <summary>The value <c>CAA</c>.</summary>
     public static UpdateRecordResponseRecordType Caa { get; } = new("CAA");
 
-    /// <summary>The value <c>CNAME</c>.</summary>
     public static UpdateRecordResponseRecordType Cname { get; } = new("CNAME");
 
-    /// <summary>The value <c>HTTPS</c>.</summary>
     public static UpdateRecordResponseRecordType Https { get; } = new("HTTPS");
 
-    /// <summary>The value <c>MX</c>.</summary>
     public static UpdateRecordResponseRecordType Mx { get; } = new("MX");
 
-    /// <summary>The value <c>NS</c>.</summary>
     public static UpdateRecordResponseRecordType Ns { get; } = new("NS");
 
-    /// <summary>The value <c>SRV</c>.</summary>
     public static UpdateRecordResponseRecordType Srv { get; } = new("SRV");
 
-    /// <summary>The value <c>TXT</c>.</summary>
     public static UpdateRecordResponseRecordType Txt { get; } = new("TXT");
 
     /// <summary>Converts a string to a <see cref="UpdateRecordResponseRecordType"/>.</summary>

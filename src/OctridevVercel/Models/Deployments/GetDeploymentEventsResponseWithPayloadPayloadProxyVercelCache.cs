@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCacheJsonConverter))]
 public readonly record struct GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache(string Value)
 {
-    /// <summary>The value <c>BYPASS</c>.</summary>
     public static GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache Bypass { get; } = new("BYPASS");
 
-    /// <summary>The value <c>HIT</c>.</summary>
     public static GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache Hit { get; } = new("HIT");
 
-    /// <summary>The value <c>MISS</c>.</summary>
     public static GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache Miss { get; } = new("MISS");
 
-    /// <summary>The value <c>PRERENDER</c>.</summary>
     public static GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache Prerender { get; } = new("PRERENDER");
 
-    /// <summary>The value <c>REVALIDATED</c>.</summary>
     public static GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache Revalidated { get; } = new("REVALIDATED");
 
-    /// <summary>The value <c>STALE</c>.</summary>
     public static GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache Stale { get; } = new("STALE");
 
     /// <summary>

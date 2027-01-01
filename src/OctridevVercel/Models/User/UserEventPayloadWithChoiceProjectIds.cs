@@ -6,27 +6,21 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithChoiceProjectIds : SdkModel
 {
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>integrationName</c> field.</summary>
     [JsonPropertyName("integrationName")]
     public required string IntegrationName { get; init; }
 
-    /// <summary>The <c>integrationSlug</c> field.</summary>
     [JsonPropertyName("integrationSlug")]
     public required string IntegrationSlug { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public UserEventPayloadWithChoiceProjectIdsProjectIds? ProjectIds { get; init; }
 }

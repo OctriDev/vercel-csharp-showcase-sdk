@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobBitbucketPushHeadInfo</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobBitbucketPushHeadInfo : SdkModel
 {
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>repoUuid</c> field.</summary>
     [JsonPropertyName("repoUuid")]
     public required string RepoUuid { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 }

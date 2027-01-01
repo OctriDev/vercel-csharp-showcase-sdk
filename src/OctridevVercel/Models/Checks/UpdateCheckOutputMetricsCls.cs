@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateCheckOutputMetricsCls</c> object.</summary>
 public sealed record UpdateCheckOutputMetricsCls : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

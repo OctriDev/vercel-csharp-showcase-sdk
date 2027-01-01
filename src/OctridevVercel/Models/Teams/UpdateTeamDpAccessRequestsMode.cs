@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamDpAccessRequestsModeJsonConverter))]
 public readonly record struct UpdateTeamDpAccessRequestsMode(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UpdateTeamDpAccessRequestsMode All { get; } = new("all");
 
-    /// <summary>The value <c>none</c>.</summary>
     public static UpdateTeamDpAccessRequestsMode None { get; } = new("none");
 
-    /// <summary>The value <c>email-domain</c>.</summary>
     public static UpdateTeamDpAccessRequestsMode EmailDomain { get; } = new("email-domain");
 
     /// <summary>Converts a string to a <see cref="UpdateTeamDpAccessRequestsMode"/>.</summary>

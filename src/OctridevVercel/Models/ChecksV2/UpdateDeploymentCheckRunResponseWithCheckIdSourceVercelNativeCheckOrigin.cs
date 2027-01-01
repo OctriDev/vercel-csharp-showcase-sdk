@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOriginJsonConverter))]
 public readonly record struct UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin(string Value)
 {
-    /// <summary>The value <c>api</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin Api { get; } = new("api");
 
-    /// <summary>The value <c>platform</c>.</summary>
     public static UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin Platform { get; } = new("platform");
 
     /// <summary>

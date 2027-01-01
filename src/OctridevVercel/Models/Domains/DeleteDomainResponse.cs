@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteDomainResponse</c> object.</summary>
 public sealed record DeleteDomainResponse : SdkModel
 {
-    /// <summary>The <c>uid</c> field.</summary>
     [JsonPropertyName("uid")]
     public required string Uid { get; init; }
 }

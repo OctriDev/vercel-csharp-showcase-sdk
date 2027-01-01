@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithGitlabUserId : SdkModel
 {
-    /// <summary>The <c>gitlabLogin</c> field.</summary>
     [JsonPropertyName("gitlabLogin")]
     public required string GitlabLogin { get; init; }
 
-    /// <summary>The <c>gitlabUserId</c> field.</summary>
     [JsonPropertyName("gitlabUserId")]
     public required double GitlabUserId { get; init; }
 }

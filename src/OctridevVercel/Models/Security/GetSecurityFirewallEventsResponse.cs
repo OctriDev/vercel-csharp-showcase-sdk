@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallEventsResponse</c> object.</summary>
 public sealed record GetSecurityFirewallEventsResponse : SdkModel
 {
-    /// <summary>The <c>actions</c> field.</summary>
     [JsonPropertyName("actions")]
     public required IReadOnlyList<GetSecurityFirewallEventsResponseAction> Actions { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required GetSecurityFirewallEventsResponsePagination Pagination { get; init; }
 }

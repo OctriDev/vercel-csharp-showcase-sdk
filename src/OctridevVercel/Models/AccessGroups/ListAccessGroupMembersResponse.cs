@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListAccessGroupMembersResponse</c> object.</summary>
 public sealed record ListAccessGroupMembersResponse : SdkModel
 {
-    /// <summary>The <c>members</c> field.</summary>
     [JsonPropertyName("members")]
     public required IReadOnlyList<ListAccessGroupMembersResponseMember> Members { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListAccessGroupMembersResponsePagination Pagination { get; init; }
 }

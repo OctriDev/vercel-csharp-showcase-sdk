@@ -6,9 +6,7 @@ namespace OctridevVercel;
 /// <summary>When 1, stream log lines as newline-delimited JSON until the task run finishes.</summary>
 public enum GetVercelCiTaskRunLogsFollow
 {
-    /// <summary>The value <c>0</c>.</summary>
     Value0 = 0,
 
-    /// <summary>The value <c>1</c>.</summary>
     Value1 = 1,
 }

@@ -46,7 +46,6 @@ public sealed record UpdateFlagRequest
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>state</c> field.</summary>
     [JsonPropertyName("state")]
     public UpdateFlagState? State { get; init; }
 

@@ -18,7 +18,6 @@ public sealed record CreateAccessGroupRequest
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyList<CreateAccessGroupProject>? Projects { get; init; }
 

@@ -21,17 +21,14 @@ public sealed record UserEventPayloadWithNextAutoApproval : SdkModel
         Previous = previous;
     }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNextAutoApprovalNext? Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNextAutoApprovalPrevious? Previous { get; init; }
 
-    /// <summary>The <c>teamSlug</c> field.</summary>
     [JsonPropertyName("teamSlug")]
     public string? TeamSlug { get; init; }
 }

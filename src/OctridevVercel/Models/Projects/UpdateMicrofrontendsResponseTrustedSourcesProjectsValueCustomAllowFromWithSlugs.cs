@@ -8,7 +8,6 @@ public sealed record UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCust
     : SdkModel,
         IUpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowFrom
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowFromWithSlugsPreset? Preset { get; init; }
 

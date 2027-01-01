@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagVersionsResponseVersionData</c> object.</summary>
 public sealed record ListFlagVersionsResponseVersionData : SdkModel
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public required IReadOnlyDictionary<string, ListFlagVersionsResponseVersionDataEnvironmentsValue> Environments { get; init; }
 
-    /// <summary>The <c>maintainerIds</c> field.</summary>
     [JsonPropertyName("maintainerIds")]
     public IReadOnlyList<string>? MaintainerIds { get; init; }
 
-    /// <summary>The <c>permanent</c> field.</summary>
     [JsonPropertyName("permanent")]
     public bool? Permanent { get; init; }
 
-    /// <summary>The <c>seed</c> field.</summary>
     [JsonPropertyName("seed")]
     public required double Seed { get; init; }
 
-    /// <summary>The <c>state</c> field.</summary>
     [JsonPropertyName("state")]
     public required ListFlagVersionsResponseVersionDataState State { get; init; }
 
-    /// <summary>The <c>tags</c> field.</summary>
     [JsonPropertyName("tags")]
     public IReadOnlyList<string>? Tags { get; init; }
 
-    /// <summary>The <c>variants</c> field.</summary>
     [JsonPropertyName("variants")]
     public required IReadOnlyList<ListFlagVersionsResponseVersionDataVariant> Variants { get; init; }
 }

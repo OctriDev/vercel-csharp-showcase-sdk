@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurationsResponseObjectListWithItemIntegration</c> object.</summary>
 public sealed record GetConfigurationsResponseObjectListWithItemIntegration : SdkModel
 {
     /// <summary>
@@ -46,7 +45,6 @@ public sealed record GetConfigurationsResponseObjectListWithItemIntegration : Sd
     [JsonPropertyName("disabledAt")]
     public double? DisabledAt { get; init; }
 
-    /// <summary>The <c>disabledReason</c> field.</summary>
     [JsonPropertyName("disabledReason")]
     public GetConfigurationsResponseObjectListWithItemIntegrationDisabledReason? DisabledReason { get; init; }
 
@@ -66,7 +64,6 @@ public sealed record GetConfigurationsResponseObjectListWithItemIntegration : Sd
     [JsonPropertyName("installationType")]
     public GetConfigurationsResponseObjectListWithItemIntegrationInstallationType? InstallationType { get; init; }
 
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required GetConfigurationsResponseObjectListWithItemIntegrationIntegration Integration { get; init; }
 

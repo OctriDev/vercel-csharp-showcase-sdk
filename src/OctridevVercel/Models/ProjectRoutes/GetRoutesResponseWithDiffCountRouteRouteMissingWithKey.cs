@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithDiffCountRouteRouteMissingWithKey</c> object.</summary>
 public sealed record GetRoutesResponseWithDiffCountRouteRouteMissingWithKey
     : SdkModel,
         IGetRoutesResponseWithDiffCountRouteRouteMissing
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required GetRoutesResponseWithDiffCountRouteRouteMissingWithKeyType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public GetRoutesResponseWithDiffCountRouteRouteMissingWithKeyValue? Value { get; init; }
 }

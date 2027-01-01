@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret</c>
-/// object.
-/// </summary>
 public sealed record UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret
     : SdkModel
 {

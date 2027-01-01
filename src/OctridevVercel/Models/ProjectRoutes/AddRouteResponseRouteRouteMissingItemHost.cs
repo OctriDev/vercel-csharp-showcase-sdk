@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRouteResponseRouteRouteMissingItemHost</c> object.</summary>
 public sealed record AddRouteResponseRouteRouteMissingItemHost : SdkModel, IAddRouteResponseRouteRouteMissingItem
 {
     /// <summary>Always <c>host</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record AddRouteResponseRouteRouteMissingItemHost : SdkModel, IAddR
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required AddRouteResponseRouteRouteMissingItemHostValue Value { get; init; }
 }

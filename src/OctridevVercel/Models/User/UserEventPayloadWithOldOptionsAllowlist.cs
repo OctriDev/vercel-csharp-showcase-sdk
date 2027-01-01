@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOldOptionsAllowlist : SdkModel
 {
-    /// <summary>The <c>oldOptionsAllowlist</c> field.</summary>
     [JsonPropertyName("oldOptionsAllowlist")]
     public UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlist? OldOptionsAllowlist { get; init; }
 
-    /// <summary>The <c>optionsAllowlist</c> field.</summary>
     [JsonPropertyName("optionsAllowlist")]
     public UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist? OptionsAllowlist { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

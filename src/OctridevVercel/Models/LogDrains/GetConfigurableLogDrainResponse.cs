@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetConfigurableLogDrainResponse</c> object.</summary>
 public sealed record GetConfigurableLogDrainResponse : SdkModel
 {
-    /// <summary>The <c>clientId</c> field.</summary>
     [JsonPropertyName("clientId")]
     public string? ClientId { get; init; }
 
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public string? ConfigurationId { get; init; }
 
-    /// <summary>The <c>createdFrom</c> field.</summary>
     [JsonPropertyName("createdFrom")]
     public required string CreatedFrom { get; init; }
 
-    /// <summary>The <c>integrationConfigurationUri</c> field.</summary>
     [JsonPropertyName("integrationConfigurationUri")]
     public string? IntegrationConfigurationUri { get; init; }
 
-    /// <summary>The <c>integrationIcon</c> field.</summary>
     [JsonPropertyName("integrationIcon")]
     public string? IntegrationIcon { get; init; }
 
-    /// <summary>The <c>integrationWebsite</c> field.</summary>
     [JsonPropertyName("integrationWebsite")]
     public string? IntegrationWebsite { get; init; }
 
-    /// <summary>The <c>projectsMetadata</c> field.</summary>
     [JsonPropertyName("projectsMetadata")]
     public IReadOnlyList<GetConfigurableLogDrainResponseProjectsMetadata>? ProjectsMetadata { get; init; }
 }

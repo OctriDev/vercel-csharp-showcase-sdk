@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreProductLogDrainStatusJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreProductLogDrainStatus(string Value)
 {
-    /// <summary>The value <c>disabled</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductLogDrainStatus Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductLogDrainStatus Enabled { get; } = new("enabled");
 
     /// <summary>

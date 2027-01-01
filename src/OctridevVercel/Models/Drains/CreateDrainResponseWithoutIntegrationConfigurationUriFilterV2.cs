@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2</c> object.</summary>
 public sealed record CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2 : SdkModel
 {
-    /// <summary>The <c>filter</c> field.</summary>
     [JsonPropertyName("filter")]
     public required ICreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter Filter { get; init; }
 

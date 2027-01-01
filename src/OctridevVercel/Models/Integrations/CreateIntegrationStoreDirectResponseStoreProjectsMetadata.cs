@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProjectsMetadata</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProjectsMetadata : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -23,48 +22,38 @@ public sealed record CreateIntegrationStoreDirectResponseStoreProjectsMetadata :
         ProjectId = null!;
     }
 
-    /// <summary>The <c>deployments</c> field.</summary>
     [JsonPropertyName("deployments")]
     public CreateIntegrationStoreDirectResponseStoreProjectsMetadataDeployments? Deployments { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     [JsonRequired]
     public required IReadOnlyList<string> Environments { get; init; }
 
-    /// <summary>The <c>environmentVariables</c> field.</summary>
     [JsonPropertyName("environmentVariables")]
     [JsonRequired]
     public required IReadOnlyList<string> EnvironmentVariables { get; init; }
 
-    /// <summary>The <c>envVarPrefix</c> field.</summary>
     [JsonPropertyName("envVarPrefix")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? EnvVarPrefix { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public CreateIntegrationStoreDirectResponseStoreProjectsMetadataFramework? Framework { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>latestDeployment</c> field.</summary>
     [JsonPropertyName("latestDeployment")]
     public string? LatestDeployment { get; init; }
 
-    /// <summary>The <c>makeEnvVarsSensitive</c> field.</summary>
     [JsonPropertyName("makeEnvVarsSensitive")]
     public bool? MakeEnvVarsSensitive { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }

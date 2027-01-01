@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithStoreType : SdkModel
 {
-    /// <summary>The <c>storeType</c> field.</summary>
     [JsonPropertyName("storeType")]
     public required UserEventPayloadWithStoreTypeStoreType StoreType { get; init; }
 }

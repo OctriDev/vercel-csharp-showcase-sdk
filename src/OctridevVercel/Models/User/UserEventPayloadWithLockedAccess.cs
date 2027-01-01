@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithLockedAccessJsonConverter))]
 public readonly record struct UserEventPayloadWithLockedAccess(string Value)
 {
-    /// <summary>The value <c>private</c>.</summary>
     public static UserEventPayloadWithLockedAccess Private { get; } = new("private");
 
-    /// <summary>The value <c>public</c>.</summary>
     public static UserEventPayloadWithLockedAccess Public { get; } = new("public");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithLockedAccess"/>.</summary>

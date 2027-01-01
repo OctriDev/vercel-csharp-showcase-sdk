@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseTierJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseTier(string Value)
 {
-    /// <summary>The value <c>priority</c>.</summary>
     public static UpdateMicrofrontendsResponseTier Priority { get; } = new("priority");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponseTier"/>.</summary>

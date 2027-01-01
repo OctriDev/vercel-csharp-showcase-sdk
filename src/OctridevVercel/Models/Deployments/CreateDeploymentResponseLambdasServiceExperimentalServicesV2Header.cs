@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2Header</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2Header : SdkModel
 {
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public IReadOnlyList<ICreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderHas>? Has { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public required IReadOnlyList<CreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderHeader> Headers { get; init; }
 
-    /// <summary>The <c>missing</c> field.</summary>
     [JsonPropertyName("missing")]
     public IReadOnlyList<ICreateDeploymentResponseLambdasServiceExperimentalServicesV2HeaderMissing>? Missing { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required string Source { get; init; }
 }

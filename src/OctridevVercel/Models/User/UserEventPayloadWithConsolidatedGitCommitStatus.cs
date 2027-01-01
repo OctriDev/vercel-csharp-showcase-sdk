@@ -21,17 +21,14 @@ public sealed record UserEventPayloadWithConsolidatedGitCommitStatus : SdkModel
         ProjectName = null!;
     }
 
-    /// <summary>The <c>consolidatedGitCommitStatus</c> field.</summary>
     [JsonPropertyName("consolidatedGitCommitStatus")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithConsolidatedGitCommitStatusConsolidatedGitCommitStatus? ConsolidatedGitCommitStatus { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     [JsonRequired]
     public required string ProjectName { get; init; }

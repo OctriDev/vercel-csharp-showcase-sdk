@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryptionJsonConverter))]
 public readonly record struct CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption(string Value)
 {
-    /// <summary>The value <c>AES256</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption Aes256 { get; } = new("AES256");
 
-    /// <summary>The value <c>aws:kms</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption AwsKms { get; } = new("aws:kms");
 
-    /// <summary>The value <c>aws:kms:dsse</c>.</summary>
     public static CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption AwsKmsDsse { get; } = new("aws:kms:dsse");
 
     /// <summary>

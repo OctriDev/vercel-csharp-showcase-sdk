@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PutFirewallConfigRuleConditionGroupCondition</c> object.</summary>
 public sealed record PutFirewallConfigRuleConditionGroupCondition : SdkModel
 {
     /// <summary>
@@ -13,19 +12,15 @@ public sealed record PutFirewallConfigRuleConditionGroupCondition : SdkModel
     [JsonPropertyName("type")]
     public required PutFirewallConfigRuleConditionGroupConditionType Type { get; init; }
 
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public required PutFirewallConfigRuleConditionGroupConditionOp Op { get; init; }
 
-    /// <summary>The <c>neg</c> field.</summary>
     [JsonPropertyName("neg")]
     public bool? Neg { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public PutFirewallConfigRuleConditionGroupConditionValue? Value { get; init; }
 }

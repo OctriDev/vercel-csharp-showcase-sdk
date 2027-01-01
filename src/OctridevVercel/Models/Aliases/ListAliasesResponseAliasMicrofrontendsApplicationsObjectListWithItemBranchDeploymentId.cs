@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>A list of the deployment routing information for each project.</summary>
 public sealed record ListAliasesResponseAliasMicrofrontendsApplicationsObjectListWithItemBranchDeploymentId : SdkModel
 {
-    /// <summary>The <c>branchAlias</c> field.</summary>
     [JsonPropertyName("branchAlias")]
     public string? BranchAlias { get; init; }
 

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreBillingPlanTypeJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreBillingPlanType(string Value)
 {
-    /// <summary>The value <c>prepayment</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreBillingPlanType Prepayment { get; } = new("prepayment");
 
-    /// <summary>The value <c>subscription</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreBillingPlanType Subscription { get; } = new("subscription");
 
     /// <summary>

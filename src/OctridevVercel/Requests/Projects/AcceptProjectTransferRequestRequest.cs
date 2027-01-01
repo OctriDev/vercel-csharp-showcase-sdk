@@ -18,11 +18,9 @@ public sealed record AcceptProjectTransferRequestRequest
     [JsonPropertyName("newProjectName")]
     public string? NewProjectName { get; init; }
 
-    /// <summary>The <c>paidFeatures</c> field.</summary>
     [JsonPropertyName("paidFeatures")]
     public AcceptProjectTransferRequestPaidFeatures? PaidFeatures { get; init; }
 
-    /// <summary>The <c>acceptedPolicies</c> field.</summary>
     [JsonPropertyName("acceptedPolicies")]
     public IReadOnlyDictionary<string, AcceptProjectTransferRequestAcceptedPoliciesValue>? AcceptedPolicies { get; init; }
 

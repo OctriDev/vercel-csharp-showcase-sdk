@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems</c> object.</summary>
 public sealed record UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType Type { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyList<IUpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItem> Items { get; init; }
 }

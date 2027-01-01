@@ -20,17 +20,14 @@ public sealed record UserEventPayloadAdminWithPreviousTeamSuffix : SdkModel
         ActorId = null!;
     }
 
-    /// <summary>The <c>previousTeamSuffix</c> field.</summary>
     [JsonPropertyName("previousTeamSuffix")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? PreviousTeamSuffix { get; init; }
 
-    /// <summary>The <c>projectCount</c> field.</summary>
     [JsonPropertyName("projectCount")]
     [JsonRequired]
     public required double ProjectCount { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     [JsonRequired]
     public required string Reason { get; init; }
@@ -40,7 +37,6 @@ public sealed record UserEventPayloadAdminWithPreviousTeamSuffix : SdkModel
     [JsonRequired]
     public required string ActorId { get; init; }
 
-    /// <summary>The <c>actorName</c> field.</summary>
     [JsonPropertyName("actorName")]
     public string? ActorName { get; init; }
 

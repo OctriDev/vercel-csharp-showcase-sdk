@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithGroupNameNextTeamRoleJsonConverter))]
 public readonly record struct UserEventPayloadWithGroupNameNextTeamRole(string Value)
 {
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole Contributor { get; } = new("CONTRIBUTOR");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static UserEventPayloadWithGroupNameNextTeamRole ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithGroupNameNextTeamRole"/>.</summary>

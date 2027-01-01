@@ -10,11 +10,9 @@ public sealed record UpdateFirewallConfigBodyRulesPriority : SdkModel, IUpdateFi
     [JsonPropertyName("action")]
     public string Action { get; } = "rules.priority";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UpdateFirewallConfigBodyRulesPriorityValue Value { get; init; }
 }

@@ -3,36 +3,25 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect</c>
-/// object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect
     : SdkModel,
         ICreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue
 {
-    /// <summary>The <c>default</c> field.</summary>
     [JsonPropertyName("default")]
     public IReadOnlyList<string>? Default { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>example</c> field.</summary>
     [JsonPropertyName("example")]
     public IReadOnlyList<string>? Example { get; init; }
 
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaValueArrayWithUiControlMultiSelectItems Items { get; init; }
 
-    /// <summary>The <c>maxItems</c> field.</summary>
     [JsonPropertyName("maxItems")]
     public double? MaxItems { get; init; }
 
-    /// <summary>The <c>minItems</c> field.</summary>
     [JsonPropertyName("minItems")]
     public double? MinItems { get; init; }
 
@@ -46,39 +35,30 @@ public sealed record CreateIntegrationStoreDirectResponseStoreProductMetadataSch
     [JsonRequired]
     public string UiControl { get; init; } = "multi-select";
 
-    /// <summary>The <c>ui:description</c> field.</summary>
     [JsonPropertyName("ui:description")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaValueArrayWithUiControlMultiSelectUiDescription? UiDescription { get; init; }
 
-    /// <summary>The <c>ui:disabled</c> field.</summary>
     [JsonPropertyName("ui:disabled")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaValueArrayWithUiControlMultiSelectUiDisabled? UiDisabled { get; init; }
 
-    /// <summary>The <c>ui:formatted-value</c> field.</summary>
     [JsonPropertyName("ui:formatted-value")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataValueArrayWithUiControlMultiSelectUiFormattedValue? UiFormattedValue { get; init; }
 
-    /// <summary>The <c>ui:hidden</c> field.</summary>
     [JsonPropertyName("ui:hidden")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaValueArrayWithUiControlMultiSelectUiHidden? UiHidden { get; init; }
 
-    /// <summary>The <c>ui:label</c> field.</summary>
     [JsonPropertyName("ui:label")]
     public string? UiLabel { get; init; }
 
-    /// <summary>The <c>ui:options</c> field.</summary>
     [JsonPropertyName("ui:options")]
     public required IReadOnlyList<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaValueArrayWithUiControlMultiSelectUiOption> UiOptions { get; init; }
 
-    /// <summary>The <c>ui:paid-only</c> field.</summary>
     [JsonPropertyName("ui:paid-only")]
     public bool? UiPaidOnly { get; init; }
 
-    /// <summary>The <c>ui:placeholder</c> field.</summary>
     [JsonPropertyName("ui:placeholder")]
     public string? UiPlaceholder { get; init; }
 
-    /// <summary>The <c>ui:read-only</c> field.</summary>
     [JsonPropertyName("ui:read-only")]
     public CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaValueArrayWithUiControlMultiSelectUiReadOnly? UiReadOnly { get; init; }
 }

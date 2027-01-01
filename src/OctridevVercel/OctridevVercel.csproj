@@ -14,6 +14,9 @@
     <Description>The .NET client library of the Vercel API.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/OctriDev/vercel-csharp-showcase-sdk</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/OctriDev/vercel-csharp-showcase-sdk.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
   </PropertyGroup>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectResponseExpirationWithExpiresAt</c> object.</summary>
 public sealed record UpdateProjectResponseExpirationWithExpiresAt : SdkModel, IUpdateProjectResponseExpiration
 {
     /// <summary>Unix ms timestamp when the project is scheduled to expire.</summary>

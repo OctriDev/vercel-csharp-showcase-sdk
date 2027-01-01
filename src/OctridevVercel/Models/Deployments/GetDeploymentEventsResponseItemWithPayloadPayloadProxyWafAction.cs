@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafActionJsonConverter))]
 public readonly record struct GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafAction(string Value)
 {
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetDeploymentEventsResponseItemWithPayloadPayloadProxyWafAction RateLimit { get; } = new("rate_limit");
 
     /// <summary>

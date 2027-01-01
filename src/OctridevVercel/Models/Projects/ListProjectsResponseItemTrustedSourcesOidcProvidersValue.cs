@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemTrustedSourcesOidcProvidersValue</c> object.</summary>
 public sealed record ListProjectsResponseItemTrustedSourcesOidcProvidersValue : SdkModel
 {
-    /// <summary>The <c>to</c> field.</summary>
     [JsonPropertyName("to")]
     public required IListProjectsResponseItemTrustedSourcesOidcProvidersValueTo To { get; init; }
 
-    /// <summary>The <c>claims</c> field.</summary>
     [JsonPropertyName("claims")]
     public required IReadOnlyDictionary<string, IReadOnlyList<string>> Claims { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 }

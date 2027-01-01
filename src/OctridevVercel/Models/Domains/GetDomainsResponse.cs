@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDomainsResponse</c> object.</summary>
 public sealed record GetDomainsResponse : SdkModel
 {
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     public required GetDomainsResponseDomain Domain { get; init; }
 }

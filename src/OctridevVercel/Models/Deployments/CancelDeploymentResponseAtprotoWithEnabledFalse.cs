@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseAtprotoWithEnabledFalse</c> object.</summary>
 public sealed record CancelDeploymentResponseAtprotoWithEnabledFalse : SdkModel, ICancelDeploymentResponseAtproto
 {
     /// <summary>Always <c>false</c>.</summary>

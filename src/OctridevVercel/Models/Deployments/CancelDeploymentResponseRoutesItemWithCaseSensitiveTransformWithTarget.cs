@@ -3,28 +3,22 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTarget</c> object.</summary>
 public sealed record CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTarget
     : SdkModel,
         ICancelDeploymentResponseRoutesItemWithCaseSensitiveTransform
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTargetArgs? Args { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public required CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTargetOp Op { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTargetTarget Target { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformWithTargetType Type { get; init; }
 }

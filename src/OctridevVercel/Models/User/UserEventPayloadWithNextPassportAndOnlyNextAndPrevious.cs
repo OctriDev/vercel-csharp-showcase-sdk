@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithNextPassportAndOnlyNextAndPrevious : SdkModel
 {
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     public required UserEventPayloadWithNextPassportAndOnlyNextAndPreviousNext Next { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     public required UserEventPayloadWithNextPassportAndOnlyNextAndPreviousPrevious Previous { get; init; }
 }

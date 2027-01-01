@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListCheckRunsResponseRunsItemWithCheckIdStatusJsonConverter))]
 public readonly record struct ListCheckRunsResponseRunsItemWithCheckIdStatus(string Value)
 {
-    /// <summary>The value <c>completed</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithCheckIdStatus Completed { get; } = new("completed");
 
-    /// <summary>The value <c>queued</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithCheckIdStatus Queued { get; } = new("queued");
 
-    /// <summary>The value <c>running</c>.</summary>
     public static ListCheckRunsResponseRunsItemWithCheckIdStatus Running { get; } = new("running");
 
     /// <summary>Converts a string to a <see cref="ListCheckRunsResponseRunsItemWithCheckIdStatus"/>.</summary>

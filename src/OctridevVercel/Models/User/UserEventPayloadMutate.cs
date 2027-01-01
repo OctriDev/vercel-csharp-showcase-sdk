@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadMutate : SdkModel
 {
-    /// <summary>The <c>subscriptionId</c> field.</summary>
     [JsonPropertyName("subscriptionId")]
     public string? SubscriptionId { get; init; }
 
@@ -15,7 +14,6 @@ public sealed record UserEventPayloadMutate : SdkModel
     [JsonRequired]
     public string Action { get; init; } = "mutate";
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required IReadOnlyDictionary<string, JsonNode?> Data { get; init; }
 }

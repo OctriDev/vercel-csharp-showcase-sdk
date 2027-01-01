@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrencyJsonConverter))]
 public readonly record struct BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency(string Value)
 {
-    /// <summary>The value <c>miu</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency Miu { get; } = new("miu");
 
-    /// <summary>The value <c>usd</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency Usd { get; } = new("usd");
 
     /// <summary>

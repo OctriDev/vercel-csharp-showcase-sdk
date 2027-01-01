@@ -3,64 +3,47 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings : SdkModel
 {
-    /// <summary>The <c>autoExposeSystemEnvs</c> field.</summary>
     [JsonPropertyName("autoExposeSystemEnvs")]
     public bool? AutoExposeSystemEnvs { get; init; }
 
-    /// <summary>The <c>buildCommand</c> field.</summary>
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>devCommand</c> field.</summary>
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
-    /// <summary>The <c>directoryListing</c> field.</summary>
     [JsonPropertyName("directoryListing")]
     public bool? DirectoryListing { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public string? Framework { get; init; }
 
-    /// <summary>The <c>gitForkProtection</c> field.</summary>
     [JsonPropertyName("gitForkProtection")]
     public bool? GitForkProtection { get; init; }
 
-    /// <summary>The <c>installCommand</c> field.</summary>
     [JsonPropertyName("installCommand")]
     public string? InstallCommand { get; init; }
 
-    /// <summary>The <c>monorepoManager</c> field.</summary>
     [JsonPropertyName("monorepoManager")]
     public string? MonorepoManager { get; init; }
 
-    /// <summary>The <c>nodeVersion</c> field.</summary>
     [JsonPropertyName("nodeVersion")]
     public string? NodeVersion { get; init; }
 
-    /// <summary>The <c>outputDirectory</c> field.</summary>
     [JsonPropertyName("outputDirectory")]
     public string? OutputDirectory { get; init; }
 
-    /// <summary>The <c>rootDirectory</c> field.</summary>
     [JsonPropertyName("rootDirectory")]
     public string? RootDirectory { get; init; }
 
-    /// <summary>The <c>sourceFilesOutsideRootDirectory</c> field.</summary>
     [JsonPropertyName("sourceFilesOutsideRootDirectory")]
     public bool? SourceFilesOutsideRootDirectory { get; init; }
 }

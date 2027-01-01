@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AuthTokenScopesItemUserSudo</c> object.</summary>
 public sealed record AuthTokenScopesItemUserSudo : SdkModel
 {
-    /// <summary>The <c>expiresAt</c> field.</summary>
     [JsonPropertyName("expiresAt")]
     public required double ExpiresAt { get; init; }
 
@@ -14,7 +12,6 @@ public sealed record AuthTokenScopesItemUserSudo : SdkModel
     [JsonPropertyName("origin")]
     public required AuthTokenScopesItemUserSudoOrigin Origin { get; init; }
 
-    /// <summary>The <c>verifiedAt</c> field.</summary>
     [JsonPropertyName("verifiedAt")]
     public double? VerifiedAt { get; init; }
 }

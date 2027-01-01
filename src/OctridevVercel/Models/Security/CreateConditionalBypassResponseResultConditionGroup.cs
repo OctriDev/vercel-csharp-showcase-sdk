@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConditionalBypassResponseResultConditionGroup</c> object.</summary>
 public sealed record CreateConditionalBypassResponseResultConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<CreateConditionalBypassResponseResultConditionGroupCondition> Conditions { get; init; }
 }

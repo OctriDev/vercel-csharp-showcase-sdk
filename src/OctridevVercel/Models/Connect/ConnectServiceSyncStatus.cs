@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectServiceSyncStatusJsonConverter))]
 public readonly record struct ConnectServiceSyncStatus(string Value)
 {
-    /// <summary>The value <c>done</c>.</summary>
     public static ConnectServiceSyncStatus Done { get; } = new("done");
 
-    /// <summary>The value <c>required</c>.</summary>
     public static ConnectServiceSyncStatus Required { get; } = new("required");
 
     /// <summary>Converts a string to a <see cref="ConnectServiceSyncStatus"/>.</summary>

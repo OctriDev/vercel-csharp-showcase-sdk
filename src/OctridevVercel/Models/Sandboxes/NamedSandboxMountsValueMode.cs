@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(NamedSandboxMountsValueModeJsonConverter))]
 public readonly record struct NamedSandboxMountsValueMode(string Value)
 {
-    /// <summary>The value <c>read-only</c>.</summary>
     public static NamedSandboxMountsValueMode ReadOnly { get; } = new("read-only");
 
-    /// <summary>The value <c>read-write</c>.</summary>
     public static NamedSandboxMountsValueMode ReadWrite { get; } = new("read-write");
 
-    /// <summary>The value <c>snapshot</c>.</summary>
     public static NamedSandboxMountsValueMode Snapshot { get; } = new("snapshot");
 
     /// <summary>Converts a string to a <see cref="NamedSandboxMountsValueMode"/>.</summary>

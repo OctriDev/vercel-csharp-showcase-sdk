@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey</c> object.</summary>
 public sealed record UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey
     : SdkModel,
         IUploadProjectAvatarResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

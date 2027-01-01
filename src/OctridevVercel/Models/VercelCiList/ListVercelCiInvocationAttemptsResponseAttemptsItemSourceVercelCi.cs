@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi</c> object.</summary>
 public sealed record ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi
     : SdkModel,
         IListVercelCiInvocationAttemptsResponseAttemptsItemSource

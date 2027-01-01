@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken</c> object.</summary>
 public sealed record FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken
     : SdkModel,
         IFilterProjectEnvsResponseWithKeyContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

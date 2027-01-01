@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectResponseProtectionConfig</c> object.</summary>
 public sealed record UpdateProjectResponseProtectionConfig : SdkModel
 {
-    /// <summary>The <c>sandboxUrls</c> field.</summary>
     [JsonPropertyName("sandboxUrls")]
     public UpdateProjectResponseProtectionConfigSandboxUrls? SandboxUrls { get; init; }
 }

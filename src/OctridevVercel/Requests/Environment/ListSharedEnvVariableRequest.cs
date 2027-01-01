@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="EnvironmentClient.ListSharedEnvVariableAsync"/>.</summary>
 public sealed record ListSharedEnvVariableRequest
 {
-    /// <summary>The <c>search</c> field.</summary>
     public string? Search { get; init; }
 
     /// <summary>Filter SharedEnvVariables that belong to a project</summary>

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasCron</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasCron : SdkModel
 {
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public required string Path { get; init; }
 
-    /// <summary>The <c>schedule</c> field.</summary>
     [JsonPropertyName("schedule")]
     public required string Schedule { get; init; }
 }

@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentChecksConclusionJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentChecksConclusion(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentChecksConclusion Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentChecksConclusion Failed { get; } = new("failed");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentChecksConclusion Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectLatestDeploymentChecksConclusion Succeeded { get; } = new("succeeded");
 
     /// <summary>

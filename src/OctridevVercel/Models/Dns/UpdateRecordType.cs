@@ -12,34 +12,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateRecordTypeJsonConverter))]
 public readonly record struct UpdateRecordType(string Value)
 {
-    /// <summary>The value <c>A</c>.</summary>
     public static UpdateRecordType A { get; } = new("A");
 
-    /// <summary>The value <c>AAAA</c>.</summary>
     public static UpdateRecordType Aaaa { get; } = new("AAAA");
 
-    /// <summary>The value <c>ALIAS</c>.</summary>
     public static UpdateRecordType Alias { get; } = new("ALIAS");
 
-    /// <summary>The value <c>CAA</c>.</summary>
     public static UpdateRecordType Caa { get; } = new("CAA");
 
-    /// <summary>The value <c>CNAME</c>.</summary>
     public static UpdateRecordType Cname { get; } = new("CNAME");
 
-    /// <summary>The value <c>HTTPS</c>.</summary>
     public static UpdateRecordType Https { get; } = new("HTTPS");
 
-    /// <summary>The value <c>MX</c>.</summary>
     public static UpdateRecordType Mx { get; } = new("MX");
 
-    /// <summary>The value <c>SRV</c>.</summary>
     public static UpdateRecordType Srv { get; } = new("SRV");
 
-    /// <summary>The value <c>TXT</c>.</summary>
     public static UpdateRecordType Txt { get; } = new("TXT");
 
-    /// <summary>The value <c>NS</c>.</summary>
     public static UpdateRecordType Ns { get; } = new("NS");
 
     /// <summary>Converts a string to a <see cref="UpdateRecordType"/>.</summary>

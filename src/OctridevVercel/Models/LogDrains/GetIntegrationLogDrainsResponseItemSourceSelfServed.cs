@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationLogDrainsResponseItemSourceSelfServed</c> object.</summary>
 public sealed record GetIntegrationLogDrainsResponseItemSourceSelfServed
     : SdkModel,
         IGetIntegrationLogDrainsResponseItemSource

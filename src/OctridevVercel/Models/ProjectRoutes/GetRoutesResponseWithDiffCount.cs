@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRoutesResponseWithDiffCount</c> object.</summary>
 public sealed record GetRoutesResponseWithDiffCount : SdkModel
 {
-    /// <summary>The <c>diffCount</c> field.</summary>
     [JsonPropertyName("diffCount")]
     public required double DiffCount { get; init; }
 
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     public required IReadOnlyList<GetRoutesResponseWithDiffCountRoute> Routes { get; init; }
 

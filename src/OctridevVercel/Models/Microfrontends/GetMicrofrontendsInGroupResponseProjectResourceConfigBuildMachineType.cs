@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineTypeJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineType(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineType Basic { get; } = new("basic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineType Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectResourceConfigBuildMachineType Turbo { get; } = new("turbo");
 
     /// <summary>

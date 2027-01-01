@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobNowComment</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobNowComment : SdkModel, IUserEventPayloadWithChoiceJobJob
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -21,27 +20,21 @@ public sealed record UserEventPayloadWithChoiceJobJobNowComment : SdkModel, IUse
         Repo = null!;
     }
 
-    /// <summary>The <c>beforeSha</c> field.</summary>
     [JsonPropertyName("beforeSha")]
     public string? BeforeSha { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvId</c> field.</summary>
     [JsonPropertyName("customEnvId")]
     public JsonNode? CustomEnvId { get; init; }
 
-    /// <summary>The <c>customHost</c> field.</summary>
     [JsonPropertyName("customHost")]
     public string? CustomHost { get; init; }
 
-    /// <summary>The <c>eventful</c> field.</summary>
     [JsonPropertyName("eventful")]
     public bool? Eventful { get; init; }
 
-    /// <summary>The <c>gitComments</c> field.</summary>
     [JsonPropertyName("gitComments")]
     public UserEventPayloadWithChoiceJobJobNowCommentGitComments? GitComments { get; init; }
 
@@ -50,46 +43,37 @@ public sealed record UserEventPayloadWithChoiceJobJobNowComment : SdkModel, IUse
     [JsonRequired]
     public required UserEventPayloadWithChoiceJobJobNowCommentHeadInfo HeadInfo { get; init; }
 
-    /// <summary>The <c>installationId</c> field.</summary>
     [JsonPropertyName("installationId")]
     [JsonRequired]
     public required double InstallationId { get; init; }
 
-    /// <summary>The <c>isPrivate</c> field.</summary>
     [JsonPropertyName("isPrivate")]
     [JsonRequired]
     public required bool IsPrivate { get; init; }
 
-    /// <summary>The <c>linkedProjectId</c> field.</summary>
     [JsonPropertyName("linkedProjectId")]
     public string? LinkedProjectId { get; init; }
 
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     [JsonRequired]
     public required string Org { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     [JsonRequired]
     public required double PrId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? ProjectId { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     [JsonRequired]
     public required UserEventPayloadWithChoiceJobJobNowCommentProvider Provider { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     [JsonRequired]
     public required string Repo { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     [JsonRequired]
     public required double RepoId { get; init; }

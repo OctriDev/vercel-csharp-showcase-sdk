@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreOwnershipJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreOwnership(string Value)
 {
-    /// <summary>The value <c>linked</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreOwnership Linked { get; } = new("linked");
 
-    /// <summary>The value <c>owned</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreOwnership Owned { get; } = new("owned");
 
-    /// <summary>The value <c>sandbox</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreOwnership Sandbox { get; } = new("sandbox");
 
     /// <summary>Converts a string to a <see cref="CreateIntegrationStoreDirectResponseStoreOwnership"/>.</summary>

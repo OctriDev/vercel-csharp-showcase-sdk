@@ -12,40 +12,28 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentEventsResponseItemWithIdTypeJsonConverter))]
 public readonly record struct GetDeploymentEventsResponseItemWithIdType(string Value)
 {
-    /// <summary>The value <c>command</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Command { get; } = new("command");
 
-    /// <summary>The value <c>delimiter</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Delimiter { get; } = new("delimiter");
 
-    /// <summary>The value <c>deployment-state</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType DeploymentState { get; } = new("deployment-state");
 
-    /// <summary>The value <c>edge-function-invocation</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType EdgeFunctionInvocation { get; } = new("edge-function-invocation");
 
-    /// <summary>The value <c>exit</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Exit { get; } = new("exit");
 
-    /// <summary>The value <c>fatal</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Fatal { get; } = new("fatal");
 
-    /// <summary>The value <c>metric</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Metric { get; } = new("metric");
 
-    /// <summary>The value <c>middleware</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Middleware { get; } = new("middleware");
 
-    /// <summary>The value <c>middleware-invocation</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType MiddlewareInvocation { get; } = new("middleware-invocation");
 
-    /// <summary>The value <c>report</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Report { get; } = new("report");
 
-    /// <summary>The value <c>stderr</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Stderr { get; } = new("stderr");
 
-    /// <summary>The value <c>stdout</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdType Stdout { get; } = new("stdout");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentEventsResponseItemWithIdType"/>.</summary>

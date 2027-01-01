@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RenewDomainContactInformation</c> object.</summary>
 public sealed record RenewDomainContactInformation : SdkModel
 {
     /// <summary>a non empty string</summary>

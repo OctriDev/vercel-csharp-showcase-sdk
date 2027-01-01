@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorCreateDataTypeSlackSlashCommand</c> object.</summary>
 public sealed record ConnectConnectorCreateDataTypeSlackSlashCommand : SdkModel
 {
     /// <summary>Slash command including its leading slash.</summary>

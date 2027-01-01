@@ -14,49 +14,34 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOpJsonConverter))]
 public readonly record struct UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp(string Value)
 {
-    /// <summary>The value <c>re</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Re { get; } = new("re");
 
-    /// <summary>The value <c>eq</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Eq { get; } = new("eq");
 
-    /// <summary>The value <c>neq</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Neq { get; } = new("neq");
 
-    /// <summary>The value <c>ex</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Ex { get; } = new("ex");
 
-    /// <summary>The value <c>nex</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Nex { get; } = new("nex");
 
-    /// <summary>The value <c>inc</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Inc { get; } = new("inc");
 
-    /// <summary>The value <c>ninc</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Ninc { get; } = new("ninc");
 
-    /// <summary>The value <c>pre</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Pre { get; } = new("pre");
 
-    /// <summary>The value <c>suf</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Suf { get; } = new("suf");
 
-    /// <summary>The value <c>sub</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Sub { get; } = new("sub");
 
-    /// <summary>The value <c>gt</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Gt { get; } = new("gt");
 
-    /// <summary>The value <c>gte</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Gte { get; } = new("gte");
 
-    /// <summary>The value <c>lt</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Lt { get; } = new("lt");
 
-    /// <summary>The value <c>lte</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp Lte { get; } = new("lte");
 
-    /// <summary>The value <c>list</c>.</summary>
     public static UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupConditionOp List { get; } = new("list");
 
     /// <summary>

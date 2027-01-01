@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDomainTransferInResponse</c> object.</summary>
 public sealed record GetDomainTransferInResponse : SdkModel
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetDomainTransferInResponseStatus Status { get; init; }
 }

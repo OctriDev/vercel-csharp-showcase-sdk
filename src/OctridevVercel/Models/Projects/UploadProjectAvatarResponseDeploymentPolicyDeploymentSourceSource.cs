@@ -26,22 +26,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSourceJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSource(string Value)
 {
-    /// <summary>The value <c>cli</c>.</summary>
     public static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSource Cli { get; } = new("cli");
 
-    /// <summary>The value <c>deploy-hook</c>.</summary>
     public static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSource DeployHook { get; } = new("deploy-hook");
 
-    /// <summary>The value <c>git</c>.</summary>
     public static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSource Git { get; } = new("git");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSource Integration { get; } = new("integration");
 
-    /// <summary>The value <c>rest-api</c>.</summary>
     public static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSource RestApi { get; } = new("rest-api");
 
-    /// <summary>The value <c>v0</c>.</summary>
     public static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourceSource V0 { get; } = new("v0");
 
     /// <summary>

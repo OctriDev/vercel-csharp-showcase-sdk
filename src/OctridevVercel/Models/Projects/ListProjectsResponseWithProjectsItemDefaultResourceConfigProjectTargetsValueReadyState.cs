@@ -15,25 +15,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyStateJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTargetsValueReadyState Ready { get; } = new("READY");
 
     /// <summary>

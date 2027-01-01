@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseCreatorUser</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseCreatorUser : SdkModel, IUpdateMicrofrontendsResponseCreator
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -24,12 +23,10 @@ public sealed record UpdateMicrofrontendsResponseCreatorUser : SdkModel, IUpdate
     [JsonRequired]
     public string Type { get; init; } = "user";
 
-    /// <summary>The <c>via</c> field.</summary>
     [JsonPropertyName("via")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IUpdateMicrofrontendsResponseCreatorUserVia? Via { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     [JsonRequired]
     public required UpdateMicrofrontendsResponseCreatorUserUser User { get; init; }

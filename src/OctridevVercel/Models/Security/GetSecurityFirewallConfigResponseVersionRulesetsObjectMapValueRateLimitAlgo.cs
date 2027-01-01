@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueRateLimitAlgoJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueRateLimitAlgo(string Value)
 {
-    /// <summary>The value <c>fixed_window</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueRateLimitAlgo FixedWindow { get; } = new("fixed_window");
 
-    /// <summary>The value <c>token_bucket</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionRulesetsObjectMapValueRateLimitAlgo TokenBucket { get; } = new("token_bucket");
 
     /// <summary>

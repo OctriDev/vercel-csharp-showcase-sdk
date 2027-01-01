@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPooling</c> object.
-/// </summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPooling
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

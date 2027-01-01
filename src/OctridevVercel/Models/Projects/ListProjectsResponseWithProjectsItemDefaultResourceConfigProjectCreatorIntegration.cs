@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorIntegration</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorIntegration
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreator
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCreatorIntegrationIntegration Integration { get; init; }
 

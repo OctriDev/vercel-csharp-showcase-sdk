@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateFlagKindJsonConverter))]
 public readonly record struct CreateFlagKind(string Value)
 {
-    /// <summary>The value <c>boolean</c>.</summary>
     public static CreateFlagKind Boolean { get; } = new("boolean");
 
-    /// <summary>The value <c>string</c>.</summary>
     public static CreateFlagKind String { get; } = new("string");
 
-    /// <summary>The value <c>number</c>.</summary>
     public static CreateFlagKind Number { get; } = new("number");
 
-    /// <summary>The value <c>json</c>.</summary>
     public static CreateFlagKind Json { get; } = new("json");
 
     /// <summary>Converts a string to a <see cref="CreateFlagKind"/>.</summary>

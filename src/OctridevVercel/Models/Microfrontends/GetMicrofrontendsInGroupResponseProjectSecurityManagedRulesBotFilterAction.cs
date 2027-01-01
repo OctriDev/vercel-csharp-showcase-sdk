@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectSecurityManagedRulesBotFilterActionJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectSecurityManagedRulesBotFilterAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityManagedRulesBotFilterAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityManagedRulesBotFilterAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityManagedRulesBotFilterAction Log { get; } = new("log");
 
     /// <summary>

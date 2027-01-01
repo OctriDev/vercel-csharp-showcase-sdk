@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>update</summary>
 public sealed record UpdateDomainsBodyWithRenew : SdkModel, IUpdateDomainsBody
 {
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public string? Op { get; init; }
 

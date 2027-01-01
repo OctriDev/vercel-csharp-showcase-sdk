@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDomainsResponseWithOnlyMoved</c> object.</summary>
 public sealed record UpdateDomainsResponseWithOnlyMoved : SdkModel, IUpdateDomainsResponse
 {
-    /// <summary>The <c>moved</c> field.</summary>
     [JsonPropertyName("moved")]
     public required bool Moved { get; init; }
 }

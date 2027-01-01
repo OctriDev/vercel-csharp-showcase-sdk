@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSharedEnvVarResponseTypeJsonConverter))]
 public readonly record struct GetSharedEnvVarResponseType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static GetSharedEnvVarResponseType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>plain</c>.</summary>
     public static GetSharedEnvVarResponseType Plain { get; } = new("plain");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static GetSharedEnvVarResponseType Sensitive { get; } = new("sensitive");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static GetSharedEnvVarResponseType System { get; } = new("system");
 
     /// <summary>Converts a string to a <see cref="GetSharedEnvVarResponseType"/>.</summary>

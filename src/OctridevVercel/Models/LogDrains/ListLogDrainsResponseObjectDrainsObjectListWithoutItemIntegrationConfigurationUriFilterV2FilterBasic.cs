@@ -3,24 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasic</c>
-/// object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasic
     : SdkModel,
         IListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2Filter
 {
-    /// <summary>The <c>deployment</c> field.</summary>
     [JsonPropertyName("deployment")]
     public ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasicDeployment? Deployment { get; init; }
 
-    /// <summary>The <c>log</c> field.</summary>
     [JsonPropertyName("log")]
     public ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasicLog? Log { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasicProject? Project { get; init; }
 

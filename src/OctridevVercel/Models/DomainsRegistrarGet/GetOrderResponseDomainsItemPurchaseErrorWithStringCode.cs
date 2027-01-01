@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemPurchaseErrorWithStringCode</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemPurchaseErrorWithStringCode
     : SdkModel,
         IGetOrderResponseDomainsItemPurchaseError
 {
-    /// <summary>The <c>code</c> field.</summary>
     [JsonPropertyName("code")]
     public required string Code { get; init; }
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public JsonNode? Details { get; init; }
 }

@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentResponseWithoutMetadataDataRuleOutcomeSplit</c> object.</summary>
 public sealed record UpdateFlagSegmentResponseWithoutMetadataDataRuleOutcomeSplit
     : SdkModel,
         IUpdateFlagSegmentResponseWithoutMetadataDataRuleOutcome
 {
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     public required UpdateFlagSegmentResponseWithoutMetadataDataRuleOutcomeSplitBase Base { get; init; }
 
-    /// <summary>The <c>passPromille</c> field.</summary>
     [JsonPropertyName("passPromille")]
     public required double PassPromille { get; init; }
 

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDomainConfigResponseAcceptedChallengeJsonConverter))]
 public readonly record struct GetDomainConfigResponseAcceptedChallenge(string Value)
 {
-    /// <summary>The value <c>dns-01</c>.</summary>
     public static GetDomainConfigResponseAcceptedChallenge Dns01 { get; } = new("dns-01");
 
-    /// <summary>The value <c>http-01</c>.</summary>
     public static GetDomainConfigResponseAcceptedChallenge Http01 { get; } = new("http-01");
 
     /// <summary>Converts a string to a <see cref="GetDomainConfigResponseAcceptedChallenge"/>.</summary>

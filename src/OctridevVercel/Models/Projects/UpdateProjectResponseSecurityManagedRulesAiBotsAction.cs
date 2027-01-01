@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResponseSecurityManagedRulesAiBotsActionJsonConverter))]
 public readonly record struct UpdateProjectResponseSecurityManagedRulesAiBotsAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static UpdateProjectResponseSecurityManagedRulesAiBotsAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static UpdateProjectResponseSecurityManagedRulesAiBotsAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UpdateProjectResponseSecurityManagedRulesAiBotsAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResponseSecurityManagedRulesAiBotsAction"/>.</summary>

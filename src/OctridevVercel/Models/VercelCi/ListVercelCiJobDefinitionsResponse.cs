@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiJobDefinitionsResponse</c> object.</summary>
 public sealed record ListVercelCiJobDefinitionsResponse : SdkModel
 {
-    /// <summary>The <c>jobDefinitions</c> field.</summary>
     [JsonPropertyName("jobDefinitions")]
     public required IReadOnlyList<ListVercelCiJobDefinitionsResponseJobDefinition> JobDefinitions { get; init; }
 }

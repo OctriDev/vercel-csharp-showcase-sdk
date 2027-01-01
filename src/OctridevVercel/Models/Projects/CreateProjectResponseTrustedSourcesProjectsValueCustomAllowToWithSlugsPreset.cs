@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseTrustedSourcesProjectsValueCustomAllowToWithSlugsPresetJsonConverter))]
 public readonly record struct CreateProjectResponseTrustedSourcesProjectsValueCustomAllowToWithSlugsPreset(string Value)
 {
-    /// <summary>The value <c>all-custom</c>.</summary>
     public static CreateProjectResponseTrustedSourcesProjectsValueCustomAllowToWithSlugsPreset AllCustom { get; } = new("all-custom");
 
     /// <summary>

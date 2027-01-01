@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCrons</c> object.</summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCrons : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -22,7 +21,6 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
         Definitions = null!;
     }
 
-    /// <summary>The <c>definitions</c> field.</summary>
     [JsonPropertyName("definitions")]
     [JsonRequired]
     public required IReadOnlyList<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectCronsDefinition> Definitions { get; init; }
@@ -45,7 +43,6 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonRequired]
     public required double EnabledAt { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     [JsonRequired]
     public required double UpdatedAt { get; init; }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PatchUrlProtectionBypassBodyWithScope</c> object.</summary>
 public sealed record PatchUrlProtectionBypassBodyWithScope : SdkModel, IPatchUrlProtectionBypassBody
 {
     /// <summary>Instructions for creating a user scoped protection bypass</summary>

@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseProjectsDefaultResourceConfigProjectResourceConfigBuildMachineElasticTransitionDirectionModelJsonConverter))]
 public readonly record struct ListProjectsResponseProjectsDefaultResourceConfigProjectResourceConfigBuildMachineElasticTransitionDirectionModel(string Value)
 {
-    /// <summary>The value <c>downgrade</c>.</summary>
     public static ListProjectsResponseProjectsDefaultResourceConfigProjectResourceConfigBuildMachineElasticTransitionDirectionModel Downgrade { get; } = new("downgrade");
 
-    /// <summary>The value <c>upgrade</c>.</summary>
     public static ListProjectsResponseProjectsDefaultResourceConfigProjectResourceConfigBuildMachineElasticTransitionDirectionModel Upgrade { get; } = new("upgrade");
 
     /// <summary>

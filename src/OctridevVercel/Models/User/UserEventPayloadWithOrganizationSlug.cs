@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOrganizationSlug : SdkModel
 {
-    /// <summary>The <c>enforced</c> field.</summary>
     [JsonPropertyName("enforced")]
     public required bool Enforced { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonPropertyName("organizationId")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>organizationSlug</c> field.</summary>
     [JsonPropertyName("organizationSlug")]
     public required string OrganizationSlug { get; init; }
 
-    /// <summary>The <c>previousEnforced</c> field.</summary>
     [JsonPropertyName("previousEnforced")]
     public required bool PreviousEnforced { get; init; }
 }

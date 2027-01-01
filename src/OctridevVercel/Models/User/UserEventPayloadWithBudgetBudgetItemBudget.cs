@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithBudgetBudgetItemBudget</c> object.</summary>
 public sealed record UserEventPayloadWithBudgetBudgetItemBudget : SdkModel
 {
     /// <summary>Represents a budget for tracking and notifying teams on their spending.</summary>

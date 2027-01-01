@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetJsonConverter))]
 public readonly record struct UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTarget(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTarget Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTarget Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTarget Production { get; } = new("production");
 
     /// <summary>

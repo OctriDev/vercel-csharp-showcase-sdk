@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectCheckRequestSourceGithub</c> object.</summary>
 public sealed record CreateProjectCheckRequestSourceGithub : SdkModel, ICreateProjectCheckRequestSource
 {
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 
-    /// <summary>The <c>externalCheckName</c> field.</summary>
     [JsonPropertyName("externalCheckName")]
     public required string ExternalCheckName { get; init; }
 

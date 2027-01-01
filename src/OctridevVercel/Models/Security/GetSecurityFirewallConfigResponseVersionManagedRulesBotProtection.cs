@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallConfigResponseVersionManagedRulesBotProtection</c> object.</summary>
 public sealed record GetSecurityFirewallConfigResponseVersionManagedRulesBotProtection : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public GetSecurityFirewallConfigResponseVersionManagedRulesBotProtectionAction? Action { get; init; }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public string? UpdatedAt { get; init; }
 
-    /// <summary>The <c>userId</c> field.</summary>
     [JsonPropertyName("userId")]
     public string? UserId { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public string? Username { get; init; }
 }

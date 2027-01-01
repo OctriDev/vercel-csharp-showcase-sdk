@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(StatusResponseWithReadOnlyStatusJsonConverter))]
 public readonly record struct StatusResponseWithReadOnlyStatus(string Value)
 {
-    /// <summary>The value <c>disabled</c>.</summary>
     public static StatusResponseWithReadOnlyStatus Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static StatusResponseWithReadOnlyStatus Enabled { get; } = new("enabled");
 
-    /// <summary>The value <c>over_limit</c>.</summary>
     public static StatusResponseWithReadOnlyStatus OverLimit { get; } = new("over_limit");
 
-    /// <summary>The value <c>paused</c>.</summary>
     public static StatusResponseWithReadOnlyStatus Paused { get; } = new("paused");
 
     /// <summary>Converts a string to a <see cref="StatusResponseWithReadOnlyStatus"/>.</summary>

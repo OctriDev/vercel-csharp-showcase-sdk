@@ -3,58 +3,44 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectSecurity</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectSecurity : SdkModel
 {
-    /// <summary>The <c>attackModeActiveUntil</c> field.</summary>
     [JsonPropertyName("attackModeActiveUntil")]
     public double? AttackModeActiveUntil { get; init; }
 
-    /// <summary>The <c>attackModeEnabled</c> field.</summary>
     [JsonPropertyName("attackModeEnabled")]
     public bool? AttackModeEnabled { get; init; }
 
-    /// <summary>The <c>attackModeUpdatedAt</c> field.</summary>
     [JsonPropertyName("attackModeUpdatedAt")]
     public double? AttackModeUpdatedAt { get; init; }
 
-    /// <summary>The <c>botIdEnabled</c> field.</summary>
     [JsonPropertyName("botIdEnabled")]
     public bool? BotIdEnabled { get; init; }
 
-    /// <summary>The <c>firewallBypassIps</c> field.</summary>
     [JsonPropertyName("firewallBypassIps")]
     public IReadOnlyList<string>? FirewallBypassIps { get; init; }
 
-    /// <summary>The <c>firewallConfigVersion</c> field.</summary>
     [JsonPropertyName("firewallConfigVersion")]
     public double? FirewallConfigVersion { get; init; }
 
-    /// <summary>The <c>firewallEnabled</c> field.</summary>
     [JsonPropertyName("firewallEnabled")]
     public bool? FirewallEnabled { get; init; }
 
-    /// <summary>The <c>firewallSeawallEnabled</c> field.</summary>
     [JsonPropertyName("firewallSeawallEnabled")]
     public bool? FirewallSeawallEnabled { get; init; }
 
-    /// <summary>The <c>firewallUpdatedAt</c> field.</summary>
     [JsonPropertyName("firewallUpdatedAt")]
     public double? FirewallUpdatedAt { get; init; }
 
-    /// <summary>The <c>ja3Enabled</c> field.</summary>
     [JsonPropertyName("ja3Enabled")]
     public bool? Ja3Enabled { get; init; }
 
-    /// <summary>The <c>ja4Enabled</c> field.</summary>
     [JsonPropertyName("ja4Enabled")]
     public bool? Ja4Enabled { get; init; }
 
-    /// <summary>The <c>log_headers</c> field.</summary>
     [JsonPropertyName("log_headers")]
     public GetMicrofrontendsInGroupResponseProjectSecurityLogHeaders? LogHeaders { get; init; }
 
-    /// <summary>The <c>managedRules</c> field.</summary>
     [JsonPropertyName("managedRules")]
     public GetMicrofrontendsInGroupResponseProjectSecurityManagedRules? ManagedRules { get; init; }
 
@@ -65,7 +51,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectSecurity : SdkModel
     [JsonPropertyName("pageIntegrityEnabled")]
     public bool? PageIntegrityEnabled { get; init; }
 
-    /// <summary>The <c>rulesets</c> field.</summary>
     [JsonPropertyName("rulesets")]
     public IReadOnlyDictionary<string, GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValue>? Rulesets { get; init; }
 }

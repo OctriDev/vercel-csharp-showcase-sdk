@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>StopSessionResponseWithOnlySession</c> object.</summary>
 public sealed record StopSessionResponseWithOnlySession : SdkModel, IStopSessionResponse
 {
     /// <summary>

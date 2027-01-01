@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FilterProjectEnvsResponseWithPaginationEnvVisibilityJsonConverter))]
 public readonly record struct FilterProjectEnvsResponseWithPaginationEnvVisibility(string Value)
 {
-    /// <summary>The value <c>config</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvVisibility Config { get; } = new("config");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvVisibility Secret { get; } = new("secret");
 
     /// <summary>Converts a string to a <see cref="FilterProjectEnvsResponseWithPaginationEnvVisibility"/>.</summary>

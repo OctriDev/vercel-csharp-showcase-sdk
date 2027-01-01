@@ -20,17 +20,14 @@ public sealed record UserEventPayloadWithNullableDestinationId : SdkModel
         Name = null!;
     }
 
-    /// <summary>The <c>destinationId</c> field.</summary>
     [JsonPropertyName("destinationId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DestinationId { get; init; }
 
-    /// <summary>The <c>destinationName</c> field.</summary>
     [JsonPropertyName("destinationName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? DestinationName { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }

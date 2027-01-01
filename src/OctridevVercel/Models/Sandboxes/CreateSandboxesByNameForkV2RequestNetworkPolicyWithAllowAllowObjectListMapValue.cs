@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowObjectListMapValue</c> object.
-/// </summary>
 public sealed record CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowObjectListMapValue : SdkModel
 {
     /// <summary>
@@ -16,7 +13,6 @@ public sealed record CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAll
     [JsonPropertyName("match")]
     public CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowObjectListMapValueMatch? Match { get; init; }
 
-    /// <summary>The <c>transform</c> field.</summary>
     [JsonPropertyName("transform")]
     public IReadOnlyList<CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowObjectListMapValueTransform>? Transform { get; init; }
 

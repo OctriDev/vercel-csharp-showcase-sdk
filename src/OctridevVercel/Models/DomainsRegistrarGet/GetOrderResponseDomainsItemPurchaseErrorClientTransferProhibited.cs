@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibited</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibited
     : SdkModel,
         IGetOrderResponseDomainsItemPurchaseError

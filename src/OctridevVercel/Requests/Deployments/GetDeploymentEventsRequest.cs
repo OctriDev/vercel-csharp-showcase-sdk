@@ -27,10 +27,8 @@ public sealed record GetDeploymentEventsRequest
     /// <summary>HTTP status code range to filter events by.</summary>
     public GetDeploymentEventsStatusCode? StatusCode { get; init; }
 
-    /// <summary>The <c>delimiter</c> field.</summary>
     public GetDeploymentEventsDelimiter? Delimiter { get; init; }
 
-    /// <summary>The <c>builds</c> field.</summary>
     public GetDeploymentEventsBuilds? Builds { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

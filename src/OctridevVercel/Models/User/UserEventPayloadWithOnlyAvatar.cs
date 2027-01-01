@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyAvatar : SdkModel
 {
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     public string? Avatar { get; init; }
 }

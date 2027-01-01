@@ -3,18 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProviders</c> object.
-/// </summary>
 public sealed record GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProviders
     : SdkModel,
         IGetConfigurationProductsResponseProductMetadataSchemaPropertiesValue
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>git:providers</c> field.</summary>
     [JsonPropertyName("git:providers")]
     public IReadOnlyList<GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvider>? GitProviders { get; init; }
 
@@ -28,35 +23,27 @@ public sealed record GetConfigurationProductsResponseProductMetadataSchemaProper
     [JsonRequired]
     public string UiControl { get; init; } = "git-namespace";
 
-    /// <summary>The <c>ui:description</c> field.</summary>
     [JsonPropertyName("ui:description")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription? UiDescription { get; init; }
 
-    /// <summary>The <c>ui:disabled</c> field.</summary>
     [JsonPropertyName("ui:disabled")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled? UiDisabled { get; init; }
 
-    /// <summary>The <c>ui:formatted-value</c> field.</summary>
     [JsonPropertyName("ui:formatted-value")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue? UiFormattedValue { get; init; }
 
-    /// <summary>The <c>ui:hidden</c> field.</summary>
     [JsonPropertyName("ui:hidden")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden? UiHidden { get; init; }
 
-    /// <summary>The <c>ui:label</c> field.</summary>
     [JsonPropertyName("ui:label")]
     public string? UiLabel { get; init; }
 
-    /// <summary>The <c>ui:paid-only</c> field.</summary>
     [JsonPropertyName("ui:paid-only")]
     public bool? UiPaidOnly { get; init; }
 
-    /// <summary>The <c>ui:placeholder</c> field.</summary>
     [JsonPropertyName("ui:placeholder")]
     public string? UiPlaceholder { get; init; }
 
-    /// <summary>The <c>ui:read-only</c> field.</summary>
     [JsonPropertyName("ui:read-only")]
     public GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly? UiReadOnly { get; init; }
 }

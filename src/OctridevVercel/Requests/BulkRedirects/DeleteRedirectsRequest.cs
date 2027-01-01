@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="BulkRedirectsClient.DeleteRedirectsAsync"/>.</summary>
 public sealed record DeleteRedirectsRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectId { get; init; }
 
@@ -18,7 +17,6 @@ public sealed record DeleteRedirectsRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 

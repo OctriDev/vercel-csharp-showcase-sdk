@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentJsonConverter))]
 public readonly record struct UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironment(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironment Production { get; } = new("production");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironment Preview { get; } = new("preview");
 
     /// <summary>

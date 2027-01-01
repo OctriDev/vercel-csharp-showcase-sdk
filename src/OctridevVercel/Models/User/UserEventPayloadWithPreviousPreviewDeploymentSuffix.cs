@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPreviousPreviewDeploymentSuffix : SdkModel
 {
-    /// <summary>The <c>previewDeploymentSuffix</c> field.</summary>
     [JsonPropertyName("previewDeploymentSuffix")]
     public string? PreviewDeploymentSuffix { get; init; }
 
-    /// <summary>The <c>previousPreviewDeploymentSuffix</c> field.</summary>
     [JsonPropertyName("previousPreviewDeploymentSuffix")]
     public string? PreviousPreviewDeploymentSuffix { get; init; }
 }

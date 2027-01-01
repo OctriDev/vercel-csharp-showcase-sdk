@@ -3,26 +3,19 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithHandle</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithHandle
     : SdkModel,
         ICancelDeploymentResponseServicesItemExperimentalServicesV2Route
 {
-    /// <summary>The <c>dest</c> field.</summary>
     [JsonPropertyName("dest")]
     public string? Dest { get; init; }
 
-    /// <summary>The <c>handle</c> field.</summary>
     [JsonPropertyName("handle")]
     public required CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithHandleHandle Handle { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public string? Src { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public double? Status { get; init; }
 }

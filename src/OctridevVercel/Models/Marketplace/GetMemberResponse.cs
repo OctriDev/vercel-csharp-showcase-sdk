@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMemberResponse</c> object.</summary>
 public sealed record GetMemberResponse : SdkModel
 {
-    /// <summary>The <c>globalUserId</c> field.</summary>
     [JsonPropertyName("globalUserId")]
     public string? GlobalUserId { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
@@ -22,7 +19,6 @@ public sealed record GetMemberResponse : SdkModel
     [JsonPropertyName("role")]
     public required GetMemberResponseRole Role { get; init; }
 
-    /// <summary>The <c>userEmail</c> field.</summary>
     [JsonPropertyName("userEmail")]
     public string? UserEmail { get; init; }
 }

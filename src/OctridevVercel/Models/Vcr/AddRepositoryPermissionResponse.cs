@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRepositoryPermissionResponse</c> object.</summary>
 public sealed record AddRepositoryPermissionResponse : SdkModel
 {
     /// <summary>A team's access grant to a Vercel Container Registry repository.</summary>

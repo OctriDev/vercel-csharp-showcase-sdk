@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(InviteUserToTeamBodyProjectRoleJsonConverter))]
 public readonly record struct InviteUserToTeamBodyProjectRole(string Value)
 {
-    /// <summary>The value <c>ADMIN</c>.</summary>
     public static InviteUserToTeamBodyProjectRole Admin { get; } = new("ADMIN");
 
-    /// <summary>The value <c>PROJECT_VIEWER</c>.</summary>
     public static InviteUserToTeamBodyProjectRole ProjectViewer { get; } = new("PROJECT_VIEWER");
 
-    /// <summary>The value <c>PROJECT_DEVELOPER</c>.</summary>
     public static InviteUserToTeamBodyProjectRole ProjectDeveloper { get; } = new("PROJECT_DEVELOPER");
 
-    /// <summary>The value <c>PROJECT_GUEST</c>.</summary>
     public static InviteUserToTeamBodyProjectRole ProjectGuest { get; } = new("PROJECT_GUEST");
 
     /// <summary>Converts a string to a <see cref="InviteUserToTeamBodyProjectRole"/>.</summary>

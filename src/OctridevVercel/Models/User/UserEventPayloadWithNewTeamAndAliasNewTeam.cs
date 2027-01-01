@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNewTeamAndAliasNewTeam</c> object.</summary>
 public sealed record UserEventPayloadWithNewTeamAndAliasNewTeam : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

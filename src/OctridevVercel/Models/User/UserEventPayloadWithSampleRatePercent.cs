@@ -20,29 +20,23 @@ public sealed record UserEventPayloadWithSampleRatePercent : SdkModel
         Previous = null!;
     }
 
-    /// <summary>The <c>analyticsId</c> field.</summary>
     [JsonPropertyName("analyticsId")]
     public string? AnalyticsId { get; init; }
 
-    /// <summary>The <c>previous</c> field.</summary>
     [JsonPropertyName("previous")]
     [JsonRequired]
     public required UserEventPayloadWithSampleRatePercentPrevious Previous { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 
-    /// <summary>The <c>sampleRatePercent</c> field.</summary>
     [JsonPropertyName("sampleRatePercent")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? SampleRatePercent { get; init; }
 
-    /// <summary>The <c>spendLimitInDollars</c> field.</summary>
     [JsonPropertyName("spendLimitInDollars")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? SpendLimitInDollars { get; init; }

@@ -25,13 +25,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadStateJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState(string Value)
 {
-    /// <summary>The value <c>no_config</c>.</summary>
     public static GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState NoConfig { get; } = new("no_config");
 
-    /// <summary>The value <c>success</c>.</summary>
     public static GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState Success { get; } = new("success");
 
-    /// <summary>The value <c>waiting_on_build</c>.</summary>
     public static GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState WaitingOnBuild { get; } = new("waiting_on_build");
 
     /// <summary>

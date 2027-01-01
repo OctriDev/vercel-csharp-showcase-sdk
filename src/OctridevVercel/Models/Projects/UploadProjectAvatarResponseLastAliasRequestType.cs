@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseLastAliasRequestTypeJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseLastAliasRequestType(string Value)
 {
-    /// <summary>The value <c>promote</c>.</summary>
     public static UploadProjectAvatarResponseLastAliasRequestType Promote { get; } = new("promote");
 
-    /// <summary>The value <c>rollback</c>.</summary>
     public static UploadProjectAvatarResponseLastAliasRequestType Rollback { get; } = new("rollback");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseLastAliasRequestType"/>.</summary>

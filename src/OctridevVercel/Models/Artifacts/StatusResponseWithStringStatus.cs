@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>StatusResponseWithStringStatus</c> object.</summary>
 public sealed record StatusResponseWithStringStatus : SdkModel, IStatusResponse
 {
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required string Status { get; init; }
 }

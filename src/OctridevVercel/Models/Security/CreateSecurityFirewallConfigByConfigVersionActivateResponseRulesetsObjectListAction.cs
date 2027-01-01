@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListAction</c> object.
-/// </summary>
 public sealed record CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListAction : SdkModel
 {
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListActionMitigate? Mitigate { get; init; }
 }

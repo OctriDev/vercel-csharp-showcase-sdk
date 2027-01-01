@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateTeamMemberJoinedFrom</c> object.</summary>
 public sealed record UpdateTeamMemberJoinedFrom : SdkModel
 {
-    /// <summary>The <c>ssoUserId</c> field.</summary>
     [JsonPropertyName("ssoUserId")]
     public JsonNode? SsoUserId { get; init; }
 }

@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentType</c> object.
-/// </summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentType
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectsItemTrustedIps
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentTypeDeploymentType DeploymentType { get; init; }
 }

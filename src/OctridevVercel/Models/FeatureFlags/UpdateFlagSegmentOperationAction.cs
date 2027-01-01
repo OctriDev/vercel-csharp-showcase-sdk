@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFlagSegmentOperationActionJsonConverter))]
 public readonly record struct UpdateFlagSegmentOperationAction(string Value)
 {
-    /// <summary>The value <c>add</c>.</summary>
     public static UpdateFlagSegmentOperationAction Add { get; } = new("add");
 
-    /// <summary>The value <c>remove</c>.</summary>
     public static UpdateFlagSegmentOperationAction Remove { get; } = new("remove");
 
     /// <summary>Converts a string to a <see cref="UpdateFlagSegmentOperationAction"/>.</summary>

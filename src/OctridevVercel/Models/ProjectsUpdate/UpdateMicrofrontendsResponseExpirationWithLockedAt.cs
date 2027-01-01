@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseExpirationWithLockedAt</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseExpirationWithLockedAt
     : SdkModel,
         IUpdateMicrofrontendsResponseExpiration

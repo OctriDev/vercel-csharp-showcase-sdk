@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>domains</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class DomainsClient
 {
@@ -331,7 +330,6 @@ public class DomainsClient
     /// <see href="https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/update-nameservers-for-a-domain">Update
     /// nameservers for a domain</see>.
     /// </remarks>
-    /// <param name="domain">The <c>domain</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

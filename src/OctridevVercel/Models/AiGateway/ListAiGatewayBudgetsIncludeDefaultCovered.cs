@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListAiGatewayBudgetsIncludeDefaultCoveredJsonConverter))]
 public readonly record struct ListAiGatewayBudgetsIncludeDefaultCovered(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static ListAiGatewayBudgetsIncludeDefaultCovered True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static ListAiGatewayBudgetsIncludeDefaultCovered False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="ListAiGatewayBudgetsIncludeDefaultCovered"/>.</summary>

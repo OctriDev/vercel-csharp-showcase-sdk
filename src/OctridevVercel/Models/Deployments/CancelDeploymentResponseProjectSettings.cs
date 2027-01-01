@@ -3,42 +3,32 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseProjectSettings</c> object.</summary>
 public sealed record CancelDeploymentResponseProjectSettings : SdkModel
 {
-    /// <summary>The <c>buildCommand</c> field.</summary>
     [JsonPropertyName("buildCommand")]
     public string? BuildCommand { get; init; }
 
-    /// <summary>The <c>commandForIgnoringBuildStep</c> field.</summary>
     [JsonPropertyName("commandForIgnoringBuildStep")]
     public string? CommandForIgnoringBuildStep { get; init; }
 
-    /// <summary>The <c>devCommand</c> field.</summary>
     [JsonPropertyName("devCommand")]
     public string? DevCommand { get; init; }
 
-    /// <summary>The <c>framework</c> field.</summary>
     [JsonPropertyName("framework")]
     public CancelDeploymentResponseProjectSettingsFramework? Framework { get; init; }
 
-    /// <summary>The <c>installCommand</c> field.</summary>
     [JsonPropertyName("installCommand")]
     public string? InstallCommand { get; init; }
 
-    /// <summary>The <c>nodeVersion</c> field.</summary>
     [JsonPropertyName("nodeVersion")]
     public CancelDeploymentResponseProjectSettingsNodeVersion? NodeVersion { get; init; }
 
-    /// <summary>The <c>outputDirectory</c> field.</summary>
     [JsonPropertyName("outputDirectory")]
     public string? OutputDirectory { get; init; }
 
-    /// <summary>The <c>speedInsights</c> field.</summary>
     [JsonPropertyName("speedInsights")]
     public CancelDeploymentResponseProjectSettingsSpeedInsights? SpeedInsights { get; init; }
 
-    /// <summary>The <c>webAnalytics</c> field.</summary>
     [JsonPropertyName("webAnalytics")]
     public CancelDeploymentResponseProjectSettingsWebAnalytics? WebAnalytics { get; init; }
 }

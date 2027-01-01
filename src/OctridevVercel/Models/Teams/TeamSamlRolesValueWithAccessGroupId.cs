@@ -10,7 +10,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record TeamSamlRolesValueWithAccessGroupId : SdkModel
 {
-    /// <summary>The <c>accessGroupId</c> field.</summary>
     [JsonPropertyName("accessGroupId")]
     public required string AccessGroupId { get; init; }
 }

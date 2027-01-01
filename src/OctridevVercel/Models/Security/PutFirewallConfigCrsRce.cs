@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Remote Execution Attack - Prevent unauthorized execution of remote scripts or commands.</summary>
 public sealed record PutFirewallConfigCrsRce : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required PutFirewallConfigCrsRceAction Action { get; init; }
 }

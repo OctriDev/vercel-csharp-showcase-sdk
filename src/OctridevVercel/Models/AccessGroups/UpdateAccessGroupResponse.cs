@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateAccessGroupResponse</c> object.</summary>
 public sealed record UpdateAccessGroupResponse : SdkModel
 {
     /// <summary>ID of the access group.</summary>
@@ -14,7 +13,6 @@ public sealed record UpdateAccessGroupResponse : SdkModel
     [JsonPropertyName("createdAt")]
     public required string CreatedAt { get; init; }
 
-    /// <summary>The <c>entitlements</c> field.</summary>
     [JsonPropertyName("entitlements")]
     public required IReadOnlyList<UpdateAccessGroupResponseEntitlement> Entitlements { get; init; }
 

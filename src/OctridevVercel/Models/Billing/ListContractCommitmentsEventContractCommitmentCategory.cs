@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListContractCommitmentsEventContractCommitmentCategoryJsonConverter))]
 public readonly record struct ListContractCommitmentsEventContractCommitmentCategory(string Value)
 {
-    /// <summary>The value <c>Spend</c>.</summary>
     public static ListContractCommitmentsEventContractCommitmentCategory Spend { get; } = new("Spend");
 
-    /// <summary>The value <c>Usage</c>.</summary>
     public static ListContractCommitmentsEventContractCommitmentCategory Usage { get; } = new("Usage");
 
     /// <summary>Converts a string to a <see cref="ListContractCommitmentsEventContractCommitmentCategory"/>.</summary>

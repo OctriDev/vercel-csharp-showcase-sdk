@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateCheckOutputMetricsFcp</c> object.</summary>
 public sealed record UpdateCheckOutputMetricsFcp : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

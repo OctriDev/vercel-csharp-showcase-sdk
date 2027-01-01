@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptionsCurrencyJsonConverter))]
 public readonly record struct BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptionsCurrency(string Value)
 {
-    /// <summary>The value <c>ai_credits</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptionsCurrency AiCredits { get; } = new("ai_credits");
 
-    /// <summary>The value <c>ai_gateway_credits</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptionsCurrency AiGatewayCredits { get; } = new("ai_gateway_credits");
 
-    /// <summary>The value <c>copper_test_units</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptionsCurrency CopperTestUnits { get; } = new("copper_test_units");
 
-    /// <summary>The value <c>v0_user_credits</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptionsCurrency V0UserCredits { get; } = new("v0_user_credits");
 
-    /// <summary>The value <c>vercel_agent_credits</c>.</summary>
     public static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptionsCurrency VercelAgentCredits { get; } = new("vercel_agent_credits");
 
     /// <summary>

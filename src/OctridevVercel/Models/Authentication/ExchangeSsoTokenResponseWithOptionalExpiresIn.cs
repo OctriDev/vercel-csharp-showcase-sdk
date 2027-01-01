@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ExchangeSsoTokenResponseWithOptionalExpiresIn</c> object.</summary>
 public sealed record ExchangeSsoTokenResponseWithOptionalExpiresIn : SdkModel, IExchangeSsoTokenResponse
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,25 +19,20 @@ public sealed record ExchangeSsoTokenResponseWithOptionalExpiresIn : SdkModel, I
         IdToken = null!;
     }
 
-    /// <summary>The <c>access_token</c> field.</summary>
     [JsonPropertyName("access_token")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? AccessToken { get; init; }
 
-    /// <summary>The <c>expires_in</c> field.</summary>
     [JsonPropertyName("expires_in")]
     public double? ExpiresIn { get; init; }
 
-    /// <summary>The <c>id_token</c> field.</summary>
     [JsonPropertyName("id_token")]
     [JsonRequired]
     public required string IdToken { get; init; }
 
-    /// <summary>The <c>refresh_token</c> field.</summary>
     [JsonPropertyName("refresh_token")]
     public string? RefreshToken { get; init; }
 
-    /// <summary>The <c>token_type</c> field.</summary>
     [JsonPropertyName("token_type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? TokenType { get; init; }

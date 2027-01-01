@@ -15,49 +15,34 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType(string Value)
 {
-    /// <summary>The value <c>cookie</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>domain_environment</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType DomainEnvironment { get; } = new("domain_environment");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Environment { get; } = new("environment");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Header { get; } = new("header");
 
-    /// <summary>The value <c>headers</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Headers { get; } = new("headers");
 
-    /// <summary>The value <c>host</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Host { get; } = new("host");
 
-    /// <summary>The value <c>initial_request_path</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType InitialRequestPath { get; } = new("initial_request_path");
 
-    /// <summary>The value <c>ip_address</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType IpAddress { get; } = new("ip_address");
 
-    /// <summary>The value <c>method</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Method { get; } = new("method");
 
-    /// <summary>The value <c>path</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Path { get; } = new("path");
 
-    /// <summary>The value <c>protocol</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Protocol { get; } = new("protocol");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Query { get; } = new("query");
 
-    /// <summary>The value <c>region</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Region { get; } = new("region");
 
-    /// <summary>The value <c>scheme</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType Scheme { get; } = new("scheme");
 
-    /// <summary>The value <c>trusted_source</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteMissingType TrustedSource { get; } = new("trusted_source");
 
     /// <summary>

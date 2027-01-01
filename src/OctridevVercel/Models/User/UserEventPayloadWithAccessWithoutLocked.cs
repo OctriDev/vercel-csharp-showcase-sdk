@@ -6,31 +6,24 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithAccessWithoutLocked : SdkModel
 {
-    /// <summary>The <c>access</c> field.</summary>
     [JsonPropertyName("access")]
     public UserEventPayloadWithAccessWithoutLockedAccess? Access { get; init; }
 
-    /// <summary>The <c>computeUnitsMax</c> field.</summary>
     [JsonPropertyName("computeUnitsMax")]
     public double? ComputeUnitsMax { get; init; }
 
-    /// <summary>The <c>computeUnitsMin</c> field.</summary>
     [JsonPropertyName("computeUnitsMin")]
     public double? ComputeUnitsMin { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>suspendTimeoutSeconds</c> field.</summary>
     [JsonPropertyName("suspendTimeoutSeconds")]
     public double? SuspendTimeoutSeconds { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required UserEventPayloadWithAccessWithoutLockedType Type { get; init; }
 }

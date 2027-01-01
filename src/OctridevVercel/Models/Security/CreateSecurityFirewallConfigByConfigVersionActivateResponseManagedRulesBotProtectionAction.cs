@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesBotProtectionActionJsonConverter))]
 public readonly record struct CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesBotProtectionAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesBotProtectionAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesBotProtectionAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static CreateSecurityFirewallConfigByConfigVersionActivateResponseManagedRulesBotProtectionAction Log { get; } = new("log");
 
     /// <summary>

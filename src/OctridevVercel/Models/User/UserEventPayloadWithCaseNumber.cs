@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCaseNumber : SdkModel
 {
-    /// <summary>The <c>actorId</c> field.</summary>
     [JsonPropertyName("actorId")]
     public string? ActorId { get; init; }
 
-    /// <summary>The <c>actorType</c> field.</summary>
     [JsonPropertyName("actorType")]
     public UserEventPayloadWithCaseNumberActorType? ActorType { get; init; }
 
-    /// <summary>The <c>caseNumber</c> field.</summary>
     [JsonPropertyName("caseNumber")]
     public string? CaseNumber { get; init; }
 
-    /// <summary>The <c>client</c> field.</summary>
     [JsonPropertyName("client")]
     public string? Client { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 }

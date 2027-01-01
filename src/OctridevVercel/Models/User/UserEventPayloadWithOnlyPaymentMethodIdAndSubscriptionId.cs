@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionId : SdkModel
 {
-    /// <summary>The <c>paymentMethodId</c> field.</summary>
     [JsonPropertyName("paymentMethodId")]
     public required string PaymentMethodId { get; init; }
 
-    /// <summary>The <c>subscriptionId</c> field.</summary>
     [JsonPropertyName("subscriptionId")]
     public required string SubscriptionId { get; init; }
 }

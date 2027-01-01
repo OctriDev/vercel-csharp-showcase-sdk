@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ConnectConnectorCreateDataTypeGithubOwnerTypeJsonConverter))]
 public readonly record struct ConnectConnectorCreateDataTypeGithubOwnerType(string Value)
 {
-    /// <summary>The value <c>user</c>.</summary>
     public static ConnectConnectorCreateDataTypeGithubOwnerType User { get; } = new("user");
 
-    /// <summary>The value <c>organization</c>.</summary>
     public static ConnectConnectorCreateDataTypeGithubOwnerType Organization { get; } = new("organization");
 
-    /// <summary>The value <c>User</c>.</summary>
     public static ConnectConnectorCreateDataTypeGithubOwnerType UserOption { get; } = new("User");
 
-    /// <summary>The value <c>Organization</c>.</summary>
     public static ConnectConnectorCreateDataTypeGithubOwnerType OrganizationOption { get; } = new("Organization");
 
     /// <summary>Converts a string to a <see cref="ConnectConnectorCreateDataTypeGithubOwnerType"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TransferInDomainContactInformation</c> object.</summary>
 public sealed record TransferInDomainContactInformation : SdkModel
 {
     /// <summary>a non empty string</summary>

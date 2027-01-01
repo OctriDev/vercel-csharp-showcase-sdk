@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorCreateDataTypeSnowflake</c> object.</summary>
 public sealed record ConnectConnectorCreateDataTypeSnowflake : SdkModel
 {
     /// <summary>Snowflake OAuth client name.</summary>

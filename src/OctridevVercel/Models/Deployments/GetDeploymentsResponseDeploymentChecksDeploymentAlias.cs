@@ -9,15 +9,12 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetDeploymentsResponseDeploymentChecksDeploymentAlias : SdkModel
 {
-    /// <summary>The <c>completedAt</c> field.</summary>
     [JsonPropertyName("completedAt")]
     public double? CompletedAt { get; init; }
 
-    /// <summary>The <c>startedAt</c> field.</summary>
     [JsonPropertyName("startedAt")]
     public required double StartedAt { get; init; }
 
-    /// <summary>The <c>state</c> field.</summary>
     [JsonPropertyName("state")]
     public required GetDeploymentsResponseDeploymentChecksDeploymentAliasState State { get; init; }
 }

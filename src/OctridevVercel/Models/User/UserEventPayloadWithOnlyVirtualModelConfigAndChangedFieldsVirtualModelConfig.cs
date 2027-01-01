@@ -3,20 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig</c> object.
-/// </summary>
 public sealed record UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig : SdkModel
 {
-    /// <summary>The <c>displayName</c> field.</summary>
     [JsonPropertyName("displayName")]
     public string? DisplayName { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>modelSlug</c> field.</summary>
     [JsonPropertyName("modelSlug")]
     public string? ModelSlug { get; init; }
 }

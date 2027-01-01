@@ -13,7 +13,6 @@ public sealed record UserEventPayloadWithPolicy : SdkModel
     [JsonPropertyName("policy")]
     public required UserEventPayloadWithPolicyPolicy Policy { get; init; }
 
-    /// <summary>The <c>appName</c> field.</summary>
     [JsonPropertyName("appName")]
     public string? AppName { get; init; }
 }

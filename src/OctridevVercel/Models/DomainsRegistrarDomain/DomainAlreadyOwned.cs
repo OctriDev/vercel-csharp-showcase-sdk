@@ -16,7 +16,6 @@ public sealed record DomainAlreadyOwned : SdkModel, ITransferInDomainBadRequestE
     [JsonRequired]
     public string Code { get; init; } = "domain_already_owned";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

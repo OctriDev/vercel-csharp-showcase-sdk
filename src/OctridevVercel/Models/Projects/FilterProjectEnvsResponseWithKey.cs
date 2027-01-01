@@ -3,58 +3,44 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FilterProjectEnvsResponseWithKey</c> object.</summary>
 public sealed record FilterProjectEnvsResponseWithKey : SdkModel, IFilterProjectEnvsResponse
 {
-    /// <summary>The <c>comment</c> field.</summary>
     [JsonPropertyName("comment")]
     public string? Comment { get; init; }
 
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     public string? ConfigurationId { get; init; }
 
-    /// <summary>The <c>contentHint</c> field.</summary>
     [JsonPropertyName("contentHint")]
     public IFilterProjectEnvsResponseWithKeyContentHint? ContentHint { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>createdBy</c> field.</summary>
     [JsonPropertyName("createdBy")]
     public string? CreatedBy { get; init; }
 
-    /// <summary>The <c>customEnvironmentIds</c> field.</summary>
     [JsonPropertyName("customEnvironmentIds")]
     public IReadOnlyList<string>? CustomEnvironmentIds { get; init; }
 
-    /// <summary>The <c>decrypted</c> field.</summary>
     [JsonPropertyName("decrypted")]
     public bool? Decrypted { get; init; }
 
-    /// <summary>The <c>edgeConfigId</c> field.</summary>
     [JsonPropertyName("edgeConfigId")]
     public string? EdgeConfigId { get; init; }
 
-    /// <summary>The <c>edgeConfigTokenId</c> field.</summary>
     [JsonPropertyName("edgeConfigTokenId")]
     public string? EdgeConfigTokenId { get; init; }
 
-    /// <summary>The <c>gitBranch</c> field.</summary>
     [JsonPropertyName("gitBranch")]
     public string? GitBranch { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; init; }
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>securityIssues</c> field.</summary>
     [JsonPropertyName("securityIssues")]
     public required IReadOnlyList<FilterProjectEnvsResponseWithKeySecurityIssue> SecurityIssues { get; init; }
 
@@ -62,27 +48,21 @@ public sealed record FilterProjectEnvsResponseWithKey : SdkModel, IFilterProject
     [JsonPropertyName("sunsetSecretId")]
     public string? SunsetSecretId { get; init; }
 
-    /// <summary>The <c>system</c> field.</summary>
     [JsonPropertyName("system")]
     public bool? System { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public FilterProjectEnvsResponseWithKeyTarget? Target { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required FilterProjectEnvsResponseWithKeyType Type { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 
-    /// <summary>The <c>updatedBy</c> field.</summary>
     [JsonPropertyName("updatedBy")]
     public string? UpdatedBy { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 

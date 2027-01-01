@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>An error object in case aliasing of the deployment failed.</summary>
 public sealed record GetDeploymentsResponseDeploymentAliasError : SdkModel
 {
-    /// <summary>The <c>code</c> field.</summary>
     [JsonPropertyName("code")]
     public required string Code { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateProjectEnvResponse</c> object.</summary>
 public sealed record CreateProjectEnvResponse : SdkModel
 {
-    /// <summary>The <c>created</c> field.</summary>
     [JsonPropertyName("created")]
     public CreateProjectEnvResponseCreated? Created { get; init; }
 
-    /// <summary>The <c>failed</c> field.</summary>
     [JsonPropertyName("failed")]
     public required IReadOnlyList<CreateProjectEnvResponseFailed> Failed { get; init; }
 }

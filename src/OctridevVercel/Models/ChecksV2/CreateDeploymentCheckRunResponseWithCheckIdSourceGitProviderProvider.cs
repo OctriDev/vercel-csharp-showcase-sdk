@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProviderJsonConverter))]
 public readonly record struct CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider Gitlab { get; } = new("gitlab");
 
     /// <summary>

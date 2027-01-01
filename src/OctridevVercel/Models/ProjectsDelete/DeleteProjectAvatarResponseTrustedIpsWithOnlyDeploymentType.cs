@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType
     : SdkModel,
         IDeleteProjectAvatarResponseTrustedIps
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType DeploymentType { get; init; }
 }

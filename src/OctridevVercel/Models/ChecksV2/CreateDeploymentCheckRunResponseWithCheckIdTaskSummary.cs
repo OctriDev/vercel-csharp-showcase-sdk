@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentCheckRunResponseWithCheckIdTaskSummary</c> object.</summary>
 public sealed record CreateDeploymentCheckRunResponseWithCheckIdTaskSummary : SdkModel
 {
-    /// <summary>The <c>failed</c> field.</summary>
     [JsonPropertyName("failed")]
     public required double Failed { get; init; }
 
-    /// <summary>The <c>pending</c> field.</summary>
     [JsonPropertyName("pending")]
     public required double Pending { get; init; }
 
-    /// <summary>The <c>succeeded</c> field.</summary>
     [JsonPropertyName("succeeded")]
     public required double Succeeded { get; init; }
 
-    /// <summary>The <c>total</c> field.</summary>
     [JsonPropertyName("total")]
     public required double Total { get; init; }
 }

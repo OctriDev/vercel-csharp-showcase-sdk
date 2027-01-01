@@ -108,6 +108,7 @@ internal sealed class ErrorReporter(LoggingOptions options, HttpClient httpClien
             ["error"] = error,
         };
         var status = (exception as SdkHttpException)?.StatusCode
+            ?? (exception as SdkApiException)?.StatusCode
             ?? (exception as SdkResponseDecodeException)?.StatusCode;
         if (status is { } code)
         {

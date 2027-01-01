@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddBypassIpResponseWithOnlyOkAndResult</c> object.</summary>
 public sealed record AddBypassIpResponseWithOnlyOkAndResult : SdkModel, IAddBypassIpResponse
 {
-    /// <summary>The <c>ok</c> field.</summary>
     [JsonPropertyName("ok")]
     public required bool Ok { get; init; }
 
-    /// <summary>The <c>result</c> field.</summary>
     [JsonPropertyName("result")]
     public IReadOnlyList<AddBypassIpResponseWithOnlyOkAndResultResult>? Result { get; init; }
 }

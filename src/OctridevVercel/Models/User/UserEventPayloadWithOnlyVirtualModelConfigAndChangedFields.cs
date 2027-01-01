@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields : SdkModel
 {
-    /// <summary>The <c>changedFields</c> field.</summary>
     [JsonPropertyName("changedFields")]
     public IReadOnlyList<UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedField>? ChangedFields { get; init; }
 
-    /// <summary>The <c>virtualModelConfig</c> field.</summary>
     [JsonPropertyName("virtualModelConfig")]
     public required UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig VirtualModelConfig { get; init; }
 }

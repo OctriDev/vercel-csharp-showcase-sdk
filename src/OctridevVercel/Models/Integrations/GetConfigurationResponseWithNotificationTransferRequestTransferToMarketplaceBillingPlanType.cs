@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanTypeJsonConverter))]
 public readonly record struct GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType(string Value)
 {
-    /// <summary>The value <c>prepayment</c>.</summary>
     public static GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType Prepayment { get; } = new("prepayment");
 
-    /// <summary>The value <c>subscription</c>.</summary>
     public static GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType Subscription { get; } = new("subscription");
 
     /// <summary>

@@ -3,28 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectWebAnalytics</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectWebAnalytics : SdkModel
 {
-    /// <summary>The <c>canceledAt</c> field.</summary>
     [JsonPropertyName("canceledAt")]
     public double? CanceledAt { get; init; }
 
-    /// <summary>The <c>disabledAt</c> field.</summary>
     [JsonPropertyName("disabledAt")]
     public double? DisabledAt { get; init; }
 
-    /// <summary>The <c>enabledAt</c> field.</summary>
     [JsonPropertyName("enabledAt")]
     public double? EnabledAt { get; init; }
 
-    /// <summary>The <c>hasData</c> field.</summary>
     [JsonPropertyName("hasData")]
     public bool? HasData { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 }

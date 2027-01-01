@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="AiGatewayClient.ListRulesAsync"/>.</summary>
 public sealed record ListAiGatewayRulesRequest
 {
-    /// <summary>The <c>includeDisabled</c> field.</summary>
     public ListAiGatewayRulesIncludeDisabled? IncludeDisabled { get; init; }
 
     /// <summary>Maximum number of rules to return (capped at 200). Enables pagination.</summary>

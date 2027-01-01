@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentEventsResponseItemWithIdInfo</c> object.</summary>
 public sealed record GetDeploymentEventsResponseItemWithIdInfo : SdkModel
 {
-    /// <summary>The <c>entrypoint</c> field.</summary>
     [JsonPropertyName("entrypoint")]
     public string? Entrypoint { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public string? Path { get; init; }
 
-    /// <summary>The <c>readyState</c> field.</summary>
     [JsonPropertyName("readyState")]
     public string? ReadyState { get; init; }
 
-    /// <summary>The <c>serviceName</c> field.</summary>
     [JsonPropertyName("serviceName")]
     public string? ServiceName { get; init; }
 
-    /// <summary>The <c>step</c> field.</summary>
     [JsonPropertyName("step")]
     public string? Step { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 }

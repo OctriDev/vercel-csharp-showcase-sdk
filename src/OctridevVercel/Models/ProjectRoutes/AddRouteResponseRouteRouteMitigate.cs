@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRouteResponseRouteRouteMitigate</c> object.</summary>
 public sealed record AddRouteResponseRouteRouteMitigate : SdkModel
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required AddRouteResponseRouteRouteMitigateAction Action { get; init; }
 }

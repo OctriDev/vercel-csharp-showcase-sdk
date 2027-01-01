@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrue</c> object.</summary>
 public sealed record GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrue
     : SdkModel,
         IGetSecurityFirewallConfigResponseDraftRulesItem
@@ -24,31 +23,25 @@ public sealed record GetSecurityFirewallConfigResponseDraftRulesItemWithValidTru
         Name = null!;
     }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     [JsonRequired]
     public required GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrueAction Action { get; init; }
 
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     [JsonRequired]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>conditionGroup</c> field.</summary>
     [JsonPropertyName("conditionGroup")]
     [JsonRequired]
     public required IReadOnlyList<GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrueConditionGroup> ConditionGroup { get; init; }
 
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }
@@ -58,7 +51,6 @@ public sealed record GetSecurityFirewallConfigResponseDraftRulesItemWithValidTru
     [JsonRequired]
     public bool Valid { get; init; } = true;
 
-    /// <summary>The <c>validationErrors</c> field.</summary>
     [JsonPropertyName("validationErrors")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? ValidationErrors { get; init; }

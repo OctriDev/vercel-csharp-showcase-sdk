@@ -15,25 +15,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateActionJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction Redirect { get; } = new("redirect");
 
     /// <summary>

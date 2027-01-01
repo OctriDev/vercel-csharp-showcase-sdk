@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsDomainsTargetJsonConverter))]
 public readonly record struct ListProjectsDomainsTarget(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static ListProjectsDomainsTarget Production { get; } = new("production");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListProjectsDomainsTarget Preview { get; } = new("preview");
 
     /// <summary>Converts a string to a <see cref="ListProjectsDomainsTarget"/>.</summary>

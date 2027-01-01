@@ -14,106 +14,72 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionTypeJsonConverter))]
 public readonly record struct GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType(string Value)
 {
-    /// <summary>The value <c>bot_category</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType BotCategory { get; } = new("bot_category");
 
-    /// <summary>The value <c>bot_name</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType BotName { get; } = new("bot_name");
 
-    /// <summary>The value <c>bot_protection</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType BotProtection { get; } = new("bot_protection");
 
-    /// <summary>The value <c>bot_status</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType BotStatus { get; } = new("bot_status");
 
-    /// <summary>The value <c>cookie</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>domain_environment</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType DomainEnvironment { get; } = new("domain_environment");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Environment { get; } = new("environment");
 
-    /// <summary>The value <c>geo_as_number</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType GeoAsNumber { get; } = new("geo_as_number");
 
-    /// <summary>The value <c>geo_city</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType GeoCity { get; } = new("geo_city");
 
-    /// <summary>The value <c>geo_continent</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType GeoContinent { get; } = new("geo_continent");
 
-    /// <summary>The value <c>geo_country</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType GeoCountry { get; } = new("geo_country");
 
-    /// <summary>The value <c>geo_country_region</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType GeoCountryRegion { get; } = new("geo_country_region");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Header { get; } = new("header");
 
-    /// <summary>The value <c>host</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Host { get; } = new("host");
 
-    /// <summary>The value <c>ip_address</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType IpAddress { get; } = new("ip_address");
 
-    /// <summary>The value <c>ja3_digest</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Ja3Digest { get; } = new("ja3_digest");
 
-    /// <summary>The value <c>ja4_digest</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Ja4Digest { get; } = new("ja4_digest");
 
-    /// <summary>The value <c>method</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Method { get; } = new("method");
 
-    /// <summary>The value <c>path</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Path { get; } = new("path");
 
-    /// <summary>The value <c>protocol</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Protocol { get; } = new("protocol");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Query { get; } = new("query");
 
-    /// <summary>The value <c>rate_limit_api_id</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType RateLimitApiId { get; } = new("rate_limit_api_id");
 
-    /// <summary>The value <c>raw_path</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType RawPath { get; } = new("raw_path");
 
-    /// <summary>The value <c>region</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Region { get; } = new("region");
 
-    /// <summary>The value <c>response_code</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType ResponseCode { get; } = new("response_code");
 
-    /// <summary>The value <c>route</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Route { get; } = new("route");
 
-    /// <summary>The value <c>ruleset</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Ruleset { get; } = new("ruleset");
 
-    /// <summary>The value <c>scheme</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType Scheme { get; } = new("scheme");
 
-    /// <summary>The value <c>server_action</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType ServerAction { get; } = new("server_action");
 
-    /// <summary>The value <c>shared_condition</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType SharedCondition { get; } = new("shared_condition");
 
-    /// <summary>The value <c>target_path</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType TargetPath { get; } = new("target_path");
 
-    /// <summary>The value <c>traffic_source</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType TrafficSource { get; } = new("traffic_source");
 
-    /// <summary>The value <c>trusted_source</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType TrustedSource { get; } = new("trusted_source");
 
-    /// <summary>The value <c>user_agent</c>.</summary>
     public static GetFirewallConfigResponseRulesItemWithValidFalseConditionGroupConditionType UserAgent { get; } = new("user_agent");
 
     /// <summary>

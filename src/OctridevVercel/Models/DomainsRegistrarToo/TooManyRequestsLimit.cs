@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TooManyRequestsLimit</c> object.</summary>
 public sealed record TooManyRequestsLimit : SdkModel
 {
-    /// <summary>The <c>total</c> field.</summary>
     [JsonPropertyName("total")]
     public required double Total { get; init; }
 
-    /// <summary>The <c>remaining</c> field.</summary>
     [JsonPropertyName("remaining")]
     public required double Remaining { get; init; }
 
-    /// <summary>The <c>reset</c> field.</summary>
     [JsonPropertyName("reset")]
     public required double Reset { get; init; }
 }

@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasIntegrationsStatusJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasIntegrationsStatus(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static CreateDeploymentResponseLambdasIntegrationsStatus Error { get; } = new("error");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static CreateDeploymentResponseLambdasIntegrationsStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>ready</c>.</summary>
     public static CreateDeploymentResponseLambdasIntegrationsStatus Ready { get; } = new("ready");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static CreateDeploymentResponseLambdasIntegrationsStatus Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>timeout</c>.</summary>
     public static CreateDeploymentResponseLambdasIntegrationsStatus Timeout { get; } = new("timeout");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasIntegrationsStatus"/>.</summary>

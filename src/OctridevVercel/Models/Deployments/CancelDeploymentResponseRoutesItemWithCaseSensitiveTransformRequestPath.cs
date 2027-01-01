@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformRequestPath</c> object.</summary>
 public sealed record CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformRequestPath
     : SdkModel,
         ICancelDeploymentResponseRoutesItemWithCaseSensitiveTransform
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public required string Args { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 

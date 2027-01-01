@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceJobJobPr</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPayloadWithChoiceJobJob
 {
-    /// <summary>The <c>authorized</c> field.</summary>
     [JsonPropertyName("authorized")]
     public bool? Authorized { get; init; }
 
-    /// <summary>The <c>authorizedBy</c> field.</summary>
     [JsonPropertyName("authorizedBy")]
     public string? AuthorizedBy { get; init; }
 
-    /// <summary>The <c>beforeSha</c> field.</summary>
     [JsonPropertyName("beforeSha")]
     public string? BeforeSha { get; init; }
 
@@ -52,35 +48,27 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("connectedProjectCount")]
     public double? ConnectedProjectCount { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvId</c> field.</summary>
     [JsonPropertyName("customEnvId")]
     public string? CustomEnvId { get; init; }
 
-    /// <summary>The <c>customHost</c> field.</summary>
     [JsonPropertyName("customHost")]
     public string? CustomHost { get; init; }
 
-    /// <summary>The <c>defaultBranch</c> field.</summary>
     [JsonPropertyName("defaultBranch")]
     public string? DefaultBranch { get; init; }
 
-    /// <summary>The <c>deployHook</c> field.</summary>
     [JsonPropertyName("deployHook")]
     public UserEventPayloadWithChoiceJobJobPrDeployHook? DeployHook { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public string? DeploymentId { get; init; }
 
-    /// <summary>The <c>eventful</c> field.</summary>
     [JsonPropertyName("eventful")]
     public bool? Eventful { get; init; }
 
-    /// <summary>The <c>forceNew</c> field.</summary>
     [JsonPropertyName("forceNew")]
     public bool? ForceNew { get; init; }
 
@@ -98,7 +86,6 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("gitHashtagVercel")]
     public IReadOnlyList<UserEventPayloadWithChoiceJobJobPrGitHashtagVercel>? GitHashtagVercel { get; init; }
 
-    /// <summary>The <c>githubDeploymentId</c> field.</summary>
     [JsonPropertyName("githubDeploymentId")]
     public string? GithubDeploymentId { get; init; }
 
@@ -106,7 +93,6 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("headInfo")]
     public required UserEventPayloadWithChoiceJobJobPrHeadInfo HeadInfo { get; init; }
 
-    /// <summary>The <c>installationId</c> field.</summary>
     [JsonPropertyName("installationId")]
     public required double InstallationId { get; init; }
 
@@ -116,7 +102,6 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("isManualGitDeploy")]
     public bool? IsManualGitDeploy { get; init; }
 
-    /// <summary>The <c>isPrivate</c> field.</summary>
     [JsonPropertyName("isPrivate")]
     public required bool IsPrivate { get; init; }
 
@@ -131,7 +116,6 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("jobProjectIds")]
     public IReadOnlyList<string>? JobProjectIds { get; init; }
 
-    /// <summary>The <c>linkedProjectId</c> field.</summary>
     [JsonPropertyName("linkedProjectId")]
     public string? LinkedProjectId { get; init; }
 
@@ -142,11 +126,9 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("nsnbSideEffect")]
     public UserEventPayloadWithChoiceJobJobPrNsnbSideEffect? NsnbSideEffect { get; init; }
 
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     public required string Org { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public required double PrId { get; init; }
 
@@ -157,19 +139,15 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("prIdOrZero")]
     public double? PrIdOrZero { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>provider</c> field.</summary>
     [JsonPropertyName("provider")]
     public required UserEventPayloadWithChoiceJobJobPrProvider Provider { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public required string Repo { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     public required double RepoId { get; init; }
 
@@ -180,7 +158,6 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonPropertyName("skippedJobPairs")]
     public IReadOnlyList<IReadOnlyList<string>>? SkippedJobPairs { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public string? Target { get; init; }
 
@@ -189,11 +166,9 @@ public sealed record UserEventPayloadWithChoiceJobJobPr : SdkModel, IUserEventPa
     [JsonRequired]
     public string Type { get; init; } = "pr";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public string? Url { get; init; }
 
-    /// <summary>The <c>withCache</c> field.</summary>
     [JsonPropertyName("withCache")]
     public bool? WithCache { get; init; }
 }

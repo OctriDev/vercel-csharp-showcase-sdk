@@ -9,7 +9,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequest
 {
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyList<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsItem> Items { get; init; }
 

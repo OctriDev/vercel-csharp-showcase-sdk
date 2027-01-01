@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListConnectorsSortJsonConverter))]
 public readonly record struct ListConnectorsSort(string Value)
 {
-    /// <summary>The value <c>name</c>.</summary>
     public static ListConnectorsSort Name { get; } = new("name");
 
-    /// <summary>The value <c>createdAt</c>.</summary>
     public static ListConnectorsSort CreatedAt { get; } = new("createdAt");
 
-    /// <summary>The value <c>updatedAt</c>.</summary>
     public static ListConnectorsSort UpdatedAt { get; } = new("updatedAt");
 
     /// <summary>Converts a string to a <see cref="ListConnectorsSort"/>.</summary>

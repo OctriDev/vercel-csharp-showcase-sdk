@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectLastAliasRequest</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectLastAliasRequest : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,7 +18,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectLastAliasRequest : S
         ToDeploymentId = null!;
     }
 
-    /// <summary>The <c>fromDeploymentId</c> field.</summary>
     [JsonPropertyName("fromDeploymentId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? FromDeploymentId { get; init; }
@@ -31,22 +29,18 @@ public sealed record GetMicrofrontendsInGroupResponseProjectLastAliasRequest : S
     [JsonPropertyName("fromRollingReleaseId")]
     public string? FromRollingReleaseId { get; init; }
 
-    /// <summary>The <c>jobStatus</c> field.</summary>
     [JsonPropertyName("jobStatus")]
     [JsonRequired]
     public required GetMicrofrontendsInGroupResponseProjectLastAliasRequestJobStatus JobStatus { get; init; }
 
-    /// <summary>The <c>requestedAt</c> field.</summary>
     [JsonPropertyName("requestedAt")]
     [JsonRequired]
     public required double RequestedAt { get; init; }
 
-    /// <summary>The <c>toDeploymentId</c> field.</summary>
     [JsonPropertyName("toDeploymentId")]
     [JsonRequired]
     public required string ToDeploymentId { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonRequired]
     public required GetMicrofrontendsInGroupResponseProjectLastAliasRequestType Type { get; init; }

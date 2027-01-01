@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithAccessWithoutLockedTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithAccessWithoutLockedType(string Value)
 {
-    /// <summary>The value <c>blob</c>.</summary>
     public static UserEventPayloadWithAccessWithoutLockedType Blob { get; } = new("blob");
 
-    /// <summary>The value <c>edge-config</c>.</summary>
     public static UserEventPayloadWithAccessWithoutLockedType EdgeConfig { get; } = new("edge-config");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static UserEventPayloadWithAccessWithoutLockedType Integration { get; } = new("integration");
 
-    /// <summary>The value <c>postgres</c>.</summary>
     public static UserEventPayloadWithAccessWithoutLockedType Postgres { get; } = new("postgres");
 
-    /// <summary>The value <c>redis</c>.</summary>
     public static UserEventPayloadWithAccessWithoutLockedType Redis { get; } = new("redis");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithAccessWithoutLockedType"/>.</summary>

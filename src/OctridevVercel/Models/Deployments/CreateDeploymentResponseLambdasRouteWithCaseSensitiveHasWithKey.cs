@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasRouteWithCaseSensitiveHasWithKey</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasRouteWithCaseSensitiveHasWithKey
     : SdkModel,
         ICreateDeploymentResponseLambdasRouteWithCaseSensitiveHas
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required CreateDeploymentResponseLambdasRouteWithCaseSensitiveHasWithKeyType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public CreateDeploymentResponseLambdasRouteWithCaseSensitiveHasWithKeyValue? Value { get; init; }
 }

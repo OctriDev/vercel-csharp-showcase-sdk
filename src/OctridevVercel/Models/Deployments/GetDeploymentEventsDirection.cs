@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentEventsDirectionJsonConverter))]
 public readonly record struct GetDeploymentEventsDirection(string Value)
 {
-    /// <summary>The value <c>backward</c>.</summary>
     public static GetDeploymentEventsDirection Backward { get; } = new("backward");
 
-    /// <summary>The value <c>forward</c>.</summary>
     public static GetDeploymentEventsDirection Forward { get; } = new("forward");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentEventsDirection"/>.</summary>

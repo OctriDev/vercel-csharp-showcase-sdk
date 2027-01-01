@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectChecksResponse</c> object.</summary>
 public sealed record ListProjectChecksResponse : SdkModel
 {
-    /// <summary>The <c>availableNativeChecks</c> field.</summary>
     [JsonPropertyName("availableNativeChecks")]
     public required IReadOnlyList<string> AvailableNativeChecks { get; init; }
 
-    /// <summary>The <c>checks</c> field.</summary>
     [JsonPropertyName("checks")]
     public required IReadOnlyList<ListProjectChecksResponseCheck> Checks { get; init; }
 }

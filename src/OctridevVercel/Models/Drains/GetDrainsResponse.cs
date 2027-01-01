@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponse</c> object.</summary>
 public sealed record GetDrainsResponse : SdkModel
 {
-    /// <summary>The <c>drains</c> field.</summary>
     [JsonPropertyName("drains")]
     public required GetDrainsResponseDrains Drains { get; init; }
 }

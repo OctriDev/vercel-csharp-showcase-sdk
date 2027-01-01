@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseGitProviderOptions</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseGitProviderOptions : SdkModel
 {
     /// <summary>

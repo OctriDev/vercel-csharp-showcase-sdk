@@ -3,62 +3,47 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListChecksResponseCheck</c> object.</summary>
 public sealed record ListChecksResponseCheck : SdkModel
 {
-    /// <summary>The <c>blocking</c> field.</summary>
     [JsonPropertyName("blocking")]
     public required bool Blocking { get; init; }
 
-    /// <summary>The <c>completedAt</c> field.</summary>
     [JsonPropertyName("completedAt")]
     public double? CompletedAt { get; init; }
 
-    /// <summary>The <c>conclusion</c> field.</summary>
     [JsonPropertyName("conclusion")]
     public ListChecksResponseCheckConclusion? Conclusion { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>detailsUrl</c> field.</summary>
     [JsonPropertyName("detailsUrl")]
     public string? DetailsUrl { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     public ListChecksResponseCheckOutput? Output { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public string? Path { get; init; }
 
-    /// <summary>The <c>rerequestable</c> field.</summary>
     [JsonPropertyName("rerequestable")]
     public required bool Rerequestable { get; init; }
 
-    /// <summary>The <c>startedAt</c> field.</summary>
     [JsonPropertyName("startedAt")]
     public double? StartedAt { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required ListChecksResponseCheckStatus Status { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

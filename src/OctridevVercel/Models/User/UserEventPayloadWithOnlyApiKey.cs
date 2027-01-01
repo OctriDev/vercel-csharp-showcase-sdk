@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyApiKey : SdkModel
 {
-    /// <summary>The <c>apiKey</c> field.</summary>
     [JsonPropertyName("apiKey")]
     public required UserEventPayloadWithOnlyApiKeyApiKey ApiKey { get; init; }
 }

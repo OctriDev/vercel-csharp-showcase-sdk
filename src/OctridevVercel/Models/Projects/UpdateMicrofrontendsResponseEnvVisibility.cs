@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseEnvVisibilityJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseEnvVisibility(string Value)
 {
-    /// <summary>The value <c>config</c>.</summary>
     public static UpdateMicrofrontendsResponseEnvVisibility Config { get; } = new("config");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static UpdateMicrofrontendsResponseEnvVisibility Secret { get; } = new("secret");
 
     /// <summary>Converts a string to a <see cref="UpdateMicrofrontendsResponseEnvVisibility"/>.</summary>

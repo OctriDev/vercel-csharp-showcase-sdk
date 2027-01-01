@@ -6,31 +6,24 @@ namespace OctridevVercel;
 /// <summary>The redirect object to edit. The source field is used to match the redirect to modify.</summary>
 public sealed record EditRedirectRedirect : SdkModel
 {
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required string Source { get; init; }
 
-    /// <summary>The <c>destination</c> field.</summary>
     [JsonPropertyName("destination")]
     public string? Destination { get; init; }
 
-    /// <summary>The <c>statusCode</c> field.</summary>
     [JsonPropertyName("statusCode")]
     public double? StatusCode { get; init; }
 
-    /// <summary>The <c>permanent</c> field.</summary>
     [JsonPropertyName("permanent")]
     public bool? Permanent { get; init; }
 
-    /// <summary>The <c>caseSensitive</c> field.</summary>
     [JsonPropertyName("caseSensitive")]
     public bool? CaseSensitive { get; init; }
 
-    /// <summary>The <c>query</c> field.</summary>
     [JsonPropertyName("query")]
     public bool? Query { get; init; }
 
-    /// <summary>The <c>preserveQueryParams</c> field.</summary>
     [JsonPropertyName("preserveQueryParams")]
     public bool? PreserveQueryParams { get; init; }
 }

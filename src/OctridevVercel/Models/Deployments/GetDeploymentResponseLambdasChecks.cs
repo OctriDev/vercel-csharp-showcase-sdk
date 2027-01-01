@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasChecks</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasChecks : SdkModel
 {
     /// <summary>

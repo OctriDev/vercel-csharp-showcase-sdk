@@ -15,19 +15,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriDisabledReasonJsonConverter))]
 public readonly record struct GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriDisabledReason(string Value)
 {
-    /// <summary>The value <c>account-plan-downgrade</c>.</summary>
     public static GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriDisabledReason AccountPlanDowngrade { get; } = new("account-plan-downgrade");
 
-    /// <summary>The value <c>disabled-by-admin</c>.</summary>
     public static GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriDisabledReason DisabledByAdmin { get; } = new("disabled-by-admin");
 
-    /// <summary>The value <c>disabled-by-owner</c>.</summary>
     public static GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriDisabledReason DisabledByOwner { get; } = new("disabled-by-owner");
 
-    /// <summary>The value <c>feature-not-available</c>.</summary>
     public static GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriDisabledReason FeatureNotAvailable { get; } = new("feature-not-available");
 
-    /// <summary>The value <c>limits-exceeded</c>.</summary>
     public static GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriDisabledReason LimitsExceeded { get; } = new("limits-exceeded");
 
     /// <summary>

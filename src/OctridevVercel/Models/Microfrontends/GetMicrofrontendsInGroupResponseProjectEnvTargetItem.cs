@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectEnvTargetItemJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectEnvTargetItem(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectEnvTargetItem Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectEnvTargetItem Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectEnvTargetItem Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="GetMicrofrontendsInGroupResponseProjectEnvTargetItem"/>.</summary>

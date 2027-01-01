@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithVisibilityPrivate : SdkModel
 {
-    /// <summary>The <c>boardId</c> field.</summary>
     [JsonPropertyName("boardId")]
     public required string BoardId { get; init; }
 
-    /// <summary>The <c>operationId</c> field.</summary>
     [JsonPropertyName("operationId")]
     public required string OperationId { get; init; }
 
-    /// <summary>The <c>visibility</c> field.</summary>
     [JsonPropertyName("visibility")]
     public required UserEventPayloadWithVisibilityPrivateVisibility Visibility { get; init; }
 }

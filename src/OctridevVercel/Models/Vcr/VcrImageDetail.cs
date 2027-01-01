@@ -45,7 +45,6 @@ public sealed record VcrImageDetail : SdkModel
     [JsonRequired]
     public required VcrImageDetailKind Kind { get; init; }
 
-    /// <summary>The <c>layers</c> field.</summary>
     [JsonPropertyName("layers")]
     [JsonRequired]
     public required IReadOnlyList<IVcrImageLayer> Layers { get; init; }

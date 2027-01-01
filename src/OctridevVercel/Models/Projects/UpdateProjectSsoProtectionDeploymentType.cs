@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectSsoProtectionDeploymentTypeJsonConverter))]
 public readonly record struct UpdateProjectSsoProtectionDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UpdateProjectSsoProtectionDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateProjectSsoProtectionDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UpdateProjectSsoProtectionDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UpdateProjectSsoProtectionDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectSsoProtectionDeploymentType"/>.</summary>

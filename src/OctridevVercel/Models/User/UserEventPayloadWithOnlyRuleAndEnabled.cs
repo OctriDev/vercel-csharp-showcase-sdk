@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyRuleAndEnabled : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; init; }
 
-    /// <summary>The <c>rule</c> field.</summary>
     [JsonPropertyName("rule")]
     public required UserEventPayloadWithOnlyRuleAndEnabledRule Rule { get; init; }
 }

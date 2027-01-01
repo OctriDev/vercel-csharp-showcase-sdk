@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithIntegrationNameWithoutConfigurationId : SdkModel
 {
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>integrationName</c> field.</summary>
     [JsonPropertyName("integrationName")]
     public required string IntegrationName { get; init; }
 
-    /// <summary>The <c>integrationSlug</c> field.</summary>
     [JsonPropertyName("integrationSlug")]
     public required string IntegrationSlug { get; init; }
 }

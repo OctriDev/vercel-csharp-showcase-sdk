@@ -3,16 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo</c> object.</summary>
 public sealed record UpdateDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo
     : SdkModel,
         IUpdateDeploymentCheckRunResponseWithCheckIdSourceApiSelection
 {
-    /// <summary>The <c>failIfNoMatch</c> field.</summary>
     [JsonPropertyName("failIfNoMatch")]
     public bool? FailIfNoMatch { get; init; }
 
-    /// <summary>The <c>filters</c> field.</summary>
     [JsonPropertyName("filters")]
     public required IReadOnlyList<string> Filters { get; init; }
 
@@ -26,7 +23,6 @@ public sealed record UpdateDeploymentCheckRunResponseWithCheckIdSourceApiSelecti
     [JsonRequired]
     public string Kind { get; init; } = "turborepo";
 
-    /// <summary>The <c>task</c> field.</summary>
     [JsonPropertyName("task")]
     public required string Task { get; init; }
 }

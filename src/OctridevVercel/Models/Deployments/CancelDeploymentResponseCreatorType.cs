@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseCreatorTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseCreatorType(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static CancelDeploymentResponseCreatorType App { get; } = new("app");
 
-    /// <summary>The value <c>integration</c>.</summary>
     public static CancelDeploymentResponseCreatorType Integration { get; } = new("integration");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static CancelDeploymentResponseCreatorType System { get; } = new("system");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static CancelDeploymentResponseCreatorType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseCreatorType"/>.</summary>

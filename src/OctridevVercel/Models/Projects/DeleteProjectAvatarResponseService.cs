@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseService</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseService : SdkModel
 {
     /// <summary>Framework slug, when the service has one (omitted otherwise).</summary>

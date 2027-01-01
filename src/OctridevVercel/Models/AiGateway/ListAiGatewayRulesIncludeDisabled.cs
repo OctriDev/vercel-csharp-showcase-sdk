@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListAiGatewayRulesIncludeDisabledJsonConverter))]
 public readonly record struct ListAiGatewayRulesIncludeDisabled(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static ListAiGatewayRulesIncludeDisabled True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static ListAiGatewayRulesIncludeDisabled False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="ListAiGatewayRulesIncludeDisabled"/>.</summary>

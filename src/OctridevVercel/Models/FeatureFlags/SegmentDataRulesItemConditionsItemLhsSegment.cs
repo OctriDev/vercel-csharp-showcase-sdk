@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentDataRulesItemConditionsItemLhsSegment</c> object.</summary>
 public sealed record SegmentDataRulesItemConditionsItemLhsSegment : SdkModel, ISegmentDataRulesItemConditionsItemLhs
 {
     /// <summary>Always <c>segment</c>.</summary>

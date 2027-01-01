@@ -14,7 +14,6 @@ public sealed record CreateEdgeConfigTokenRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public required string Label { get; init; }
 

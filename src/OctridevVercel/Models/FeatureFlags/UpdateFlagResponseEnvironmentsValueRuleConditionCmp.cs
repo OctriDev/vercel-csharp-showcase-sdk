@@ -12,73 +12,50 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFlagResponseEnvironmentsValueRuleConditionCmpJsonConverter))]
 public readonly record struct UpdateFlagResponseEnvironmentsValueRuleConditionCmp(string Value)
 {
-    /// <summary>The value <c>!contains</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Contains { get; } = new("!contains");
 
-    /// <summary>The value <c>!endsWith</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp EndsWith { get; } = new("!endsWith");
 
-    /// <summary>The value <c>!eq</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Eq { get; } = new("!eq");
 
-    /// <summary>The value <c>!ex</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Ex { get; } = new("!ex");
 
-    /// <summary>The value <c>!oneOf</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp OneOf { get; } = new("!oneOf");
 
-    /// <summary>The value <c>!regex</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Regex { get; } = new("!regex");
 
-    /// <summary>The value <c>!startsWith</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp StartsWith { get; } = new("!startsWith");
 
-    /// <summary>The value <c>after</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp After { get; } = new("after");
 
-    /// <summary>The value <c>before</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Before { get; } = new("before");
 
-    /// <summary>The value <c>contains</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp ContainsOption { get; } = new("contains");
 
-    /// <summary>The value <c>containsAllOf</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp ContainsAllOf { get; } = new("containsAllOf");
 
-    /// <summary>The value <c>containsAnyOf</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp ContainsAnyOf { get; } = new("containsAnyOf");
 
-    /// <summary>The value <c>containsNoneOf</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp ContainsNoneOf { get; } = new("containsNoneOf");
 
-    /// <summary>The value <c>endsWith</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp EndsWithOption { get; } = new("endsWith");
 
-    /// <summary>The value <c>eq</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp EqOption { get; } = new("eq");
 
-    /// <summary>The value <c>ex</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp ExOption { get; } = new("ex");
 
-    /// <summary>The value <c>gt</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Gt { get; } = new("gt");
 
-    /// <summary>The value <c>gte</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Gte { get; } = new("gte");
 
-    /// <summary>The value <c>lt</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Lt { get; } = new("lt");
 
-    /// <summary>The value <c>lte</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp Lte { get; } = new("lte");
 
-    /// <summary>The value <c>oneOf</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp OneOfOption { get; } = new("oneOf");
 
-    /// <summary>The value <c>regex</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp RegexOption { get; } = new("regex");
 
-    /// <summary>The value <c>startsWith</c>.</summary>
     public static UpdateFlagResponseEnvironmentsValueRuleConditionCmp StartsWithOption { get; } = new("startsWith");
 
     /// <summary>Converts a string to a <see cref="UpdateFlagResponseEnvironmentsValueRuleConditionCmp"/>.</summary>

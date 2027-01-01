@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorUpdateDataTypePhoton</c> object.</summary>
 public sealed record ConnectConnectorUpdateDataTypePhoton : SdkModel
 {
     /// <summary>Photon project secret.</summary>

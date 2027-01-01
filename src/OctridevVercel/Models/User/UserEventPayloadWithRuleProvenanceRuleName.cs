@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithRuleProvenanceRuleNameJsonConverter))]
 public readonly record struct UserEventPayloadWithRuleProvenanceRuleName(string Value)
 {
-    /// <summary>The value <c>deploymentSources</c>.</summary>
     public static UserEventPayloadWithRuleProvenanceRuleName DeploymentSources { get; } = new("deploymentSources");
 
-    /// <summary>The value <c>gitSources</c>.</summary>
     public static UserEventPayloadWithRuleProvenanceRuleName GitSources { get; } = new("gitSources");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithRuleProvenanceRuleName"/>.</summary>

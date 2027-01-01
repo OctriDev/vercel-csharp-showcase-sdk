@@ -49,7 +49,6 @@ public sealed record GetConfigurationResponseWithOptionalCreatedAt : SdkModel, I
     [JsonPropertyName("disabledAt")]
     public double? DisabledAt { get; init; }
 
-    /// <summary>The <c>disabledReason</c> field.</summary>
     [JsonPropertyName("disabledReason")]
     public GetConfigurationResponseWithOptionalCreatedAtDisabledReason? DisabledReason { get; init; }
 
@@ -107,7 +106,6 @@ public sealed record GetConfigurationResponseWithOptionalCreatedAt : SdkModel, I
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public GetConfigurationResponseWithOptionalCreatedAtType? Type { get; init; }
 

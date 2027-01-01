@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Responds with the project ID on success.</summary>
 public sealed record AddProjectMemberResponse : SdkModel
 {
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 }

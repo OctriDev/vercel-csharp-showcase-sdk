@@ -3,30 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSettingsResponseMetadata</c> object.</summary>
 public sealed record UpdateFlagSettingsResponseMetadata : SdkModel
 {
-    /// <summary>The <c>activeFlagCount</c> field.</summary>
     [JsonPropertyName("activeFlagCount")]
     public required double ActiveFlagCount { get; init; }
 
-    /// <summary>The <c>archivedFlagCount</c> field.</summary>
     [JsonPropertyName("archivedFlagCount")]
     public required double ArchivedFlagCount { get; init; }
 
-    /// <summary>The <c>configUpdatedAt</c> field.</summary>
     [JsonPropertyName("configUpdatedAt")]
     public double? ConfigUpdatedAt { get; init; }
 
-    /// <summary>The <c>packRevision</c> field.</summary>
     [JsonPropertyName("packRevision")]
     public double? PackRevision { get; init; }
 
-    /// <summary>The <c>packSizeInBytes</c> field.</summary>
     [JsonPropertyName("packSizeInBytes")]
     public required double PackSizeInBytes { get; init; }
 
-    /// <summary>The <c>segmentCount</c> field.</summary>
     [JsonPropertyName("segmentCount")]
     public required double SegmentCount { get; init; }
 }

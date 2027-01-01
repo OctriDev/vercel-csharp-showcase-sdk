@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateTeamSaml</c> object.</summary>
 public sealed record UpdateTeamSaml : SdkModel
 {
     /// <summary>Require that members of the team use SAML Single Sign-On.</summary>

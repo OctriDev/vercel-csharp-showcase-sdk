@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayEvaluationFallbackConditionWithAtLeast</c> object.</summary>
 public sealed record AiGatewayEvaluationFallbackConditionWithAtLeast : SdkModel, IAiGatewayEvaluationFallbackCondition
 {
-    /// <summary>The <c>atLeast</c> field.</summary>
     [JsonPropertyName("atLeast")]
     public required AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast AtLeast { get; init; }
 }

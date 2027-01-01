@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode
     : SdkModel,
         IGetOrderResponseDomainsItemTransferError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCo
     [JsonRequired]
     public string Code { get; init; } = "incorrect-language-code";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeDetails Details { get; init; }
 }

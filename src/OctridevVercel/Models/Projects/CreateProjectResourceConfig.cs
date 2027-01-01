@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Specifies resource override configuration for the project</summary>
 public sealed record CreateProjectResourceConfig : SdkModel
 {
-    /// <summary>The <c>buildMachineType</c> field.</summary>
     [JsonPropertyName("buildMachineType")]
     public CreateProjectResourceConfigBuildMachineType? BuildMachineType { get; init; }
 
-    /// <summary>The <c>fluid</c> field.</summary>
     [JsonPropertyName("fluid")]
     public bool? Fluid { get; init; }
 
@@ -18,11 +16,9 @@ public sealed record CreateProjectResourceConfig : SdkModel
     [JsonPropertyName("functionDefaultRegions")]
     public IReadOnlyList<string>? FunctionDefaultRegions { get; init; }
 
-    /// <summary>The <c>functionDefaultTimeout</c> field.</summary>
     [JsonPropertyName("functionDefaultTimeout")]
     public double? FunctionDefaultTimeout { get; init; }
 
-    /// <summary>The <c>functionDefaultMemoryType</c> field.</summary>
     [JsonPropertyName("functionDefaultMemoryType")]
     public CreateProjectResourceConfigFunctionDefaultMemoryType? FunctionDefaultMemoryType { get; init; }
 
@@ -30,35 +26,27 @@ public sealed record CreateProjectResourceConfig : SdkModel
     [JsonPropertyName("functionZeroConfigFailover")]
     public bool? FunctionZeroConfigFailover { get; init; }
 
-    /// <summary>The <c>elasticConcurrencyEnabled</c> field.</summary>
     [JsonPropertyName("elasticConcurrencyEnabled")]
     public bool? ElasticConcurrencyEnabled { get; init; }
 
-    /// <summary>The <c>buildMachineSelection</c> field.</summary>
     [JsonPropertyName("buildMachineSelection")]
     public CreateProjectResourceConfigBuildMachineSelection? BuildMachineSelection { get; init; }
 
-    /// <summary>The <c>buildMachineElasticLastUpdated</c> field.</summary>
     [JsonPropertyName("buildMachineElasticLastUpdated")]
     public double? BuildMachineElasticLastUpdated { get; init; }
 
-    /// <summary>The <c>buildMachineElasticReason</c> field.</summary>
     [JsonPropertyName("buildMachineElasticReason")]
     public CreateProjectResourceConfigBuildMachineElasticReason? BuildMachineElasticReason { get; init; }
 
-    /// <summary>The <c>buildMachineElasticTransition</c> field.</summary>
     [JsonPropertyName("buildMachineElasticTransition")]
     public CreateProjectResourceConfigBuildMachineElasticTransition? BuildMachineElasticTransition { get; init; }
 
-    /// <summary>The <c>isNSNBDisabled</c> field.</summary>
     [JsonPropertyName("isNSNBDisabled")]
     public bool? IsNsnbDisabled { get; init; }
 
-    /// <summary>The <c>buildQueue</c> field.</summary>
     [JsonPropertyName("buildQueue")]
     public CreateProjectResourceConfigBuildQueue? BuildQueue { get; init; }
 
-    /// <summary>The <c>enableFunctionsBeta</c> field.</summary>
     [JsonPropertyName("enableFunctionsBeta")]
     public bool? EnableFunctionsBeta { get; init; }
 }

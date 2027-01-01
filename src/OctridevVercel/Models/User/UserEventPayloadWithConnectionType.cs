@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithConnectionType : SdkModel
 {
-    /// <summary>The <c>connectionId</c> field.</summary>
     [JsonPropertyName("connectionId")]
     public required string ConnectionId { get; init; }
 
-    /// <summary>The <c>connectionType</c> field.</summary>
     [JsonPropertyName("connectionType")]
     public required string ConnectionType { get; init; }
 }

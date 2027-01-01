@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateProjectResponseEnvTargetPresetJsonConverter))]
 public readonly record struct UpdateProjectResponseEnvTargetPreset(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static UpdateProjectResponseEnvTargetPreset Production { get; } = new("production");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UpdateProjectResponseEnvTargetPreset Preview { get; } = new("preview");
 
-    /// <summary>The value <c>development</c>.</summary>
     public static UpdateProjectResponseEnvTargetPreset Development { get; } = new("development");
 
     /// <summary>Converts a string to a <see cref="UpdateProjectResponseEnvTargetPreset"/>.</summary>

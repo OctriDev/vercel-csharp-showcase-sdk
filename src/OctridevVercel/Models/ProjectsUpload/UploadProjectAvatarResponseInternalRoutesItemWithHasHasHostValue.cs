@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseInternalRoutesItemWithHasHasHostValue</c> object.</summary>
 public sealed record UploadProjectAvatarResponseInternalRoutesItemWithHasHasHostValue : SdkModel
 {
-    /// <summary>The <c>eq</c> field.</summary>
     [JsonPropertyName("eq")]
     public required string Eq { get; init; }
 }

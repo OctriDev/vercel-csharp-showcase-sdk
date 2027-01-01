@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>SegmentDataRuleCondition</c> object.</summary>
 public sealed record SegmentDataRuleCondition : SdkModel
 {
-    /// <summary>The <c>cmp</c> field.</summary>
     [JsonPropertyName("cmp")]
     public required SegmentDataRuleConditionCmp Cmp { get; init; }
 
-    /// <summary>The <c>cmpOptions</c> field.</summary>
     [JsonPropertyName("cmpOptions")]
     public SegmentDataRuleConditionCmpOptions? CmpOptions { get; init; }
 
-    /// <summary>The <c>lhs</c> field.</summary>
     [JsonPropertyName("lhs")]
     public required ISegmentDataRulesItemConditionsItemLhs Lhs { get; init; }
 
-    /// <summary>The <c>rhs</c> field.</summary>
     [JsonPropertyName("rhs")]
     public SegmentDataRulesItemConditionsItemRhs? Rhs { get; init; }
 }

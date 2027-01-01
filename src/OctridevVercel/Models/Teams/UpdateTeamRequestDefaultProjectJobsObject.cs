@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Default job configuration applied to new projects created in this team.</summary>
 public sealed record UpdateTeamRequestDefaultProjectJobsObject : SdkModel
 {
-    /// <summary>The <c>lint</c> field.</summary>
     [JsonPropertyName("lint")]
     public UpdateTeamRequestDefaultProjectJobsObjectLint? Lint { get; init; }
 
-    /// <summary>The <c>typecheck</c> field.</summary>
     [JsonPropertyName("typecheck")]
     public UpdateTeamRequestDefaultProjectJobsObjectTypecheck? Typecheck { get; init; }
 }

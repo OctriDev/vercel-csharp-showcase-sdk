@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetBulkAvailabilityResponseResult</c> object.</summary>
 public sealed record GetBulkAvailabilityResponseResult : SdkModel
 {
     /// <summary>A valid domain name</summary>
     [JsonPropertyName("domain")]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>available</c> field.</summary>
     [JsonPropertyName("available")]
     public required bool Available { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponseDrainsItemFilterV2FilterBasicProject</c> object.</summary>
 public sealed record GetDrainsResponseDrainsItemFilterV2FilterBasicProject : SdkModel
 {
-    /// <summary>The <c>ids</c> field.</summary>
     [JsonPropertyName("ids")]
     public IReadOnlyList<string>? Ids { get; init; }
 }

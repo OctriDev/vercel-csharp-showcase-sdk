@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseCreatorIntegration</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseCreatorIntegration : SdkModel, IUpdateMicrofrontendsResponseCreator
 {
-    /// <summary>The <c>integration</c> field.</summary>
     [JsonPropertyName("integration")]
     public required UpdateMicrofrontendsResponseCreatorIntegrationIntegration Integration { get; init; }
 

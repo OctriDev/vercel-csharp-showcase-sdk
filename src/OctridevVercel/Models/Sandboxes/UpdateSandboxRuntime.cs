@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateSandboxRuntimeJsonConverter))]
 public readonly record struct UpdateSandboxRuntime(string Value)
 {
-    /// <summary>The value <c>node22</c>.</summary>
     public static UpdateSandboxRuntime Node22 { get; } = new("node22");
 
-    /// <summary>The value <c>node24</c>.</summary>
     public static UpdateSandboxRuntime Node24 { get; } = new("node24");
 
-    /// <summary>The value <c>node26</c>.</summary>
     public static UpdateSandboxRuntime Node26 { get; } = new("node26");
 
-    /// <summary>The value <c>python3.13</c>.</summary>
     public static UpdateSandboxRuntime Python313 { get; } = new("python3.13");
 
     /// <summary>Converts a string to a <see cref="UpdateSandboxRuntime"/>.</summary>

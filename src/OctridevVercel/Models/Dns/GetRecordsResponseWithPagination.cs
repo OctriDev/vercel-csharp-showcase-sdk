@@ -13,7 +13,6 @@ public sealed record GetRecordsResponseWithPagination : SdkModel
     [JsonPropertyName("pagination")]
     public required Pagination Pagination { get; init; }
 
-    /// <summary>The <c>records</c> field.</summary>
     [JsonPropertyName("records")]
     public required IReadOnlyList<GetRecordsResponseWithPaginationRecord> Records { get; init; }
 }

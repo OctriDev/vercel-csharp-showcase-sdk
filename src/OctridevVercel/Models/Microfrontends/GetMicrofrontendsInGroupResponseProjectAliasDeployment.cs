@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectAliasDeployment</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectAliasDeployment : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -24,105 +23,81 @@ public sealed record GetMicrofrontendsInGroupResponseProjectAliasDeployment : Sd
         Url = null!;
     }
 
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public IReadOnlyList<string>? Alias { get; init; }
 
-    /// <summary>The <c>aliasAssigned</c> field.</summary>
     [JsonPropertyName("aliasAssigned")]
     public GetMicrofrontendsInGroupResponseProjectAliasDeploymentAliasAssigned? AliasAssigned { get; init; }
 
-    /// <summary>The <c>aliasError</c> field.</summary>
     [JsonPropertyName("aliasError")]
     public GetMicrofrontendsInGroupResponseProjectAliasDeploymentAliasError? AliasError { get; init; }
 
-    /// <summary>The <c>aliasFinal</c> field.</summary>
     [JsonPropertyName("aliasFinal")]
     public string? AliasFinal { get; init; }
 
-    /// <summary>The <c>automaticAliases</c> field.</summary>
     [JsonPropertyName("automaticAliases")]
     public IReadOnlyList<string>? AutomaticAliases { get; init; }
 
-    /// <summary>The <c>branchMatcher</c> field.</summary>
     [JsonPropertyName("branchMatcher")]
     public GetMicrofrontendsInGroupResponseProjectAliasDeploymentBranchMatcher? BranchMatcher { get; init; }
 
-    /// <summary>The <c>buildingAt</c> field.</summary>
     [JsonPropertyName("buildingAt")]
     public double? BuildingAt { get; init; }
 
-    /// <summary>The <c>builds</c> field.</summary>
     [JsonPropertyName("builds")]
     public IReadOnlyList<GetMicrofrontendsInGroupResponseProjectAliasDeploymentBuild>? Builds { get; init; }
 
-    /// <summary>The <c>checksConclusion</c> field.</summary>
     [JsonPropertyName("checksConclusion")]
     public GetMicrofrontendsInGroupResponseProjectAliasDeploymentChecksConclusion? ChecksConclusion { get; init; }
 
-    /// <summary>The <c>checksState</c> field.</summary>
     [JsonPropertyName("checksState")]
     public GetMicrofrontendsInGroupResponseProjectAliasDeploymentChecksState? ChecksState { get; init; }
 
-    /// <summary>The <c>connectBuildsEnabled</c> field.</summary>
     [JsonPropertyName("connectBuildsEnabled")]
     public bool? ConnectBuildsEnabled { get; init; }
 
-    /// <summary>The <c>connectConfigurationId</c> field.</summary>
     [JsonPropertyName("connectConfigurationId")]
     public string? ConnectConfigurationId { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     [JsonRequired]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>createdIn</c> field.</summary>
     [JsonPropertyName("createdIn")]
     [JsonRequired]
     public required string CreatedIn { get; init; }
 
-    /// <summary>The <c>creator</c> field.</summary>
     [JsonPropertyName("creator")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GetMicrofrontendsInGroupResponseProjectAliasDeploymentCreator? Creator { get; init; }
 
-    /// <summary>The <c>deletedAt</c> field.</summary>
     [JsonPropertyName("deletedAt")]
     public double? DeletedAt { get; init; }
 
-    /// <summary>The <c>deploymentHostname</c> field.</summary>
     [JsonPropertyName("deploymentHostname")]
     [JsonRequired]
     public required string DeploymentHostname { get; init; }
 
-    /// <summary>The <c>forced</c> field.</summary>
     [JsonPropertyName("forced")]
     public bool? Forced { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     [JsonRequired]
     public required string Id { get; init; }
 
-    /// <summary>The <c>meta</c> field.</summary>
     [JsonPropertyName("meta")]
     public IReadOnlyDictionary<string, string>? Meta { get; init; }
 
-    /// <summary>The <c>monorepoManager</c> field.</summary>
     [JsonPropertyName("monorepoManager")]
     public string? MonorepoManager { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }
 
-    /// <summary>The <c>oidcTokenClaims</c> field.</summary>
     [JsonPropertyName("oidcTokenClaims")]
     public GetMicrofrontendsInGroupResponseProjectAliasDeploymentOidcTokenClaims? OidcTokenClaims { get; init; }
 
-    /// <summary>The <c>plan</c> field.</summary>
     [JsonPropertyName("plan")]
     [JsonRequired]
     public required GetMicrofrontendsInGroupResponseProjectAliasDeploymentPlan Plan { get; init; }
@@ -131,33 +106,26 @@ public sealed record GetMicrofrontendsInGroupResponseProjectAliasDeployment : Sd
     [JsonPropertyName("previewCommentsEnabled")]
     public bool? PreviewCommentsEnabled { get; init; }
 
-    /// <summary>The <c>private</c> field.</summary>
     [JsonPropertyName("private")]
     [JsonRequired]
     public required bool Private { get; init; }
 
-    /// <summary>The <c>readyAt</c> field.</summary>
     [JsonPropertyName("readyAt")]
     public double? ReadyAt { get; init; }
 
-    /// <summary>The <c>readyState</c> field.</summary>
     [JsonPropertyName("readyState")]
     [JsonRequired]
     public required GetMicrofrontendsInGroupResponseProjectAliasDeploymentReadyState ReadyState { get; init; }
 
-    /// <summary>The <c>readySubstate</c> field.</summary>
     [JsonPropertyName("readySubstate")]
     public GetMicrofrontendsInGroupResponseProjectAliasDeploymentReadySubstate? ReadySubstate { get; init; }
 
-    /// <summary>The <c>requestedAt</c> field.</summary>
     [JsonPropertyName("requestedAt")]
     public double? RequestedAt { get; init; }
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public string? Target { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
@@ -166,7 +134,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectAliasDeployment : Sd
     [JsonRequired]
     public string Type { get; init; } = "LAMBDAS";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     [JsonRequired]
     public required string Url { get; init; }
@@ -175,7 +142,6 @@ public sealed record GetMicrofrontendsInGroupResponseProjectAliasDeployment : Sd
     [JsonPropertyName("userId")]
     public string? UserId { get; init; }
 
-    /// <summary>The <c>withCache</c> field.</summary>
     [JsonPropertyName("withCache")]
     public bool? WithCache { get; init; }
 }

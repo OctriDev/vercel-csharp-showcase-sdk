@@ -8,7 +8,6 @@ public sealed record GetProjectsResponseTrustedSourcesProjectsValueCustomAllowFr
     : SdkModel,
         IGetProjectsResponseTrustedSourcesProjectsValueCustomAllowFrom
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public GetProjectsResponseTrustedSourcesProjectsValueCustomAllowFromWithSlugsPreset? Preset { get; init; }
 

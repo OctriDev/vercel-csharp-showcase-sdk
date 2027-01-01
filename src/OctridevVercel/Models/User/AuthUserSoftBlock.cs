@@ -9,15 +9,12 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record AuthUserSoftBlock : SdkModel
 {
-    /// <summary>The <c>blockedAt</c> field.</summary>
     [JsonPropertyName("blockedAt")]
     public required double BlockedAt { get; init; }
 
-    /// <summary>The <c>blockedDueToOverageType</c> field.</summary>
     [JsonPropertyName("blockedDueToOverageType")]
     public AuthUserSoftBlockBlockedDueToOverageType? BlockedDueToOverageType { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public required AuthUserSoftBlockReason Reason { get; init; }
 

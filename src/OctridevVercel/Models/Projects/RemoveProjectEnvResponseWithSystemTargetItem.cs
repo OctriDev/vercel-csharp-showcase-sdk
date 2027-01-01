@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(RemoveProjectEnvResponseWithSystemTargetItemJsonConverter))]
 public readonly record struct RemoveProjectEnvResponseWithSystemTargetItem(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static RemoveProjectEnvResponseWithSystemTargetItem Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static RemoveProjectEnvResponseWithSystemTargetItem Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static RemoveProjectEnvResponseWithSystemTargetItem Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="RemoveProjectEnvResponseWithSystemTargetItem"/>.</summary>

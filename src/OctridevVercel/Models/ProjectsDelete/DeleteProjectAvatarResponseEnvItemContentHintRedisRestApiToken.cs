@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken
     : SdkModel,
         IDeleteProjectAvatarResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

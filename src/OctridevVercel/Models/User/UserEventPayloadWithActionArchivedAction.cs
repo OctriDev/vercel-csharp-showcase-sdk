@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithActionArchivedActionJsonConverter))]
 public readonly record struct UserEventPayloadWithActionArchivedAction(string Value)
 {
-    /// <summary>The value <c>archived</c>.</summary>
     public static UserEventPayloadWithActionArchivedAction Archived { get; } = new("archived");
 
-    /// <summary>The value <c>created</c>.</summary>
     public static UserEventPayloadWithActionArchivedAction Created { get; } = new("created");
 
-    /// <summary>The value <c>deleted</c>.</summary>
     public static UserEventPayloadWithActionArchivedAction Deleted { get; } = new("deleted");
 
-    /// <summary>The value <c>unarchived</c>.</summary>
     public static UserEventPayloadWithActionArchivedAction Unarchived { get; } = new("unarchived");
 
-    /// <summary>The value <c>updated</c>.</summary>
     public static UserEventPayloadWithActionArchivedAction Updated { get; } = new("updated");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithActionArchivedAction"/>.</summary>

@@ -6,31 +6,24 @@ namespace OctridevVercel;
 /// <summary>Vercel CI check run without a parent <c>check</c> (no <c>checkId</c> field).</summary>
 public sealed record ListCheckRunsResponseRunsItemWithoutCheckId : SdkModel, IListCheckRunsResponseRunsItem
 {
-    /// <summary>The <c>blocks</c> field.</summary>
     [JsonPropertyName("blocks")]
     public ListCheckRunsResponseRunsItemWithoutCheckIdBlocks? Blocks { get; init; }
 
-    /// <summary>The <c>completedAt</c> field.</summary>
     [JsonPropertyName("completedAt")]
     public double? CompletedAt { get; init; }
 
-    /// <summary>The <c>conclusion</c> field.</summary>
     [JsonPropertyName("conclusion")]
     public ListCheckRunsResponseRunsItemWithoutCheckIdConclusion? Conclusion { get; init; }
 
-    /// <summary>The <c>conclusionText</c> field.</summary>
     [JsonPropertyName("conclusionText")]
     public string? ConclusionText { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public required string DeploymentId { get; init; }
 
-    /// <summary>The <c>expectationRef</c> field.</summary>
     [JsonPropertyName("expectationRef")]
     public ListCheckRunsResponseRunsItemWithoutCheckIdExpectationRef? ExpectationRef { get; init; }
 
@@ -38,63 +31,48 @@ public sealed record ListCheckRunsResponseRunsItemWithoutCheckId : SdkModel, ILi
     [JsonPropertyName("expectationRevision")]
     public double? ExpectationRevision { get; init; }
 
-    /// <summary>The <c>externalId</c> field.</summary>
     [JsonPropertyName("externalId")]
     public string? ExternalId { get; init; }
 
-    /// <summary>The <c>externalUrl</c> field.</summary>
     [JsonPropertyName("externalUrl")]
     public string? ExternalUrl { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     public IReadOnlyDictionary<string, JsonNode?>? Output { get; init; }
 
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public required string OwnerId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>requires</c> field.</summary>
     [JsonPropertyName("requires")]
     public ListCheckRunsResponseRunsItemWithoutCheckIdRequires? Requires { get; init; }
 
-    /// <summary>The <c>startedAt</c> field.</summary>
     [JsonPropertyName("startedAt")]
     public double? StartedAt { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required ListCheckRunsResponseRunsItemWithoutCheckIdStatus Status { get; init; }
 
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public IReadOnlyList<string>? Targets { get; init; }
 
-    /// <summary>The <c>taskSummary</c> field.</summary>
     [JsonPropertyName("taskSummary")]
     public ListCheckRunsResponseRunsItemWithoutCheckIdTaskSummary? TaskSummary { get; init; }
 
-    /// <summary>The <c>timeout</c> field.</summary>
     [JsonPropertyName("timeout")]
     public required double Timeout { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required IListCheckRunsResponseRunsItemWithoutCheckIdSource Source { get; init; }
 }

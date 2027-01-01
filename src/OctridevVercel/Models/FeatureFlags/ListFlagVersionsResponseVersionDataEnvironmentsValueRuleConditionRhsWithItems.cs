@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListFlagVersionsResponseVersionDataEnvironmentsValueRuleConditionRhsWithItems</c> object.
-/// </summary>
 public sealed record ListFlagVersionsResponseVersionDataEnvironmentsValueRuleConditionRhsWithItems : SdkModel
 {
-    /// <summary>The <c>items</c> field.</summary>
     [JsonPropertyName("items")]
     public required IReadOnlyList<IListFlagVersionsResponseVersionDataEnvironmentsValueRuleConditionRhsWithItemsItem> Items { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required ListFlagVersionsResponseVersionDataEnvironmentsValueRuleConditionRhsWithItemsType Type { get; init; }
 }

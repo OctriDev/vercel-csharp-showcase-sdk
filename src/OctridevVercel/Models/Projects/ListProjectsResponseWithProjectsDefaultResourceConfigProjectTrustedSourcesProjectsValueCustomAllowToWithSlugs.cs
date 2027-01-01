@@ -8,7 +8,6 @@ public sealed record ListProjectsResponseWithProjectsDefaultResourceConfigProjec
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectTrustedSourcesProjectsValueCustomAllowTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public ListProjectsResponseWithProjectsDefaultResourceConfigProjectTrustedSourcesProjectsCustomAllowToWithSlugsPreset? Preset { get; init; }
 

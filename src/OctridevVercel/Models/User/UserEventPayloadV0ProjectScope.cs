@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadV0ProjectScopeJsonConverter))]
 public readonly record struct UserEventPayloadV0ProjectScope(string Value)
 {
-    /// <summary>The value <c>account</c>.</summary>
     public static UserEventPayloadV0ProjectScope Account { get; } = new("account");
 
-    /// <summary>The value <c>project-only</c>.</summary>
     public static UserEventPayloadV0ProjectScope ProjectOnly { get; } = new("project-only");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadV0ProjectScope"/>.</summary>

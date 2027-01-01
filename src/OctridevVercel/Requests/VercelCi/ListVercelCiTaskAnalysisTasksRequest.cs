@@ -6,10 +6,8 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="VercelCiClient.ListTaskAnalysisTasksAsync"/>.</summary>
 public sealed record ListVercelCiTaskAnalysisTasksRequest
 {
-    /// <summary>The <c>cursor</c> field.</summary>
     public string? Cursor { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public string? Limit { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

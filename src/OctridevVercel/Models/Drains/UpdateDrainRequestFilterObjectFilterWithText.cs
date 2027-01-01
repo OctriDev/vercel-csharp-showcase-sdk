@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainRequestFilterObjectFilterWithText</c> object.</summary>
 public sealed record UpdateDrainRequestFilterObjectFilterWithText : SdkModel, IUpdateDrainRequestFilterObjectFilter
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 
-    /// <summary>The <c>text</c> field.</summary>
     [JsonPropertyName("text")]
     public required string Text { get; init; }
 }

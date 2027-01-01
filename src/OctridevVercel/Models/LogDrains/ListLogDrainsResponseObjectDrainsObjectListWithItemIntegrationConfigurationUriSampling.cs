@@ -3,20 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSampling</c> object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSampling : SdkModel
 {
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriSamplingEnv? Env { get; init; }
 
-    /// <summary>The <c>rate</c> field.</summary>
     [JsonPropertyName("rate")]
     public required double Rate { get; init; }
 
-    /// <summary>The <c>requestPath</c> field.</summary>
     [JsonPropertyName("requestPath")]
     public string? RequestPath { get; init; }
 

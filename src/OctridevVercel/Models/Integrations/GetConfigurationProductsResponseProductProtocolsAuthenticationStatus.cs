@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationProductsResponseProductProtocolsAuthenticationStatusJsonConverter))]
 public readonly record struct GetConfigurationProductsResponseProductProtocolsAuthenticationStatus(string Value)
 {
-    /// <summary>The value <c>disabled</c>.</summary>
     public static GetConfigurationProductsResponseProductProtocolsAuthenticationStatus Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static GetConfigurationProductsResponseProductProtocolsAuthenticationStatus Enabled { get; } = new("enabled");
 
     /// <summary>

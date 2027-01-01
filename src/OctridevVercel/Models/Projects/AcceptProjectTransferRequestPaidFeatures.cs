@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AcceptProjectTransferRequestPaidFeatures</c> object.</summary>
 public sealed record AcceptProjectTransferRequestPaidFeatures : SdkModel, IClearable
 {
-    /// <summary>The <c>concurrentBuilds</c> field.</summary>
     [JsonPropertyName("concurrentBuilds")]
     public long? ConcurrentBuilds { get; init; }
 
-    /// <summary>The <c>passwordProtection</c> field.</summary>
     [JsonPropertyName("passwordProtection")]
     public bool? PasswordProtection { get; init; }
 
-    /// <summary>The <c>previewDeploymentSuffix</c> field.</summary>
     [JsonPropertyName("previewDeploymentSuffix")]
     public bool? PreviewDeploymentSuffix { get; init; }
 

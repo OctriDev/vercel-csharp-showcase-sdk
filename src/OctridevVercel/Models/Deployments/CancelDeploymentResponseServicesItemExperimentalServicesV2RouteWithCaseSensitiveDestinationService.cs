@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveDestinationService</c>
-/// object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2RouteWithCaseSensitiveDestinationService
     : SdkModel
 {
@@ -14,7 +10,6 @@ public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2R
     [JsonPropertyName("path")]
     public string? Path { get; init; }
 
-    /// <summary>The <c>service</c> field.</summary>
     [JsonPropertyName("service")]
     public required string Service { get; init; }
 

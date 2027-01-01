@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesEnvValue</c> object.</summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesEnvValue : SdkModel
 {
-    /// <summary>The <c>service</c> field.</summary>
     [JsonPropertyName("service")]
     public required string Service { get; init; }
 

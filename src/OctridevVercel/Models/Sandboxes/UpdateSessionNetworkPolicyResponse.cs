@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSessionNetworkPolicyResponse</c> object.</summary>
 public sealed record UpdateSessionNetworkPolicyResponse : SdkModel
 {
     /// <summary>

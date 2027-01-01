@@ -22,19 +22,15 @@ public sealed record UserEventPayloadWithFromPlan : SdkModel
     [JsonPropertyName("stripeOrganisation")]
     public string? StripeOrganisation { get; init; }
 
-    /// <summary>The <c>fromPlan</c> field.</summary>
     [JsonPropertyName("fromPlan")]
     public required UserEventPayloadWithFromPlanFromPlan FromPlan { get; init; }
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     public required string ResourceId { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>toPlan</c> field.</summary>
     [JsonPropertyName("toPlan")]
     public required UserEventPayloadWithFromPlanToPlan ToPlan { get; init; }
 }

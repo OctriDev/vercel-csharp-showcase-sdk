@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasManualProvisioningStateJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasManualProvisioningState(string Value)
 {
-    /// <summary>The value <c>COMPLETE</c>.</summary>
     public static CreateDeploymentResponseLambdasManualProvisioningState Complete { get; } = new("COMPLETE");
 
-    /// <summary>The value <c>PENDING</c>.</summary>
     public static CreateDeploymentResponseLambdasManualProvisioningState Pending { get; } = new("PENDING");
 
-    /// <summary>The value <c>TIMEOUT</c>.</summary>
     public static CreateDeploymentResponseLambdasManualProvisioningState Timeout { get; } = new("TIMEOUT");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentResponseLambdasManualProvisioningState"/>.</summary>

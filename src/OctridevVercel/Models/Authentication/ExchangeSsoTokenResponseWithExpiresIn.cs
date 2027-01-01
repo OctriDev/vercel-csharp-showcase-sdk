@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ExchangeSsoTokenResponseWithExpiresIn</c> object.</summary>
 public sealed record ExchangeSsoTokenResponseWithExpiresIn : SdkModel, IExchangeSsoTokenResponse
 {
-    /// <summary>The <c>access_token</c> field.</summary>
     [JsonPropertyName("access_token")]
     public required string AccessToken { get; init; }
 
-    /// <summary>The <c>expires_in</c> field.</summary>
     [JsonPropertyName("expires_in")]
     public required double ExpiresIn { get; init; }
 
-    /// <summary>The <c>id_token</c> field.</summary>
     [JsonPropertyName("id_token")]
     public required string IdToken { get; init; }
 
-    /// <summary>The <c>refresh_token</c> field.</summary>
     [JsonPropertyName("refresh_token")]
     public required string RefreshToken { get; init; }
 
-    /// <summary>The <c>token_type</c> field.</summary>
     [JsonPropertyName("token_type")]
     public required string TokenType { get; init; }
 }

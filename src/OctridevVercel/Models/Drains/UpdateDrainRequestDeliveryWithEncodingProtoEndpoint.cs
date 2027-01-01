@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateDrainRequestDeliveryWithEncodingProtoEndpoint</c> object.</summary>
 public sealed record UpdateDrainRequestDeliveryWithEncodingProtoEndpoint : SdkModel
 {
-    /// <summary>The <c>traces</c> field.</summary>
     [JsonPropertyName("traces")]
     public required string Traces { get; init; }
 }

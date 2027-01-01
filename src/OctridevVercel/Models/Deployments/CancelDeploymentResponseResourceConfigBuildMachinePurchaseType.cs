@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseResourceConfigBuildMachinePurchaseTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseResourceConfigBuildMachinePurchaseType(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachinePurchaseType Basic { get; } = new("basic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachinePurchaseType Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachinePurchaseType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static CancelDeploymentResponseResourceConfigBuildMachinePurchaseType Turbo { get; } = new("turbo");
 
     /// <summary>

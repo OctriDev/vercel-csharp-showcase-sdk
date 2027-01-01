@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectServiceServiceTypeJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectServiceServiceType(string Value)
 {
-    /// <summary>The value <c>cron</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectServiceServiceType Cron { get; } = new("cron");
 
-    /// <summary>The value <c>job</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectServiceServiceType Job { get; } = new("job");
 
-    /// <summary>The value <c>web</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectServiceServiceType Web { get; } = new("web");
 
-    /// <summary>The value <c>worker</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectServiceServiceType Worker { get; } = new("worker");
 
     /// <summary>

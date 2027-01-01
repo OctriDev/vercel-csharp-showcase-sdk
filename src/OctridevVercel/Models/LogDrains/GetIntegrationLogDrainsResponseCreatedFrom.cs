@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetIntegrationLogDrainsResponseCreatedFromJsonConverter))]
 public readonly record struct GetIntegrationLogDrainsResponseCreatedFrom(string Value)
 {
-    /// <summary>The value <c>integration</c>.</summary>
     public static GetIntegrationLogDrainsResponseCreatedFrom Integration { get; } = new("integration");
 
-    /// <summary>The value <c>self-served</c>.</summary>
     public static GetIntegrationLogDrainsResponseCreatedFrom SelfServed { get; } = new("self-served");
 
     /// <summary>Converts a string to a <see cref="GetIntegrationLogDrainsResponseCreatedFrom"/>.</summary>

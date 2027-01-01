@@ -14,31 +14,24 @@ public sealed record UpdateDeploymentCheckRunRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>externalId</c> field.</summary>
     [JsonPropertyName("externalId")]
     public string? ExternalId { get; init; }
 
-    /// <summary>The <c>externalUrl</c> field.</summary>
     [JsonPropertyName("externalUrl")]
     public string? ExternalUrl { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public UpdateDeploymentCheckRunStatus? Status { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     public IReadOnlyDictionary<string, JsonNode?>? Output { get; init; }
 
-    /// <summary>The <c>completedAt</c> field.</summary>
     [JsonPropertyName("completedAt")]
     public double? CompletedAt { get; init; }
 
-    /// <summary>The <c>conclusion</c> field.</summary>
     [JsonPropertyName("conclusion")]
     public UpdateDeploymentCheckRunConclusion? Conclusion { get; init; }
 
-    /// <summary>The <c>conclusionText</c> field.</summary>
     [JsonPropertyName("conclusionText")]
     public string? ConclusionText { get; init; }
 

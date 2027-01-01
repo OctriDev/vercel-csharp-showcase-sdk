@@ -9,11 +9,9 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetDomainConfigResponseRecommendedIpv4 : SdkModel
 {
-    /// <summary>The <c>rank</c> field.</summary>
     [JsonPropertyName("rank")]
     public required double Rank { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required IReadOnlyList<string> Value { get; init; }
 }

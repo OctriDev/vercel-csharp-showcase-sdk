@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseRoutesItemWithHandleHandleJsonConverter))]
 public readonly record struct CancelDeploymentResponseRoutesItemWithHandleHandle(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static CancelDeploymentResponseRoutesItemWithHandleHandle Error { get; } = new("error");
 
-    /// <summary>The value <c>filesystem</c>.</summary>
     public static CancelDeploymentResponseRoutesItemWithHandleHandle Filesystem { get; } = new("filesystem");
 
-    /// <summary>The value <c>hit</c>.</summary>
     public static CancelDeploymentResponseRoutesItemWithHandleHandle Hit { get; } = new("hit");
 
-    /// <summary>The value <c>miss</c>.</summary>
     public static CancelDeploymentResponseRoutesItemWithHandleHandle Miss { get; } = new("miss");
 
-    /// <summary>The value <c>resource</c>.</summary>
     public static CancelDeploymentResponseRoutesItemWithHandleHandle Resource { get; } = new("resource");
 
-    /// <summary>The value <c>rewrite</c>.</summary>
     public static CancelDeploymentResponseRoutesItemWithHandleHandle Rewrite { get; } = new("rewrite");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseRoutesItemWithHandleHandle"/>.</summary>

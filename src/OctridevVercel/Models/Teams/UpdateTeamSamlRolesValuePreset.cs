@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamSamlRolesValuePresetJsonConverter))]
 public readonly record struct UpdateTeamSamlRolesValuePreset(string Value)
 {
-    /// <summary>The value <c>OWNER</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset Owner { get; } = new("OWNER");
 
-    /// <summary>The value <c>MEMBER</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset Member { get; } = new("MEMBER");
 
-    /// <summary>The value <c>DEVELOPER</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset Developer { get; } = new("DEVELOPER");
 
-    /// <summary>The value <c>SECURITY</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset Security { get; } = new("SECURITY");
 
-    /// <summary>The value <c>BILLING</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset Billing { get; } = new("BILLING");
 
-    /// <summary>The value <c>VIEWER</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset Viewer { get; } = new("VIEWER");
 
-    /// <summary>The value <c>VIEWER_FOR_PLUS</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset ViewerForPlus { get; } = new("VIEWER_FOR_PLUS");
 
-    /// <summary>The value <c>CONTRIBUTOR</c>.</summary>
     public static UpdateTeamSamlRolesValuePreset Contributor { get; } = new("CONTRIBUTOR");
 
     /// <summary>Converts a string to a <see cref="UpdateTeamSamlRolesValuePreset"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RequestAccessToTeamResponseGithub</c> object.</summary>
 public sealed record RequestAccessToTeamResponseGithub : SdkModel
 {
-    /// <summary>The <c>login</c> field.</summary>
     [JsonPropertyName("login")]
     public string? Login { get; init; }
 }

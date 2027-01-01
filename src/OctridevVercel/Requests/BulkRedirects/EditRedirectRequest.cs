@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="BulkRedirectsClient.EditRedirectAsync"/>.</summary>
 public sealed record EditRedirectRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectId { get; init; }
 
@@ -18,7 +17,6 @@ public sealed record EditRedirectRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 

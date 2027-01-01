@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSharedEnvVariableResponseCreated</c> object.</summary>
 public sealed record CreateSharedEnvVariableResponseCreated : SdkModel
 {
     /// <summary>whether or not this env varible applies to custom environments</summary>
@@ -54,7 +53,6 @@ public sealed record CreateSharedEnvVariableResponseCreated : SdkModel
     [JsonPropertyName("lastEditedByDisplayName")]
     public string? LastEditedByDisplayName { get; init; }
 
-    /// <summary>The <c>lastEditedByPrincipal</c> field.</summary>
     [JsonPropertyName("lastEditedByPrincipal")]
     public ICreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal? LastEditedByPrincipal { get; init; }
 

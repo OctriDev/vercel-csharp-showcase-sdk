@@ -3,21 +3,15 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHas</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHas
     : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public string? Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHasType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteHasValue? Value { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateIntegrationStoreDirectResponseStoreProductResourceLink</c> object.</summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductResourceLink : SdkModel
 {
-    /// <summary>The <c>href</c> field.</summary>
     [JsonPropertyName("href")]
     public required string Href { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public required string Title { get; init; }
 }

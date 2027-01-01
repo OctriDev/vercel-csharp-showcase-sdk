@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(DeleteProjectAvatarResponseTargetsValueReadyStateJsonConverter))]
 public readonly record struct DeleteProjectAvatarResponseTargetsValueReadyState(string Value)
 {
-    /// <summary>The value <c>BLOCKED</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueReadyState Blocked { get; } = new("BLOCKED");
 
-    /// <summary>The value <c>BUILDING</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueReadyState Building { get; } = new("BUILDING");
 
-    /// <summary>The value <c>CANCELED</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueReadyState Canceled { get; } = new("CANCELED");
 
-    /// <summary>The value <c>ERROR</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueReadyState Error { get; } = new("ERROR");
 
-    /// <summary>The value <c>INITIALIZING</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueReadyState Initializing { get; } = new("INITIALIZING");
 
-    /// <summary>The value <c>QUEUED</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueReadyState Queued { get; } = new("QUEUED");
 
-    /// <summary>The value <c>READY</c>.</summary>
     public static DeleteProjectAvatarResponseTargetsValueReadyState Ready { get; } = new("READY");
 
     /// <summary>Converts a string to a <see cref="DeleteProjectAvatarResponseTargetsValueReadyState"/>.</summary>

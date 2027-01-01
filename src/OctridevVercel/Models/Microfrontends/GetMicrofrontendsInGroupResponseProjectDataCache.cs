@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectDataCache</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectDataCache : SdkModel
 {
-    /// <summary>The <c>storageSizeBytes</c> field.</summary>
     [JsonPropertyName("storageSizeBytes")]
     public double? StorageSizeBytes { get; init; }
 
-    /// <summary>The <c>unlimited</c> field.</summary>
     [JsonPropertyName("unlimited")]
     public bool? Unlimited { get; init; }
 
-    /// <summary>The <c>userDisabled</c> field.</summary>
     [JsonPropertyName("userDisabled")]
     public required bool UserDisabled { get; init; }
 }

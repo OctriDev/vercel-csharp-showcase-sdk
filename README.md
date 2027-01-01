@@ -8,8 +8,11 @@ Vercel combines the best developer experience with an obsessive focus on end-use
 
 ## Installation
 
+Clone the repository next to your project and reference it:
+
 ```sh
-dotnet add package OctridevVercel --version 0.0.1
+git clone https://github.com/OctriDev/vercel-csharp-showcase-sdk.git
+dotnet add reference vercel-csharp-showcase-sdk/src/OctridevVercel/OctridevVercel.csproj
 ```
 
 It runs on .NET 10, and on every platform that implements .NET Standard 2.0, .NET Framework 4.7.2 included. Your project needs C# 11 or later, because the requests are records with `required` and `init` members. .NET Framework projects start at C# 7.3: set `<LangVersion>latest</LangVersion>` there, with a .NET SDK that has C# 11.
@@ -189,7 +192,7 @@ await client.Dns.UpdateRecordAsync("rec_2qn7pzrx89yxy34vezpd31y9", new UpdateRec
 A file is a `FileUpload`, made from a stream or from bytes. The stream is read when the request is sent, and stays open:
 
 ```csharp
-using var stream = File.OpenRead("report.pdf");
+using var stream = File.OpenRead("file.bin");
 await client.Artifacts.UploadAsync("12HKQaOmR5t5Uy6vdcQsNIiZgHGB", new UploadArtifactRequest { Body = FileUpload.FromStream(stream) });
 ```
 
@@ -209,6 +212,10 @@ await contents.CopyToAsync(file);
 - A value of an enumeration that this version does not know is kept as received.
 - A field that can be one of several types is read with a type pattern. An object of a type this version does not know arrives as the `Unknown…` type beside them, with its JSON.
 
+## Errors after a successful status
+
+The API can answer with a successful status and then report an error, in the body or in the middle of a stream. The call or the loop then throws an `SdkApiException`. `Code` holds the code the API gives and `Body` what it sent.
+
 ## Project layout
 
 - `src/OctridevVercel/Resources`: the methods, one class for each group of operations.
@@ -225,6 +232,8 @@ Build with `dotnet build`, test with `dotnet test`.
 
 ## Links
 
+- [Source repository](https://github.com/OctriDev/vercel-csharp-showcase-sdk)
+- [Issue tracker](https://github.com/OctriDev/vercel-csharp-showcase-sdk/issues)
 - [Support](https://vercel.com/support)
 
 <!-- sdk-studio-mock-tests -->

@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PatchUrlProtectionBypassBodyWithOverrideOverrideActionJsonConverter))]
 public readonly record struct PatchUrlProtectionBypassBodyWithOverrideOverrideAction(string Value)
 {
-    /// <summary>The value <c>create</c>.</summary>
     public static PatchUrlProtectionBypassBodyWithOverrideOverrideAction Create { get; } = new("create");
 
-    /// <summary>The value <c>revoke</c>.</summary>
     public static PatchUrlProtectionBypassBodyWithOverrideOverrideAction Revoke { get; } = new("revoke");
 
     /// <summary>Converts a string to a <see cref="PatchUrlProtectionBypassBodyWithOverrideOverrideAction"/>.</summary>

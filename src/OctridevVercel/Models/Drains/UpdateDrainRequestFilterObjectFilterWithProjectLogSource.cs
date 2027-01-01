@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDrainRequestFilterObjectFilterWithProjectLogSourceJsonConverter))]
 public readonly record struct UpdateDrainRequestFilterObjectFilterWithProjectLogSource(string Value)
 {
-    /// <summary>The value <c>build</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectLogSource Build { get; } = new("build");
 
-    /// <summary>The value <c>edge</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectLogSource Edge { get; } = new("edge");
 
-    /// <summary>The value <c>lambda</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectLogSource Lambda { get; } = new("lambda");
 
-    /// <summary>The value <c>static</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectLogSource Static { get; } = new("static");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectLogSource External { get; } = new("external");
 
-    /// <summary>The value <c>firewall</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectLogSource Firewall { get; } = new("firewall");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static UpdateDrainRequestFilterObjectFilterWithProjectLogSource Redirect { get; } = new("redirect");
 
     /// <summary>

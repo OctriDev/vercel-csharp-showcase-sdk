@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetStorageStoresByIdResponseStore</c> object.</summary>
 public sealed record GetStorageStoresByIdResponseStore : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,25 +18,20 @@ public sealed record GetStorageStoresByIdResponseStore : SdkModel
         ProjectsMetadata = null!;
     }
 
-    /// <summary>The <c>projectFilter</c> field.</summary>
     [JsonPropertyName("projectFilter")]
     public GetStorageStoresByIdResponseStoreProjectFilter? ProjectFilter { get; init; }
 
-    /// <summary>The <c>projectsMetadata</c> field.</summary>
     [JsonPropertyName("projectsMetadata")]
     [JsonRequired]
     public required IReadOnlyList<GetStorageStoresByIdResponseStoreProjectsMetadata> ProjectsMetadata { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GetStorageStoresByIdResponseStoreStatus? Status { get; init; }
 
-    /// <summary>The <c>totalConnectedProjects</c> field.</summary>
     [JsonPropertyName("totalConnectedProjects")]
     public double? TotalConnectedProjects { get; init; }
 
-    /// <summary>The <c>usageQuotaExceeded</c> field.</summary>
     [JsonPropertyName("usageQuotaExceeded")]
     [JsonRequired]
     public required bool UsageQuotaExceeded { get; init; }

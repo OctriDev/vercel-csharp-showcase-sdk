@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagEnvironmentsValueFallthroughWithStartTimestampBase</c> object.</summary>
 public sealed record UpdateFlagEnvironmentsValueFallthroughWithStartTimestampBase : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,17 +19,14 @@ public sealed record UpdateFlagEnvironmentsValueFallthroughWithStartTimestampBas
         Attribute = null!;
     }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required JsonNode? Type { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     [JsonRequired]
     public required string Kind { get; init; }
 
-    /// <summary>The <c>attribute</c> field.</summary>
     [JsonPropertyName("attribute")]
     [JsonRequired]
     public required string Attribute { get; init; }

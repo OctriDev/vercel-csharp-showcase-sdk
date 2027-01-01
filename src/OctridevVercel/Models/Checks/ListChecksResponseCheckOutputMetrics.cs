@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListChecksResponseCheckOutputMetrics</c> object.</summary>
 public sealed record ListChecksResponseCheckOutputMetrics : SdkModel
 {
-    /// <summary>The <c>CLS</c> field.</summary>
     [JsonPropertyName("CLS")]
     public required ListChecksResponseCheckOutputMetricsCls Cls { get; init; }
 
-    /// <summary>The <c>FCP</c> field.</summary>
     [JsonPropertyName("FCP")]
     public required ListChecksResponseCheckOutputMetricsFcp Fcp { get; init; }
 
-    /// <summary>The <c>LCP</c> field.</summary>
     [JsonPropertyName("LCP")]
     public required ListChecksResponseCheckOutputMetricsLcp Lcp { get; init; }
 
-    /// <summary>The <c>TBT</c> field.</summary>
     [JsonPropertyName("TBT")]
     public required ListChecksResponseCheckOutputMetricsTbt Tbt { get; init; }
 
-    /// <summary>The <c>virtualExperienceScore</c> field.</summary>
     [JsonPropertyName("virtualExperienceScore")]
     public ListChecksResponseCheckOutputMetricsVirtualExperienceScore? VirtualExperienceScore { get; init; }
 }

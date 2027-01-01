@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetVercelCiTaskLogsResponseTask</c> object.</summary>
 public sealed record GetVercelCiTaskLogsResponseTask : SdkModel
 {
-    /// <summary>The <c>jobDefinitionId</c> field.</summary>
     [JsonPropertyName("jobDefinitionId")]
     public required string JobDefinitionId { get; init; }
 
-    /// <summary>The <c>jobName</c> field.</summary>
     [JsonPropertyName("jobName")]
     public required string JobName { get; init; }
 
-    /// <summary>The <c>jobRunAttempt</c> field.</summary>
     [JsonPropertyName("jobRunAttempt")]
     public required double JobRunAttempt { get; init; }
 
-    /// <summary>The <c>taskDefinitionId</c> field.</summary>
     [JsonPropertyName("taskDefinitionId")]
     public required string TaskDefinitionId { get; init; }
 
-    /// <summary>The <c>taskName</c> field.</summary>
     [JsonPropertyName("taskName")]
     public required string TaskName { get; init; }
 
-    /// <summary>The <c>taskRunAttempt</c> field.</summary>
     [JsonPropertyName("taskRunAttempt")]
     public double? TaskRunAttempt { get; init; }
 
-    /// <summary>The <c>conclusion</c> field.</summary>
     [JsonPropertyName("conclusion")]
     public IGetVercelCiTaskLogsResponseTasksItemConclusion? Conclusion { get; init; }
 
-    /// <summary>The <c>lines</c> field.</summary>
     [JsonPropertyName("lines")]
     public required IReadOnlyList<GetVercelCiTaskLogsResponseTaskLine> Lines { get; init; }
 }

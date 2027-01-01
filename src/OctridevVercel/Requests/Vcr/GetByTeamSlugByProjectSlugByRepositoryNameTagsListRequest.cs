@@ -8,7 +8,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetByTeamSlugByProjectSlugByRepositoryNameTagsListRequest
 {
-    /// <summary>The <c>n</c> field.</summary>
     public long? N { get; init; }
 
     /// <summary>Opaque pagination cursor returned by a previous list response.</summary>

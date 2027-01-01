@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithBulkRedirectsLimit : SdkModel
 {
-    /// <summary>The <c>bulkRedirectsLimit</c> field.</summary>
     [JsonPropertyName("bulkRedirectsLimit")]
     public required double BulkRedirectsLimit { get; init; }
 
-    /// <summary>The <c>prevBulkRedirectsLimit</c> field.</summary>
     [JsonPropertyName("prevBulkRedirectsLimit")]
     public required double PrevBulkRedirectsLimit { get; init; }
 
-    /// <summary>The <c>project</c> field.</summary>
     [JsonPropertyName("project")]
     public required UserEventPayloadWithBulkRedirectsLimitProject Project { get; init; }
 }

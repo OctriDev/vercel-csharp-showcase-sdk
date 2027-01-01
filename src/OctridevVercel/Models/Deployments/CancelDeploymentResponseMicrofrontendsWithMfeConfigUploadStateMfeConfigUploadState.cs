@@ -25,13 +25,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadStateJsonConverter))]
 public readonly record struct CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState(string Value)
 {
-    /// <summary>The value <c>no_config</c>.</summary>
     public static CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState NoConfig { get; } = new("no_config");
 
-    /// <summary>The value <c>success</c>.</summary>
     public static CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState Success { get; } = new("success");
 
-    /// <summary>The value <c>waiting_on_build</c>.</summary>
     public static CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState WaitingOnBuild { get; } = new("waiting_on_build");
 
     /// <summary>

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlug : SdkModel
 {
-    /// <summary>The <c>privateModel</c> field.</summary>
     [JsonPropertyName("privateModel")]
     public required UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlugPrivateModel PrivateModel { get; init; }
 }

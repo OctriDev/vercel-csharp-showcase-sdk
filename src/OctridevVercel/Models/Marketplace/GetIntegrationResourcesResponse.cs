@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationResourcesResponse</c> object.</summary>
 public sealed record GetIntegrationResourcesResponse : SdkModel
 {
-    /// <summary>The <c>resources</c> field.</summary>
     [JsonPropertyName("resources")]
     public required IReadOnlyList<GetIntegrationResourcesResponseResource> Resources { get; init; }
 }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListCheckRunsResponse</c> object.</summary>
 public sealed record ListCheckRunsResponse : SdkModel
 {
-    /// <summary>The <c>runs</c> field.</summary>
     [JsonPropertyName("runs")]
     public required IReadOnlyList<IListCheckRunsResponseRunsItem> Runs { get; init; }
 }

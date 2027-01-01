@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType(string Value)
 {
-    /// <summary>The value <c>endsWith</c>.</summary>
     public static UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType EndsWith { get; } = new("endsWith");
 
-    /// <summary>The value <c>equals</c>.</summary>
     public static UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType EqualsOption { get; } = new("equals");
 
-    /// <summary>The value <c>startsWith</c>.</summary>
     public static UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType StartsWith { get; } = new("startsWith");
 
     /// <summary>

@@ -3,36 +3,28 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagVersionsResponseVersionDataEnvironmentsValueFallthroughRollout</c> object.</summary>
 public sealed record ListFlagVersionsResponseVersionDataEnvironmentsValueFallthroughRollout
     : SdkModel,
         IListFlagVersionsResponseVersionDataEnvironmentsValueFallthrough
 {
-    /// <summary>The <c>base</c> field.</summary>
     [JsonPropertyName("base")]
     public required ListFlagVersionsResponseVersionDataEnvironmentsValueFallthroughRolloutBase Base { get; init; }
 
-    /// <summary>The <c>defaultVariantId</c> field.</summary>
     [JsonPropertyName("defaultVariantId")]
     public required string DefaultVariantId { get; init; }
 
-    /// <summary>The <c>finalPromille</c> field.</summary>
     [JsonPropertyName("finalPromille")]
     public double? FinalPromille { get; init; }
 
-    /// <summary>The <c>rollFromVariantId</c> field.</summary>
     [JsonPropertyName("rollFromVariantId")]
     public required string RollFromVariantId { get; init; }
 
-    /// <summary>The <c>rollToVariantId</c> field.</summary>
     [JsonPropertyName("rollToVariantId")]
     public required string RollToVariantId { get; init; }
 
-    /// <summary>The <c>slots</c> field.</summary>
     [JsonPropertyName("slots")]
     public required IReadOnlyList<ListFlagVersionsResponseVersionDataEnvironmentsValueFallthroughRolloutSlot> Slots { get; init; }
 
-    /// <summary>The <c>startTimestamp</c> field.</summary>
     [JsonPropertyName("startTimestamp")]
     public required double StartTimestamp { get; init; }
 

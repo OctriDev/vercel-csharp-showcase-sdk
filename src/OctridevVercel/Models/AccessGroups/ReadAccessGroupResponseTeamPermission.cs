@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ReadAccessGroupResponseTeamPermissionJsonConverter))]
 public readonly record struct ReadAccessGroupResponseTeamPermission(string Value)
 {
-    /// <summary>The value <c>AiGatewayBudgetManager</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission AiGatewayBudgetManager { get; } = new("AiGatewayBudgetManager");
 
-    /// <summary>The value <c>AiGatewayCredits</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission AiGatewayCredits { get; } = new("AiGatewayCredits");
 
-    /// <summary>The value <c>AiGatewaySettings</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission AiGatewaySettings { get; } = new("AiGatewaySettings");
 
-    /// <summary>The value <c>AiGatewayTranscriptsManager</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission AiGatewayTranscriptsManager { get; } = new("AiGatewayTranscriptsManager");
 
-    /// <summary>The value <c>AiGatewayTranscriptsViewer</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission AiGatewayTranscriptsViewer { get; } = new("AiGatewayTranscriptsViewer");
 
-    /// <summary>The value <c>AiGatewayUser</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission AiGatewayUser { get; } = new("AiGatewayUser");
 
-    /// <summary>The value <c>ConnectorManager</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission ConnectorManager { get; } = new("ConnectorManager");
 
-    /// <summary>The value <c>CreateProject</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission CreateProject { get; } = new("CreateProject");
 
-    /// <summary>The value <c>EnvVariableManager</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission EnvVariableManager { get; } = new("EnvVariableManager");
 
-    /// <summary>The value <c>EnvironmentManager</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission EnvironmentManager { get; } = new("EnvironmentManager");
 
-    /// <summary>The value <c>FullProductionDeployment</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission FullProductionDeployment { get; } = new("FullProductionDeployment");
 
-    /// <summary>The value <c>IntegrationManager</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission IntegrationManager { get; } = new("IntegrationManager");
 
-    /// <summary>The value <c>OrgAdmin</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission OrgAdmin { get; } = new("OrgAdmin");
 
-    /// <summary>The value <c>OrgViewer</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission OrgViewer { get; } = new("OrgViewer");
 
-    /// <summary>The value <c>UsageViewer</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission UsageViewer { get; } = new("UsageViewer");
 
-    /// <summary>The value <c>V0Builder</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission V0Builder { get; } = new("V0Builder");
 
-    /// <summary>The value <c>V0Chatter</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission V0Chatter { get; } = new("V0Chatter");
 
-    /// <summary>The value <c>V0Viewer</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission V0Viewer { get; } = new("V0Viewer");
 
-    /// <summary>The value <c>WorkflowDecryptor</c>.</summary>
     public static ReadAccessGroupResponseTeamPermission WorkflowDecryptor { get; } = new("WorkflowDecryptor");
 
     /// <summary>Converts a string to a <see cref="ReadAccessGroupResponseTeamPermission"/>.</summary>

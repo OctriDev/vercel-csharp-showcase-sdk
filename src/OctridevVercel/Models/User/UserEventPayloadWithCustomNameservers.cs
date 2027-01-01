@@ -22,17 +22,14 @@ public sealed record UserEventPayloadWithCustomNameservers : SdkModel
         Domain = null!;
     }
 
-    /// <summary>The <c>customNameservers</c> field.</summary>
     [JsonPropertyName("customNameservers")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<string>? CustomNameservers { get; init; }
 
-    /// <summary>The <c>domain</c> field.</summary>
     [JsonPropertyName("domain")]
     [JsonRequired]
     public required string Domain { get; init; }
 
-    /// <summary>The <c>prevCustomNameservers</c> field.</summary>
     [JsonPropertyName("prevCustomNameservers")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required IReadOnlyList<string>? PrevCustomNameservers { get; init; }

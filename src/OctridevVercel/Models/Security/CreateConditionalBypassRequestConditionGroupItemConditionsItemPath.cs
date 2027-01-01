@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateConditionalBypassRequestConditionGroupItemConditionsItemPath</c> object.</summary>
 public sealed record CreateConditionalBypassRequestConditionGroupItemConditionsItemPath
     : SdkModel,
         ICreateConditionalBypassRequestConditionGroupItemConditionsItem
@@ -12,11 +11,9 @@ public sealed record CreateConditionalBypassRequestConditionGroupItemConditionsI
     [JsonPropertyName("type")]
     public string Type { get; } = "path";
 
-    /// <summary>The <c>op</c> field.</summary>
     [JsonPropertyName("op")]
     public required CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp Op { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

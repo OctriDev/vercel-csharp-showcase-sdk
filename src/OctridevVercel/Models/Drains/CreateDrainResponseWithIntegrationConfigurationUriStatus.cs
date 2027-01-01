@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainResponseWithIntegrationConfigurationUriStatusJsonConverter))]
 public readonly record struct CreateDrainResponseWithIntegrationConfigurationUriStatus(string Value)
 {
-    /// <summary>The value <c>disabled</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriStatus Disabled { get; } = new("disabled");
 
-    /// <summary>The value <c>enabled</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriStatus Enabled { get; } = new("enabled");
 
-    /// <summary>The value <c>errored</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriStatus Errored { get; } = new("errored");
 
     /// <summary>

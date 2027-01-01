@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListEnvironmentCustomResponseEnvironmentTypeJsonConverter))]
 public readonly record struct ListEnvironmentCustomResponseEnvironmentType(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static ListEnvironmentCustomResponseEnvironmentType Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static ListEnvironmentCustomResponseEnvironmentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static ListEnvironmentCustomResponseEnvironmentType Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="ListEnvironmentCustomResponseEnvironmentType"/>.</summary>

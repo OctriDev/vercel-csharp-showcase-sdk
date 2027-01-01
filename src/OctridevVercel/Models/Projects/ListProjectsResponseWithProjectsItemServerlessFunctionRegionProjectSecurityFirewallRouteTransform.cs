@@ -3,14 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteTransform</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteTransform
     : SdkModel
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public required string Args { get; init; }
 
@@ -19,7 +14,6 @@ public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegio
     [JsonRequired]
     public string Op { get; init; } = "append";
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectSecurityFirewallRouteTransformTarget Target { get; init; }
 

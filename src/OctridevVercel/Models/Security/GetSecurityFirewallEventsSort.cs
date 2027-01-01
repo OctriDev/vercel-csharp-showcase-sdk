@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallEventsSortJsonConverter))]
 public readonly record struct GetSecurityFirewallEventsSort(string Value)
 {
-    /// <summary>The value <c>startTime:desc</c>.</summary>
     public static GetSecurityFirewallEventsSort StartTimeDesc { get; } = new("startTime:desc");
 
-    /// <summary>The value <c>startTime:asc</c>.</summary>
     public static GetSecurityFirewallEventsSort StartTimeAsc { get; } = new("startTime:asc");
 
     /// <summary>Converts a string to a <see cref="GetSecurityFirewallEventsSort"/>.</summary>

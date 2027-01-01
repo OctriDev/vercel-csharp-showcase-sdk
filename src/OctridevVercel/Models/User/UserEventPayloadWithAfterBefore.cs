@@ -33,7 +33,6 @@ public sealed record UserEventPayloadWithAfterBefore : SdkModel
     [JsonRequired]
     public required IReadOnlyList<UserEventPayloadWithAfterBeforeClaim> Claims { get; init; }
 
-    /// <summary>The <c>clientId</c> field.</summary>
     [JsonPropertyName("clientId")]
     [JsonRequired]
     public required string ClientId { get; init; }
@@ -43,7 +42,6 @@ public sealed record UserEventPayloadWithAfterBefore : SdkModel
     [JsonRequired]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>issuerUrl</c> field.</summary>
     [JsonPropertyName("issuerUrl")]
     [JsonRequired]
     public required string IssuerUrl { get; init; }
@@ -58,7 +56,6 @@ public sealed record UserEventPayloadWithAfterBefore : SdkModel
     [JsonRequired]
     public required IReadOnlyList<string> Permissions { get; init; }
 
-    /// <summary>The <c>policyId</c> field.</summary>
     [JsonPropertyName("policyId")]
     [JsonRequired]
     public required string PolicyId { get; init; }
@@ -68,7 +65,6 @@ public sealed record UserEventPayloadWithAfterBefore : SdkModel
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithAfterBeforeResources? Resources { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     [JsonRequired]
     public required string TeamId { get; init; }

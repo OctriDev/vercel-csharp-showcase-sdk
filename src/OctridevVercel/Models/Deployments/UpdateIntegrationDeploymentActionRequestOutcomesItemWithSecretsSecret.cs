@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecret</c> object.</summary>
 public sealed record UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecret : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasBuildModel</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasBuildModel : SdkModel
 {
-    /// <summary>The <c>config</c> field.</summary>
     [JsonPropertyName("config")]
     public IReadOnlyDictionary<string, JsonNode?>? Config { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public string? Src { get; init; }
 
-    /// <summary>The <c>use</c> field.</summary>
     [JsonPropertyName("use")]
     public required string Use { get; init; }
 }

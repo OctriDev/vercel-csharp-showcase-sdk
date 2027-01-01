@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceFactorsFactorsObjectList</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceFactorsFactorsObjectList : SdkModel
 {
-    /// <summary>The <c>legacy</c> field.</summary>
     [JsonPropertyName("legacy")]
     public bool? Legacy { get; init; }
 
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public required UserEventPayloadWithChoiceFactorsFactorsObjectListOrigin Origin { get; init; }
 
-    /// <summary>The <c>ssoType</c> field.</summary>
     [JsonPropertyName("ssoType")]
     public string? SsoType { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     public string? TeamId { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public string? Username { get; init; }
 }

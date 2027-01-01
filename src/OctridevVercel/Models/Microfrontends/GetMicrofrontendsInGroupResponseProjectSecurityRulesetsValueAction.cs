@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueActionJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectSecurityRulesetsValueAction Redirect { get; } = new("redirect");
 
     /// <summary>

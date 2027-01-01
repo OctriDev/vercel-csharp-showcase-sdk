@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScopeJsonConverter))]
 public readonly record struct UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope(string Value)
 {
-    /// <summary>The value <c>organization</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope Organization { get; } = new("organization");
 
-    /// <summary>The value <c>project</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope Project { get; } = new("project");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope Team { get; } = new("team");
 
     /// <summary>

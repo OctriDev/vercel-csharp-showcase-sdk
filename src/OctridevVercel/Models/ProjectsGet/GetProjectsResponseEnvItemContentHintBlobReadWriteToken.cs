@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseEnvItemContentHintBlobReadWriteToken</c> object.</summary>
 public sealed record GetProjectsResponseEnvItemContentHintBlobReadWriteToken
     : SdkModel,
         IGetProjectsResponseEnvItemContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AddRouteResponseRouteSrcSyntaxJsonConverter))]
 public readonly record struct AddRouteResponseRouteSrcSyntax(string Value)
 {
-    /// <summary>The value <c>equals</c>.</summary>
     public static AddRouteResponseRouteSrcSyntax EqualsOption { get; } = new("equals");
 
-    /// <summary>The value <c>path-to-regexp</c>.</summary>
     public static AddRouteResponseRouteSrcSyntax PathToRegexp { get; } = new("path-to-regexp");
 
-    /// <summary>The value <c>regex</c>.</summary>
     public static AddRouteResponseRouteSrcSyntax Regex { get; } = new("regex");
 
     /// <summary>Converts a string to a <see cref="AddRouteResponseRouteSrcSyntax"/>.</summary>

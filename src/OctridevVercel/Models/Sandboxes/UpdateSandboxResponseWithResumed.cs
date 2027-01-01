@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSandboxResponseWithResumed</c> object.</summary>
 public sealed record UpdateSandboxResponseWithResumed : SdkModel, IUpdateSandboxResponse
 {
-    /// <summary>The <c>resumed</c> field.</summary>
     [JsonPropertyName("resumed")]
     public required bool Resumed { get; init; }
 
-    /// <summary>The <c>routes</c> field.</summary>
     [JsonPropertyName("routes")]
     public required IReadOnlyList<SandboxPublicRoute> Routes { get; init; }
 

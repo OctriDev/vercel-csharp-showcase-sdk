@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCodeOriginJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCodeOrigin(string Value)
 {
-    /// <summary>The value <c>recovery-code</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCodeOrigin RecoveryCode { get; } = new("recovery-code");
 
-    /// <summary>The value <c>totp</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCodeOrigin Totp { get; } = new("totp");
 
-    /// <summary>The value <c>webauthn</c>.</summary>
     public static UserEventPayloadWithChoiceFactorsFactorsChoiceListWithOriginRecoveryCodeOrigin Webauthn { get; } = new("webauthn");
 
     /// <summary>

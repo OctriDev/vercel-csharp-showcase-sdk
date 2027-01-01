@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCiEnabled : SdkModel
 {
-    /// <summary>The <c>ciEnabled</c> field.</summary>
     [JsonPropertyName("ciEnabled")]
     public required bool CiEnabled { get; init; }
 
-    /// <summary>The <c>organizationId</c> field.</summary>
     [JsonPropertyName("organizationId")]
     public required string OrganizationId { get; init; }
 
-    /// <summary>The <c>repository</c> field.</summary>
     [JsonPropertyName("repository")]
     public required string Repository { get; init; }
 }

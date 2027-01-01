@@ -3,12 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroup</c> object.
-/// </summary>
 public sealed record GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupCondition> Conditions { get; init; }
 }

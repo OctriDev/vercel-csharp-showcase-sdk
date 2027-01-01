@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>checksV2</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class ChecksV2Client
 {
@@ -25,7 +24,6 @@ public class ChecksV2Client
     /// blocks. Use <c>blocks</c> to select a target, or omit it to retrieve checks without that filter.
     /// </summary>
     /// <remarks>List all checks for a project, optionally filtered by target.</remarks>
-    /// <param name="projectIdOrName">The <c>projectIdOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -62,7 +60,6 @@ public class ChecksV2Client
     /// <c>deployment-alias</c> for <c>blocks</c>, and 300 seconds for <c>timeout</c> when those fields are omitted.
     /// </summary>
     /// <remarks>Creates a new check for a project.</remarks>
-    /// <param name="projectIdOrName">The <c>projectIdOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -96,7 +93,6 @@ public class ChecksV2Client
     /// the check identifier to select the check you want to inspect.
     /// </summary>
     /// <remarks>Return a detailed response for a single check.</remarks>
-    /// <param name="projectIdOrName">The <c>projectIdOrName</c> in the path.</param>
     /// <param name="checkId">The ID of the resource that will be updated.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
@@ -132,8 +128,6 @@ public class ChecksV2Client
     /// Use the project and check identifiers to select the check to update.
     /// </summary>
     /// <remarks>Update an existing check.</remarks>
-    /// <param name="projectIdOrName">The <c>projectIdOrName</c> in the path.</param>
-    /// <param name="checkId">The <c>checkId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -170,8 +164,6 @@ public class ChecksV2Client
     /// remove. The response confirms whether the deletion succeeded.
     /// </summary>
     /// <remarks>Delete an existing check and all of its runs.</remarks>
-    /// <param name="projectIdOrName">The <c>projectIdOrName</c> in the path.</param>
-    /// <param name="checkId">The <c>checkId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -205,7 +197,6 @@ public class ChecksV2Client
     /// whose run history you need. The response groups the results in a <c>runs</c> array.
     /// </summary>
     /// <remarks>List all runs associated with a given check.</remarks>
-    /// <param name="projectIdOrName">The <c>projectIdOrName</c> in the path.</param>
     /// <param name="checkId">The ID of the resource that will be updated.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
@@ -240,7 +231,6 @@ public class ChecksV2Client
     /// check runs you want to inspect. The response groups the results in a <c>runs</c> array.
     /// </summary>
     /// <remarks>List all check runs for a deployment.</remarks>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -272,7 +262,6 @@ public class ChecksV2Client
     /// body. Use the deployment identifier to select the deployment for the new run.
     /// </summary>
     /// <remarks>Creates a new check run for a deployment.</remarks>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -307,7 +296,6 @@ public class ChecksV2Client
     /// Vercel CI runs without a parent check.
     /// </summary>
     /// <remarks>Return a detailed response for a single check run.</remarks>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
     /// <param name="checkRunId">The ID of the resource that will be updated.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
@@ -343,8 +331,6 @@ public class ChecksV2Client
     /// specified URL formats. The response returns the updated check run.
     /// </summary>
     /// <remarks>Update an existing check run for a deployment.</remarks>
-    /// <param name="deploymentId">The <c>deploymentId</c> in the path.</param>
-    /// <param name="checkRunId">The <c>checkRunId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

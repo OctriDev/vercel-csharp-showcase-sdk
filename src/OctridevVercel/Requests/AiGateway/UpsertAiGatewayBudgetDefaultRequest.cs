@@ -14,7 +14,6 @@ public sealed record UpsertAiGatewayBudgetDefaultRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>scopeType</c> field.</summary>
     [JsonPropertyName("scopeType")]
     public required UpsertAiGatewayBudgetDefaultScopeType ScopeType { get; init; }
 
@@ -22,11 +21,9 @@ public sealed record UpsertAiGatewayBudgetDefaultRequest
     [JsonPropertyName("limitAmount")]
     public required double LimitAmount { get; init; }
 
-    /// <summary>The <c>refreshPeriod</c> field.</summary>
     [JsonPropertyName("refreshPeriod")]
     public UpsertAiGatewayBudgetDefaultRefreshPeriod? RefreshPeriod { get; init; }
 
-    /// <summary>The <c>alertThresholds</c> field.</summary>
     [JsonPropertyName("alertThresholds")]
     public IReadOnlyList<UpsertAiGatewayBudgetDefaultAlertThreshold>? AlertThresholds { get; init; }
 

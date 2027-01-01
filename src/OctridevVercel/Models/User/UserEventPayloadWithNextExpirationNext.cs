@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextExpirationNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextExpirationNext : SdkModel
 {
-    /// <summary>The <c>expiration</c> field.</summary>
     [JsonPropertyName("expiration")]
     public string? Expiration { get; init; }
 
-    /// <summary>The <c>expirationCanceled</c> field.</summary>
     [JsonPropertyName("expirationCanceled")]
     public string? ExpirationCanceled { get; init; }
 
-    /// <summary>The <c>expirationErrored</c> field.</summary>
     [JsonPropertyName("expirationErrored")]
     public string? ExpirationErrored { get; init; }
 
-    /// <summary>The <c>expirationProduction</c> field.</summary>
     [JsonPropertyName("expirationProduction")]
     public string? ExpirationProduction { get; init; }
 }

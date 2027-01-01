@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectBlobs</c> object.</summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectBlobs : SdkModel
 {
     /// <summary>

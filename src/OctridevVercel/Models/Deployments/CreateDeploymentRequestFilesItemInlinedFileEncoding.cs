@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentRequestFilesItemInlinedFileEncodingJsonConverter))]
 public readonly record struct CreateDeploymentRequestFilesItemInlinedFileEncoding(string Value)
 {
-    /// <summary>The value <c>base64</c>.</summary>
     public static CreateDeploymentRequestFilesItemInlinedFileEncoding Base64 { get; } = new("base64");
 
-    /// <summary>The value <c>utf-8</c>.</summary>
     public static CreateDeploymentRequestFilesItemInlinedFileEncoding Utf8 { get; } = new("utf-8");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentRequestFilesItemInlinedFileEncoding"/>.</summary>

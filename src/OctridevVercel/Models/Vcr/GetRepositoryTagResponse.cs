@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRepositoryTagResponse</c> object.</summary>
 public sealed record GetRepositoryTagResponse : SdkModel
 {
     /// <summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PutFirewallConfigResponseActiveRulesItemWithValidFalseAction</c> object.</summary>
 public sealed record PutFirewallConfigResponseActiveRulesItemWithValidFalseAction : SdkModel
 {
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigate? Mitigate { get; init; }
 }

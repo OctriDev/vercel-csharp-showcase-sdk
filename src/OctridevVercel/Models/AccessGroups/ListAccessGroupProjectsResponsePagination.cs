@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListAccessGroupProjectsResponsePagination</c> object.</summary>
 public sealed record ListAccessGroupProjectsResponsePagination : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -18,12 +17,10 @@ public sealed record ListAccessGroupProjectsResponsePagination : SdkModel
         Next = next;
     }
 
-    /// <summary>The <c>count</c> field.</summary>
     [JsonPropertyName("count")]
     [JsonRequired]
     public required double Count { get; init; }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Next { get; init; }

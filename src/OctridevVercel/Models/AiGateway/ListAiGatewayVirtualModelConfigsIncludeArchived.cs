@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListAiGatewayVirtualModelConfigsIncludeArchivedJsonConverter))]
 public readonly record struct ListAiGatewayVirtualModelConfigsIncludeArchived(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static ListAiGatewayVirtualModelConfigsIncludeArchived True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static ListAiGatewayVirtualModelConfigsIncludeArchived False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="ListAiGatewayVirtualModelConfigsIncludeArchived"/>.</summary>

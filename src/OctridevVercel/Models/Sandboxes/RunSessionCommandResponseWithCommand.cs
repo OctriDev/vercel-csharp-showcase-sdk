@@ -3,18 +3,15 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RunSessionCommandResponseWithCommand</c> object.</summary>
 public sealed record RunSessionCommandResponseWithCommand : SdkModel, IRunSessionCommandResponse
 {
     /// <summary>This object represents a command run in a Vercel Sandbox session (v2 API).</summary>
     [JsonPropertyName("command")]
     public required SessionCommand Command { get; init; }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required string Data { get; init; }
 
-    /// <summary>The <c>stream</c> field.</summary>
     [JsonPropertyName("stream")]
     public required string Stream { get; init; }
 }

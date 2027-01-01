@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListTeamFlagSettingsResponseObjectDataEntityAttribute</c> object.</summary>
 public sealed record ListTeamFlagSettingsResponseObjectDataEntityAttribute : SdkModel
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>labels</c> field.</summary>
     [JsonPropertyName("labels")]
     public IReadOnlyList<ListTeamFlagSettingsResponseObjectDataEntityAttributeLabel>? Labels { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; init; }
 }

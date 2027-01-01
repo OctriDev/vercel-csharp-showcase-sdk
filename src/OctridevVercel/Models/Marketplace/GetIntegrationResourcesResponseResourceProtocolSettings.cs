@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>Any settings provided for the resource to support its product's protocols</summary>
 public sealed record GetIntegrationResourcesResponseResourceProtocolSettings : SdkModel
 {
-    /// <summary>The <c>authentication</c> field.</summary>
     [JsonPropertyName("authentication")]
     public GetIntegrationResourcesResponseResourceProtocolSettingsAuthentication? Authentication { get; init; }
 
-    /// <summary>The <c>experimentation</c> field.</summary>
     [JsonPropertyName("experimentation")]
     public GetIntegrationResourcesResponseResourceProtocolSettingsExperimentation? Experimentation { get; init; }
 }

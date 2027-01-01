@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiInvocationsInternalServerError</c> object.</summary>
 public sealed record ListVercelCiInvocationsInternalServerError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required ListVercelCiInvocationsInternalServerErrorError Error { get; init; }
 }

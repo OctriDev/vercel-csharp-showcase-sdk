@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListSharedEnvVariableResponseDataSecurityIssueJsonConverter))]
 public readonly record struct ListSharedEnvVariableResponseDataSecurityIssue(string Value)
 {
-    /// <summary>The value <c>flags-secret-needs-split</c>.</summary>
     public static ListSharedEnvVariableResponseDataSecurityIssue FlagsSecretNeedsSplit { get; } = new("flags-secret-needs-split");
 
-    /// <summary>The value <c>readable-secret</c>.</summary>
     public static ListSharedEnvVariableResponseDataSecurityIssue ReadableSecret { get; } = new("readable-secret");
 
     /// <summary>Converts a string to a <see cref="ListSharedEnvVariableResponseDataSecurityIssue"/>.</summary>

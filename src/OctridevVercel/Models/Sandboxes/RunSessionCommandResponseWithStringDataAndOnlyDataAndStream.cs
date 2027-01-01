@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RunSessionCommandResponseWithStringDataAndOnlyDataAndStream</c> object.</summary>
 public sealed record RunSessionCommandResponseWithStringDataAndOnlyDataAndStream : SdkModel, IRunSessionCommandResponse
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required string Data { get; init; }
 
-    /// <summary>The <c>stream</c> field.</summary>
     [JsonPropertyName("stream")]
     public required string Stream { get; init; }
 }

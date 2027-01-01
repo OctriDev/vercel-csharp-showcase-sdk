@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AddBypassIpResponseWithOnlyOkAndResultResultActionJsonConverter))]
 public readonly record struct AddBypassIpResponseWithOnlyOkAndResultResultAction(string Value)
 {
-    /// <summary>The value <c>block</c>.</summary>
     public static AddBypassIpResponseWithOnlyOkAndResultResultAction Block { get; } = new("block");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static AddBypassIpResponseWithOnlyOkAndResultResultAction Bypass { get; } = new("bypass");
 
     /// <summary>Converts a string to a <see cref="AddBypassIpResponseWithOnlyOkAndResultResultAction"/>.</summary>

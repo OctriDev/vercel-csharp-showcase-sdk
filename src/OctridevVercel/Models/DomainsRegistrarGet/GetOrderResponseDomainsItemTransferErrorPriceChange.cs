@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemTransferErrorPriceChange</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemTransferErrorPriceChange
     : SdkModel,
         IGetOrderResponseDomainsItemTransferError

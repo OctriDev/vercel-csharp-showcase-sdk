@@ -8,7 +8,6 @@ public sealed record CreateProjectResponseTrustedSourcesOidcProvidersValueToWith
     : SdkModel,
         ICreateProjectResponseTrustedSourcesOidcProvidersValueTo
 {
-    /// <summary>The <c>preset</c> field.</summary>
     [JsonPropertyName("preset")]
     public CreateProjectResponseTrustedSourcesOidcProvidersValueToWithSlugsPreset? Preset { get; init; }
 

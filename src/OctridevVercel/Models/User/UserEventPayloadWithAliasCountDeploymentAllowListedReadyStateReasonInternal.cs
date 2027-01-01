@@ -17,19 +17,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternalJsonConverter))]
 public readonly record struct UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal(string Value)
 {
-    /// <summary>The value <c>EARLY_IGNORE_STEP</c>.</summary>
     public static UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal EarlyIgnoreStep { get; } = new("EARLY_IGNORE_STEP");
 
-    /// <summary>The value <c>IGNORE_STEP</c>.</summary>
     public static UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal IgnoreStep { get; } = new("IGNORE_STEP");
 
-    /// <summary>The value <c>NAMESPACE_PRUNED</c>.</summary>
     public static UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal NamespacePruned { get; } = new("NAMESPACE_PRUNED");
 
-    /// <summary>The value <c>UNAFFECTED_PROJECT</c>.</summary>
     public static UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal UnaffectedProject { get; } = new("UNAFFECTED_PROJECT");
 
-    /// <summary>The value <c>UNVERIFIED_COMMIT</c>.</summary>
     public static UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal UnverifiedCommit { get; } = new("UNVERIFIED_COMMIT");
 
     /// <summary>

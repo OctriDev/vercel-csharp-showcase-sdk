@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateResourceSecretsSecret</c> object.</summary>
 public sealed record UpdateResourceSecretsSecret : SdkModel
 {
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 
-    /// <summary>The <c>prefix</c> field.</summary>
     [JsonPropertyName("prefix")]
     public string? Prefix { get; init; }
 

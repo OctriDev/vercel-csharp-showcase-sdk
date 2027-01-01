@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActionJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction Log { get; } = new("log");
 
     /// <summary>

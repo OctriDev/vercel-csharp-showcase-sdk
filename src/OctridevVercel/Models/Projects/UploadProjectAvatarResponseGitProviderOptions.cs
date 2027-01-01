@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseGitProviderOptions</c> object.</summary>
 public sealed record UploadProjectAvatarResponseGitProviderOptions : SdkModel
 {
     /// <summary>

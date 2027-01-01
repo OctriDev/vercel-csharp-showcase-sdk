@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyRulesInsertValueConditionGroup</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyRulesInsertValueConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<UpdateFirewallConfigBodyRulesInsertValueConditionGroupCondition> Conditions { get; init; }
 }

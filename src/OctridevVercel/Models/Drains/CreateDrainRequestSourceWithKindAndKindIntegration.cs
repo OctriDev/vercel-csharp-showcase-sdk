@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateDrainRequestSourceWithKindAndKindIntegration</c> object.</summary>
 public sealed record CreateDrainRequestSourceWithKindAndKindIntegration : SdkModel, ICreateDrainRequestSource
 {
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; init; }
 }

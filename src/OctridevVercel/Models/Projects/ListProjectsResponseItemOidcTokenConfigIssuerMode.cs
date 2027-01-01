@@ -18,10 +18,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseItemOidcTokenConfigIssuerModeJsonConverter))]
 public readonly record struct ListProjectsResponseItemOidcTokenConfigIssuerMode(string Value)
 {
-    /// <summary>The value <c>global</c>.</summary>
     public static ListProjectsResponseItemOidcTokenConfigIssuerMode Global { get; } = new("global");
 
-    /// <summary>The value <c>team</c>.</summary>
     public static ListProjectsResponseItemOidcTokenConfigIssuerMode Team { get; } = new("team");
 
     /// <summary>Converts a string to a <see cref="ListProjectsResponseItemOidcTokenConfigIssuerMode"/>.</summary>

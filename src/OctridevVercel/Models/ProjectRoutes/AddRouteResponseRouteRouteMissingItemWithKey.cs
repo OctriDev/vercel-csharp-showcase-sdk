@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AddRouteResponseRouteRouteMissingItemWithKey</c> object.</summary>
 public sealed record AddRouteResponseRouteRouteMissingItemWithKey : SdkModel, IAddRouteResponseRouteRouteMissingItem
 {
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public required AddRouteResponseRouteRouteMissingItemWithKeyType Type { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public AddRouteResponseRouteRouteMissingItemWithKeyValue? Value { get; init; }
 }

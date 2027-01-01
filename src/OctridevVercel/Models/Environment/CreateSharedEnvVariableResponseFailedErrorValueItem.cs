@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateSharedEnvVariableResponseFailedErrorValueItemJsonConverter))]
 public readonly record struct CreateSharedEnvVariableResponseFailedErrorValueItem(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static CreateSharedEnvVariableResponseFailedErrorValueItem Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static CreateSharedEnvVariableResponseFailedErrorValueItem Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static CreateSharedEnvVariableResponseFailedErrorValueItem Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="CreateSharedEnvVariableResponseFailedErrorValueItem"/>.</summary>

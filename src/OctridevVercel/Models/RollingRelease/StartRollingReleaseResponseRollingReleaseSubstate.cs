@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(StartRollingReleaseResponseRollingReleaseSubstateJsonConverter))]
 public readonly record struct StartRollingReleaseResponseRollingReleaseSubstate(string Value)
 {
-    /// <summary>The value <c>PAUSED</c>.</summary>
     public static StartRollingReleaseResponseRollingReleaseSubstate Paused { get; } = new("PAUSED");
 
     /// <summary>Converts a string to a <see cref="StartRollingReleaseResponseRollingReleaseSubstate"/>.</summary>

@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderHasWithKeyTypeJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderHasWithKeyType(string Value)
 {
-    /// <summary>The value <c>cookie</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderHasWithKeyType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderHasWithKeyType Header { get; } = new("header");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static GetDeploymentResponseLambdasServiceExperimentalServicesV2HeaderHasWithKeyType Query { get; } = new("query");
 
     /// <summary>

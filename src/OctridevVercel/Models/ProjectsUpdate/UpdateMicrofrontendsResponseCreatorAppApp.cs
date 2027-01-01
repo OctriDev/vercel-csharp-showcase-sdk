@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseCreatorAppApp</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseCreatorAppApp : SdkModel
 {
     /// <summary>

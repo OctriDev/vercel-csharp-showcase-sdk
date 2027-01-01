@@ -6,6 +6,5 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="DomainsRegistrarClient.GetDomainAuthCodeAsync"/>.</summary>
 public sealed record GetDomainAuthCodeRequest
 {
-    /// <summary>The <c>teamId</c> field.</summary>
     public string? TeamId { get; init; }
 }

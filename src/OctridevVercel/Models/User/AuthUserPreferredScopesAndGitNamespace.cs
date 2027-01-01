@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AuthUserPreferredScopesAndGitNamespace</c> object.</summary>
 public sealed record AuthUserPreferredScopesAndGitNamespace : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,12 +19,10 @@ public sealed record AuthUserPreferredScopesAndGitNamespace : SdkModel
         ScopeId = null!;
     }
 
-    /// <summary>The <c>gitNamespaceId</c> field.</summary>
     [JsonPropertyName("gitNamespaceId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required AuthUserPreferredScopesAndGitNamespaceGitNamespaceId? GitNamespaceId { get; init; }
 
-    /// <summary>The <c>scopeId</c> field.</summary>
     [JsonPropertyName("scopeId")]
     [JsonRequired]
     public required string ScopeId { get; init; }

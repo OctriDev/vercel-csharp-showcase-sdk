@@ -3,20 +3,13 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformRequestPath</c>
-/// object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransformRequestPath
     : SdkModel,
         ICreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithCaseSensitiveTransform
 {
-    /// <summary>The <c>args</c> field.</summary>
     [JsonPropertyName("args")]
     public required string Args { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 

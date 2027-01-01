@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationsInstallationTypeJsonConverter))]
 public readonly record struct GetConfigurationsInstallationType(string Value)
 {
-    /// <summary>The value <c>marketplace</c>.</summary>
     public static GetConfigurationsInstallationType Marketplace { get; } = new("marketplace");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static GetConfigurationsInstallationType External { get; } = new("external");
 
-    /// <summary>The value <c>provisioning</c>.</summary>
     public static GetConfigurationsInstallationType Provisioning { get; } = new("provisioning");
 
     /// <summary>Converts a string to a <see cref="GetConfigurationsInstallationType"/>.</summary>

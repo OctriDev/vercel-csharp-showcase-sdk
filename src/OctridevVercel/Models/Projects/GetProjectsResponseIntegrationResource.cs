@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The list of the installation resources connected to the project.</summary>
 public sealed record GetProjectsResponseIntegrationResource : SdkModel
 {
-    /// <summary>The <c>externalResourceId</c> field.</summary>
     [JsonPropertyName("externalResourceId")]
     public required string ExternalResourceId { get; init; }
 }

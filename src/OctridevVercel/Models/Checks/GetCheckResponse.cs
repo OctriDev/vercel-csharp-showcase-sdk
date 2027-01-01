@@ -3,70 +3,53 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetCheckResponse</c> object.</summary>
 public sealed record GetCheckResponse : SdkModel
 {
-    /// <summary>The <c>blocking</c> field.</summary>
     [JsonPropertyName("blocking")]
     public required bool Blocking { get; init; }
 
-    /// <summary>The <c>completedAt</c> field.</summary>
     [JsonPropertyName("completedAt")]
     public double? CompletedAt { get; init; }
 
-    /// <summary>The <c>conclusion</c> field.</summary>
     [JsonPropertyName("conclusion")]
     public GetCheckResponseConclusion? Conclusion { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>deploymentId</c> field.</summary>
     [JsonPropertyName("deploymentId")]
     public required string DeploymentId { get; init; }
 
-    /// <summary>The <c>detailsUrl</c> field.</summary>
     [JsonPropertyName("detailsUrl")]
     public string? DetailsUrl { get; init; }
 
-    /// <summary>The <c>externalId</c> field.</summary>
     [JsonPropertyName("externalId")]
     public string? ExternalId { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>output</c> field.</summary>
     [JsonPropertyName("output")]
     public GetCheckResponseOutput? Output { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public string? Path { get; init; }
 
-    /// <summary>The <c>rerequestable</c> field.</summary>
     [JsonPropertyName("rerequestable")]
     public bool? Rerequestable { get; init; }
 
-    /// <summary>The <c>startedAt</c> field.</summary>
     [JsonPropertyName("startedAt")]
     public double? StartedAt { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required GetCheckResponseStatus Status { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRollingReleaseBillingStatusResponseNoAvailableSlots</c> object.</summary>
 public sealed record GetRollingReleaseBillingStatusResponseNoAvailableSlots
     : SdkModel,
         IGetRollingReleaseBillingStatusResponse
@@ -13,11 +12,9 @@ public sealed record GetRollingReleaseBillingStatusResponseNoAvailableSlots
     [JsonRequired]
     public long AvailableSlots { get; init; } = 0;
 
-    /// <summary>The <c>enabledProjects</c> field.</summary>
     [JsonPropertyName("enabledProjects")]
     public required IReadOnlyList<string> EnabledProjects { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 

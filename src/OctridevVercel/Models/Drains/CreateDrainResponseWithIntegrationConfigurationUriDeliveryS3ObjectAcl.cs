@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAclJsonConverter))]
 public readonly record struct CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl(string Value)
 {
-    /// <summary>The value <c>authenticated-read</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl AuthenticatedRead { get; } = new("authenticated-read");
 
-    /// <summary>The value <c>aws-exec-read</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl AwsExecRead { get; } = new("aws-exec-read");
 
-    /// <summary>The value <c>bucket-owner-full-control</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl BucketOwnerFullControl { get; } = new("bucket-owner-full-control");
 
-    /// <summary>The value <c>bucket-owner-read</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl BucketOwnerRead { get; } = new("bucket-owner-read");
 
-    /// <summary>The value <c>private</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl Private { get; } = new("private");
 
-    /// <summary>The value <c>public-read</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl PublicRead { get; } = new("public-read");
 
-    /// <summary>The value <c>public-read-write</c>.</summary>
     public static CreateDrainResponseWithIntegrationConfigurationUriDeliveryS3ObjectAcl PublicReadWrite { get; } = new("public-read-write");
 
     /// <summary>

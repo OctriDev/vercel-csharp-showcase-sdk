@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextFunctionDefaultTimeoutNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextFunctionDefaultTimeoutNext : SdkModel
 {
-    /// <summary>The <c>functionDefaultTimeout</c> field.</summary>
     [JsonPropertyName("functionDefaultTimeout")]
     public required double FunctionDefaultTimeout { get; init; }
 }

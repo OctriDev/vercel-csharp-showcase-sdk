@@ -9,43 +9,33 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record UserEventPayloadWithChoiceJobJobBitbucketNowComment : SdkModel, IUserEventPayloadWithChoiceJobJob
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>customEnvId</c> field.</summary>
     [JsonPropertyName("customEnvId")]
     public string? CustomEnvId { get; init; }
 
-    /// <summary>The <c>eventful</c> field.</summary>
     [JsonPropertyName("eventful")]
     public bool? Eventful { get; init; }
 
-    /// <summary>The <c>gitComments</c> field.</summary>
     [JsonPropertyName("gitComments")]
     public UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments? GitComments { get; init; }
 
-    /// <summary>The <c>headInfo</c> field.</summary>
     [JsonPropertyName("headInfo")]
     public required UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo HeadInfo { get; init; }
 
-    /// <summary>The <c>linkedProjectId</c> field.</summary>
     [JsonPropertyName("linkedProjectId")]
     public string? LinkedProjectId { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>owner</c> field.</summary>
     [JsonPropertyName("owner")]
     public required string Owner { get; init; }
 
-    /// <summary>The <c>prId</c> field.</summary>
     [JsonPropertyName("prId")]
     public required double PrId { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
@@ -54,19 +44,15 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketNowComment : SdkMo
     [JsonRequired]
     public string Provider { get; init; } = "bitbucket";
 
-    /// <summary>The <c>ref</c> field.</summary>
     [JsonPropertyName("ref")]
     public required string Ref { get; init; }
 
-    /// <summary>The <c>repoUuid</c> field.</summary>
     [JsonPropertyName("repoUuid")]
     public required string RepoUuid { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     public required string Slug { get; init; }
 
@@ -75,7 +61,6 @@ public sealed record UserEventPayloadWithChoiceJobJobBitbucketNowComment : SdkMo
     [JsonRequired]
     public string Type { get; init; } = "bitbucket-now-comment";
 
-    /// <summary>The <c>workspaceUuid</c> field.</summary>
     [JsonPropertyName("workspaceUuid")]
     public required string WorkspaceUuid { get; init; }
 }

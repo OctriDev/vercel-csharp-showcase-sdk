@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateProjectRequestDeploymentPolicyObjectDeploymentSourceEnvironmentSystem</c> object.
-/// </summary>
 public sealed record UpdateProjectRequestDeploymentPolicyObjectDeploymentSourceEnvironmentSystem
     : SdkModel,
         IUpdateProjectRequestDeploymentPolicyObjectDeploymentSourceEnvironment
@@ -14,7 +11,6 @@ public sealed record UpdateProjectRequestDeploymentPolicyObjectDeploymentSourceE
     [JsonPropertyName("type")]
     public string Type { get; } = "system";
 
-    /// <summary>The <c>target</c> field.</summary>
     [JsonPropertyName("target")]
     public required UpdateProjectRequestDeploymentPolicyObjectDeploymentSourceEnvironmentSystemTarget Target { get; init; }
 }

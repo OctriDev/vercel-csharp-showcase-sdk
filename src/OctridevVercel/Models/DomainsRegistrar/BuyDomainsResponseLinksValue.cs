@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>BuyDomainsResponseLinksValue</c> object.</summary>
 public sealed record BuyDomainsResponseLinksValue : SdkModel
 {
-    /// <summary>The <c>href</c> field.</summary>
     [JsonPropertyName("href")]
     public required string Href { get; init; }
 
-    /// <summary>The <c>method</c> field.</summary>
     [JsonPropertyName("method")]
     public required BuyDomainsResponseLinksValueMethod Method { get; init; }
 }

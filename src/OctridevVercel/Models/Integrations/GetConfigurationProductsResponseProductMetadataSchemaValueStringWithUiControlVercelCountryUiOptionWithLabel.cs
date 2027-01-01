@@ -3,31 +3,21 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>GetConfigurationProductsResponseProductMetadataSchemaValueStringWithUiControlVercelCountryUiOptionWithLabel</c>
-/// object.
-/// </summary>
 public sealed record GetConfigurationProductsResponseProductMetadataSchemaValueStringWithUiControlVercelCountryUiOptionWithLabel
     : SdkModel
 {
-    /// <summary>The <c>description</c> field.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>disabled</c> field.</summary>
     [JsonPropertyName("disabled")]
     public GetConfigurationProductsResponseProductMetadataValueStringWithUiControlVercelCountryUiOptionWithLabelDisabled? Disabled { get; init; }
 
-    /// <summary>The <c>hidden</c> field.</summary>
     [JsonPropertyName("hidden")]
     public GetConfigurationProductsResponseProductMetadataValueStringWithUiControlVercelCountryUiOptionWithLabelHidden? Hidden { get; init; }
 
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public required string Label { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

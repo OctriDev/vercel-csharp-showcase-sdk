@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamSensitiveEnvironmentVariablePolicyJsonConverter))]
 public readonly record struct TeamSensitiveEnvironmentVariablePolicy(string Value)
 {
-    /// <summary>The value <c>default</c>.</summary>
     public static TeamSensitiveEnvironmentVariablePolicy Default { get; } = new("default");
 
-    /// <summary>The value <c>off</c>.</summary>
     public static TeamSensitiveEnvironmentVariablePolicy Off { get; } = new("off");
 
-    /// <summary>The value <c>on</c>.</summary>
     public static TeamSensitiveEnvironmentVariablePolicy On { get; } = new("on");
 
     /// <summary>Converts a string to a <see cref="TeamSensitiveEnvironmentVariablePolicy"/>.</summary>

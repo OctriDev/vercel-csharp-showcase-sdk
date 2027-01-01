@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel : SdkModel
 {
-    /// <summary>The <c>rule</c> field.</summary>
     [JsonPropertyName("rule")]
     public required UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule Rule { get; init; }
 }

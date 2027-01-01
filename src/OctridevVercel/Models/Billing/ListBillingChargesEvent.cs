@@ -82,12 +82,10 @@ public sealed record ListBillingChargesEvent : SdkModel
     [JsonRequired]
     public string PricingCurrency { get; init; } = "USD";
 
-    /// <summary>The <c>PricingQuantity</c> field.</summary>
     [JsonPropertyName("PricingQuantity")]
     [JsonRequired]
     public required double PricingQuantity { get; init; }
 
-    /// <summary>The <c>PricingUnit</c> field.</summary>
     [JsonPropertyName("PricingUnit")]
     [JsonRequired]
     public required string PricingUnit { get; init; }

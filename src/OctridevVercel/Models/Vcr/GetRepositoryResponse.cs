@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetRepositoryResponse</c> object.</summary>
 public sealed record GetRepositoryResponse : SdkModel
 {
     /// <summary>A Vercel Container Registry repository.</summary>

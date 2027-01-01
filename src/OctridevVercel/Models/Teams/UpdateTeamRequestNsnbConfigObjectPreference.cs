@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateTeamRequestNsnbConfigObjectPreferenceJsonConverter))]
 public readonly record struct UpdateTeamRequestNsnbConfigObjectPreference(string Value)
 {
-    /// <summary>The value <c>auto-approval</c>.</summary>
     public static UpdateTeamRequestNsnbConfigObjectPreference AutoApproval { get; } = new("auto-approval");
 
-    /// <summary>The value <c>manual-approval</c>.</summary>
     public static UpdateTeamRequestNsnbConfigObjectPreference ManualApproval { get; } = new("manual-approval");
 
-    /// <summary>The value <c>block</c>.</summary>
     public static UpdateTeamRequestNsnbConfigObjectPreference Block { get; } = new("block");
 
     /// <summary>Converts a string to a <see cref="UpdateTeamRequestNsnbConfigObjectPreference"/>.</summary>

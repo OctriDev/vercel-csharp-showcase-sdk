@@ -3,17 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>
-/// ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasicDeployment
-/// </c>
-/// object.
-/// </summary>
 public sealed record ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriFilterV2FilterBasicDeployment
     : SdkModel
 {
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public IReadOnlyList<ListLogDrainsResponseDrainsListWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironment>? Environments { get; init; }
 }

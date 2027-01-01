@@ -8,23 +8,18 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record ClaimDomainOwnershipResponseDomainCreator : SdkModel
 {
-    /// <summary>The <c>customerId</c> field.</summary>
     [JsonPropertyName("customerId")]
     public string? CustomerId { get; init; }
 
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public required string Email { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>isDomainReseller</c> field.</summary>
     [JsonPropertyName("isDomainReseller")]
     public bool? IsDomainReseller { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public required string Username { get; init; }
 }

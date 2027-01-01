@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AuthUserResourceConfigBuildQueueConfigurationJsonConverter))]
 public readonly record struct AuthUserResourceConfigBuildQueueConfiguration(string Value)
 {
-    /// <summary>The value <c>SKIP_NAMESPACE_QUEUE</c>.</summary>
     public static AuthUserResourceConfigBuildQueueConfiguration SkipNamespaceQueue { get; } = new("SKIP_NAMESPACE_QUEUE");
 
-    /// <summary>The value <c>WAIT_FOR_NAMESPACE_QUEUE</c>.</summary>
     public static AuthUserResourceConfigBuildQueueConfiguration WaitForNamespaceQueue { get; } = new("WAIT_FOR_NAMESPACE_QUEUE");
 
     /// <summary>Converts a string to a <see cref="AuthUserResourceConfigBuildQueueConfiguration"/>.</summary>

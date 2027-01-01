@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectTierJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectTier(string Value)
 {
-    /// <summary>The value <c>priority</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectTier Priority { get; } = new("priority");
 
     /// <summary>Converts a string to a <see cref="GetMicrofrontendsInGroupResponseProjectTier"/>.</summary>

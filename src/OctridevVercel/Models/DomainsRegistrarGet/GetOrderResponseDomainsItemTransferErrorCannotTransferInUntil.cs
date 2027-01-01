@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil
     : SdkModel,
         IGetOrderResponseDomainsItemTransferError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemTransferErrorCannotTransferInUnt
     [JsonRequired]
     public string Code { get; init; } = "cannot-transfer-in-until";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemTransferErrorCannotTransferInUntilDetails Details { get; init; }
 }

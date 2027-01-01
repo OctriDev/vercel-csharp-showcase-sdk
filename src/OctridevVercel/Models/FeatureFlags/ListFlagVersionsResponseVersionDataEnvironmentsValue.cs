@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagVersionsResponseVersionDataEnvironmentsValue</c> object.</summary>
 public sealed record ListFlagVersionsResponseVersionDataEnvironmentsValue : SdkModel
 {
-    /// <summary>The <c>active</c> field.</summary>
     [JsonPropertyName("active")]
     public required bool Active { get; init; }
 
-    /// <summary>The <c>fallthrough</c> field.</summary>
     [JsonPropertyName("fallthrough")]
     public required IListFlagVersionsResponseVersionDataEnvironmentsValueFallthrough Fallthrough { get; init; }
 
-    /// <summary>The <c>pausedOutcome</c> field.</summary>
     [JsonPropertyName("pausedOutcome")]
     public required ListFlagVersionsResponseVersionDataEnvironmentsValuePausedOutcome PausedOutcome { get; init; }
 
-    /// <summary>The <c>reuse</c> field.</summary>
     [JsonPropertyName("reuse")]
     public ListFlagVersionsResponseVersionDataEnvironmentsValueReuse? Reuse { get; init; }
 
-    /// <summary>The <c>revision</c> field.</summary>
     [JsonPropertyName("revision")]
     public double? Revision { get; init; }
 
-    /// <summary>The <c>rules</c> field.</summary>
     [JsonPropertyName("rules")]
     public required IReadOnlyList<ListFlagVersionsResponseVersionDataEnvironmentsValueRule> Rules { get; init; }
 
-    /// <summary>The <c>targets</c> field.</summary>
     [JsonPropertyName("targets")]
     public IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyDictionary<string, IReadOnlyList<ListFlagVersionsResponseVersionDataEnvironmentsValueTargetsValueValueValue>>>>? Targets { get; init; }
 }

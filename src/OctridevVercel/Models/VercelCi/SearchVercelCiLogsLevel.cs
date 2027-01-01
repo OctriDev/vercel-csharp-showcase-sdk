@@ -12,28 +12,20 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SearchVercelCiLogsLevelJsonConverter))]
 public readonly record struct SearchVercelCiLogsLevel(string Value)
 {
-    /// <summary>The value <c>trace</c>.</summary>
     public static SearchVercelCiLogsLevel Trace { get; } = new("trace");
 
-    /// <summary>The value <c>debug</c>.</summary>
     public static SearchVercelCiLogsLevel Debug { get; } = new("debug");
 
-    /// <summary>The value <c>command</c>.</summary>
     public static SearchVercelCiLogsLevel Command { get; } = new("command");
 
-    /// <summary>The value <c>info</c>.</summary>
     public static SearchVercelCiLogsLevel Info { get; } = new("info");
 
-    /// <summary>The value <c>warn</c>.</summary>
     public static SearchVercelCiLogsLevel Warn { get; } = new("warn");
 
-    /// <summary>The value <c>error</c>.</summary>
     public static SearchVercelCiLogsLevel Error { get; } = new("error");
 
-    /// <summary>The value <c>systemError</c>.</summary>
     public static SearchVercelCiLogsLevel SystemError { get; } = new("systemError");
 
-    /// <summary>The value <c>fatal</c>.</summary>
     public static SearchVercelCiLogsLevel Fatal { get; } = new("fatal");
 
     /// <summary>Converts a string to a <see cref="SearchVercelCiLogsLevel"/>.</summary>

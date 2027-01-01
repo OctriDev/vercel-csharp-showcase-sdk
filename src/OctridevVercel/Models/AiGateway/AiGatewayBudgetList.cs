@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AiGatewayBudgetList</c> object.</summary>
 public sealed record AiGatewayBudgetList : SdkModel
 {
-    /// <summary>The <c>budgets</c> field.</summary>
     [JsonPropertyName("budgets")]
     public required IReadOnlyList<AiGatewayBudget> Budgets { get; init; }
 

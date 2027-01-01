@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFirewallConfigBodyWithIdSdValueActionJsonConverter))]
 public readonly record struct UpdateFirewallConfigBodyWithIdSdValueAction(string Value)
 {
-    /// <summary>The value <c>deny</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdValueAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static UpdateFirewallConfigBodyWithIdSdValueAction Log { get; } = new("log");
 
     /// <summary>Converts a string to a <see cref="UpdateFirewallConfigBodyWithIdSdValueAction"/>.</summary>

@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMemberResponseRoleJsonConverter))]
 public readonly record struct GetMemberResponseRole(string Value)
 {
-    /// <summary>The value <c>ADMIN</c>.</summary>
     public static GetMemberResponseRole Admin { get; } = new("ADMIN");
 
-    /// <summary>The value <c>USER</c>.</summary>
     public static GetMemberResponseRole User { get; } = new("USER");
 
     /// <summary>Converts a string to a <see cref="GetMemberResponseRole"/>.</summary>

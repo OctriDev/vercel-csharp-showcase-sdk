@@ -20,17 +20,14 @@ public sealed record UserEventPayloadWithFromId : SdkModel
         Name = null!;
     }
 
-    /// <summary>The <c>fromId</c> field.</summary>
     [JsonPropertyName("fromId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? FromId { get; init; }
 
-    /// <summary>The <c>fromName</c> field.</summary>
     [JsonPropertyName("fromName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? FromName { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSessionNetworkPolicyBodyWithModeInjectionRule</c> object.</summary>
 public sealed record UpdateSessionNetworkPolicyBodyWithModeInjectionRule : SdkModel
 {
     /// <summary>

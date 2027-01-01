@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectBlobs</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectBlobs : SdkModel
 {
     /// <summary>

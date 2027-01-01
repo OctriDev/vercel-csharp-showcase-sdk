@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasServiceExperimentalServicesV2BindingTypeJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasServiceExperimentalServicesV2BindingType(string Value)
 {
-    /// <summary>The value <c>service</c>.</summary>
     public static CreateDeploymentResponseLambdasServiceExperimentalServicesV2BindingType Service { get; } = new("service");
 
     /// <summary>

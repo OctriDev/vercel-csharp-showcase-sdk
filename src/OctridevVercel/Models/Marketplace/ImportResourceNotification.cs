@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ImportResourceNotification</c> object.</summary>
 public sealed record ImportResourceNotification : SdkModel
 {
-    /// <summary>The <c>level</c> field.</summary>
     [JsonPropertyName("level")]
     public required ImportResourceNotificationLevel Level { get; init; }
 
-    /// <summary>The <c>title</c> field.</summary>
     [JsonPropertyName("title")]
     public required string Title { get; init; }
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; init; }
 
-    /// <summary>The <c>href</c> field.</summary>
     [JsonPropertyName("href")]
     public string? Href { get; init; }
 }

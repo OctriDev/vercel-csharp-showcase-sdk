@@ -3,32 +3,23 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigate</c> object.
-/// </summary>
 public sealed record UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigate : SdkModel, IClearable
 {
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateAction Action { get; init; }
 
-    /// <summary>The <c>rateLimit</c> field.</summary>
     [JsonPropertyName("rateLimit")]
     public UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRateLimit? RateLimit { get; init; }
 
-    /// <summary>The <c>redirect</c> field.</summary>
     [JsonPropertyName("redirect")]
     public UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect? Redirect { get; init; }
 
-    /// <summary>The <c>actionDuration</c> field.</summary>
     [JsonPropertyName("actionDuration")]
     public string? ActionDuration { get; init; }
 
-    /// <summary>The <c>bypassSystem</c> field.</summary>
     [JsonPropertyName("bypassSystem")]
     public bool? BypassSystem { get; init; }
 
-    /// <summary>The <c>logHeaders</c> field.</summary>
     [JsonPropertyName("logHeaders")]
     public UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateLogHeaders? LogHeaders { get; init; }
 

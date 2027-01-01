@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateKmsSigningKeyResponse</c> object.</summary>
 public sealed record CreateKmsSigningKeyResponse : SdkModel
 {
-    /// <summary>The <c>activateAt</c> field.</summary>
     [JsonPropertyName("activateAt")]
     public string? ActivateAt { get; init; }
 
@@ -17,7 +15,6 @@ public sealed record CreateKmsSigningKeyResponse : SdkModel
     [JsonPropertyName("activatedAt")]
     public string? ActivatedAt { get; init; }
 
-    /// <summary>The <c>algorithm</c> field.</summary>
     [JsonPropertyName("algorithm")]
     public required string Algorithm { get; init; }
 
@@ -28,7 +25,6 @@ public sealed record CreateKmsSigningKeyResponse : SdkModel
     [JsonPropertyName("certificatePem")]
     public string? CertificatePem { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required string CreatedAt { get; init; }
 
@@ -39,7 +35,6 @@ public sealed record CreateKmsSigningKeyResponse : SdkModel
     [JsonPropertyName("importKeyId")]
     public string? ImportKeyId { get; init; }
 
-    /// <summary>The <c>issuerId</c> field.</summary>
     [JsonPropertyName("issuerId")]
     public required string IssuerId { get; init; }
 
@@ -50,11 +45,9 @@ public sealed record CreateKmsSigningKeyResponse : SdkModel
     [JsonPropertyName("keyId")]
     public required string KeyId { get; init; }
 
-    /// <summary>The <c>publicKey</c> field.</summary>
     [JsonPropertyName("publicKey")]
     public CreateKmsSigningKeyResponsePublicKey? PublicKey { get; init; }
 
-    /// <summary>The <c>publicKeyFingerprint</c> field.</summary>
     [JsonPropertyName("publicKeyFingerprint")]
     public required string PublicKeyFingerprint { get; init; }
 
@@ -65,15 +58,12 @@ public sealed record CreateKmsSigningKeyResponse : SdkModel
     [JsonPropertyName("publicKeyPem")]
     public string? PublicKeyPem { get; init; }
 
-    /// <summary>The <c>revokeAt</c> field.</summary>
     [JsonPropertyName("revokeAt")]
     public string? RevokeAt { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required CreateKmsSigningKeyResponseStatus Status { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required string UpdatedAt { get; init; }
 }

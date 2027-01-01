@@ -26,7 +26,6 @@ public sealed record GetRollingReleaseResponseRollingReleaseCurrentDeployment : 
     [JsonPropertyName("readyState")]
     public required GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState ReadyState { get; init; }
 
-    /// <summary>The <c>readyStateAt</c> field.</summary>
     [JsonPropertyName("readyStateAt")]
     public double? ReadyStateAt { get; init; }
 

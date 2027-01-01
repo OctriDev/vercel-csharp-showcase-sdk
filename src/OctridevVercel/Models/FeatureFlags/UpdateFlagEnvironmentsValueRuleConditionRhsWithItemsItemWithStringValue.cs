@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagEnvironmentsValueRuleConditionRhsWithItemsItemWithStringValue</c> object.</summary>
 public sealed record UpdateFlagEnvironmentsValueRuleConditionRhsWithItemsItemWithStringValue
     : SdkModel,
         IUpdateFlagEnvironmentsValueRuleConditionRhsWithItemsItem
 {
-    /// <summary>The <c>label</c> field.</summary>
     [JsonPropertyName("label")]
     public string? Label { get; init; }
 
-    /// <summary>The <c>note</c> field.</summary>
     [JsonPropertyName("note")]
     public string? Note { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required string Value { get; init; }
 }

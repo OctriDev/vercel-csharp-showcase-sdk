@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMapPrevProjectAnalytics : SdkModel
 {
-    /// <summary>The <c>prevProjectAnalytics</c> field.</summary>
     [JsonPropertyName("prevProjectAnalytics")]
     public IReadOnlyDictionary<string, JsonNode?>? PrevProjectAnalytics { get; init; }
 
-    /// <summary>The <c>projectAnalytics</c> field.</summary>
     [JsonPropertyName("projectAnalytics")]
     public IReadOnlyDictionary<string, JsonNode?>? ProjectAnalytics { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public string? ProjectName { get; init; }
 }

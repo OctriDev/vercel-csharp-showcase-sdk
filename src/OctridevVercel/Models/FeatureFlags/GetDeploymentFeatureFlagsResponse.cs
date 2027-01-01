@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentFeatureFlagsResponse</c> object.</summary>
 public sealed record GetDeploymentFeatureFlagsResponse : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,12 +18,10 @@ public sealed record GetDeploymentFeatureFlagsResponse : SdkModel
         Flags = null!;
     }
 
-    /// <summary>The <c>flags</c> field.</summary>
     [JsonPropertyName("flags")]
     [JsonRequired]
     public required IReadOnlyList<IReadOnlyDictionary<string, JsonNode?>> Flags { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required GetDeploymentFeatureFlagsResponseStatus? Status { get; init; }

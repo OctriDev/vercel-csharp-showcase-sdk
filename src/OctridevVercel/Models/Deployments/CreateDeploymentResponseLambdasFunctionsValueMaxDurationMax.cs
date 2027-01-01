@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentResponseLambdasFunctionsValueMaxDurationMaxJsonConverter))]
 public readonly record struct CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax(string Value)
 {
-    /// <summary>The value <c>max</c>.</summary>
     public static CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax Max { get; } = new("max");
 
     /// <summary>

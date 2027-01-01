@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineTypeJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineType(string Value)
 {
-    /// <summary>The value <c>basic</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineType Basic { get; } = new("basic");
 
-    /// <summary>The value <c>enhanced</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineType Enhanced { get; } = new("enhanced");
 
-    /// <summary>The value <c>standard</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineType Standard { get; } = new("standard");
 
-    /// <summary>The value <c>turbo</c>.</summary>
     public static ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectResourceConfigBuildMachineType Turbo { get; } = new("turbo");
 
     /// <summary>

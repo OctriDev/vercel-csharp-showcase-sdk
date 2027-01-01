@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSandboxesByNameForkV3MountsValue</c> object.</summary>
 public sealed record CreateSandboxesByNameForkV3MountsValue : SdkModel
 {
     /// <summary>Name of the drive to mount. The drive must already exist.</summary>

@@ -3,9 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetMicrofrontendsInGroupResponseProjectsItemMicrofrontendsWithEnabledFalse</c> object.
-/// </summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectsItemMicrofrontendsWithEnabledFalse
     : SdkModel,
         IGetMicrofrontendsInGroupResponseProjectsItemMicrofrontends
@@ -15,15 +12,12 @@ public sealed record GetMicrofrontendsInGroupResponseProjectsItemMicrofrontendsW
     [JsonRequired]
     public bool Enabled { get; init; } = false;
 
-    /// <summary>The <c>freeProjectForLegacyLimits</c> field.</summary>
     [JsonPropertyName("freeProjectForLegacyLimits")]
     public bool? FreeProjectForLegacyLimits { get; init; }
 
-    /// <summary>The <c>groupIds</c> field.</summary>
     [JsonPropertyName("groupIds")]
     public required IReadOnlyList<JsonNode?> GroupIds { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public required double UpdatedAt { get; init; }
 }

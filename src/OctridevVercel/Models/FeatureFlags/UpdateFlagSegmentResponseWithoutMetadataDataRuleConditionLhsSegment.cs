@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionLhsSegment</c> object.</summary>
 public sealed record UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionLhsSegment
     : SdkModel,
         IUpdateFlagSegmentResponseWithoutMetadataDataRuleConditionLhs

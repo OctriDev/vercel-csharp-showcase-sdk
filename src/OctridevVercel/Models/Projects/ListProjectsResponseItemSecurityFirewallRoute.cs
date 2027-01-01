@@ -3,46 +3,35 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsResponseItemSecurityFirewallRoute</c> object.</summary>
 public sealed record ListProjectsResponseItemSecurityFirewallRoute : SdkModel
 {
-    /// <summary>The <c>dest</c> field.</summary>
     [JsonPropertyName("dest")]
     public string? Dest { get; init; }
 
-    /// <summary>The <c>handle</c> field.</summary>
     [JsonPropertyName("handle")]
     public ListProjectsResponseItemSecurityFirewallRouteHandle? Handle { get; init; }
 
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public IReadOnlyList<ListProjectsResponseItemSecurityFirewallRouteHas>? Has { get; init; }
 
-    /// <summary>The <c>missing</c> field.</summary>
     [JsonPropertyName("missing")]
     public IReadOnlyList<ListProjectsResponseItemSecurityFirewallRouteMissing>? Missing { get; init; }
 
-    /// <summary>The <c>mitigate</c> field.</summary>
     [JsonPropertyName("mitigate")]
     public ListProjectsResponseItemSecurityFirewallRouteMitigate? Mitigate { get; init; }
 
-    /// <summary>The <c>response_has</c> field.</summary>
     [JsonPropertyName("response_has")]
     public IReadOnlyList<ListProjectsResponseItemSecurityFirewallRouteResponseHas>? ResponseHas { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public ListProjectsResponseItemSecurityFirewallRoutesItemSrc? Src { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public double? Status { get; init; }
 
-    /// <summary>The <c>tierRequirement</c> field.</summary>
     [JsonPropertyName("tierRequirement")]
     public ListProjectsResponseItemSecurityFirewallRouteTierRequirement? TierRequirement { get; init; }
 
-    /// <summary>The <c>transforms</c> field.</summary>
     [JsonPropertyName("transforms")]
     public IReadOnlyList<ListProjectsResponseItemSecurityFirewallRouteTransform>? Transforms { get; init; }
 }

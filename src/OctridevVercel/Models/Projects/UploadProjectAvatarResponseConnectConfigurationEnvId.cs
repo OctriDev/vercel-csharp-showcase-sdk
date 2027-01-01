@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UploadProjectAvatarResponseConnectConfigurationEnvIdJsonConverter))]
 public readonly record struct UploadProjectAvatarResponseConnectConfigurationEnvId(string Value)
 {
-    /// <summary>The value <c>preview</c>.</summary>
     public static UploadProjectAvatarResponseConnectConfigurationEnvId Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UploadProjectAvatarResponseConnectConfigurationEnvId Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UploadProjectAvatarResponseConnectConfigurationEnvId"/>.</summary>

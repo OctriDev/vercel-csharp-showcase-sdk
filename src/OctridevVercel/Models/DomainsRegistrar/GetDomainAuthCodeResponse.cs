@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDomainAuthCodeResponse</c> object.</summary>
 public sealed record GetDomainAuthCodeResponse : SdkModel
 {
-    /// <summary>The <c>authCode</c> field.</summary>
     [JsonPropertyName("authCode")]
     public required string AuthCode { get; init; }
 }

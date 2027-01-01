@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateVercelCiTaskConfigurationPullRequestResponse</c> object.</summary>
 public sealed record CreateVercelCiTaskConfigurationPullRequestResponse : SdkModel
 {
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 
-    /// <summary>The <c>changedTaskNames</c> field.</summary>
     [JsonPropertyName("changedTaskNames")]
     public required IReadOnlyList<string> ChangedTaskNames { get; init; }
 }

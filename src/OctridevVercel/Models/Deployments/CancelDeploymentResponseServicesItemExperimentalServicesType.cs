@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseServicesItemExperimentalServicesTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseServicesItemExperimentalServicesType(string Value)
 {
-    /// <summary>The value <c>cron</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesType Cron { get; } = new("cron");
 
-    /// <summary>The value <c>job</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesType Job { get; } = new("job");
 
-    /// <summary>The value <c>web</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesType Web { get; } = new("web");
 
-    /// <summary>The value <c>worker</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesType Worker { get; } = new("worker");
 
     /// <summary>

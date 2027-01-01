@@ -18,7 +18,6 @@ public sealed record UpdateTeamRequest : IClearable
     [JsonPropertyName("description")]
     public string? Description { get; init; }
 
-    /// <summary>The <c>emailDomain</c> field.</summary>
     [JsonPropertyName("emailDomain")]
     public string? EmailDomain { get; init; }
 
@@ -34,7 +33,6 @@ public sealed record UpdateTeamRequest : IClearable
     [JsonPropertyName("regenerateInviteCode")]
     public bool? RegenerateInviteCode { get; init; }
 
-    /// <summary>The <c>saml</c> field.</summary>
     [JsonPropertyName("saml")]
     public UpdateTeamSaml? Saml { get; init; }
 
@@ -96,11 +94,9 @@ public sealed record UpdateTeamRequest : IClearable
     [JsonPropertyName("defaultPassport")]
     public UpdateTeamDefaultPassport? DefaultPassport { get; init; }
 
-    /// <summary>The <c>defaultExpirationSettings</c> field.</summary>
     [JsonPropertyName("defaultExpirationSettings")]
     public UpdateTeamDefaultExpirationSettings? DefaultExpirationSettings { get; init; }
 
-    /// <summary>The <c>deploymentPolicy</c> field.</summary>
     [JsonPropertyName("deploymentPolicy")]
     public UpdateTeamRequestDeploymentPolicy? DeploymentPolicy { get; init; }
 
@@ -122,11 +118,9 @@ public sealed record UpdateTeamRequest : IClearable
     [JsonPropertyName("strictConnectors")]
     public UpdateTeamStrictConnectors? StrictConnectors { get; init; }
 
-    /// <summary>The <c>nsnbConfig</c> field.</summary>
     [JsonPropertyName("nsnbConfig")]
     public UpdateTeamRequestNsnbConfig? NsnbConfig { get; init; }
 
-    /// <summary>The <c>defaultProjectJobs</c> field.</summary>
     [JsonPropertyName("defaultProjectJobs")]
     public UpdateTeamRequestDefaultProjectJobs? DefaultProjectJobs { get; init; }
 

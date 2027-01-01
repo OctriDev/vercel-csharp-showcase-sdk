@@ -6,15 +6,11 @@ namespace OctridevVercel;
 /// <summary>Status code for domain redirect</summary>
 public enum UpdateProjectDomainRedirectStatusCode
 {
-    /// <summary>The value <c>301</c>.</summary>
     Value301 = 301,
 
-    /// <summary>The value <c>302</c>.</summary>
     Value302 = 302,
 
-    /// <summary>The value <c>307</c>.</summary>
     Value307 = 307,
 
-    /// <summary>The value <c>308</c>.</summary>
     Value308 = 308,
 }

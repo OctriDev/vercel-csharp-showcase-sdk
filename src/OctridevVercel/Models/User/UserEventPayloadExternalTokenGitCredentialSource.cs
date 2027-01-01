@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadExternalTokenGitCredentialSourceJsonConverter))]
 public readonly record struct UserEventPayloadExternalTokenGitCredentialSource(string Value)
 {
-    /// <summary>The value <c>external-token</c>.</summary>
     public static UserEventPayloadExternalTokenGitCredentialSource ExternalToken { get; } = new("external-token");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadExternalTokenGitCredentialSource"/>.</summary>

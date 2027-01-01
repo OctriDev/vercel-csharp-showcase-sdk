@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorUpdateDataTypeSlack</c> object.</summary>
 public sealed record ConnectConnectorUpdateDataTypeSlack : SdkModel
 {
     /// <summary>Slack app ID.</summary>

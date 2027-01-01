@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AssignAliasResponse</c> object.</summary>
 public sealed record AssignAliasResponse : SdkModel
 {
     /// <summary>The assigned alias name</summary>

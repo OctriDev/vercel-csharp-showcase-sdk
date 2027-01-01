@@ -15,19 +15,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatusJsonConverter))]
 public readonly record struct ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatus(string Value)
 {
-    /// <summary>The value <c>failed</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>in-progress</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatus InProgress { get; } = new("in-progress");
 
-    /// <summary>The value <c>pending</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatus Pending { get; } = new("pending");
 
-    /// <summary>The value <c>skipped</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatus Skipped { get; } = new("skipped");
 
-    /// <summary>The value <c>succeeded</c>.</summary>
     public static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLastAliasRequestJobStatus Succeeded { get; } = new("succeeded");
 
     /// <summary>

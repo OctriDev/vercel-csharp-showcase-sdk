@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="TeamsClient.RequestAccessToAsync"/>.</summary>
 public sealed record RequestAccessToTeamRequest
 {
-    /// <summary>The <c>joinedFrom</c> field.</summary>
     [JsonPropertyName("joinedFrom")]
     public required RequestAccessToTeamJoinedFrom JoinedFrom { get; init; }
 }

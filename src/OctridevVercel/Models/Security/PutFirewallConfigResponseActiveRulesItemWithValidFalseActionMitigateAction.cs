@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateActionJsonConverter))]
 public readonly record struct PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Redirect { get; } = new("redirect");
 
     /// <summary>

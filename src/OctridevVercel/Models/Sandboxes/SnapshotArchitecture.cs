@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SnapshotArchitectureJsonConverter))]
 public readonly record struct SnapshotArchitecture(string Value)
 {
-    /// <summary>The value <c>amd64</c>.</summary>
     public static SnapshotArchitecture Amd64 { get; } = new("amd64");
 
-    /// <summary>The value <c>arm64</c>.</summary>
     public static SnapshotArchitecture Arm64 { get; } = new("arm64");
 
     /// <summary>Converts a string to a <see cref="SnapshotArchitecture"/>.</summary>

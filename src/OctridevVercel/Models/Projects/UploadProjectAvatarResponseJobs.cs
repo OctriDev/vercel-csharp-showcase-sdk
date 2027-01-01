@@ -3,22 +3,17 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseJobs</c> object.</summary>
 public sealed record UploadProjectAvatarResponseJobs : SdkModel
 {
-    /// <summary>The <c>flag-definitions-present</c> field.</summary>
     [JsonPropertyName("flag-definitions-present")]
     public UploadProjectAvatarResponseJobsFlagDefinitionsPresent? FlagDefinitionsPresent { get; init; }
 
-    /// <summary>The <c>lint</c> field.</summary>
     [JsonPropertyName("lint")]
     public UploadProjectAvatarResponseJobsLint? Lint { get; init; }
 
-    /// <summary>The <c>mfe-config-present</c> field.</summary>
     [JsonPropertyName("mfe-config-present")]
     public UploadProjectAvatarResponseJobsMfeConfigPresent? MfeConfigPresent { get; init; }
 
-    /// <summary>The <c>typecheck</c> field.</summary>
     [JsonPropertyName("typecheck")]
     public UploadProjectAvatarResponseJobsTypecheck? Typecheck { get; init; }
 }

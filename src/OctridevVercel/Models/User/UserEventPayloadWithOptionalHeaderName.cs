@@ -20,30 +20,24 @@ public sealed record UserEventPayloadWithOptionalHeaderName : SdkModel
         ProjectId = null!;
     }
 
-    /// <summary>The <c>headerName</c> field.</summary>
     [JsonPropertyName("headerName")]
     public string? HeaderName { get; init; }
 
-    /// <summary>The <c>justification</c> field.</summary>
     [JsonPropertyName("justification")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Justification { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     public UserEventPayloadWithOptionalHeaderNameKind? Kind { get; init; }
 
-    /// <summary>The <c>previousStatus</c> field.</summary>
     [JsonPropertyName("previousStatus")]
     [JsonRequired]
     public required string PreviousStatus { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     [JsonRequired]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public string? Url { get; init; }
 }

@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlanJsonConverter))]
 public readonly record struct UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan(string Value)
 {
-    /// <summary>The value <c>flex</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan Flex { get; } = new("flex");
 
-    /// <summary>The value <c>legacy</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan Legacy { get; } = new("legacy");
 
-    /// <summary>The value <c>platform</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan Platform { get; } = new("platform");
 
-    /// <summary>The value <c>plus</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan Plus { get; } = new("plus");
 
-    /// <summary>The value <c>unbundled</c>.</summary>
     public static UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan Unbundled { get; } = new("unbundled");
 
     /// <summary>

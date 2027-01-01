@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseWithoutBootedAtTargetJsonConverter))]
 public readonly record struct GetDeploymentResponseWithoutBootedAtTarget(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static GetDeploymentResponseWithoutBootedAtTarget Production { get; } = new("production");
 
-    /// <summary>The value <c>staging</c>.</summary>
     public static GetDeploymentResponseWithoutBootedAtTarget Staging { get; } = new("staging");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseWithoutBootedAtTarget"/>.</summary>

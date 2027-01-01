@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AggregatePageviewsResponseQuery</c> object.</summary>
 public sealed record AggregatePageviewsResponseQuery : SdkModel
 {
-    /// <summary>The <c>filter</c> field.</summary>
     [JsonPropertyName("filter")]
     public string? Filter { get; init; }
 
-    /// <summary>The <c>groupBy</c> field.</summary>
     [JsonPropertyName("groupBy")]
     public IReadOnlyList<AggregatePageviewsResponseQueryGroupBy>? GroupBy { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     [JsonPropertyName("limit")]
     public required double Limit { get; init; }
 
-    /// <summary>The <c>since</c> field.</summary>
     [JsonPropertyName("since")]
     public required string Since { get; init; }
 
-    /// <summary>The <c>until</c> field.</summary>
     [JsonPropertyName("until")]
     public required string Until { get; init; }
 }

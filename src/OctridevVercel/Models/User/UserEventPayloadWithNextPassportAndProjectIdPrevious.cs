@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextPassportAndProjectIdPrevious</c> object.</summary>
 public sealed record UserEventPayloadWithNextPassportAndProjectIdPrevious : SdkModel
 {
-    /// <summary>The <c>passport</c> field.</summary>
     [JsonPropertyName("passport")]
     public UserEventPayloadWithNextPassportAndProjectIdPreviousPassport? Passport { get; init; }
 }

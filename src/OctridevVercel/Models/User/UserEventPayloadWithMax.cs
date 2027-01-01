@@ -6,19 +6,15 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMax : SdkModel
 {
-    /// <summary>The <c>max</c> field.</summary>
     [JsonPropertyName("max")]
     public required double Max { get; init; }
 
-    /// <summary>The <c>min</c> field.</summary>
     [JsonPropertyName("min")]
     public required double Min { get; init; }
 
-    /// <summary>The <c>scalingRules</c> field.</summary>
     [JsonPropertyName("scalingRules")]
     public required IReadOnlyDictionary<string, UserEventPayloadWithMaxScalingRulesValue> ScalingRules { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

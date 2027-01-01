@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FilterProjectEnvsResponseWithPaginationEnvTypeJsonConverter))]
 public readonly record struct FilterProjectEnvsResponseWithPaginationEnvType(string Value)
 {
-    /// <summary>The value <c>encrypted</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvType Encrypted { get; } = new("encrypted");
 
-    /// <summary>The value <c>plain</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvType Plain { get; } = new("plain");
 
-    /// <summary>The value <c>secret</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvType Secret { get; } = new("secret");
 
-    /// <summary>The value <c>sensitive</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvType Sensitive { get; } = new("sensitive");
 
-    /// <summary>The value <c>system</c>.</summary>
     public static FilterProjectEnvsResponseWithPaginationEnvType System { get; } = new("system");
 
     /// <summary>Converts a string to a <see cref="FilterProjectEnvsResponseWithPaginationEnvType"/>.</summary>

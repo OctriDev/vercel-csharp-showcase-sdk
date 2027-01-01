@@ -3,10 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectMicrofrontendsWithIsDefaultApp</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectMicrofrontendsWithIsDefaultApp
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectMicrofrontends

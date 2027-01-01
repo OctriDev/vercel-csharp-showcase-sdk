@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="ChecksV2Client.ListProjectChecksAsync"/>.</summary>
 public sealed record ListProjectChecksRequest
 {
-    /// <summary>The <c>blocks</c> field.</summary>
     public ListProjectChecksBlocks? Blocks { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>InviteUserToTeamBodyProject</c> object.</summary>
 public sealed record InviteUserToTeamBodyProject : SdkModel
 {
     /// <summary>The ID of the project.</summary>

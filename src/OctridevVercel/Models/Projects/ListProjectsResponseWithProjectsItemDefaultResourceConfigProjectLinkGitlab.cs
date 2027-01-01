@@ -3,42 +3,31 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLinkGitlab</c> object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLinkGitlab
     : SdkModel,
         IListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLink
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>deployHooks</c> field.</summary>
     [JsonPropertyName("deployHooks")]
     public required IReadOnlyList<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectLinkGitlabDeployHook> DeployHooks { get; init; }
 
-    /// <summary>The <c>gitCredentialId</c> field.</summary>
     [JsonPropertyName("gitCredentialId")]
     public required string GitCredentialId { get; init; }
 
-    /// <summary>The <c>productionBranch</c> field.</summary>
     [JsonPropertyName("productionBranch")]
     public required string ProductionBranch { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>projectNamespace</c> field.</summary>
     [JsonPropertyName("projectNamespace")]
     public required string ProjectNamespace { get; init; }
 
-    /// <summary>The <c>projectNameWithNamespace</c> field.</summary>
     [JsonPropertyName("projectNameWithNamespace")]
     public required string ProjectNameWithNamespace { get; init; }
 
@@ -50,11 +39,9 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonPropertyName("projectOwnerId")]
     public double? ProjectOwnerId { get; init; }
 
-    /// <summary>The <c>projectUrl</c> field.</summary>
     [JsonPropertyName("projectUrl")]
     public required string ProjectUrl { get; init; }
 
-    /// <summary>The <c>sourceless</c> field.</summary>
     [JsonPropertyName("sourceless")]
     public bool? Sourceless { get; init; }
 
@@ -63,7 +50,6 @@ public sealed record ListProjectsResponseWithProjectsItemDefaultResourceConfigPr
     [JsonRequired]
     public string Type { get; init; } = "gitlab";
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 }

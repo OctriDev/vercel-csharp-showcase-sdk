@@ -3,34 +3,26 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CancelDeploymentResponseGitRepoGitlab</c> object.</summary>
 public sealed record CancelDeploymentResponseGitRepoGitlab : SdkModel, ICancelDeploymentResponseGitRepo
 {
-    /// <summary>The <c>defaultBranch</c> field.</summary>
     [JsonPropertyName("defaultBranch")]
     public required string DefaultBranch { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>namespace</c> field.</summary>
     [JsonPropertyName("namespace")]
     public required string Namespace { get; init; }
 
-    /// <summary>The <c>ownerType</c> field.</summary>
     [JsonPropertyName("ownerType")]
     public required CancelDeploymentResponseGitRepoGitlabOwnerType OwnerType { get; init; }
 
-    /// <summary>The <c>path</c> field.</summary>
     [JsonPropertyName("path")]
     public required string Path { get; init; }
 
-    /// <summary>The <c>private</c> field.</summary>
     [JsonPropertyName("private")]
     public required bool Private { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required double ProjectId { get; init; }
 
@@ -39,7 +31,6 @@ public sealed record CancelDeploymentResponseGitRepoGitlab : SdkModel, ICancelDe
     [JsonRequired]
     public string Type { get; init; } = "gitlab";
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public required string Url { get; init; }
 }

@@ -3,26 +3,20 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateRouteCurrentRouteAction</c> object.</summary>
 public sealed record GenerateRouteCurrentRouteAction : SdkModel
 {
-    /// <summary>The <c>type</c> field.</summary>
     [JsonPropertyName("type")]
     public string? Type { get; init; }
 
-    /// <summary>The <c>subType</c> field.</summary>
     [JsonPropertyName("subType")]
     public string? SubType { get; init; }
 
-    /// <summary>The <c>dest</c> field.</summary>
     [JsonPropertyName("dest")]
     public string? Dest { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public long? Status { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public IReadOnlyList<GenerateRouteCurrentRouteActionHeader>? Headers { get; init; }
 }

@@ -3,14 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom</c> object.
-/// </summary>
 public sealed record UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom
     : SdkModel,
         IUploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
 {
-    /// <summary>The <c>environmentId</c> field.</summary>
     [JsonPropertyName("environmentId")]
     public required string EnvironmentId { get; init; }
 

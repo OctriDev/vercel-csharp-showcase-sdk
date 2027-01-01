@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetTeamMembersResponseEmailInviteCode</c> object.</summary>
 public sealed record GetTeamMembersResponseEmailInviteCode : SdkModel
 {
-    /// <summary>The <c>accessGroups</c> field.</summary>
     [JsonPropertyName("accessGroups")]
     public IReadOnlyList<string>? AccessGroups { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public string? Email { get; init; }
 
-    /// <summary>The <c>entitlements</c> field.</summary>
     [JsonPropertyName("entitlements")]
     public IReadOnlyList<string>? Entitlements { get; init; }
 
-    /// <summary>The <c>expired</c> field.</summary>
     [JsonPropertyName("expired")]
     public bool? Expired { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>isDSyncUser</c> field.</summary>
     [JsonPropertyName("isDSyncUser")]
     public required bool IsDSyncUser { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyDictionary<string, GetTeamMembersResponseEmailInviteCodeProjectsValue>? Projects { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public GetTeamMembersResponseEmailInviteCodeRole? Role { get; init; }
 
-    /// <summary>The <c>teamPermissions</c> field.</summary>
     [JsonPropertyName("teamPermissions")]
     public IReadOnlyList<GetTeamMembersResponseEmailInviteCodeTeamPermission>? TeamPermissions { get; init; }
 
-    /// <summary>The <c>teamRoles</c> field.</summary>
     [JsonPropertyName("teamRoles")]
     public IReadOnlyList<GetTeamMembersResponseEmailInviteCodeTeamRole>? TeamRoles { get; init; }
 }

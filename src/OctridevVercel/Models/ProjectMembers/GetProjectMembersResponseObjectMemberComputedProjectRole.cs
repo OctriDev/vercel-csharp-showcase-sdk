@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetProjectMembersResponseObjectMemberComputedProjectRoleJsonConverter))]
 public readonly record struct GetProjectMembersResponseObjectMemberComputedProjectRole(string Value)
 {
-    /// <summary>The value <c>ADMIN</c>.</summary>
     public static GetProjectMembersResponseObjectMemberComputedProjectRole Admin { get; } = new("ADMIN");
 
-    /// <summary>The value <c>PROJECT_DEVELOPER</c>.</summary>
     public static GetProjectMembersResponseObjectMemberComputedProjectRole ProjectDeveloper { get; } = new("PROJECT_DEVELOPER");
 
-    /// <summary>The value <c>PROJECT_GUEST</c>.</summary>
     public static GetProjectMembersResponseObjectMemberComputedProjectRole ProjectGuest { get; } = new("PROJECT_GUEST");
 
-    /// <summary>The value <c>PROJECT_VIEWER</c>.</summary>
     public static GetProjectMembersResponseObjectMemberComputedProjectRole ProjectViewer { get; } = new("PROJECT_VIEWER");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>accessGroups</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class AccessGroupsClient
 {
@@ -25,7 +24,6 @@ public class AccessGroupsClient
     /// <c>slug</c> to select the team for the request.
     /// </summary>
     /// <remarks>Allows to read an access group</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -54,7 +52,6 @@ public class AccessGroupsClient
     /// <c>name</c> is limited to 50 characters and <c>projects</c> associates projects with roles.
     /// </summary>
     /// <remarks>Allows to update an access group metadata</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -86,7 +83,6 @@ public class AccessGroupsClient
     /// the team for the request.
     /// </summary>
     /// <remarks>Allows to delete an access group</remarks>
-    /// <param name="idOrName">The <c>idOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -253,7 +249,6 @@ public class AccessGroupsClient
     /// be one of the supported project roles.
     /// </summary>
     /// <remarks>Allows creation of an access group project</remarks>
-    /// <param name="accessGroupIdOrName">The <c>accessGroupIdOrName</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -287,8 +282,6 @@ public class AccessGroupsClient
     /// to identify the association you want to read.
     /// </summary>
     /// <remarks>Allows reading an access group project</remarks>
-    /// <param name="accessGroupIdOrName">The <c>accessGroupIdOrName</c> in the path.</param>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -322,8 +315,6 @@ public class AccessGroupsClient
     /// or null to remove the project-level role.
     /// </summary>
     /// <remarks>Allows update of an access group project</remarks>
-    /// <param name="accessGroupIdOrName">The <c>accessGroupIdOrName</c> in the path.</param>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -359,8 +350,6 @@ public class AccessGroupsClient
     /// identify the association, and optionally specify the team context with <c>teamId</c> or <c>slug</c>.
     /// </summary>
     /// <remarks>Allows deletion of an access group project</remarks>
-    /// <param name="accessGroupIdOrName">The <c>accessGroupIdOrName</c> in the path.</param>
-    /// <param name="projectId">The <c>projectId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

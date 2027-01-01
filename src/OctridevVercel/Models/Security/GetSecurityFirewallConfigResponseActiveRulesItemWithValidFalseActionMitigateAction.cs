@@ -14,25 +14,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateActionJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction(string Value)
 {
-    /// <summary>The value <c>allow</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Allow { get; } = new("allow");
 
-    /// <summary>The value <c>bypass</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Bypass { get; } = new("bypass");
 
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Deny { get; } = new("deny");
 
-    /// <summary>The value <c>log</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Log { get; } = new("log");
 
-    /// <summary>The value <c>rate_limit</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction RateLimit { get; } = new("rate_limit");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction Redirect { get; } = new("redirect");
 
     /// <summary>

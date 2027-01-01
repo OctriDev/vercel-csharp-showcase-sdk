@@ -14,40 +14,28 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidFieldJsonConverter))]
 public readonly record struct GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField(string Value)
 {
-    /// <summary>The value <c>firstName</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField FirstName { get; } = new("firstName");
 
-    /// <summary>The value <c>lastName</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField LastName { get; } = new("lastName");
 
-    /// <summary>The value <c>email</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField Email { get; } = new("email");
 
-    /// <summary>The value <c>phone</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField Phone { get; } = new("phone");
 
-    /// <summary>The value <c>address1</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField Address1 { get; } = new("address1");
 
-    /// <summary>The value <c>address2</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField Address2 { get; } = new("address2");
 
-    /// <summary>The value <c>city</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField City { get; } = new("city");
 
-    /// <summary>The value <c>state</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField State { get; } = new("state");
 
-    /// <summary>The value <c>zip</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField Zip { get; } = new("zip");
 
-    /// <summary>The value <c>country</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField Country { get; } = new("country");
 
-    /// <summary>The value <c>companyName</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField CompanyName { get; } = new("companyName");
 
-    /// <summary>The value <c>fax</c>.</summary>
     public static GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField Fax { get; } = new("fax");
 
     /// <summary>

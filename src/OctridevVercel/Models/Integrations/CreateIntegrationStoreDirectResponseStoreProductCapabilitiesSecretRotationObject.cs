@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotationObject</c> object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotationObject : SdkModel
 {
-    /// <summary>The <c>customRotationWarning</c> field.</summary>
     [JsonPropertyName("customRotationWarning")]
     public string? CustomRotationWarning { get; init; }
 
-    /// <summary>The <c>maxDelayHours</c> field.</summary>
     [JsonPropertyName("maxDelayHours")]
     public required double MaxDelayHours { get; init; }
 }

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetIntegrationResourceResponseProtocolSettingsExperimentation</c> object.</summary>
 public sealed record GetIntegrationResourceResponseProtocolSettingsExperimentation : SdkModel
 {
-    /// <summary>The <c>edgeConfigId</c> field.</summary>
     [JsonPropertyName("edgeConfigId")]
     public string? EdgeConfigId { get; init; }
 
-    /// <summary>The <c>globalConfigId</c> field.</summary>
     [JsonPropertyName("globalConfigId")]
     public string? GlobalConfigId { get; init; }
 }

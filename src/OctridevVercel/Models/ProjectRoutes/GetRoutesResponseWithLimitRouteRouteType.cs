@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesResponseWithLimitRouteRouteTypeJsonConverter))]
 public readonly record struct GetRoutesResponseWithLimitRouteRouteType(string Value)
 {
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetRoutesResponseWithLimitRouteRouteType Redirect { get; } = new("redirect");
 
-    /// <summary>The value <c>rewrite</c>.</summary>
     public static GetRoutesResponseWithLimitRouteRouteType Rewrite { get; } = new("rewrite");
 
-    /// <summary>The value <c>set_status</c>.</summary>
     public static GetRoutesResponseWithLimitRouteRouteType SetStatus { get; } = new("set_status");
 
-    /// <summary>The value <c>transform</c>.</summary>
     public static GetRoutesResponseWithLimitRouteRouteType Transform { get; } = new("transform");
 
     /// <summary>Converts a string to a <see cref="GetRoutesResponseWithLimitRouteRouteType"/>.</summary>

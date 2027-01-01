@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationResponseWithOptionalCreatedAtDisabledReasonJsonConverter))]
 public readonly record struct GetConfigurationResponseWithOptionalCreatedAtDisabledReason(string Value)
 {
-    /// <summary>The value <c>account-plan-downgrade</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtDisabledReason AccountPlanDowngrade { get; } = new("account-plan-downgrade");
 
-    /// <summary>The value <c>disabled-by-admin</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtDisabledReason DisabledByAdmin { get; } = new("disabled-by-admin");
 
-    /// <summary>The value <c>disabled-by-owner</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtDisabledReason DisabledByOwner { get; } = new("disabled-by-owner");
 
-    /// <summary>The value <c>feature-not-available</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtDisabledReason FeatureNotAvailable { get; } = new("feature-not-available");
 
-    /// <summary>The value <c>original-owner-left-the-team</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtDisabledReason OriginalOwnerLeftTheTeam { get; } = new("original-owner-left-the-team");
 
-    /// <summary>The value <c>original-owner-role-downgraded</c>.</summary>
     public static GetConfigurationResponseWithOptionalCreatedAtDisabledReason OriginalOwnerRoleDowngraded { get; } = new("original-owner-role-downgraded");
 
     /// <summary>

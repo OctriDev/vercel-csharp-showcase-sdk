@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateDomainsBodyWithRenewEchModeJsonConverter))]
 public readonly record struct UpdateDomainsBodyWithRenewEchMode(string Value)
 {
-    /// <summary>The value <c>auto</c>.</summary>
     public static UpdateDomainsBodyWithRenewEchMode Auto { get; } = new("auto");
 
-    /// <summary>The value <c>disabled</c>.</summary>
     public static UpdateDomainsBodyWithRenewEchMode Disabled { get; } = new("disabled");
 
     /// <summary>Converts a string to a <see cref="UpdateDomainsBodyWithRenewEchMode"/>.</summary>

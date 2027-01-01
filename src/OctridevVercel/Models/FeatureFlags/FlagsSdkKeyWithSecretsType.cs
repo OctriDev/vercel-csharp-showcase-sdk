@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(FlagsSdkKeyWithSecretsTypeJsonConverter))]
 public readonly record struct FlagsSdkKeyWithSecretsType(string Value)
 {
-    /// <summary>The value <c>client</c>.</summary>
     public static FlagsSdkKeyWithSecretsType Client { get; } = new("client");
 
-    /// <summary>The value <c>mobile</c>.</summary>
     public static FlagsSdkKeyWithSecretsType Mobile { get; } = new("mobile");
 
-    /// <summary>The value <c>server</c>.</summary>
     public static FlagsSdkKeyWithSecretsType Server { get; } = new("server");
 
     /// <summary>Converts a string to a <see cref="FlagsSdkKeyWithSecretsType"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObject</c> object.</summary>
 public sealed record UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObject : SdkModel
 {
-    /// <summary>The <c>deploymentType</c> field.</summary>
     [JsonPropertyName("deploymentType")]
     public required UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType DeploymentType { get; init; }
 }

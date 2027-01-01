@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>StageRoutesResponse</c> object.</summary>
 public sealed record StageRoutesResponse : SdkModel
 {
     /// <summary>A version of routing rules stored in S3.</summary>

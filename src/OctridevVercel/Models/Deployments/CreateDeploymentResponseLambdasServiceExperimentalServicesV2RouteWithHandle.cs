@@ -3,26 +3,19 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandle</c> object.
-/// </summary>
 public sealed record CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandle
     : SdkModel,
         ICreateDeploymentResponseLambdasServiceExperimentalServicesV2Route
 {
-    /// <summary>The <c>dest</c> field.</summary>
     [JsonPropertyName("dest")]
     public string? Dest { get; init; }
 
-    /// <summary>The <c>handle</c> field.</summary>
     [JsonPropertyName("handle")]
     public required CreateDeploymentResponseLambdasServiceExperimentalServicesV2RouteWithHandleHandle Handle { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public string? Src { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public double? Status { get; init; }
 }

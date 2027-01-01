@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AggregatePageviewsResponse</c> object.</summary>
 public sealed record AggregatePageviewsResponse : SdkModel
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required AggregatePageviewsResponseData Data { get; init; }
 
-    /// <summary>The <c>query</c> field.</summary>
     [JsonPropertyName("query")]
     public required AggregatePageviewsResponseQuery Query { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public required double Version { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>Is remote caching enabled for this team</summary>
 public sealed record TeamRemoteCaching : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; init; }
 }

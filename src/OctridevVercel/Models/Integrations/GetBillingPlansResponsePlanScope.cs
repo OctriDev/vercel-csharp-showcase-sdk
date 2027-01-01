@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetBillingPlansResponsePlanScopeJsonConverter))]
 public readonly record struct GetBillingPlansResponsePlanScope(string Value)
 {
-    /// <summary>The value <c>installation</c>.</summary>
     public static GetBillingPlansResponsePlanScope Installation { get; } = new("installation");
 
-    /// <summary>The value <c>resource</c>.</summary>
     public static GetBillingPlansResponsePlanScope Resource { get; } = new("resource");
 
     /// <summary>Converts a string to a <see cref="GetBillingPlansResponsePlanScope"/>.</summary>

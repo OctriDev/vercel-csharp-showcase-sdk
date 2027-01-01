@@ -15,16 +15,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithNextPassportAndOnlyNextAndPreviousPreviousPassportDeploymentTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithNextPassportAndOnlyNextAndPreviousPreviousPassportDeploymentType(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithNextPassportAndOnlyNextAndPreviousPreviousPassportDeploymentType All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UserEventPayloadWithNextPassportAndOnlyNextAndPreviousPreviousPassportDeploymentType AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithNextPassportAndOnlyNextAndPreviousPreviousPassportDeploymentType Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UserEventPayloadWithNextPassportAndOnlyNextAndPreviousPreviousPassportDeploymentType ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
     /// <summary>

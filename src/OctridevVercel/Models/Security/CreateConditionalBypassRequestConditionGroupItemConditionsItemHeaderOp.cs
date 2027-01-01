@@ -14,16 +14,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOpJsonConverter))]
 public readonly record struct CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp(string Value)
 {
-    /// <summary>The value <c>eq</c>.</summary>
     public static CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp Eq { get; } = new("eq");
 
-    /// <summary>The value <c>pre</c>.</summary>
     public static CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp Pre { get; } = new("pre");
 
-    /// <summary>The value <c>suf</c>.</summary>
     public static CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp Suf { get; } = new("suf");
 
-    /// <summary>The value <c>sub</c>.</summary>
     public static CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp Sub { get; } = new("sub");
 
     /// <summary>

@@ -3,24 +3,19 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp</c> object.</summary>
 public sealed record GetDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp
     : SdkModel,
         IGetDrainResponseWithoutIntegrationConfigurationUriDelivery
 {
-    /// <summary>The <c>encoding</c> field.</summary>
     [JsonPropertyName("encoding")]
     public required GetDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding Encoding { get; init; }
 
-    /// <summary>The <c>endpoint</c> field.</summary>
     [JsonPropertyName("endpoint")]
     public required GetDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint Endpoint { get; init; }
 
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public required IReadOnlyDictionary<string, string> Headers { get; init; }
 
-    /// <summary>The <c>secret</c> field.</summary>
     [JsonPropertyName("secret")]
     public GetDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret? Secret { get; init; }
 

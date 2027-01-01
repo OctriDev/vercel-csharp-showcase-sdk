@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyStoreAndOwnerId : SdkModel
 {
-    /// <summary>The <c>ownerId</c> field.</summary>
     [JsonPropertyName("ownerId")]
     public string? OwnerId { get; init; }
 
-    /// <summary>The <c>store</c> field.</summary>
     [JsonPropertyName("store")]
     public required UserEventPayloadWithOnlyStoreAndOwnerIdStore Store { get; init; }
 }

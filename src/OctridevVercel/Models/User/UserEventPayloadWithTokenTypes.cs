@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithTokenTypes : SdkModel
 {
-    /// <summary>The <c>tokenTypes</c> field.</summary>
     [JsonPropertyName("tokenTypes")]
     public required IReadOnlyList<string> TokenTypes { get; init; }
 }

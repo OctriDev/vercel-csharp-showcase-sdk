@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateSandboxesV3ArchitectureJsonConverter))]
 public readonly record struct CreateSandboxesV3Architecture(string Value)
 {
-    /// <summary>The value <c>amd64</c>.</summary>
     public static CreateSandboxesV3Architecture Amd64 { get; } = new("amd64");
 
-    /// <summary>The value <c>arm64</c>.</summary>
     public static CreateSandboxesV3Architecture Arm64 { get; } = new("arm64");
 
     /// <summary>Converts a string to a <see cref="CreateSandboxesV3Architecture"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListChecksResponseCheckOutput</c> object.</summary>
 public sealed record ListChecksResponseCheckOutput : SdkModel
 {
-    /// <summary>The <c>metrics</c> field.</summary>
     [JsonPropertyName("metrics")]
     public ListChecksResponseCheckOutputMetrics? Metrics { get; init; }
 }

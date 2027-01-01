@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetProjectsResponseConnectConfigurationAws</c> object.</summary>
 public sealed record GetProjectsResponseConnectConfigurationAws : SdkModel
 {
-    /// <summary>The <c>securityGroupId</c> field.</summary>
     [JsonPropertyName("securityGroupId")]
     public string? SecurityGroupId { get; init; }
 
-    /// <summary>The <c>subnetIds</c> field.</summary>
     [JsonPropertyName("subnetIds")]
     public required IReadOnlyList<string> SubnetIds { get; init; }
 }

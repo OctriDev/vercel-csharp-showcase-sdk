@@ -3,12 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>EditProjectEnvResponseContentHintBlobWebhookPublicKey</c> object.</summary>
 public sealed record EditProjectEnvResponseContentHintBlobWebhookPublicKey
     : SdkModel,
         IEditProjectEnvResponseContentHint
 {
-    /// <summary>The <c>storeId</c> field.</summary>
     [JsonPropertyName("storeId")]
     public required string StoreId { get; init; }
 

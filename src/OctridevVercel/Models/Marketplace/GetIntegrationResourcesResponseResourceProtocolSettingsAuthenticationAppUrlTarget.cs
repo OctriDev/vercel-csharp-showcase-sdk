@@ -14,13 +14,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetIntegrationResourcesResponseResourceProtocolSettingsAuthenticationAppUrlTargetJsonConverter))]
 public readonly record struct GetIntegrationResourcesResponseResourceProtocolSettingsAuthenticationAppUrlTarget(string Value)
 {
-    /// <summary>The value <c>development</c>.</summary>
     public static GetIntegrationResourcesResponseResourceProtocolSettingsAuthenticationAppUrlTarget Development { get; } = new("development");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static GetIntegrationResourcesResponseResourceProtocolSettingsAuthenticationAppUrlTarget Preview { get; } = new("preview");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static GetIntegrationResourcesResponseResourceProtocolSettingsAuthenticationAppUrlTarget Production { get; } = new("production");
 
     /// <summary>

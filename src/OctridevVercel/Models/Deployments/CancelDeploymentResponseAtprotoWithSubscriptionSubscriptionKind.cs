@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindJsonConverter))]
 public readonly record struct CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKind(string Value)
 {
-    /// <summary>The value <c>account</c>.</summary>
     public static CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKind Account { get; } = new("account");
 
-    /// <summary>The value <c>commit</c>.</summary>
     public static CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKind Commit { get; } = new("commit");
 
-    /// <summary>The value <c>identity</c>.</summary>
     public static CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKind Identity { get; } = new("identity");
 
-    /// <summary>The value <c>sync</c>.</summary>
     public static CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKind Sync { get; } = new("sync");
 
     /// <summary>

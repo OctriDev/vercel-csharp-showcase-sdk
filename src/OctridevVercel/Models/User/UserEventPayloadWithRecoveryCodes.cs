@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithRecoveryCodes : SdkModel
 {
-    /// <summary>The <c>actorId</c> field.</summary>
     [JsonPropertyName("actorId")]
     public string? ActorId { get; init; }
 
@@ -14,19 +13,15 @@ public sealed record UserEventPayloadWithRecoveryCodes : SdkModel
     [JsonPropertyName("actorName")]
     public string? ActorName { get; init; }
 
-    /// <summary>The <c>actorType</c> field.</summary>
     [JsonPropertyName("actorType")]
     public UserEventPayloadWithRecoveryCodesActorType? ActorType { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public string? Reason { get; init; }
 
-    /// <summary>The <c>recoveryCodes</c> field.</summary>
     [JsonPropertyName("recoveryCodes")]
     public required double RecoveryCodes { get; init; }
 
-    /// <summary>The <c>totp</c> field.</summary>
     [JsonPropertyName("totp")]
     public required bool Totp { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="BulkRedirectsClient.UpdateVersionAsync"/>.</summary>
 public sealed record UpdateVersionRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectId { get; init; }
 
@@ -18,15 +17,12 @@ public sealed record UpdateVersionRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required UpdateVersionAction Action { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 

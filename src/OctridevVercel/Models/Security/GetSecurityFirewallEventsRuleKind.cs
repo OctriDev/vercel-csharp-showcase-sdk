@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallEventsRuleKindJsonConverter))]
 public readonly record struct GetSecurityFirewallEventsRuleKind(string Value)
 {
-    /// <summary>The value <c>system</c>.</summary>
     public static GetSecurityFirewallEventsRuleKind System { get; } = new("system");
 
-    /// <summary>The value <c>custom</c>.</summary>
     public static GetSecurityFirewallEventsRuleKind Custom { get; } = new("custom");
 
     /// <summary>Converts a string to a <see cref="GetSecurityFirewallEventsRuleKind"/>.</summary>

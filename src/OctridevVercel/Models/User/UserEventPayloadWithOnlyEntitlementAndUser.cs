@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyEntitlementAndUser : SdkModel
 {
-    /// <summary>The <c>entitlement</c> field.</summary>
     [JsonPropertyName("entitlement")]
     public required string Entitlement { get; init; }
 
-    /// <summary>The <c>user</c> field.</summary>
     [JsonPropertyName("user")]
     public required UserEventPayloadWithOnlyEntitlementAndUserUser User { get; init; }
 }

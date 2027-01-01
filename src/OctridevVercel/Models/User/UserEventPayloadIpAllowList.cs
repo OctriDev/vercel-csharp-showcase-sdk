@@ -6,31 +6,24 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadIpAllowList : SdkModel
 {
-    /// <summary>The <c>gitCommitterName</c> field.</summary>
     [JsonPropertyName("gitCommitterName")]
     public required string GitCommitterName { get; init; }
 
-    /// <summary>The <c>gitUserPlatform</c> field.</summary>
     [JsonPropertyName("gitUserPlatform")]
     public required string GitUserPlatform { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 
-    /// <summary>The <c>reason</c> field.</summary>
     [JsonPropertyName("reason")]
     public UserEventPayloadIpAllowListReason? Reason { get; init; }
 
-    /// <summary>The <c>sha</c> field.</summary>
     [JsonPropertyName("sha")]
     public required string Sha { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required string Source { get; init; }
 }

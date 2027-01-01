@@ -28,7 +28,6 @@ public sealed record CreateKmsIssuerRequest
     [JsonPropertyName("claimsSchema")]
     public IReadOnlyDictionary<string, JsonNode?>? ClaimsSchema { get; init; }
 
-    /// <summary>The <c>policy</c> field.</summary>
     [JsonPropertyName("policy")]
     public ICreateKmsIssuerRequestPolicy? Policy { get; init; }
 

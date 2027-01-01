@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadGoogle : SdkModel
 {
-    /// <summary>The <c>decision</c> field.</summary>
     [JsonPropertyName("decision")]
     public required UserEventPayloadGoogleDecision Decision { get; init; }
 
-    /// <summary>The <c>outcome</c> field.</summary>
     [JsonPropertyName("outcome")]
     public required UserEventPayloadGoogleOutcome Outcome { get; init; }
 
@@ -19,7 +17,6 @@ public sealed record UserEventPayloadGoogle : SdkModel
     [JsonRequired]
     public string Provider { get; init; } = "google";
 
-    /// <summary>The <c>providerSubjectId</c> field.</summary>
     [JsonPropertyName("providerSubjectId")]
     public required string ProviderSubjectId { get; init; }
 }

@@ -26,67 +26,54 @@ public sealed record UserEventPayloadWithDatabaseName : SdkModel
         ResourceId = null!;
     }
 
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     [JsonRequired]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>databaseName</c> field.</summary>
     [JsonPropertyName("databaseName")]
     [JsonRequired]
     public required string DatabaseName { get; init; }
 
-    /// <summary>The <c>errorCode</c> field.</summary>
     [JsonPropertyName("errorCode")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? ErrorCode { get; init; }
 
-    /// <summary>The <c>failedQueryIndex</c> field.</summary>
     [JsonPropertyName("failedQueryIndex")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? FailedQueryIndex { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     [JsonRequired]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>integrationProductSlug</c> field.</summary>
     [JsonPropertyName("integrationProductSlug")]
     [JsonRequired]
     public required string IntegrationProductSlug { get; init; }
 
-    /// <summary>The <c>integrationSlug</c> field.</summary>
     [JsonPropertyName("integrationSlug")]
     [JsonRequired]
     public required string IntegrationSlug { get; init; }
 
-    /// <summary>The <c>queries</c> field.</summary>
     [JsonPropertyName("queries")]
     [JsonRequired]
     public required IReadOnlyList<UserEventPayloadWithDatabaseNameQuery> Queries { get; init; }
 
-    /// <summary>The <c>queryCount</c> field.</summary>
     [JsonPropertyName("queryCount")]
     [JsonRequired]
     public required double QueryCount { get; init; }
 
-    /// <summary>The <c>queryType</c> field.</summary>
     [JsonPropertyName("queryType")]
     [JsonRequired]
     public required UserEventPayloadWithDatabaseNameQueryType QueryType { get; init; }
 
-    /// <summary>The <c>readonly</c> field.</summary>
     [JsonPropertyName("readonly")]
     [JsonRequired]
     public required bool Readonly { get; init; }
 
-    /// <summary>The <c>resourceId</c> field.</summary>
     [JsonPropertyName("resourceId")]
     [JsonRequired]
     public required string ResourceId { get; init; }
 
-    /// <summary>The <c>rolledBack</c> field.</summary>
     [JsonPropertyName("rolledBack")]
     [JsonRequired]
     public required bool RolledBack { get; init; }

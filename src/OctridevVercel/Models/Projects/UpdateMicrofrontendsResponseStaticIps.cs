@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseStaticIps</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseStaticIps : SdkModel
 {
-    /// <summary>The <c>builds</c> field.</summary>
     [JsonPropertyName("builds")]
     public required bool Builds { get; init; }
 
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>regions</c> field.</summary>
     [JsonPropertyName("regions")]
     public required IReadOnlyList<string> Regions { get; init; }
 }

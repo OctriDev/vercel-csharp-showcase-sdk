@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateFirewallConfigBodyRulesPriorityValueConditionGroup</c> object.</summary>
 public sealed record UpdateFirewallConfigBodyRulesPriorityValueConditionGroup : SdkModel
 {
-    /// <summary>The <c>conditions</c> field.</summary>
     [JsonPropertyName("conditions")]
     public required IReadOnlyList<UpdateFirewallConfigBodyRulesPriorityValueConditionGroupCondition> Conditions { get; init; }
 }

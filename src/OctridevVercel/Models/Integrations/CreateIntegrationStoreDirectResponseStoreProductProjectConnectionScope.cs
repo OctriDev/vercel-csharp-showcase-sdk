@@ -14,41 +14,29 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScopeJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope(string Value)
 {
-    /// <summary>The value <c>read-write:deployment</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteDeployment { get; } = new("read-write:deployment");
 
-    /// <summary>The value <c>read-write:deployment-check</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteDeploymentCheck { get; } = new("read-write:deployment-check");
 
-    /// <summary>The value <c>read-write:domain</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteDomain { get; } = new("read-write:domain");
 
-    /// <summary>The value <c>read-write:drains</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteDrains { get; } = new("read-write:drains");
 
-    /// <summary>The value <c>read-write:global-project-env-vars</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteGlobalProjectEnvVars { get; } = new("read-write:global-project-env-vars");
 
-    /// <summary>The value <c>read-write:integration-deployment-action</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteIntegrationDeploymentAction { get; } = new(
         "read-write:integration-deployment-action");
 
-    /// <summary>The value <c>read-write:log-drain</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteLogDrain { get; } = new("read-write:log-drain");
 
-    /// <summary>The value <c>read-write:project-env-vars</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteProjectEnvVars { get; } = new("read-write:project-env-vars");
 
-    /// <summary>The value <c>read-write:project-protection-bypass</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadWriteProjectProtectionBypass { get; } = new("read-write:project-protection-bypass");
 
-    /// <summary>The value <c>read:deployment</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadDeployment { get; } = new("read:deployment");
 
-    /// <summary>The value <c>read:domain</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadDomain { get; } = new("read:domain");
 
-    /// <summary>The value <c>read:project</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreProductProjectConnectionScope ReadProject { get; } = new("read:project");
 
     /// <summary>

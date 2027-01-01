@@ -21,16 +21,13 @@ public sealed record UserEventPayloadTeam : SdkModel
         PasswordProtection = passwordProtection;
     }
 
-    /// <summary>The <c>oldPasswordProtection</c> field.</summary>
     [JsonPropertyName("oldPasswordProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadTeamOldPasswordProtection? OldPasswordProtection { get; init; }
 
-    /// <summary>The <c>passwordChanged</c> field.</summary>
     [JsonPropertyName("passwordChanged")]
     public bool? PasswordChanged { get; init; }
 
-    /// <summary>The <c>passwordProtection</c> field.</summary>
     [JsonPropertyName("passwordProtection")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadTeamPasswordProtection? PasswordProtection { get; init; }

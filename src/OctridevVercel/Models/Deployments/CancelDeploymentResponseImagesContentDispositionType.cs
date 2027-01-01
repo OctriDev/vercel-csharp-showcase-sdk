@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseImagesContentDispositionTypeJsonConverter))]
 public readonly record struct CancelDeploymentResponseImagesContentDispositionType(string Value)
 {
-    /// <summary>The value <c>attachment</c>.</summary>
     public static CancelDeploymentResponseImagesContentDispositionType Attachment { get; } = new("attachment");
 
-    /// <summary>The value <c>inline</c>.</summary>
     public static CancelDeploymentResponseImagesContentDispositionType Inline { get; } = new("inline");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseImagesContentDispositionType"/>.</summary>

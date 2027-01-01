@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetMicrofrontendsInGroupResponseProjectLatestDeploymentBranchMatcher</c> object.</summary>
 public sealed record GetMicrofrontendsInGroupResponseProjectLatestDeploymentBranchMatcher : SdkModel
 {
     /// <summary>The pattern to match against branch names</summary>

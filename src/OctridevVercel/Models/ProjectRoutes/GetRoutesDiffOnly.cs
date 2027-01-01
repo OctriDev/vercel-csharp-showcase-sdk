@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesDiffOnlyJsonConverter))]
 public readonly record struct GetRoutesDiffOnly(string Value)
 {
-    /// <summary>The value <c>only</c>.</summary>
     public static GetRoutesDiffOnly Only { get; } = new("only");
 
     /// <summary>Converts a string to a <see cref="GetRoutesDiffOnly"/>.</summary>

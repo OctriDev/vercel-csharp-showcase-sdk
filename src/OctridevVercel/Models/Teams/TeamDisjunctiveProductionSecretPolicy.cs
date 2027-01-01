@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(TeamDisjunctiveProductionSecretPolicyJsonConverter))]
 public readonly record struct TeamDisjunctiveProductionSecretPolicy(string Value)
 {
-    /// <summary>The value <c>default</c>.</summary>
     public static TeamDisjunctiveProductionSecretPolicy Default { get; } = new("default");
 
-    /// <summary>The value <c>off</c>.</summary>
     public static TeamDisjunctiveProductionSecretPolicy Off { get; } = new("off");
 
-    /// <summary>The value <c>on</c>.</summary>
     public static TeamDisjunctiveProductionSecretPolicy On { get; } = new("on");
 
     /// <summary>Converts a string to a <see cref="TeamDisjunctiveProductionSecretPolicy"/>.</summary>

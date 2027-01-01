@@ -3,16 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester</c> object.
-/// </summary>
 public sealed record GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester : SdkModel
 {
-    /// <summary>The <c>email</c> field.</summary>
     [JsonPropertyName("email")]
     public string? Email { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

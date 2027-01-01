@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RequestAccessToTeamJoinedFrom</c> object.</summary>
 public sealed record RequestAccessToTeamJoinedFrom : SdkModel
 {
     /// <summary>The origin of the request.</summary>

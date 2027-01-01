@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListProjectsDomainsResponseWithObjectPaginationPagination</c> object.</summary>
 public sealed record ListProjectsDomainsResponseWithObjectPaginationPagination : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -19,17 +18,14 @@ public sealed record ListProjectsDomainsResponseWithObjectPaginationPagination :
         Prev = prev;
     }
 
-    /// <summary>The <c>count</c> field.</summary>
     [JsonPropertyName("count")]
     [JsonRequired]
     public required double Count { get; init; }
 
-    /// <summary>The <c>next</c> field.</summary>
     [JsonPropertyName("next")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? Next { get; init; }
 
-    /// <summary>The <c>prev</c> field.</summary>
     [JsonPropertyName("prev")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? Prev { get; init; }

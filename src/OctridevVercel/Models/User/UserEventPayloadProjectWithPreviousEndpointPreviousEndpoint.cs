@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadProjectWithPreviousEndpointPreviousEndpoint</c> object.</summary>
 public sealed record UserEventPayloadProjectWithPreviousEndpointPreviousEndpoint : SdkModel
 {
-    /// <summary>The <c>environmentIds</c> field.</summary>
     [JsonPropertyName("environmentIds")]
     public IReadOnlyList<string>? EnvironmentIds { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>privateDnsNames</c> field.</summary>
     [JsonPropertyName("privateDnsNames")]
     public IReadOnlyList<string>? PrivateDnsNames { get; init; }
 }

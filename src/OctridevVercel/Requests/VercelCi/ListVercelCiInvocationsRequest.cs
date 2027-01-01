@@ -18,25 +18,19 @@ public sealed record ListVercelCiInvocationsRequest
     /// <summary>Snapshot/commit hash.</summary>
     public string? Snapshot { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     public IReadOnlyList<ListVercelCiInvocationsStatus>? Status { get; init; }
 
-    /// <summary>The <c>conclusion</c> field.</summary>
     public IReadOnlyList<ListVercelCiInvocationsConclusion>? Conclusion { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     public IReadOnlyList<ListVercelCiInvocationsSource>? Source { get; init; }
 
-    /// <summary>The <c>authorGitHubId</c> field.</summary>
     public string? AuthorGitHubId { get; init; }
 
     /// <summary>GitHub author login.</summary>
     public string? Author { get; init; }
 
-    /// <summary>The <c>createdAfter</c> field.</summary>
     public double? CreatedAfter { get; init; }
 
-    /// <summary>The <c>createdBefore</c> field.</summary>
     public double? CreatedBefore { get; init; }
 
     /// <summary>Number of results per page (default: 20, max: 100).</summary>

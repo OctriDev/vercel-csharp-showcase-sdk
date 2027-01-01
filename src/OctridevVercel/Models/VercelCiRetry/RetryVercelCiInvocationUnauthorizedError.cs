@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RetryVercelCiInvocationUnauthorizedError</c> object.</summary>
 public sealed record RetryVercelCiInvocationUnauthorizedError : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public required RetryVercelCiInvocationUnauthorizedErrorError Error { get; init; }
 }

@@ -6,43 +6,30 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="SecurityClient.GetFirewallEventsAsync"/>.</summary>
 public sealed record GetSecurityFirewallEventsRequest
 {
-    /// <summary>The <c>sort</c> field.</summary>
     public GetSecurityFirewallEventsSort? Sort { get; init; }
 
-    /// <summary>The <c>limit</c> field.</summary>
     public double? Limit { get; init; }
 
-    /// <summary>The <c>cursor</c> field.</summary>
     public string? Cursor { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>startTimestamp</c> field.</summary>
     public double? StartTimestamp { get; init; }
 
-    /// <summary>The <c>endTimestamp</c> field.</summary>
     public double? EndTimestamp { get; init; }
 
-    /// <summary>The <c>hosts</c> field.</summary>
     public string? Hosts { get; init; }
 
-    /// <summary>The <c>ip</c> field.</summary>
     public IReadOnlyList<string>? Ip { get; init; }
 
-    /// <summary>The <c>isActive</c> field.</summary>
     public bool? IsActive { get; init; }
 
-    /// <summary>The <c>action</c> field.</summary>
     public IReadOnlyList<GetSecurityFirewallEventsAction>? Action { get; init; }
 
-    /// <summary>The <c>actionType</c> field.</summary>
     public IReadOnlyList<GetSecurityFirewallEventsActionType>? ActionType { get; init; }
 
-    /// <summary>The <c>ruleKind</c> field.</summary>
     public GetSecurityFirewallEventsRuleKind? RuleKind { get; init; }
 
-    /// <summary>The <c>ruleId</c> field.</summary>
     public IReadOnlyList<string>? RuleId { get; init; }
 
     /// <summary>The Team identifier to perform the request on behalf of.</summary>

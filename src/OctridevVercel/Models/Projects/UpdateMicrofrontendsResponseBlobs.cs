@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseBlobs</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseBlobs : SdkModel
 {
     /// <summary>

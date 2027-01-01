@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>AuthUserAccountUpdateContextManagedTeam</c> object.</summary>
 public sealed record AuthUserAccountUpdateContextManagedTeam : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -22,27 +21,22 @@ public sealed record AuthUserAccountUpdateContextManagedTeam : SdkModel
         WorkEmail = null!;
     }
 
-    /// <summary>The <c>avatar</c> field.</summary>
     [JsonPropertyName("avatar")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? Avatar { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     [JsonRequired]
     public required string Name { get; init; }
 
-    /// <summary>The <c>slug</c> field.</summary>
     [JsonPropertyName("slug")]
     [JsonRequired]
     public required string Slug { get; init; }
 
-    /// <summary>The <c>teamId</c> field.</summary>
     [JsonPropertyName("teamId")]
     [JsonRequired]
     public required string TeamId { get; init; }
 
-    /// <summary>The <c>workEmail</c> field.</summary>
     [JsonPropertyName("workEmail")]
     [JsonRequired]
     public required string WorkEmail { get; init; }

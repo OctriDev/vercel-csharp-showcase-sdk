@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateIntegrationStoreDirectResponseStoreNotificationLevelJsonConverter))]
 public readonly record struct CreateIntegrationStoreDirectResponseStoreNotificationLevel(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreNotificationLevel Error { get; } = new("error");
 
-    /// <summary>The value <c>info</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreNotificationLevel Info { get; } = new("info");
 
-    /// <summary>The value <c>warn</c>.</summary>
     public static CreateIntegrationStoreDirectResponseStoreNotificationLevel Warn { get; } = new("warn");
 
     /// <summary>

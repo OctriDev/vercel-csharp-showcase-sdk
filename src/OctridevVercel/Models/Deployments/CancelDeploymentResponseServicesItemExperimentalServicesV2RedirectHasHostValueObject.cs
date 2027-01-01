@@ -3,52 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The <c>CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectHasHostValueObject</c> object.
-/// </summary>
 public sealed record CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectHasHostValueObject : SdkModel
 {
-    /// <summary>The <c>eq</c> field.</summary>
     [JsonPropertyName("eq")]
     public CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectHasHostValueObjectEq? Eq { get; init; }
 
-    /// <summary>The <c>gt</c> field.</summary>
     [JsonPropertyName("gt")]
     public double? Gt { get; init; }
 
-    /// <summary>The <c>gte</c> field.</summary>
     [JsonPropertyName("gte")]
     public double? Gte { get; init; }
 
-    /// <summary>The <c>inc</c> field.</summary>
     [JsonPropertyName("inc")]
     public IReadOnlyList<string>? Inc { get; init; }
 
-    /// <summary>The <c>lt</c> field.</summary>
     [JsonPropertyName("lt")]
     public double? Lt { get; init; }
 
-    /// <summary>The <c>lte</c> field.</summary>
     [JsonPropertyName("lte")]
     public double? Lte { get; init; }
 
-    /// <summary>The <c>neq</c> field.</summary>
     [JsonPropertyName("neq")]
     public string? Neq { get; init; }
 
-    /// <summary>The <c>ninc</c> field.</summary>
     [JsonPropertyName("ninc")]
     public IReadOnlyList<string>? Ninc { get; init; }
 
-    /// <summary>The <c>pre</c> field.</summary>
     [JsonPropertyName("pre")]
     public string? Pre { get; init; }
 
-    /// <summary>The <c>re</c> field.</summary>
     [JsonPropertyName("re")]
     public string? Re { get; init; }
 
-    /// <summary>The <c>suf</c> field.</summary>
     [JsonPropertyName("suf")]
     public string? Suf { get; init; }
 }

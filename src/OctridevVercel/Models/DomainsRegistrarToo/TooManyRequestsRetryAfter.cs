@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>TooManyRequestsRetryAfter</c> object.</summary>
 public sealed record TooManyRequestsRetryAfter : SdkModel
 {
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required double Value { get; init; }
 
-    /// <summary>The <c>str</c> field.</summary>
     [JsonPropertyName("str")]
     public required string Str { get; init; }
 }

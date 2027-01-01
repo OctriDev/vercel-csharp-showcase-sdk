@@ -14,10 +14,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMitigateActionJsonConverter))]
 public readonly record struct GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMitigateAction(string Value)
 {
-    /// <summary>The value <c>challenge</c>.</summary>
     public static GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMitigateAction Challenge { get; } = new("challenge");
 
-    /// <summary>The value <c>deny</c>.</summary>
     public static GetRoutesResponseWithOnlyRoutesAndVersionRouteRouteMitigateAction Deny { get; } = new("deny");
 
     /// <summary>

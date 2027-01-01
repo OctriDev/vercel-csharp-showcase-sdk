@@ -12,49 +12,34 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseItemSecurityFirewallRouteHasTypeJsonConverter))]
 public readonly record struct ListProjectsResponseItemSecurityFirewallRouteHasType(string Value)
 {
-    /// <summary>The value <c>cookie</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>domain_environment</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType DomainEnvironment { get; } = new("domain_environment");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Environment { get; } = new("environment");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Header { get; } = new("header");
 
-    /// <summary>The value <c>headers</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Headers { get; } = new("headers");
 
-    /// <summary>The value <c>host</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Host { get; } = new("host");
 
-    /// <summary>The value <c>initial_request_path</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType InitialRequestPath { get; } = new("initial_request_path");
 
-    /// <summary>The value <c>ip_address</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType IpAddress { get; } = new("ip_address");
 
-    /// <summary>The value <c>method</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Method { get; } = new("method");
 
-    /// <summary>The value <c>path</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Path { get; } = new("path");
 
-    /// <summary>The value <c>protocol</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Protocol { get; } = new("protocol");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Query { get; } = new("query");
 
-    /// <summary>The value <c>region</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Region { get; } = new("region");
 
-    /// <summary>The value <c>scheme</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType Scheme { get; } = new("scheme");
 
-    /// <summary>The value <c>trusted_source</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHasType TrustedSource { get; } = new("trusted_source");
 
     /// <summary>Converts a string to a <see cref="ListProjectsResponseItemSecurityFirewallRouteHasType"/>.</summary>

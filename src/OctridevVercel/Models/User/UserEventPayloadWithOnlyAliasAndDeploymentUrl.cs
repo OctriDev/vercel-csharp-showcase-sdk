@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithOnlyAliasAndDeploymentUrl : SdkModel
 {
-    /// <summary>The <c>alias</c> field.</summary>
     [JsonPropertyName("alias")]
     public required string Alias { get; init; }
 
-    /// <summary>The <c>deploymentUrl</c> field.</summary>
     [JsonPropertyName("deploymentUrl")]
     public required string DeploymentUrl { get; init; }
 }

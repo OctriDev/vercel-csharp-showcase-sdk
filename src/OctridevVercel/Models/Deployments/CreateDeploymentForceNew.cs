@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateDeploymentForceNewJsonConverter))]
 public readonly record struct CreateDeploymentForceNew(string Value)
 {
-    /// <summary>The value <c>0</c>.</summary>
     public static CreateDeploymentForceNew Value0 { get; } = new("0");
 
-    /// <summary>The value <c>1</c>.</summary>
     public static CreateDeploymentForceNew Value1 { get; } = new("1");
 
     /// <summary>Converts a string to a <see cref="CreateDeploymentForceNew"/>.</summary>

@@ -15,10 +15,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitectureJsonConverter))]
 public readonly record struct CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture(string Value)
 {
-    /// <summary>The value <c>arm64</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture Arm64 { get; } = new("arm64");
 
-    /// <summary>The value <c>x86_64</c>.</summary>
     public static CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture X8664 { get; } = new("x86_64");
 
     /// <summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithOptionalAfterAfterResourcesProjectIdsItems</c> object.</summary>
 public sealed record UserEventPayloadWithOptionalAfterAfterResourcesProjectIdsItems : SdkModel
 {
     /// <summary>Always <c>string</c>.</summary>

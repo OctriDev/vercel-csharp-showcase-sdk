@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateMicrofrontendsResponseSecurityRulesetsValueRateLimitAlgoJsonConverter))]
 public readonly record struct UpdateMicrofrontendsResponseSecurityRulesetsValueRateLimitAlgo(string Value)
 {
-    /// <summary>The value <c>fixed_window</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueRateLimitAlgo FixedWindow { get; } = new("fixed_window");
 
-    /// <summary>The value <c>token_bucket</c>.</summary>
     public static UpdateMicrofrontendsResponseSecurityRulesetsValueRateLimitAlgo TokenBucket { get; } = new("token_bucket");
 
     /// <summary>

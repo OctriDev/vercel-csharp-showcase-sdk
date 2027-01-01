@@ -18,7 +18,6 @@ public sealed record RecordEventsRequest
     /// <summary>1 if the client is an interactive shell. Otherwise 0</summary>
     public long? XArtifactClientInteractive { get; init; }
 
-    /// <summary>The <c>body</c> field.</summary>
     public required IReadOnlyList<RecordEventsBody> Body { get; init; }
 
     internal void Validate()

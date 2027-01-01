@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseWithoutBootedAtDuration</c> object.</summary>
 public sealed record GetDeploymentResponseWithoutBootedAtDuration : SdkModel
 {
     /// <summary>Unix timestamp in milliseconds when the build container exited.</summary>

@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithChoiceJobJobPushCommitVerificationJsonConverter))]
 public readonly record struct UserEventPayloadWithChoiceJobJobPushCommitVerification(string Value)
 {
-    /// <summary>The value <c>unknown</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobPushCommitVerification Unknown { get; } = new("unknown");
 
-    /// <summary>The value <c>unverified</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobPushCommitVerification Unverified { get; } = new("unverified");
 
-    /// <summary>The value <c>verified</c>.</summary>
     public static UserEventPayloadWithChoiceJobJobPushCommitVerification Verified { get; } = new("verified");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithChoiceJobJobPushCommitVerification"/>.</summary>

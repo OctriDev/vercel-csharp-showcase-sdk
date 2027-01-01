@@ -16,10 +16,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CancelDeploymentResponseTargetJsonConverter))]
 public readonly record struct CancelDeploymentResponseTarget(string Value)
 {
-    /// <summary>The value <c>production</c>.</summary>
     public static CancelDeploymentResponseTarget Production { get; } = new("production");
 
-    /// <summary>The value <c>staging</c>.</summary>
     public static CancelDeploymentResponseTarget Staging { get; } = new("staging");
 
     /// <summary>Converts a string to a <see cref="CancelDeploymentResponseTarget"/>.</summary>

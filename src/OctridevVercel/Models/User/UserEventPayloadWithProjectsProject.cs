@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithProjectsProject</c> object.</summary>
 public sealed record UserEventPayloadWithProjectsProject : SdkModel
 {
-    /// <summary>The <c>membershipCreatedAt</c> field.</summary>
     [JsonPropertyName("membershipCreatedAt")]
     public required double MembershipCreatedAt { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>role</c> field.</summary>
     [JsonPropertyName("role")]
     public required UserEventPayloadWithProjectsProjectRole Role { get; init; }
 }

@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListBillingChargesEventPricingCategoryJsonConverter))]
 public readonly record struct ListBillingChargesEventPricingCategory(string Value)
 {
-    /// <summary>The value <c>Committed</c>.</summary>
     public static ListBillingChargesEventPricingCategory Committed { get; } = new("Committed");
 
-    /// <summary>The value <c>Dynamic</c>.</summary>
     public static ListBillingChargesEventPricingCategory Dynamic { get; } = new("Dynamic");
 
-    /// <summary>The value <c>Other</c>.</summary>
     public static ListBillingChargesEventPricingCategory Other { get; } = new("Other");
 
-    /// <summary>The value <c>Standard</c>.</summary>
     public static ListBillingChargesEventPricingCategory Standard { get; } = new("Standard");
 
     /// <summary>Converts a string to a <see cref="ListBillingChargesEventPricingCategory"/>.</summary>

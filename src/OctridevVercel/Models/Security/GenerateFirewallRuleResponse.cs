@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GenerateFirewallRuleResponse</c> object.</summary>
 public sealed record GenerateFirewallRuleResponse : SdkModel
 {
-    /// <summary>The <c>error</c> field.</summary>
     [JsonPropertyName("error")]
     public string? Error { get; init; }
 
-    /// <summary>The <c>rule</c> field.</summary>
     [JsonPropertyName("rule")]
     public GenerateFirewallRuleResponseRule? Rule { get; init; }
 }

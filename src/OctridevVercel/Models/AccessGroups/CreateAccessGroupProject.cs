@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateAccessGroupProject</c> object.</summary>
 public sealed record CreateAccessGroupProject : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>

@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadV0TokenPrefixJsonConverter))]
 public readonly record struct UserEventPayloadV0TokenPrefix(string Value)
 {
-    /// <summary>The value <c>vcp_</c>.</summary>
     public static UserEventPayloadV0TokenPrefix Vcp { get; } = new("vcp_");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadV0TokenPrefix"/>.</summary>

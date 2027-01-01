@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateProjectResponseService</c> object.</summary>
 public sealed record UpdateProjectResponseService : SdkModel
 {
     /// <summary>Framework slug, when the service has one (omitted otherwise).</summary>

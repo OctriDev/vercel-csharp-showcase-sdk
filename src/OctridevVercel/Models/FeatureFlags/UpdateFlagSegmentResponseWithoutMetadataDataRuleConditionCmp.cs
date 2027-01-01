@@ -12,73 +12,50 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmpJsonConverter))]
 public readonly record struct UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp(string Value)
 {
-    /// <summary>The value <c>!contains</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Contains { get; } = new("!contains");
 
-    /// <summary>The value <c>!endsWith</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp EndsWith { get; } = new("!endsWith");
 
-    /// <summary>The value <c>!eq</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Eq { get; } = new("!eq");
 
-    /// <summary>The value <c>!ex</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Ex { get; } = new("!ex");
 
-    /// <summary>The value <c>!oneOf</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp OneOf { get; } = new("!oneOf");
 
-    /// <summary>The value <c>!regex</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Regex { get; } = new("!regex");
 
-    /// <summary>The value <c>!startsWith</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp StartsWith { get; } = new("!startsWith");
 
-    /// <summary>The value <c>after</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp After { get; } = new("after");
 
-    /// <summary>The value <c>before</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Before { get; } = new("before");
 
-    /// <summary>The value <c>contains</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp ContainsOption { get; } = new("contains");
 
-    /// <summary>The value <c>containsAllOf</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp ContainsAllOf { get; } = new("containsAllOf");
 
-    /// <summary>The value <c>containsAnyOf</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp ContainsAnyOf { get; } = new("containsAnyOf");
 
-    /// <summary>The value <c>containsNoneOf</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp ContainsNoneOf { get; } = new("containsNoneOf");
 
-    /// <summary>The value <c>endsWith</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp EndsWithOption { get; } = new("endsWith");
 
-    /// <summary>The value <c>eq</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp EqOption { get; } = new("eq");
 
-    /// <summary>The value <c>ex</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp ExOption { get; } = new("ex");
 
-    /// <summary>The value <c>gt</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Gt { get; } = new("gt");
 
-    /// <summary>The value <c>gte</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Gte { get; } = new("gte");
 
-    /// <summary>The value <c>lt</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Lt { get; } = new("lt");
 
-    /// <summary>The value <c>lte</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp Lte { get; } = new("lte");
 
-    /// <summary>The value <c>oneOf</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp OneOfOption { get; } = new("oneOf");
 
-    /// <summary>The value <c>regex</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp RegexOption { get; } = new("regex");
 
-    /// <summary>The value <c>startsWith</c>.</summary>
     public static UpdateFlagSegmentResponseWithoutMetadataDataRuleConditionCmp StartsWithOption { get; } = new("startsWith");
 
     /// <summary>

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListRepositoryTagsResponse</c> object.</summary>
 public sealed record ListRepositoryTagsResponse : SdkModel
 {
-    /// <summary>The <c>nextCursor</c> field.</summary>
     [JsonPropertyName("nextCursor")]
     public string? NextCursor { get; init; }
 
-    /// <summary>The <c>tags</c> field.</summary>
     [JsonPropertyName("tags")]
     public required IReadOnlyList<ListRepositoryTagsResponseTag> Tags { get; init; }
 }

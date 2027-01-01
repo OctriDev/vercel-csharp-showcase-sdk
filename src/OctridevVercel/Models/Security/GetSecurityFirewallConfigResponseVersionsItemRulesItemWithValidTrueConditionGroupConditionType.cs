@@ -15,106 +15,72 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionTypeJsonConverter))]
 public readonly record struct GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType(string Value)
 {
-    /// <summary>The value <c>bot_category</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType BotCategory { get; } = new("bot_category");
 
-    /// <summary>The value <c>bot_name</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType BotName { get; } = new("bot_name");
 
-    /// <summary>The value <c>bot_protection</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType BotProtection { get; } = new("bot_protection");
 
-    /// <summary>The value <c>bot_status</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType BotStatus { get; } = new("bot_status");
 
-    /// <summary>The value <c>cookie</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Cookie { get; } = new("cookie");
 
-    /// <summary>The value <c>domain_environment</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType DomainEnvironment { get; } = new("domain_environment");
 
-    /// <summary>The value <c>environment</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Environment { get; } = new("environment");
 
-    /// <summary>The value <c>geo_as_number</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType GeoAsNumber { get; } = new("geo_as_number");
 
-    /// <summary>The value <c>geo_city</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType GeoCity { get; } = new("geo_city");
 
-    /// <summary>The value <c>geo_continent</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType GeoContinent { get; } = new("geo_continent");
 
-    /// <summary>The value <c>geo_country</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType GeoCountry { get; } = new("geo_country");
 
-    /// <summary>The value <c>geo_country_region</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType GeoCountryRegion { get; } = new("geo_country_region");
 
-    /// <summary>The value <c>header</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Header { get; } = new("header");
 
-    /// <summary>The value <c>host</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Host { get; } = new("host");
 
-    /// <summary>The value <c>ip_address</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType IpAddress { get; } = new("ip_address");
 
-    /// <summary>The value <c>ja3_digest</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Ja3Digest { get; } = new("ja3_digest");
 
-    /// <summary>The value <c>ja4_digest</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Ja4Digest { get; } = new("ja4_digest");
 
-    /// <summary>The value <c>method</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Method { get; } = new("method");
 
-    /// <summary>The value <c>path</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Path { get; } = new("path");
 
-    /// <summary>The value <c>protocol</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Protocol { get; } = new("protocol");
 
-    /// <summary>The value <c>query</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Query { get; } = new("query");
 
-    /// <summary>The value <c>rate_limit_api_id</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType RateLimitApiId { get; } = new("rate_limit_api_id");
 
-    /// <summary>The value <c>raw_path</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType RawPath { get; } = new("raw_path");
 
-    /// <summary>The value <c>region</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Region { get; } = new("region");
 
-    /// <summary>The value <c>response_code</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType ResponseCode { get; } = new("response_code");
 
-    /// <summary>The value <c>route</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Route { get; } = new("route");
 
-    /// <summary>The value <c>ruleset</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Ruleset { get; } = new("ruleset");
 
-    /// <summary>The value <c>scheme</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType Scheme { get; } = new("scheme");
 
-    /// <summary>The value <c>server_action</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType ServerAction { get; } = new("server_action");
 
-    /// <summary>The value <c>shared_condition</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType SharedCondition { get; } = new("shared_condition");
 
-    /// <summary>The value <c>target_path</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType TargetPath { get; } = new("target_path");
 
-    /// <summary>The value <c>traffic_source</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType TrafficSource { get; } = new("traffic_source");
 
-    /// <summary>The value <c>trusted_source</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType TrustedSource { get; } = new("trusted_source");
 
-    /// <summary>The value <c>user_agent</c>.</summary>
     public static GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueConditionGroupConditionType UserAgent { get; } = new("user_agent");
 
     /// <summary>

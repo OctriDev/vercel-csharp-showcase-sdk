@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithEnableExternalRewriteCaching : SdkModel
 {
-    /// <summary>The <c>enableExternalRewriteCaching</c> field.</summary>
     [JsonPropertyName("enableExternalRewriteCaching")]
     public required bool EnableExternalRewriteCaching { get; init; }
 
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>projectName</c> field.</summary>
     [JsonPropertyName("projectName")]
     public required string ProjectName { get; init; }
 }

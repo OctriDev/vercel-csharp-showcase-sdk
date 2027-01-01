@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithPreviousRoleTeamPermissionJsonConverter))]
 public readonly record struct UserEventPayloadWithPreviousRoleTeamPermission(string Value)
 {
-    /// <summary>The value <c>AiGatewayBudgetManager</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission AiGatewayBudgetManager { get; } = new("AiGatewayBudgetManager");
 
-    /// <summary>The value <c>AiGatewayCredits</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission AiGatewayCredits { get; } = new("AiGatewayCredits");
 
-    /// <summary>The value <c>AiGatewaySettings</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission AiGatewaySettings { get; } = new("AiGatewaySettings");
 
-    /// <summary>The value <c>AiGatewayTranscriptsManager</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission AiGatewayTranscriptsManager { get; } = new("AiGatewayTranscriptsManager");
 
-    /// <summary>The value <c>AiGatewayTranscriptsViewer</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission AiGatewayTranscriptsViewer { get; } = new("AiGatewayTranscriptsViewer");
 
-    /// <summary>The value <c>AiGatewayUser</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission AiGatewayUser { get; } = new("AiGatewayUser");
 
-    /// <summary>The value <c>ConnectorManager</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission ConnectorManager { get; } = new("ConnectorManager");
 
-    /// <summary>The value <c>CreateProject</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission CreateProject { get; } = new("CreateProject");
 
-    /// <summary>The value <c>EnvVariableManager</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission EnvVariableManager { get; } = new("EnvVariableManager");
 
-    /// <summary>The value <c>EnvironmentManager</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission EnvironmentManager { get; } = new("EnvironmentManager");
 
-    /// <summary>The value <c>FullProductionDeployment</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission FullProductionDeployment { get; } = new("FullProductionDeployment");
 
-    /// <summary>The value <c>IntegrationManager</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission IntegrationManager { get; } = new("IntegrationManager");
 
-    /// <summary>The value <c>OrgAdmin</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission OrgAdmin { get; } = new("OrgAdmin");
 
-    /// <summary>The value <c>OrgViewer</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission OrgViewer { get; } = new("OrgViewer");
 
-    /// <summary>The value <c>UsageViewer</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission UsageViewer { get; } = new("UsageViewer");
 
-    /// <summary>The value <c>V0Builder</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission V0Builder { get; } = new("V0Builder");
 
-    /// <summary>The value <c>V0Chatter</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission V0Chatter { get; } = new("V0Chatter");
 
-    /// <summary>The value <c>V0Viewer</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission V0Viewer { get; } = new("V0Viewer");
 
-    /// <summary>The value <c>WorkflowDecryptor</c>.</summary>
     public static UserEventPayloadWithPreviousRoleTeamPermission WorkflowDecryptor { get; } = new("WorkflowDecryptor");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithPreviousRoleTeamPermission"/>.</summary>

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithNextFunctionDefaultRegionsNext</c> object.</summary>
 public sealed record UserEventPayloadWithNextFunctionDefaultRegionsNext : SdkModel
 {
-    /// <summary>The <c>functionDefaultRegions</c> field.</summary>
     [JsonPropertyName("functionDefaultRegions")]
     public required IReadOnlyList<string> FunctionDefaultRegions { get; init; }
 }

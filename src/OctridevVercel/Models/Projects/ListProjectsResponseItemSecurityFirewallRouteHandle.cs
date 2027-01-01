@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(ListProjectsResponseItemSecurityFirewallRouteHandleJsonConverter))]
 public readonly record struct ListProjectsResponseItemSecurityFirewallRouteHandle(string Value)
 {
-    /// <summary>The value <c>finalize</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHandle FinalizeOption { get; } = new("finalize");
 
-    /// <summary>The value <c>init</c>.</summary>
     public static ListProjectsResponseItemSecurityFirewallRouteHandle Init { get; } = new("init");
 
     /// <summary>Converts a string to a <see cref="ListProjectsResponseItemSecurityFirewallRouteHandle"/>.</summary>

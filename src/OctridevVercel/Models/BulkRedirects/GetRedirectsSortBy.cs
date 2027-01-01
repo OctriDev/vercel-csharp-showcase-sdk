@@ -12,13 +12,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetRedirectsSortByJsonConverter))]
 public readonly record struct GetRedirectsSortBy(string Value)
 {
-    /// <summary>The value <c>source</c>.</summary>
     public static GetRedirectsSortBy Source { get; } = new("source");
 
-    /// <summary>The value <c>destination</c>.</summary>
     public static GetRedirectsSortBy Destination { get; } = new("destination");
 
-    /// <summary>The value <c>statusCode</c>.</summary>
     public static GetRedirectsSortBy StatusCode { get; } = new("statusCode");
 
     /// <summary>Converts a string to a <see cref="GetRedirectsSortBy"/>.</summary>

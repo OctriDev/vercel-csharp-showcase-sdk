@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetTeamMembersResponsePagination</c> object.</summary>
 public sealed record GetTeamMembersResponsePagination : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -24,7 +23,6 @@ public sealed record GetTeamMembersResponsePagination : SdkModel
     [JsonRequired]
     public required double Count { get; init; }
 
-    /// <summary>The <c>hasNext</c> field.</summary>
     [JsonPropertyName("hasNext")]
     [JsonRequired]
     public required bool HasNext { get; init; }

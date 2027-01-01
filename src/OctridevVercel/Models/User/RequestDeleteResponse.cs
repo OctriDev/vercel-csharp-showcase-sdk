@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>RequestDeleteResponse</c> object.</summary>
 public sealed record RequestDeleteResponse : SdkModel
 {
     /// <summary>Email address of the User who has initiated deletion.</summary>

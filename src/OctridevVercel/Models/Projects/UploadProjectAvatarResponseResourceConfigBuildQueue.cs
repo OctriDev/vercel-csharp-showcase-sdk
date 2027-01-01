@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseResourceConfigBuildQueue</c> object.</summary>
 public sealed record UploadProjectAvatarResponseResourceConfigBuildQueue : SdkModel
 {
-    /// <summary>The <c>configuration</c> field.</summary>
     [JsonPropertyName("configuration")]
     public UploadProjectAvatarResponseResourceConfigBuildQueueConfiguration? Configuration { get; init; }
 }

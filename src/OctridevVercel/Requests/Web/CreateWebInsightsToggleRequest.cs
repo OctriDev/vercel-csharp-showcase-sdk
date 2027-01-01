@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The parameters of <see cref="WebClient.CreateInsightsToggleAsync"/>.</summary>
 public sealed record CreateWebInsightsToggleRequest
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWriting)]
     public required string ProjectId { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required bool Value { get; init; }
 }

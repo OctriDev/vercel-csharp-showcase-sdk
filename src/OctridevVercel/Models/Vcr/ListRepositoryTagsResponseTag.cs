@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListRepositoryTagsResponseTag</c> object.</summary>
 public sealed record ListRepositoryTagsResponseTag : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -23,54 +22,43 @@ public sealed record ListRepositoryTagsResponseTag : SdkModel
         UpdatedAt = null!;
     }
 
-    /// <summary>The <c>arch</c> field.</summary>
     [JsonPropertyName("arch")]
     public string? Arch { get; init; }
 
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     [JsonRequired]
     public required string CreatedAt { get; init; }
 
-    /// <summary>The <c>imageId</c> field.</summary>
     [JsonPropertyName("imageId")]
     [JsonRequired]
     public required string ImageId { get; init; }
 
-    /// <summary>The <c>kind</c> field.</summary>
     [JsonPropertyName("kind")]
     [JsonRequired]
     public required ListRepositoryTagsResponseTagKind Kind { get; init; }
 
-    /// <summary>The <c>manifestDigest</c> field.</summary>
     [JsonPropertyName("manifestDigest")]
     [JsonRequired]
     public required string ManifestDigest { get; init; }
 
-    /// <summary>The <c>platform</c> field.</summary>
     [JsonPropertyName("platform")]
     public string? Platform { get; init; }
 
-    /// <summary>The <c>pushedBy</c> field.</summary>
     [JsonPropertyName("pushedBy")]
     public string? PushedBy { get; init; }
 
-    /// <summary>The <c>sizeInBytes</c> field.</summary>
     [JsonPropertyName("sizeInBytes")]
     [JsonRequired]
     public required double SizeInBytes { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required ListRepositoryTagsResponseTagStatus? Status { get; init; }
 
-    /// <summary>The <c>tag</c> field.</summary>
     [JsonPropertyName("tag")]
     [JsonRequired]
     public required string Tag { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     [JsonRequired]
     public required string UpdatedAt { get; init; }

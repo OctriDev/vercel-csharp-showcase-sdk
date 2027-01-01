@@ -12,34 +12,24 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentResponseLambdasNodeVersionJsonConverter))]
 public readonly record struct GetDeploymentResponseLambdasNodeVersion(string Value)
 {
-    /// <summary>The value <c>10.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value10X { get; } = new("10.x");
 
-    /// <summary>The value <c>12.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value12X { get; } = new("12.x");
 
-    /// <summary>The value <c>14.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value14X { get; } = new("14.x");
 
-    /// <summary>The value <c>16.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value16X { get; } = new("16.x");
 
-    /// <summary>The value <c>18.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value18X { get; } = new("18.x");
 
-    /// <summary>The value <c>20.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value20X { get; } = new("20.x");
 
-    /// <summary>The value <c>22.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value22X { get; } = new("22.x");
 
-    /// <summary>The value <c>24.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value24X { get; } = new("24.x");
 
-    /// <summary>The value <c>26.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value26X { get; } = new("26.x");
 
-    /// <summary>The value <c>8.10.x</c>.</summary>
     public static GetDeploymentResponseLambdasNodeVersion Value810X { get; } = new("8.10.x");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentResponseLambdasNodeVersion"/>.</summary>

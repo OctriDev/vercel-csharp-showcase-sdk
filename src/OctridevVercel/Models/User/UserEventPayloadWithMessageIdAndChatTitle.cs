@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithMessageIdAndChatTitle : SdkModel
 {
-    /// <summary>The <c>chatId</c> field.</summary>
     [JsonPropertyName("chatId")]
     public required string ChatId { get; init; }
 
-    /// <summary>The <c>chatTitle</c> field.</summary>
     [JsonPropertyName("chatTitle")]
     public string? ChatTitle { get; init; }
 
-    /// <summary>The <c>messageId</c> field.</summary>
     [JsonPropertyName("messageId")]
     public required string MessageId { get; init; }
 }

@@ -3,20 +3,16 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseInternalRoutesItemWithStatus</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseInternalRoutesItemWithStatus
     : SdkModel,
         IDeleteProjectAvatarResponseInternalRoutesItem
 {
-    /// <summary>The <c>expiry</c> field.</summary>
     [JsonPropertyName("expiry")]
     public double? Expiry { get; init; }
 
-    /// <summary>The <c>src</c> field.</summary>
     [JsonPropertyName("src")]
     public required string Src { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public required double Status { get; init; }
 }

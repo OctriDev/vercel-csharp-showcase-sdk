@@ -8,7 +8,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record ListEnvironmentCustomResponseAccountLimit : SdkModel
 {
-    /// <summary>The <c>total</c> field.</summary>
     [JsonPropertyName("total")]
     public required double Total { get; init; }
 }

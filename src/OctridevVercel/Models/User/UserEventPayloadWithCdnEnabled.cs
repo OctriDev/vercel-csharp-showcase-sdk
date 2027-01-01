@@ -6,11 +6,9 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithCdnEnabled : SdkModel
 {
-    /// <summary>The <c>cdnEnabled</c> field.</summary>
     [JsonPropertyName("cdnEnabled")]
     public required bool CdnEnabled { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 }

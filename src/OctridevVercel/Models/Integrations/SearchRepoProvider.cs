@@ -12,22 +12,16 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SearchRepoProviderJsonConverter))]
 public readonly record struct SearchRepoProvider(string Value)
 {
-    /// <summary>The value <c>github</c>.</summary>
     public static SearchRepoProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>github-limited</c>.</summary>
     public static SearchRepoProvider GithubLimited { get; } = new("github-limited");
 
-    /// <summary>The value <c>github-custom-host</c>.</summary>
     public static SearchRepoProvider GithubCustomHost { get; } = new("github-custom-host");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static SearchRepoProvider Gitlab { get; } = new("gitlab");
 
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static SearchRepoProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>cursor-origin</c>.</summary>
     public static SearchRepoProvider CursorOrigin { get; } = new("cursor-origin");
 
     /// <summary>Converts a string to a <see cref="SearchRepoProvider"/>.</summary>

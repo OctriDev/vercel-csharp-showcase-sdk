@@ -3,18 +3,14 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateTeamRequestDeploymentPolicyObjectGitSource</c> object.</summary>
 public sealed record UpdateTeamRequestDeploymentPolicyObjectGitSource : SdkModel
 {
-    /// <summary>The <c>enabled</c> field.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; init; }
 
-    /// <summary>The <c>environments</c> field.</summary>
     [JsonPropertyName("environments")]
     public required IReadOnlyList<IUpdateTeamRequestDeploymentPolicyObjectGitSourceEnvironment> Environments { get; init; }
 
-    /// <summary>The <c>sources</c> field.</summary>
     [JsonPropertyName("sources")]
     public required IReadOnlyList<IUpdateTeamRequestDeploymentPolicyObjectGitSourceSource> Sources { get; init; }
 }

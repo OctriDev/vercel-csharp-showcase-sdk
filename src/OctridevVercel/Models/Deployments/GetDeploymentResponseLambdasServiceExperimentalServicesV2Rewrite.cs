@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDeploymentResponseLambdasServiceExperimentalServicesV2Rewrite</c> object.</summary>
 public sealed record GetDeploymentResponseLambdasServiceExperimentalServicesV2Rewrite : SdkModel
 {
-    /// <summary>The <c>destination</c> field.</summary>
     [JsonPropertyName("destination")]
     public required GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteDestination Destination { get; init; }
 
-    /// <summary>The <c>env</c> field.</summary>
     [JsonPropertyName("env")]
     public IReadOnlyList<string>? Env { get; init; }
 
-    /// <summary>The <c>has</c> field.</summary>
     [JsonPropertyName("has")]
     public IReadOnlyList<IGetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteHas>? Has { get; init; }
 
-    /// <summary>The <c>missing</c> field.</summary>
     [JsonPropertyName("missing")]
     public IReadOnlyList<IGetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteMissing>? Missing { get; init; }
 
-    /// <summary>The <c>respectOriginCacheControl</c> field.</summary>
     [JsonPropertyName("respectOriginCacheControl")]
     public bool? RespectOriginCacheControl { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required string Source { get; init; }
 
-    /// <summary>The <c>statusCode</c> field.</summary>
     [JsonPropertyName("statusCode")]
     public double? StatusCode { get; init; }
 
-    /// <summary>The <c>transforms</c> field.</summary>
     [JsonPropertyName("transforms")]
     public IReadOnlyList<GetDeploymentResponseLambdasServiceExperimentalServicesV2RewriteTransform>? Transforms { get; init; }
 }

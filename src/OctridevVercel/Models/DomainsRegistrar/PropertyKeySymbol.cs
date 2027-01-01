@@ -11,7 +11,6 @@ public sealed record PropertyKeySymbol : SdkModel
     [JsonRequired]
     public string Tag { get; init; } = "symbol";
 
-    /// <summary>The <c>key</c> field.</summary>
     [JsonPropertyName("key")]
     public required string Key { get; init; }
 }

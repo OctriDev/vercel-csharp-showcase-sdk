@@ -14,7 +14,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScopeJsonConverter))]
 public readonly record struct UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope(string Value)
 {
-    /// <summary>The value <c>project</c>.</summary>
     public static UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope Project { get; } = new("project");
 
     /// <summary>

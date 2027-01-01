@@ -3,50 +3,38 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetSecurityFirewallConfigResponseVersionCrs</c> object.</summary>
 public sealed record GetSecurityFirewallConfigResponseVersionCrs : SdkModel
 {
-    /// <summary>The <c>gen</c> field.</summary>
     [JsonPropertyName("gen")]
     public required GetSecurityFirewallConfigResponseVersionCrsGen Gen { get; init; }
 
-    /// <summary>The <c>java</c> field.</summary>
     [JsonPropertyName("java")]
     public required GetSecurityFirewallConfigResponseVersionCrsJava Java { get; init; }
 
-    /// <summary>The <c>lfi</c> field.</summary>
     [JsonPropertyName("lfi")]
     public required GetSecurityFirewallConfigResponseVersionCrsLfi Lfi { get; init; }
 
-    /// <summary>The <c>ma</c> field.</summary>
     [JsonPropertyName("ma")]
     public required GetSecurityFirewallConfigResponseVersionCrsMa Ma { get; init; }
 
-    /// <summary>The <c>php</c> field.</summary>
     [JsonPropertyName("php")]
     public required GetSecurityFirewallConfigResponseVersionCrsPhp Php { get; init; }
 
-    /// <summary>The <c>rce</c> field.</summary>
     [JsonPropertyName("rce")]
     public required GetSecurityFirewallConfigResponseVersionCrsRce Rce { get; init; }
 
-    /// <summary>The <c>rfi</c> field.</summary>
     [JsonPropertyName("rfi")]
     public required GetSecurityFirewallConfigResponseVersionCrsRfi Rfi { get; init; }
 
-    /// <summary>The <c>sd</c> field.</summary>
     [JsonPropertyName("sd")]
     public required GetSecurityFirewallConfigResponseVersionCrsSd Sd { get; init; }
 
-    /// <summary>The <c>sf</c> field.</summary>
     [JsonPropertyName("sf")]
     public required GetSecurityFirewallConfigResponseVersionCrsSf Sf { get; init; }
 
-    /// <summary>The <c>sqli</c> field.</summary>
     [JsonPropertyName("sqli")]
     public required GetSecurityFirewallConfigResponseVersionCrsSqli Sqli { get; init; }
 
-    /// <summary>The <c>xss</c> field.</summary>
     [JsonPropertyName("xss")]
     public required GetSecurityFirewallConfigResponseVersionCrsXss Xss { get; init; }
 }

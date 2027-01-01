@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithTierTierJsonConverter))]
 public readonly record struct UserEventPayloadWithTierTier(string Value)
 {
-    /// <summary>The value <c>plus</c>.</summary>
     public static UserEventPayloadWithTierTier Plus { get; } = new("plus");
 
-    /// <summary>The value <c>pro</c>.</summary>
     public static UserEventPayloadWithTierTier Pro { get; } = new("pro");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithTierTier"/>.</summary>

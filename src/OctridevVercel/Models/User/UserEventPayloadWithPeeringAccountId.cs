@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithPeeringAccountId : SdkModel
 {
-    /// <summary>The <c>configuration</c> field.</summary>
     [JsonPropertyName("configuration")]
     public required UserEventPayloadWithPeeringAccountIdConfiguration Configuration { get; init; }
 
-    /// <summary>The <c>peering</c> field.</summary>
     [JsonPropertyName("peering")]
     public required UserEventPayloadWithPeeringAccountIdPeering Peering { get; init; }
 
-    /// <summary>The <c>team</c> field.</summary>
     [JsonPropertyName("team")]
     public required UserEventPayloadWithPeeringAccountIdTeam Team { get; init; }
 }

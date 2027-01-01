@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiTaskAnalysisTasksResponse</c> object.</summary>
 public sealed record ListVercelCiTaskAnalysisTasksResponse : SdkModel
 {
-    /// <summary>The <c>tasks</c> field.</summary>
     [JsonPropertyName("tasks")]
     public required IReadOnlyList<ListVercelCiTaskAnalysisTasksResponseTask> Tasks { get; init; }
 
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListVercelCiTaskAnalysisTasksResponsePagination Pagination { get; init; }
 }

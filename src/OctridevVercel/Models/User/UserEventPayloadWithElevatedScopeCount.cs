@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithElevatedScopeCount : SdkModel
 {
-    /// <summary>The <c>eventId</c> field.</summary>
     [JsonPropertyName("eventId")]
     public required string EventId { get; init; }
 
-    /// <summary>The <c>occurredAt</c> field.</summary>
     [JsonPropertyName("occurredAt")]
     public required double OccurredAt { get; init; }
 
-    /// <summary>The <c>sessionId</c> field.</summary>
     [JsonPropertyName("sessionId")]
     public required string SessionId { get; init; }
 
@@ -26,7 +23,6 @@ public sealed record UserEventPayloadWithElevatedScopeCount : SdkModel
     [JsonPropertyName("surface")]
     public required string Surface { get; init; }
 
-    /// <summary>The <c>elevatedScopeCount</c> field.</summary>
     [JsonPropertyName("elevatedScopeCount")]
     public required double ElevatedScopeCount { get; init; }
 
@@ -34,7 +30,6 @@ public sealed record UserEventPayloadWithElevatedScopeCount : SdkModel
     [JsonPropertyName("elevatedScopes")]
     public required IReadOnlyList<string> ElevatedScopes { get; init; }
 
-    /// <summary>The <c>githubScopeCount</c> field.</summary>
     [JsonPropertyName("githubScopeCount")]
     public required double GithubScopeCount { get; init; }
 
@@ -42,7 +37,6 @@ public sealed record UserEventPayloadWithElevatedScopeCount : SdkModel
     [JsonPropertyName("githubScopes")]
     public required IReadOnlyList<string> GithubScopes { get; init; }
 
-    /// <summary>The <c>mergedScopeCount</c> field.</summary>
     [JsonPropertyName("mergedScopeCount")]
     public required double MergedScopeCount { get; init; }
 
@@ -50,11 +44,9 @@ public sealed record UserEventPayloadWithElevatedScopeCount : SdkModel
     [JsonPropertyName("mergedScopes")]
     public required IReadOnlyList<string> MergedScopes { get; init; }
 
-    /// <summary>The <c>planId</c> field.</summary>
     [JsonPropertyName("planId")]
     public required string PlanId { get; init; }
 
-    /// <summary>The <c>requestedScopeCount</c> field.</summary>
     [JsonPropertyName("requestedScopeCount")]
     public required double RequestedScopeCount { get; init; }
 

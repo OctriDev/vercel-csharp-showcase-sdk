@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UserEventPayloadWithModerationPolicyCountPiiRedaction</c> object.</summary>
 public sealed record UserEventPayloadWithModerationPolicyCountPiiRedaction : SdkModel
 {
-    /// <summary>The <c>from</c> field.</summary>
     [JsonPropertyName("from")]
     public required bool From { get; init; }
 
-    /// <summary>The <c>to</c> field.</summary>
     [JsonPropertyName("to")]
     public required bool To { get; init; }
 }

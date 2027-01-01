@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDeploymentEventsResponseItemWithIdLevelJsonConverter))]
 public readonly record struct GetDeploymentEventsResponseItemWithIdLevel(string Value)
 {
-    /// <summary>The value <c>error</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdLevel Error { get; } = new("error");
 
-    /// <summary>The value <c>warning</c>.</summary>
     public static GetDeploymentEventsResponseItemWithIdLevel Warning { get; } = new("warning");
 
     /// <summary>Converts a string to a <see cref="GetDeploymentEventsResponseItemWithIdLevel"/>.</summary>

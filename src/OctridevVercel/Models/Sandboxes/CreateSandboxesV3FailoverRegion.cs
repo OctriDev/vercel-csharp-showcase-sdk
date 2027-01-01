@@ -12,61 +12,42 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateSandboxesV3FailoverRegionJsonConverter))]
 public readonly record struct CreateSandboxesV3FailoverRegion(string Value)
 {
-    /// <summary>The value <c>iad1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Iad1 { get; } = new("iad1");
 
-    /// <summary>The value <c>sfo1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Sfo1 { get; } = new("sfo1");
 
-    /// <summary>The value <c>cle1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Cle1 { get; } = new("cle1");
 
-    /// <summary>The value <c>cdg1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Cdg1 { get; } = new("cdg1");
 
-    /// <summary>The value <c>fra1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Fra1 { get; } = new("fra1");
 
-    /// <summary>The value <c>arn1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Arn1 { get; } = new("arn1");
 
-    /// <summary>The value <c>sin1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Sin1 { get; } = new("sin1");
 
-    /// <summary>The value <c>pdx1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Pdx1 { get; } = new("pdx1");
 
-    /// <summary>The value <c>lhr1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Lhr1 { get; } = new("lhr1");
 
-    /// <summary>The value <c>icn1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Icn1 { get; } = new("icn1");
 
-    /// <summary>The value <c>bom1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Bom1 { get; } = new("bom1");
 
-    /// <summary>The value <c>cpt1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Cpt1 { get; } = new("cpt1");
 
-    /// <summary>The value <c>dub1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Dub1 { get; } = new("dub1");
 
-    /// <summary>The value <c>gru1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Gru1 { get; } = new("gru1");
 
-    /// <summary>The value <c>hkg1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Hkg1 { get; } = new("hkg1");
 
-    /// <summary>The value <c>syd1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Syd1 { get; } = new("syd1");
 
-    /// <summary>The value <c>yul1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Yul1 { get; } = new("yul1");
 
-    /// <summary>The value <c>hnd1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Hnd1 { get; } = new("hnd1");
 
-    /// <summary>The value <c>kix1</c>.</summary>
     public static CreateSandboxesV3FailoverRegion Kix1 { get; } = new("kix1");
 
     /// <summary>Converts a string to a <see cref="CreateSandboxesV3FailoverRegion"/>.</summary>

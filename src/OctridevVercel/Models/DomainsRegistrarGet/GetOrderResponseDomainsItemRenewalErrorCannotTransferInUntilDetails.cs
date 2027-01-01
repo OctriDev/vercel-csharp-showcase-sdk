@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilDetails</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilDetails : SdkModel
 {
-    /// <summary>The <c>numDaysUntilTransferrable</c> field.</summary>
     [JsonPropertyName("numDaysUntilTransferrable")]
     public required double NumDaysUntilTransferrable { get; init; }
 }

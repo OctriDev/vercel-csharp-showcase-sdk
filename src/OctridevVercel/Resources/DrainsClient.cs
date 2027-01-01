@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>drains</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class DrainsClient
 {
@@ -86,7 +85,6 @@ public class DrainsClient
     /// request on behalf of a team. The successful response has no content.
     /// </summary>
     /// <remarks>Delete a specific Drain by passing the drain id in the URL.</remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -113,7 +111,6 @@ public class DrainsClient
     /// <c>slug</c> to make the request on behalf of a team.
     /// </summary>
     /// <remarks>Get the information for a specific Drain by passing the drain id in the URL.</remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -143,7 +140,6 @@ public class DrainsClient
     /// its project scope, schemas, sampling rules, transforms, filter, or source.
     /// </summary>
     /// <remarks>Update the configuration of an existing drain.</remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

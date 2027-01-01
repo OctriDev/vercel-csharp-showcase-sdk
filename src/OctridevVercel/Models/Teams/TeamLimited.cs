@@ -50,7 +50,6 @@ public sealed record TeamLimited : SdkModel, IListTeamsResponseTeamsItem
     [JsonRequired]
     public bool Limited { get; init; } = true;
 
-    /// <summary>The <c>limitedBy</c> field.</summary>
     [JsonPropertyName("limitedBy")]
     [JsonRequired]
     public required IReadOnlyList<TeamLimitedLimitedBy> LimitedBy { get; init; }

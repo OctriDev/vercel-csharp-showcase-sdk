@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(AiGatewayVirtualModelConfigHasJsonConverter))]
 public readonly record struct AiGatewayVirtualModelConfigHas(string Value)
 {
-    /// <summary>The value <c>implicit-caching</c>.</summary>
     public static AiGatewayVirtualModelConfigHas ImplicitCaching { get; } = new("implicit-caching");
 
-    /// <summary>The value <c>reasoning</c>.</summary>
     public static AiGatewayVirtualModelConfigHas Reasoning { get; } = new("reasoning");
 
-    /// <summary>The value <c>structured-output</c>.</summary>
     public static AiGatewayVirtualModelConfigHas StructuredOutput { get; } = new("structured-output");
 
-    /// <summary>The value <c>tool-use</c>.</summary>
     public static AiGatewayVirtualModelConfigHas ToolUse { get; } = new("tool-use");
 
-    /// <summary>The value <c>vision</c>.</summary>
     public static AiGatewayVirtualModelConfigHas Vision { get; } = new("vision");
 
     /// <summary>Converts a string to a <see cref="AiGatewayVirtualModelConfigHas"/>.</summary>

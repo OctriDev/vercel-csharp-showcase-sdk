@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListVercelCiBranchesResponse</c> object.</summary>
 public sealed record ListVercelCiBranchesResponse : SdkModel
 {
-    /// <summary>The <c>branches</c> field.</summary>
     [JsonPropertyName("branches")]
     public required IReadOnlyList<ListVercelCiBranchesResponseBranch> Branches { get; init; }
 }

@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithChangedFields : SdkModel
 {
-    /// <summary>The <c>changedFields</c> field.</summary>
     [JsonPropertyName("changedFields")]
     public required IReadOnlyList<UserEventPayloadWithChangedFieldsChangedField> ChangedFields { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseInternalRoutesItemWithHasHasHost</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseInternalRoutesItemWithHasHasHost
     : SdkModel,
         IDeleteProjectAvatarResponseInternalRoutesItemWithHasHas
@@ -13,7 +12,6 @@ public sealed record DeleteProjectAvatarResponseInternalRoutesItemWithHasHasHost
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required DeleteProjectAvatarResponseInternalRoutesItemWithHasHasHostValue Value { get; init; }
 }

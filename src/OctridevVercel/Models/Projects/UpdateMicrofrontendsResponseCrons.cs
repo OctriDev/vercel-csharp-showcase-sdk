@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateMicrofrontendsResponseCrons</c> object.</summary>
 public sealed record UpdateMicrofrontendsResponseCrons : SdkModel
 {
     /// <summary>Creates the object from the fields its initializer sets.</summary>
@@ -20,7 +19,6 @@ public sealed record UpdateMicrofrontendsResponseCrons : SdkModel
         Definitions = null!;
     }
 
-    /// <summary>The <c>definitions</c> field.</summary>
     [JsonPropertyName("definitions")]
     [JsonRequired]
     public required IReadOnlyList<UpdateMicrofrontendsResponseCronsDefinition> Definitions { get; init; }
@@ -43,7 +41,6 @@ public sealed record UpdateMicrofrontendsResponseCrons : SdkModel
     [JsonRequired]
     public required double EnabledAt { get; init; }
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     [JsonRequired]
     public required double UpdatedAt { get; init; }

@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>CreateSpeedInsightsToggleResponse</c> object.</summary>
 public sealed record CreateSpeedInsightsToggleResponse : SdkModel
 {
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required bool Value { get; init; }
 }

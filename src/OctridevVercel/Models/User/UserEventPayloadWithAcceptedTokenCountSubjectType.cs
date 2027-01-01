@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithAcceptedTokenCountSubjectTypeJsonConverter))]
 public readonly record struct UserEventPayloadWithAcceptedTokenCountSubjectType(string Value)
 {
-    /// <summary>The value <c>app</c>.</summary>
     public static UserEventPayloadWithAcceptedTokenCountSubjectType App { get; } = new("app");
 
-    /// <summary>The value <c>user</c>.</summary>
     public static UserEventPayloadWithAcceptedTokenCountSubjectType User { get; } = new("user");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithAcceptedTokenCountSubjectType"/>.</summary>

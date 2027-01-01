@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UploadProjectAvatarResponseCreatorApp</c> object.</summary>
 public sealed record UploadProjectAvatarResponseCreatorApp : SdkModel, IUploadProjectAvatarResponseCreator
 {
-    /// <summary>The <c>app</c> field.</summary>
     [JsonPropertyName("app")]
     public required UploadProjectAvatarResponseCreatorAppApp App { get; init; }
 

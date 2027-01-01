@@ -14,39 +14,30 @@ public sealed record CreateDrainRequest
     [JsonIgnore]
     public string? Slug { get; init; }
 
-    /// <summary>The <c>name</c> field.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public required CreateDrainProjects Projects { get; init; }
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public IReadOnlyList<string>? ProjectIds { get; init; }
 
-    /// <summary>The <c>filter</c> field.</summary>
     [JsonPropertyName("filter")]
     public CreateDrainFilter? Filter { get; init; }
 
-    /// <summary>The <c>schemas</c> field.</summary>
     [JsonPropertyName("schemas")]
     public required IReadOnlyDictionary<string, CreateDrainSchemasValue> Schemas { get; init; }
 
-    /// <summary>The <c>delivery</c> field.</summary>
     [JsonPropertyName("delivery")]
     public ICreateDrainRequestDelivery? Delivery { get; init; }
 
-    /// <summary>The <c>sampling</c> field.</summary>
     [JsonPropertyName("sampling")]
     public IReadOnlyList<CreateDrainSampling>? Sampling { get; init; }
 
-    /// <summary>The <c>transforms</c> field.</summary>
     [JsonPropertyName("transforms")]
     public IReadOnlyList<CreateDrainTransform>? Transforms { get; init; }
 
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public ICreateDrainRequestSource? Source { get; init; }
 

@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagsV2Response</c> object.</summary>
 public sealed record ListFlagsV2Response : SdkModel
 {
-    /// <summary>The <c>pagination</c> field.</summary>
     [JsonPropertyName("pagination")]
     public required ListFlagsV2ResponsePagination Pagination { get; init; }
 
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required IReadOnlyList<IListFlagsV2ResponseDataItem> Data { get; init; }
 }

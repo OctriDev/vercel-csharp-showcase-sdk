@@ -22,31 +22,25 @@ public sealed record UserEventPayloadWithNewOwner : SdkModel
         UserId = null!;
     }
 
-    /// <summary>The <c>configurationId</c> field.</summary>
     [JsonPropertyName("configurationId")]
     [JsonRequired]
     public required string ConfigurationId { get; init; }
 
-    /// <summary>The <c>integrationId</c> field.</summary>
     [JsonPropertyName("integrationId")]
     [JsonRequired]
     public required string IntegrationId { get; init; }
 
-    /// <summary>The <c>integrationName</c> field.</summary>
     [JsonPropertyName("integrationName")]
     public string? IntegrationName { get; init; }
 
-    /// <summary>The <c>integrationSlug</c> field.</summary>
     [JsonPropertyName("integrationSlug")]
     [JsonRequired]
     public required string IntegrationSlug { get; init; }
 
-    /// <summary>The <c>newOwner</c> field.</summary>
     [JsonPropertyName("newOwner")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required UserEventPayloadWithNewOwnerNewOwner? NewOwner { get; init; }
 
-    /// <summary>The <c>userId</c> field.</summary>
     [JsonPropertyName("userId")]
     [JsonRequired]
     public required string UserId { get; init; }

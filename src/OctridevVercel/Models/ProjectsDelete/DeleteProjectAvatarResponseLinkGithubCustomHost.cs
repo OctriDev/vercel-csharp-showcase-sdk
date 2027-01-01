@@ -3,38 +3,29 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>DeleteProjectAvatarResponseLinkGithubCustomHost</c> object.</summary>
 public sealed record DeleteProjectAvatarResponseLinkGithubCustomHost : SdkModel, IDeleteProjectAvatarResponseLink
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public double? CreatedAt { get; init; }
 
-    /// <summary>The <c>deployHooks</c> field.</summary>
     [JsonPropertyName("deployHooks")]
     public required IReadOnlyList<DeleteProjectAvatarResponseLinkGithubCustomHostDeployHook> DeployHooks { get; init; }
 
-    /// <summary>The <c>gitCredentialId</c> field.</summary>
     [JsonPropertyName("gitCredentialId")]
     public required string GitCredentialId { get; init; }
 
-    /// <summary>The <c>host</c> field.</summary>
     [JsonPropertyName("host")]
     public required string Host { get; init; }
 
-    /// <summary>The <c>org</c> field.</summary>
     [JsonPropertyName("org")]
     public required string Org { get; init; }
 
-    /// <summary>The <c>productionBranch</c> field.</summary>
     [JsonPropertyName("productionBranch")]
     public required string ProductionBranch { get; init; }
 
-    /// <summary>The <c>repo</c> field.</summary>
     [JsonPropertyName("repo")]
     public string? Repo { get; init; }
 
-    /// <summary>The <c>repoId</c> field.</summary>
     [JsonPropertyName("repoId")]
     public double? RepoId { get; init; }
 
@@ -45,7 +36,6 @@ public sealed record DeleteProjectAvatarResponseLinkGithubCustomHost : SdkModel,
     [JsonPropertyName("repoOwnerId")]
     public double? RepoOwnerId { get; init; }
 
-    /// <summary>The <c>sourceless</c> field.</summary>
     [JsonPropertyName("sourceless")]
     public bool? Sourceless { get; init; }
 
@@ -54,7 +44,6 @@ public sealed record DeleteProjectAvatarResponseLinkGithubCustomHost : SdkModel,
     [JsonRequired]
     public string Type { get; init; } = "github-custom-host";
 
-    /// <summary>The <c>updatedAt</c> field.</summary>
     [JsonPropertyName("updatedAt")]
     public double? UpdatedAt { get; init; }
 }

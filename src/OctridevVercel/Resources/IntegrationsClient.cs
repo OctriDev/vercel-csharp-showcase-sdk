@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>integrations</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class IntegrationsClient
 {
@@ -103,8 +102,6 @@ public class IntegrationsClient
     /// <c>integrationConfigurationId</c> or <c>metadata</c> to scope the plan lookup.
     /// </summary>
     /// <remarks>Get a list of billing plans for an integration and product.</remarks>
-    /// <param name="integrationIdOrSlug">The <c>integrationIdOrSlug</c> in the path.</param>
-    /// <param name="productIdOrSlug">The <c>productIdOrSlug</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -151,8 +148,6 @@ public class IntegrationsClient
     /// provisioned integration resource (from storage APIs like <c>POST /v1/storage/stores/integration/direct</c>)
     /// and a specific Vercel project.
     /// </remarks>
-    /// <param name="integrationConfigurationId">The <c>integrationConfigurationId</c> in the path.</param>
-    /// <param name="resourceId">The <c>resourceId</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -264,7 +259,6 @@ public class IntegrationsClient
     /// Allows to remove the configuration with the <c>id</c> provided in the parameters. The configuration and all of
     /// its resources will be removed. This includes Webhooks, LogDrains and Project Env variables.
     /// </remarks>
-    /// <param name="id">The <c>id</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

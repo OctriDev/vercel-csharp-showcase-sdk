@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>NotAuthorizedForScope</c> object.</summary>
 public sealed record NotAuthorizedForScope
     : SdkModel,
         IGetDomainAuthCodePermissionDeniedError,
@@ -27,7 +26,6 @@ public sealed record NotAuthorizedForScope
     [JsonRequired]
     public string Code { get; init; } = "not_authorized_for_scope";
 
-    /// <summary>The <c>message</c> field.</summary>
     [JsonPropertyName("message")]
     public required string Message { get; init; }
 }

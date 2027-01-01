@@ -15,7 +15,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateProjectResponseCronsDefinitionSourceJsonConverter))]
 public readonly record struct CreateProjectResponseCronsDefinitionSource(string Value)
 {
-    /// <summary>The value <c>api</c>.</summary>
     public static CreateProjectResponseCronsDefinitionSource Api { get; } = new("api");
 
     /// <summary>Converts a string to a <see cref="CreateProjectResponseCronsDefinitionSource"/>.</summary>

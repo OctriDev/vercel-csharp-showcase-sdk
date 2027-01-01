@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectLastAliasRequestTypeJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectLastAliasRequestType(string Value)
 {
-    /// <summary>The value <c>promote</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectLastAliasRequestType Promote { get; } = new("promote");
 
-    /// <summary>The value <c>rollback</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectLastAliasRequestType Rollback { get; } = new("rollback");
 
     /// <summary>

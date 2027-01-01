@@ -12,19 +12,14 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithAddedAddressesTrustedIpsJsonConverter))]
 public readonly record struct UserEventPayloadWithAddedAddressesTrustedIps(string Value)
 {
-    /// <summary>The value <c>all</c>.</summary>
     public static UserEventPayloadWithAddedAddressesTrustedIps All { get; } = new("all");
 
-    /// <summary>The value <c>all_except_custom_domains</c>.</summary>
     public static UserEventPayloadWithAddedAddressesTrustedIps AllExceptCustomDomains { get; } = new("all_except_custom_domains");
 
-    /// <summary>The value <c>preview</c>.</summary>
     public static UserEventPayloadWithAddedAddressesTrustedIps Preview { get; } = new("preview");
 
-    /// <summary>The value <c>prod_deployment_urls_and_all_previews</c>.</summary>
     public static UserEventPayloadWithAddedAddressesTrustedIps ProdDeploymentUrlsAndAllPreviews { get; } = new("prod_deployment_urls_and_all_previews");
 
-    /// <summary>The value <c>production</c>.</summary>
     public static UserEventPayloadWithAddedAddressesTrustedIps Production { get; } = new("production");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithAddedAddressesTrustedIps"/>.</summary>

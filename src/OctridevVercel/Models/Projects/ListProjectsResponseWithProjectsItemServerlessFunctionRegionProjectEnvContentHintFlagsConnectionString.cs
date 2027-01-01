@@ -3,16 +3,10 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvContentHintFlagsConnectionString</c>
-/// object.
-/// </summary>
 public sealed record ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvContentHintFlagsConnectionString
     : SdkModel,
         IListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectEnvContentHint
 {
-    /// <summary>The <c>projectId</c> field.</summary>
     [JsonPropertyName("projectId")]
     public required string ProjectId { get; init; }
 

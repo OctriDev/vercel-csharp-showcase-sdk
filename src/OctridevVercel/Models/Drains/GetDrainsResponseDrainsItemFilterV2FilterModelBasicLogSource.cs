@@ -12,25 +12,18 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSourceJsonConverter))]
 public readonly record struct GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource(string Value)
 {
-    /// <summary>The value <c>build</c>.</summary>
     public static GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource Build { get; } = new("build");
 
-    /// <summary>The value <c>edge</c>.</summary>
     public static GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource Edge { get; } = new("edge");
 
-    /// <summary>The value <c>external</c>.</summary>
     public static GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource External { get; } = new("external");
 
-    /// <summary>The value <c>firewall</c>.</summary>
     public static GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource Firewall { get; } = new("firewall");
 
-    /// <summary>The value <c>lambda</c>.</summary>
     public static GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource Lambda { get; } = new("lambda");
 
-    /// <summary>The value <c>redirect</c>.</summary>
     public static GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource Redirect { get; } = new("redirect");
 
-    /// <summary>The value <c>static</c>.</summary>
     public static GetDrainsResponseDrainsItemFilterV2FilterModelBasicLogSource Static { get; } = new("static");
 
     /// <summary>

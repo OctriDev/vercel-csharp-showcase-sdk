@@ -12,7 +12,6 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadCancelPlanDataReasonJsonConverter))]
 public readonly record struct UserEventPayloadCancelPlanDataReason(string Value)
 {
-    /// <summary>The value <c>non-payment</c>.</summary>
     public static UserEventPayloadCancelPlanDataReason NonPayment { get; } = new("non-payment");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadCancelPlanDataReason"/>.</summary>

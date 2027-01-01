@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode</c> object.</summary>
 public sealed record GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode
     : SdkModel,
         IGetOrderResponseDomainsItemRenewalError
@@ -13,7 +12,6 @@ public sealed record GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCod
     [JsonRequired]
     public string Code { get; init; } = "incorrect-language-code";
 
-    /// <summary>The <c>details</c> field.</summary>
     [JsonPropertyName("details")]
     public required GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeDetails Details { get; init; }
 }

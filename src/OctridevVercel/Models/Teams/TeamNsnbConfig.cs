@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>NSNB configuration for the team.</summary>
 public sealed record TeamNsnbConfig : SdkModel
 {
-    /// <summary>The <c>preference</c> field.</summary>
     [JsonPropertyName("preference")]
     public required TeamNsnbConfigPreference Preference { get; init; }
 }

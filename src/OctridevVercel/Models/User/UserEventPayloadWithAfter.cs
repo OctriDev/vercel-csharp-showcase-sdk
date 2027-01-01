@@ -20,7 +20,6 @@ public sealed record UserEventPayloadWithAfter : SdkModel
     [JsonPropertyName("before")]
     public required UserEventPayloadWithAfterBefore Before { get; init; }
 
-    /// <summary>The <c>appName</c> field.</summary>
     [JsonPropertyName("appName")]
     public string? AppName { get; init; }
 }

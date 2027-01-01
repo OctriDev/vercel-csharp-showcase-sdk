@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>FilterProjectEnvsResponseWithPagination</c> object.</summary>
 public sealed record FilterProjectEnvsResponseWithPagination : SdkModel, IFilterProjectEnvsResponse
 {
-    /// <summary>The <c>envs</c> field.</summary>
     [JsonPropertyName("envs")]
     public required IReadOnlyList<FilterProjectEnvsResponseWithPaginationEnv> Envs { get; init; }
 

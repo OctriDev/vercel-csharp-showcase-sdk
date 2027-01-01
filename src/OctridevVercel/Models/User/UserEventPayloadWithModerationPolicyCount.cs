@@ -6,23 +6,18 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithModerationPolicyCount : SdkModel
 {
-    /// <summary>The <c>moderationPolicyCount</c> field.</summary>
     [JsonPropertyName("moderationPolicyCount")]
     public required double ModerationPolicyCount { get; init; }
 
-    /// <summary>The <c>piiRedaction</c> field.</summary>
     [JsonPropertyName("piiRedaction")]
     public required UserEventPayloadWithModerationPolicyCountPiiRedaction PiiRedaction { get; init; }
 
-    /// <summary>The <c>policiesAdded</c> field.</summary>
     [JsonPropertyName("policiesAdded")]
     public required IReadOnlyList<string> PoliciesAdded { get; init; }
 
-    /// <summary>The <c>policiesModified</c> field.</summary>
     [JsonPropertyName("policiesModified")]
     public required IReadOnlyList<string> PoliciesModified { get; init; }
 
-    /// <summary>The <c>policiesRemoved</c> field.</summary>
     [JsonPropertyName("policiesRemoved")]
     public required IReadOnlyList<string> PoliciesRemoved { get; init; }
 }

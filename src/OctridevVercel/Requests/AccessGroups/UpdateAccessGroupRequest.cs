@@ -18,7 +18,6 @@ public sealed record UpdateAccessGroupRequest
     [JsonPropertyName("name")]
     public string? Name { get; init; }
 
-    /// <summary>The <c>projects</c> field.</summary>
     [JsonPropertyName("projects")]
     public IReadOnlyList<UpdateAccessGroupProject>? Projects { get; init; }
 

@@ -10,11 +10,9 @@ public sealed record UpdateFirewallConfigBodyCrsUpdate : SdkModel, IUpdateFirewa
     [JsonPropertyName("action")]
     public string Action { get; } = "crs.update";
 
-    /// <summary>The <c>id</c> field.</summary>
     [JsonPropertyName("id")]
     public required string Id { get; init; }
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required UpdateFirewallConfigBodyCrsUpdateValue Value { get; init; }
 }

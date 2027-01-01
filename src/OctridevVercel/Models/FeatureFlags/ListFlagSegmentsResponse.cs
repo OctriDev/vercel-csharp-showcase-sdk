@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ListFlagSegmentsResponse</c> object.</summary>
 public sealed record ListFlagSegmentsResponse : SdkModel
 {
-    /// <summary>The <c>data</c> field.</summary>
     [JsonPropertyName("data")]
     public required IReadOnlyList<Segment> Data { get; init; }
 }

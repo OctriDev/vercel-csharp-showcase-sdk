@@ -3,10 +3,8 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>UpdateSessionNetworkPolicyBodyWithAllowAllowObjectListMapValueTransform</c> object.</summary>
 public sealed record UpdateSessionNetworkPolicyBodyWithAllowAllowObjectListMapValueTransform : SdkModel
 {
-    /// <summary>The <c>headers</c> field.</summary>
     [JsonPropertyName("headers")]
     public IReadOnlyDictionary<string, string>? Headers { get; init; }
 }

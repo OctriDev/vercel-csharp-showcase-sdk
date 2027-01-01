@@ -3,15 +3,9 @@
 
 namespace OctridevVercel;
 
-/// <summary>
-/// The
-/// <c>CreateIntegrationStoreDirectStoreProductStringWithUiControlVercelRegionUiOptionWithoutLabelHiddenObject</c>
-/// object.
-/// </summary>
 public sealed record CreateIntegrationStoreDirectStoreProductStringWithUiControlVercelRegionUiOptionWithoutLabelHiddenObject
     : SdkModel
 {
-    /// <summary>The <c>expr</c> field.</summary>
     [JsonPropertyName("expr")]
     public required string Expr { get; init; }
 }

@@ -8,11 +8,9 @@ public sealed record UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNati
     : SdkModel,
         IUpdateDeploymentCheckRunResponseWithCheckIdSource
 {
-    /// <summary>The <c>origin</c> field.</summary>
     [JsonPropertyName("origin")]
     public UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin? Origin { get; init; }
 
-    /// <summary>The <c>subKind</c> field.</summary>
     [JsonPropertyName("subKind")]
     public UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind? SubKind { get; init; }
 }

@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>EditRouteResponseRouteRouteHasItemHost</c> object.</summary>
 public sealed record EditRouteResponseRouteRouteHasItemHost : SdkModel, IEditRouteResponseRouteRouteHasItem
 {
     /// <summary>Always <c>host</c>.</summary>
@@ -11,7 +10,6 @@ public sealed record EditRouteResponseRouteRouteHasItemHost : SdkModel, IEditRou
     [JsonRequired]
     public string Type { get; init; } = "host";
 
-    /// <summary>The <c>value</c> field.</summary>
     [JsonPropertyName("value")]
     public required EditRouteResponseRouteRouteHasItemHostValue Value { get; init; }
 }

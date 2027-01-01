@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetSecurityFirewallEventsActionTypeJsonConverter))]
 public readonly record struct GetSecurityFirewallEventsActionType(string Value)
 {
-    /// <summary>The value <c>system-action</c>.</summary>
     public static GetSecurityFirewallEventsActionType SystemAction { get; } = new("system-action");
 
-    /// <summary>The value <c>customer-action</c>.</summary>
     public static GetSecurityFirewallEventsActionType CustomerAction { get; } = new("customer-action");
 
     /// <summary>Converts a string to a <see cref="GetSecurityFirewallEventsActionType"/>.</summary>

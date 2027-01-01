@@ -3,14 +3,11 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDomainVerificationRecordResponse</c> object.</summary>
 public sealed record GetDomainVerificationRecordResponse : SdkModel
 {
-    /// <summary>The <c>txtRecord</c> field.</summary>
     [JsonPropertyName("txtRecord")]
     public required string TxtRecord { get; init; }
 
-    /// <summary>The <c>verificationDomain</c> field.</summary>
     [JsonPropertyName("verificationDomain")]
     public required string VerificationDomain { get; init; }
 }

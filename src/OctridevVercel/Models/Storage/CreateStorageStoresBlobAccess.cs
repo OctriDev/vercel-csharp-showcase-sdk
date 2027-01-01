@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(CreateStorageStoresBlobAccessJsonConverter))]
 public readonly record struct CreateStorageStoresBlobAccess(string Value)
 {
-    /// <summary>The value <c>public</c>.</summary>
     public static CreateStorageStoresBlobAccess Public { get; } = new("public");
 
-    /// <summary>The value <c>private</c>.</summary>
     public static CreateStorageStoresBlobAccess Private { get; } = new("private");
 
     /// <summary>Converts a string to a <see cref="CreateStorageStoresBlobAccess"/>.</summary>

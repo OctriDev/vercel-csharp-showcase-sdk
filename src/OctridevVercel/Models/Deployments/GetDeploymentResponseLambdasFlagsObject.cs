@@ -9,7 +9,6 @@ namespace OctridevVercel;
 /// </summary>
 public sealed record GetDeploymentResponseLambdasFlagsObject : SdkModel
 {
-    /// <summary>The <c>definitions</c> field.</summary>
     [JsonPropertyName("definitions")]
     public required IReadOnlyDictionary<string, GetDeploymentResponseLambdasFlagsObjectDefinitionsValue> Definitions { get; init; }
 }

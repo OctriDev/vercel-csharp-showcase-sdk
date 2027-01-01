@@ -15,13 +15,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProviderJsonConverter))]
 public readonly record struct GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvider(string Value)
 {
-    /// <summary>The value <c>bitbucket</c>.</summary>
     public static GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvider Bitbucket { get; } = new("bitbucket");
 
-    /// <summary>The value <c>github</c>.</summary>
     public static GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvider Github { get; } = new("github");
 
-    /// <summary>The value <c>gitlab</c>.</summary>
     public static GetConfigurationProductsResponseProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvider Gitlab { get; } = new("gitlab");
 
     /// <summary>

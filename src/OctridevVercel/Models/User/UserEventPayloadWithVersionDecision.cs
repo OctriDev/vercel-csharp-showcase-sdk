@@ -12,10 +12,8 @@ namespace OctridevVercel;
 [JsonConverter(typeof(UserEventPayloadWithVersionDecisionJsonConverter))]
 public readonly record struct UserEventPayloadWithVersionDecision(string Value)
 {
-    /// <summary>The value <c>keep_on</c>.</summary>
     public static UserEventPayloadWithVersionDecision KeepOn { get; } = new("keep_on");
 
-    /// <summary>The value <c>turn_off</c>.</summary>
     public static UserEventPayloadWithVersionDecision TurnOff { get; } = new("turn_off");
 
     /// <summary>Converts a string to a <see cref="UserEventPayloadWithVersionDecision"/>.</summary>

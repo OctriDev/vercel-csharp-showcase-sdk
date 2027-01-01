@@ -6,15 +6,12 @@ namespace OctridevVercel;
 /// <summary>The protection bypass for the alias</summary>
 public sealed record GetAliasResponseProtectionBypassValueEmailInvite : SdkModel, IGetAliasResponseProtectionBypassValue
 {
-    /// <summary>The <c>createdAt</c> field.</summary>
     [JsonPropertyName("createdAt")]
     public required double CreatedAt { get; init; }
 
-    /// <summary>The <c>lastUpdatedAt</c> field.</summary>
     [JsonPropertyName("lastUpdatedAt")]
     public required double LastUpdatedAt { get; init; }
 
-    /// <summary>The <c>lastUpdatedBy</c> field.</summary>
     [JsonPropertyName("lastUpdatedBy")]
     public required string LastUpdatedBy { get; init; }
 

@@ -3,14 +3,12 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>PatchUrlProtectionBypassBodyWithOverrideOverride</c> object.</summary>
 public sealed record PatchUrlProtectionBypassBodyWithOverrideOverride : SdkModel
 {
     /// <summary>Always <c>alias-protection-override</c>.</summary>
     [JsonPropertyName("scope")]
     public string Scope { get; } = "alias-protection-override";
 
-    /// <summary>The <c>action</c> field.</summary>
     [JsonPropertyName("action")]
     public required PatchUrlProtectionBypassBodyWithOverrideOverrideAction Action { get; init; }
 }

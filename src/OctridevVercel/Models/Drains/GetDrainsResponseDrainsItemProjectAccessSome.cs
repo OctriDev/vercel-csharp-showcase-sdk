@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>GetDrainsResponseDrainsItemProjectAccessSome</c> object.</summary>
 public sealed record GetDrainsResponseDrainsItemProjectAccessSome : SdkModel, IGetDrainsResponseDrainsItemProjectAccess
 {
     /// <summary>Always <c>some</c>.</summary>
@@ -11,11 +10,9 @@ public sealed record GetDrainsResponseDrainsItemProjectAccessSome : SdkModel, IG
     [JsonRequired]
     public string Access { get; init; } = "some";
 
-    /// <summary>The <c>projectIds</c> field.</summary>
     [JsonPropertyName("projectIds")]
     public required IReadOnlyList<string> ProjectIds { get; init; }
 
-    /// <summary>The <c>managedBy</c> field.</summary>
     [JsonPropertyName("managedBy")]
     public required GetDrainsResponseDrainsItemProjectAccessSomeManagedBy ManagedBy { get; init; }
 }

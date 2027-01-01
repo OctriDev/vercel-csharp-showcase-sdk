@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>ConnectConnectorCreateDataTypeGithub</c> object.</summary>
 public sealed record ConnectConnectorCreateDataTypeGithub : SdkModel
 {
     /// <summary>GitHub App numeric ID.</summary>

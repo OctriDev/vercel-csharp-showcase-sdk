@@ -6,7 +6,6 @@ namespace OctridevVercel;
 /// <summary>The payload of the event, if requested.</summary>
 public sealed record UserEventPayloadWithSourceCreate : SdkModel
 {
-    /// <summary>The <c>source</c> field.</summary>
     [JsonPropertyName("source")]
     public required UserEventPayloadWithSourceCreateSource Source { get; init; }
 }

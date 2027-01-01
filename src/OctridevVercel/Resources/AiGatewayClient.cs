@@ -3,7 +3,6 @@
 
 namespace OctridevVercel;
 
-/// <summary>The <c>aiGateway</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="VercelClient"/>, and safe to share between threads.</remarks>
 public class AiGatewayClient
 {
@@ -237,7 +236,6 @@ public class AiGatewayClient
     /// the matching VMC.
     /// </summary>
     /// <remarks>Get a virtual model config by path slug</remarks>
-    /// <param name="vmcSlug">The <c>vmcSlug</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -273,7 +271,6 @@ public class AiGatewayClient
     /// the team on whose behalf to make the request. A 200 response returns the updated VMC.
     /// </summary>
     /// <remarks>Update a virtual model config by path slug</remarks>
-    /// <param name="vmcSlug">The <c>vmcSlug</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -305,7 +302,6 @@ public class AiGatewayClient
     /// operation.
     /// </summary>
     /// <remarks>Delete a virtual model config by path slug (soft delete)</remarks>
-    /// <param name="vmcSlug">The <c>vmcSlug</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>

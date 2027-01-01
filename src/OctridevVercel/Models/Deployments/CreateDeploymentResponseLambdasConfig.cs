@@ -27,22 +27,18 @@ public sealed record CreateDeploymentResponseLambdasConfig : SdkModel
         SecureComputePrimaryRegion = secureComputePrimaryRegion;
     }
 
-    /// <summary>The <c>functionMemoryType</c> field.</summary>
     [JsonPropertyName("functionMemoryType")]
     [JsonRequired]
     public required CreateDeploymentResponseLambdasConfigFunctionMemoryType FunctionMemoryType { get; init; }
 
-    /// <summary>The <c>functionTimeout</c> field.</summary>
     [JsonPropertyName("functionTimeout")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required double? FunctionTimeout { get; init; }
 
-    /// <summary>The <c>functionType</c> field.</summary>
     [JsonPropertyName("functionType")]
     [JsonRequired]
     public required CreateDeploymentResponseLambdasConfigFunctionType FunctionType { get; init; }
 
-    /// <summary>The <c>isUsingActiveCPU</c> field.</summary>
     [JsonPropertyName("isUsingActiveCPU")]
     public bool? IsUsingActiveCpu { get; init; }
 
@@ -50,17 +46,14 @@ public sealed record CreateDeploymentResponseLambdasConfig : SdkModel
     [JsonPropertyName("resourceConfig")]
     public CreateDeploymentResponseLambdasConfigResourceConfig? ResourceConfig { get; init; }
 
-    /// <summary>The <c>secureComputeFallbackRegion</c> field.</summary>
     [JsonPropertyName("secureComputeFallbackRegion")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? SecureComputeFallbackRegion { get; init; }
 
-    /// <summary>The <c>secureComputePrimaryRegion</c> field.</summary>
     [JsonPropertyName("secureComputePrimaryRegion")]
     [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required string? SecureComputePrimaryRegion { get; init; }
 
-    /// <summary>The <c>version</c> field.</summary>
     [JsonPropertyName("version")]
     public double? Version { get; init; }
 }

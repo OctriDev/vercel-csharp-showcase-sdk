@@ -12,16 +12,12 @@ namespace OctridevVercel;
 [JsonConverter(typeof(GetMicrofrontendsInGroupResponseProjectAliasConfiguredByJsonConverter))]
 public readonly record struct GetMicrofrontendsInGroupResponseProjectAliasConfiguredBy(string Value)
 {
-    /// <summary>The value <c>A</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasConfiguredBy A { get; } = new("A");
 
-    /// <summary>The value <c>CNAME</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasConfiguredBy Cname { get; } = new("CNAME");
 
-    /// <summary>The value <c>dns-01</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasConfiguredBy Dns01 { get; } = new("dns-01");
 
-    /// <summary>The value <c>http</c>.</summary>
     public static GetMicrofrontendsInGroupResponseProjectAliasConfiguredBy Http { get; } = new("http");
 
     /// <summary>

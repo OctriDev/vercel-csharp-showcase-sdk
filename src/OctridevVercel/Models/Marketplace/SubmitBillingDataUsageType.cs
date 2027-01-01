@@ -19,13 +19,10 @@ namespace OctridevVercel;
 [JsonConverter(typeof(SubmitBillingDataUsageTypeJsonConverter))]
 public readonly record struct SubmitBillingDataUsageType(string Value)
 {
-    /// <summary>The value <c>total</c>.</summary>
     public static SubmitBillingDataUsageType Total { get; } = new("total");
 
-    /// <summary>The value <c>interval</c>.</summary>
     public static SubmitBillingDataUsageType Interval { get; } = new("interval");
 
-    /// <summary>The value <c>rate</c>.</summary>
     public static SubmitBillingDataUsageType Rate { get; } = new("rate");
 
     /// <summary>Converts a string to a <see cref="SubmitBillingDataUsageType"/>.</summary>
